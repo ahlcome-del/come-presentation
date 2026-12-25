@@ -948,6 +948,7 @@
       g.parentElement.style.minHeight = h + 'px';
     });
     inv.dataset.total = total;
+    contentH = inv.offsetHeight + 38;   // v44 : hauteur contenu approx. (bounds) pour syncViewportHeight
     draw(PAR, CX);
   }
 
@@ -1066,9 +1067,18 @@
     svg.setAttribute("width", inv.offsetWidth); svg.setAttribute('height', inv.offsetHeight);
   }
 
+  var contentH = 0;   // v44 : hauteur du contenu à l'échelle 1 (voir layout/fitAll)
   function apply() {
     stage.style.transform = 'translate(' + tx + 'px, ' + ty + 'px) scale(' + scale + ')';
     readout.textContent = Math.round(scale * 100) + '%';
+    syncViewportHeight();
+  }
+  // v44 : la hauteur du viewport suit le zoom. Avant : figée à l'ajustement initial,
+  // d'où la bande vide en bas après un dézoom et les générations du bas coupées après un zoom.
+  function syncViewportHeight() {
+    if (contentH <= 0 || isTreeOnly()) return;
+    const nh = Math.ceil(Math.max(ty, 8) + contentH * scale + 8) + 'px';
+    if (viewport.style.height !== nh) viewport.style.height = nh;
   }
   function stagePos(el) {
     let x = 0, y = 0, e = el;
@@ -1090,6 +1100,7 @@
     const vw = viewport.clientWidth;
     // fit to width, and make the viewport tall enough to show the whole tree (no cut)
     scale = Math.max(MIN, Math.min(1.1, (vw - 8) / w));
+    contentH = h;   // v44 : hauteur exacte mesurée (bounds) — syncViewportHeight la suit ensuite au zoom
     viewport.style.height = Math.ceil(h * scale + 16) + 'px';
     viewport.style.minHeight = '0px';
     tx = (vw - w * scale) / 2 - bb.x1 * scale;

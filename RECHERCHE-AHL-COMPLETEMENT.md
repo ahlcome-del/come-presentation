@@ -347,3 +347,28 @@ Retrait du seul lien photo directe ajouté en v38 (monument, panneau d’Ernest)
 - Victor/Ernestine, Marie-Élisabeth + Toussaint, Christine + Wetterhold et Henri Burr gardent leur bus latéral, désormais sans la verticale pleine parasite qui le traversait ; le raccordement se fait sur la verticale du frère/de la sœur (Hyronimus pour Victor, Georges Burr pour Henri, Pierre Ahl pour Marie-Élisabeth, Nicolas Ahl pour Christine), qui mène à la barre des parents.
 
 **Vérifications** : écarts recalculés (0 px pour tous les enfants `placeTree` — aucune régression possible sur l'ascendance directe), `node --check` OK sur les 3 scripts, 198 personnes et positions v41 inchangées.
+
+---
+
+## 26. Bande vide en bas de l'arbre — hauteur du viewport synchronisée au zoom (v44, 25/12/2026)
+
+**Signalement utilisateur** (capture annotée) : une grande zone vide à points sous la
+dernière rangée visible dans le viewport de l'arbre ; de plus les generations du bas
+semblaient coupées. Ce n'est pas une barre d'interface (aucun élément ancré en bas :
+`#treeFloatBar` est en haut à droite, `#personPanel` à droite).
+
+**Cause racine** : `fitAll()` fixait une hauteur explicite au viewport
+(`viewport.style.height = h*scale+16`) à l'échelle d'ajustement initial, et **aucun**
+changement de zoom ultérieur (molette, boutons +/−, pincement) ne la mettait à jour :
+- dézoom → hauteur trop grande → bande vide sous le contenu ;
+- zoom avant → hauteur trop petite → bas de l'arbre masqué par le viewport (coupé).
+
+**Correctif v44** : variable `contentH` (hauteur du contenu à l'échelle 1, mesurée
+exactement dans `fitAll()` sur `bounds()`, approximée dans `layoutInv` avant premier
+fit) + `syncViewportHeight()` appelée par `apply()` à chaque changement d'échelle :
+hauteur = `max(ty,8) + contentH*scale + 8` (le terme `ty` garantit que le bas reste
+visible même après un décalage vertical de l'utilisateur). Garde `isTreeOnly()` pour
+ne pas écraser la hauteur plein écran. `resize`/`load` rappellent `fitAll()` comme avant.
+
+**Tests conseillés** : molette/boutons zoom avant-arrière (plus de bande vide, plus de
+bas coupé), « Ajuster à l'écran », plein écran, redimensionnement de fenêtre.
