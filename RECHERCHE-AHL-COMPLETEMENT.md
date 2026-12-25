@@ -1,0 +1,193 @@
+# Complément arbre AHL — recherches inventives du 25/12/2026
+
+> Objectif : compléter l'arbre v26 (169 → v27 173 → v28 195 personnes, 13 générations) par actes trouvés en ligne. Règle : Confirmé = acte lu directement. Probable = ≥ 2 sources indépendantes concordantes. Faible = piste hors arbre. Aucun lien ARK inventé. Aucun contact mairie.
+>
+> **Statut : appliqué le 25/12/2026 → v29 (195 personnes, 13 générations — faits de guerre ajoutés, aucune personne nouvelle).** Fichier : `arbre-genealogique-AHL.html`. v27 : 4 badges Probable, correction Pierre 1893, 2 couples Ahl ajoutés ; v28 (§6) : +22 Probables Grossmann-Schmidt/Freund/Burr/Collin ; v29 (§7) : faits 1914-1918/1939-1945 sourcés sur 8 fiches. PDF/PNG à régénérer via impression navigateur (1 page, côté long < ~5000 pt).
+
+## 1. Nouveaux recoupements (Probables, à retenir pour l'arbre)
+
+| Personne (arbre v26) | Fait recoupé | Sources indépendantes concordantes | Fiabilité proposée |
+|---|---|---|---|
+| Jacques (Jacob) Ahl, né 05/03/1844 à Berg, † 30/12/1893 à Eywiller, marié 18/03/1875 à Gungwiller à Marguerite Burr | Dates, lieux, mariage identiques dans 2 arbres distincts. Arobitzer cite « A D du Bas-Rhin » et note « marié le 18 mars 1875 à Gungwiller ». Ginette7 donne parents Pierre Ahl + Catherine Freund, mariage 18/03/1875 Gungwiller, enfants Jacob 1875, Catherine 1881, Peter 1883 | [1](https://gw.geneanet.org/arobitzer?lang=en&n=ahl&p=jacques) ; [2](https://gw.geneanet.org/ginette7?lang=en&n=ahl&p=jacques) ; recherche Geneanet AHL Berg [3](https://en.geneanet.org/fonds/individus/?go=1&nom=AHL&place%5B0%5D=Berg&size=100) | **Probable** (actuellement « Trouvé en ligne » → à passer en Probable). Pas Confirmé tant que l'acte AD67 n'est pas lu. |
+| Pierre (Peter) Ahl, né 30/08/1813 à Eywiller, † 14/07/1872 à Eywiller, marié 11/07/1844 à Eywiller à Catherine Freund née Wilhelm | Papychristian : naissance acte n°11 p.4/8, décès acte n°6 p.3/7 (58 ans), mariage acte n°4 p.3/4. Parents Nicolas Ahl 1779–1833 + Marie Elisabeth Grossmann 1782–1829. Enfant Jacques Ahl 1844–1893. Dates identiques à la v26 | [1](https://gw.geneanet.org/papychristian?lang=en&n=ahl&p=pierre) ; v26 `pierre-ahl-1813` | **Probable** + **correction écart §6.3** : décès 1872 confirmé, la mention « Tagelöhner à son décès (1893) » est fausse (1893 = décès de son fils Jacob). À corriger dans le HTML. |
+| Christine (Christina) Ahl, née 18/10/1774 à Eywiller, † 12/08/1834 à Eywiller, mariée 31/05/1796 à Rauwiller à Jean Jacques Wetterhold. Fille de Martin Ahl + Marguerite Klein, sœur de Nicolas Ahl (1779) | Em4532 : naissance 3 E 135/1 (1746–1822) p.28/60, mariage 3 E 200/3 (1751–1799) p.104/105, décès 1834 p.3/6. Même fiche dans olivierhamel et hamel33380 (recherche Eywiller) | [1](https://gw.geneanet.org/em4532?lang=en&n=ahl&p=christine) ; recherche [2](https://en.geneanet.org/fonds/individus/?go=1&nom=AHL&place%5B0%5D=Eywiller&size=100) | **Probable, absente de la v26** → candidate à l'ajout (G9, sœur de Nicolas). Nécessite : `.node` G9 + entrée `PAR` + position fratrie + compteur 169→170. |
+| Marie Elisabeth Ahl, née 08/06/1815 à Eywiller, † 14/12/1868 à Eywiller, mariée 27/11/1845 à Eywiller à Johan Adam Toussaint. Fille de Nicolas Ahl + Marie Elisabeth Grossmann, sœur de Pierre Ahl (1813) | Blangumier : source « registre d'Eywiller », note décès 53 ans. Titimary : mêmes dates, parents Nicolas + Grossmann (recherche Eywiller) | [1](https://gw.geneanet.org/blangumier?lang=en&n=ahl&p=marie+elisabeth) ; recherche [2](https://en.geneanet.org/fonds/individus/?go=1&nom=AHL&place%5B0%5D=Eywiller&size=100) | **Probable, absente de la v26** → candidate à l'ajout (G8, sœur de Pierre). ⚠️ Écart : blangumier donne Nicolas né en 1788, v26 dit 09/09/1779. À trancher par l'acte de naissance de Nicolas avant tout ajout. |
+
+## 2. Piste forte mais non recoupée (hors arbre)
+
+| Piste | Source | Problème |
+|---|---|---|
+| Hanss Martin Aal (Jean Martin Ahl 1710) : parents « Anstaet or Augustin Ahl or Aal, Eva Maria Ahl or Aal », fratrie Johann Peter Aal, Catharina Barbara Aals, Anna Margretha Aal, Johann Adam Aals. Mariages 30/11/1734 Anna Christina Bäuerlein (Berg-Drulingen) et 25/10/1746 Anna Maria Rauch (Berg). Décès « avant 10/04/1781 Odessa » | [1](https://gw.geneanet.org/felser?lang=en&n=aal&p=hanss+martin) ; [2](https://gw.geneanet.org/felser?lang=en&n=ahl&oc=1&p=johann+martin) | Arbre unique (felser) citant FamilySearch. **Décès Odessa 1781 impossible** (Odessa fondée en 1794) → erreur à ne pas reprendre. Fratrie à recouper par 2e source (baptêmes Weyer/Drulingen/Berg). Les parents Anstett × Eva Maria confirment déjà la v26, mais n'apportent pas le mariage d'Anstett. |
+| Anna Elisabetha Aal (avant 1692–1716 Berg) × Johann Nickel Heckel (1708) | [1](https://gw.geneanet.org/dmw?lang=en&n=aal&p=anna+elisabetha) | Arbre unique dmw, parents inconnus. Reste piste (voir RECHERCHE-WEYER-AHL.md). |
+
+## 3. Confirmations déjà acquises (rappel)
+
+- Jacques Ahl (1913–1992), résistant déporté Struthof n°11956 (21/04/1944) puis Dachau n°103885 (06/09/1944), libéré 29/04/1945 : SHD GR 16 P 4363 + AC 21 P 696051 (v26) et fort-queuleu [1](http://www.fort-queuleu.com/jacques-ahl/). Aucune mention du front russe.
+- Weyer 3 E 528/1 BMS 1680–1720 : voir RECHERCHE-WEYER-AHL.md.
+
+## 4. Voies inventives restantes (en ligne uniquement)
+
+1. **FamilySearch Bas-Rhin 1525–1912** : collection « France, Bas-Rhin, Parish and Civil Registration » [1](https://www.familysearch.org/en/wiki/France,_Bas-Rhin,_Parish_and_Civil_Registration_-_FamilySearch_Historical_Records). Images Weyer 3 E 528/1 probablement via FamilySearch Center (login requis). À tester avec ton compte.
+2. **INSEE matchID** : pour décès post-1970 (Elfriede 2022, Gilbert 2009, Lucie 2014, etc.). Moteur gratuit [1](https://deces.matchid.io/search?fuzzy=false&q=pompidou+georges). À croiser avec les actes.
+3. **SHD Mémoire des hommes** : GR 16 P / AC 21 P déjà utilisés. Fiches matricules G5 (Drulingen, Sarre-Union) aux Archives de la Moselle (piste 4).
+4. **Tables Kaminske Berg–Thal (IDF 1037 J)** et reconstitution Berg 1698–1942 : à consulter en bibliothèque CGA pour les mariages Ahl/Aal 1698–1740.
+5. **Notariat 1685–1787** : si mariage protestant clandestin d'Anstett, chercher contrat de mariage (Sarre-Union/Drulingen) et réhabilitations 1787–1792.
+
+## 5. Proposition pour l'arbre (à valider avant modification)
+
+- Passer `jacob-ahl` (1844) et `pierre-ahl-1813` de « Trouvé en ligne » à « Probable » (2 sources concordantes + n° d'actes cités) — **FAIT en v27**.
+- Corriger `pierre-ahl-1813` : supprimer « dit Tagelöhner à son décès (1893) », garder décès 14/07/1872 — **FAIT en v27**.
+- Ajouter Christine Ahl (1774–1834) et Marie Elisabeth Ahl (1815–1868) en Probable — **FAIT en v27** (badge Probable ; écart Nicolas 1779/1788 non tranché, année « née en 1779 » inchangée).
+- Ne rien ajouter pour Anstett × Eva Maria, Anna Elisabetha Aal, fratrie felser, ni décès Odessa tant qu'un acte n'est pas lu — **toujours d'actualité**.
+- Toute modification : checklist §4 (`.node` + `PAR` + `CX`/`side` + `data-gen` + badge + compteur), puis aperçu + impression 1 page + PNG.
+
+## 6. Extension v28 (25/12/2026, suite « continue ») — appliquée
+
+22 personnes ajoutées en **Probable** (≥ 2 arbres concordants, père à gauche, ancrage au groupe existant), compteur **173 → 195 personnes**, toujours 13 générations. Aucun Confirmé ajouté (aucun acte AD67 lu directement) ; aucun titre de noblesse détecté sur aucune branche.
+
+- **Grossmann-Schmidt (arbre ascendant)** : parents de Marie Elisabeth Grossmann — Johann Jacob Grossmann (13/01/1747 Hirschland–16/11/1828, cultivateur) × 22/11/1768 Elisabeth Catharina Schmidt (27/02/1746–27/03/1814) ; grands-parents paternels Johann Theobald Grossmann (1708–1773) × Maria Eva Wetzstein (1715–1792) ; maternels Johann Nicolaus Schmidt (1720–1793) × Anna Christina Schmidt (1721–1751) ; arrière-paternels Johann Paulus Grossmann (v.1681–1724) × Anna Maria Bieber (remariée 1727 Freyermuth) et Johann Martin Wetzstein (v.1684–1748) × Christina Bieber (1687–1761). Sources concordantes : `pascal67320`, `titimary`, `olfi79` (3 arbres). ⚠️ Écart ouvert conservé tel quel : décès de Marie Elisabeth Grossmann, l'arbre v27 dit 04/11/1829 — `pascal67320` cite 14/03/1829 (Eywiller D-1829, `4 E 135/5`). Vérifier l'acte avant correction.
+- **Freund** : parents de Jean Nicolas Freund — Matthias Freund (05/11/1763 Berg–15/11/1836, journalier) × 23/12/1788 Madeleine Weidmann (1768–1836) ; grands-parents Johann Matthias Freund (22/05/1737–1786) × Anne Marie Eulert (1733–1809), mariage 11/09/1764. Sources : `papychristian` (actes Berg n°67/n°9/n°1) + `pascal67320` ; conflit mère de Jacob (père de Matthias 1737) **Vogelsperger vs Dormeyer non tranché → Jacob non ajouté**.
+- **Burr** : parents de Jean Jacques Burr 1747 — Jean Thiebault Burr (1716–1778) × 1740 Eve Marguerite Scheurer (1720–1791) ; grands-parents Stephan Burr (1678–1738) × 1700 Eve Catherine Zupp (1679–1755). Sources `rhochstrasser` + `edelweiss`. Frère ajouté en G8 : Henri Burr (28/03/1805–12/12/1847, laboureur-aubergiste) × Caroline Sophie Freund, fils de Jean Jacques × Eve Catherine Jung (`edelweiss` + `delgro`). Homonymes écartés : Jacques Burr tailleur 1801–1863 ≠ Jacques 1809 de l'arbre ; Jean Jacques Burr 1724 cordonnier ≠ Jean Jacques 1747.
+- **Collin** : parents de Mathias Collin 1750 — Nicolas Collin († avant 1820) × Marie Marguerite Klein (1722–1773). Sources `bedolil` + `apouzol` (grand-parents paternels de Mathias 1799, cotes `4 E 317/1`, `4 E 91/3`, `4 E 91/7`). Jonathan « ancien officier » déjà en arbre, inchangé.
+- **Précisions sourcées (personnes existantes)** : Jean Jacques Burr (né 16/08/1747 Gungwiller, mariage 08/01/1778 Bettwiller, parents Thiebault × Scheurer) ; Marie Elisabeth Grossmann (née 26/12/1782 Hirschland, parents Grossmann × Schmidt) ; Jean Nicolas Freund (né 20/02/1793 Thal-Drulingen, † 15/11/1856 Berg, mariage 03/03/1815, parents Matthias × Weidmann) ; Dorothée Waldura (variantes « Valdola/Waldora », prénom Adèle, acte mariage Albert 1911).
+- **Vérifs v28** : JS `node --check` OK, aucun doublon id, `PAR` cohérent (tous grps présents, père avant mère, 1 enfant par nouveau grp sauf `p-jean-jacques-burr9` = 2 enfants), 195 nœuds, 13 rangées, serveur local OK. PDF/PNG à régénérer via impression navigateur (1 page, côté long < ~5000 pt).
+
+### Pistes ouvertes v29 (non appliquées)
+Herrenschmidt (Philippine Gerold × Georges Victor Untereiner, parents masqués 1827/1823) ; métier Jean Joseph Mohrbach et rattachement Mathias Emile Mohrbach (serrurier-contremaître, source unique Livre des familles de Talange) ; acte décès Marie Elisabeth Grossmann 1829 ; Jacob Freund père de Matthias 1737 (Vogelsperger/Dormeyer) ; parents Marie Stahl ; Jacques Engelmann ; métier Henri Untereiner (1888) et chaîne Untereiner Jean Georges 1736 → Georges Victor ; parents Origas 2e source ; parents Marguerite Klein-Ahl ; noblesse : aucun indice à ce stade.
+
+## 7. Faits de guerre 1914-1918 (et 1939-1945) — v29, appliqué le 25/12/2026
+
+> Contexte à garder en tête pour toutes les fiches : en 1914, Dieffenbach-au-Val, Siewiller, Eywiller, Talange et Amnéville sont en **Alsace-Moselle annexée à l'Empire allemand** (1871-1918). Les hommes mobilisés servent donc sous **uniforme allemand**, pas français. Les registres matricules allemands d'origine sont détruits (Potsdam, 1945) ; il subsiste : les **listes de pertes allemandes** (Verlustlisten 1914-1919, index DES genealogy.net — recherche en JavaScript pur, non interrogeable par lecture automatisée : à lancer dans un navigateur), les **matricules reconstitués de 1919** (AD57 en ligne, classes 1893-1921, seulement les survivants non encore libérés ; AD67 série D, sur place), les dossiers de combattants de la Grande Guerre (AD57, 1001W/2422W) et, pour 1939-1945, le fichier des incorporés de force (SHD Caen / Mémoire des Hommes).
+
+- **Ernest Jessel, cousin germain de Sophie Jessel (nouveau fait familial, 2 arbres + monument)** : né le 17/07/1892 à Dieffenbach-au-Val (acte 8, AD67), fils de Victor Jessel × Ernestine Bengold, petits-enfants de Fridolin × Sophie Zimmermann — comme Hyronimus, le père de Sophie ; Ernest est donc le neveu d'Hyronimus et le cousin de Sophie. Mort le 23/09/1914 à 22 ans (à Aix-la-Chapelle selon `titi6748`), quelques semaines après la mobilisation d'août 1914 ; nom sur le monument aux morts de Dieffenbach-au-Val (relevé Geneanet `pf1969`/`bgourbin`, 29 noms). Sources concordantes : `rama67`, `titi6748`. Ajouté en `fact` sur les fiches Sophie et Hyronimus. Les Wendling Victor/Charles du même monument n'ont pas été identifiés (famille de Virginie Wendling non recoupée à ce stade).
+- **Albert Mohrbach (1884) — matricule retrouvé** : fiche reconstituée Metz, **classe 1904, AD57 2R241 (n° 501-942)**, indexée sur Geneanet (`archival-registers/view/297619/312`) : profession « tourneur », parents Joseph Mohrbach × Dorothée Waldura — mêmes parents que l'acte de mariage de 1911 (métallurgiste-cheminot), donc même homme. L'index donne une naissance le 22/12/1881, mais le registre est celui de la **classe 1904**, cohérente avec une naissance en **1884** (l'année 1881 de l'index est vraisemblablement une erreur de lecture) — l'écart 1881/1884 est ainsi résolu en faveur de 1884. Ajouté en `fact`. Son service 1914-1918 sous uniforme allemand reste à lire sur la fiche elle-même (AD57) et dans un éventuel dossier de combattant (1001W). Recherche Verlustlisten par nom (« Mohrbach », Talange) à lancer dans un navigateur sur DES.
+- **Joseph Collin (1890) et Sophie Jessel (1889)** : mariés le 13/02/1914 à Dieffenbach-au-Val ; leur fille Anne naît le 21/04/1915 au même lieu, en Empire allemand. Aucun arbre ne mentionne le service du marié (arbre `jeannellep` : naissance acte n°9 `4E91/10`, décès en marge). Sa fiche matricule (bureau de Saverne, AD67 série D) n'est pas en ligne. Ajouté en `fact` (mariage + naissance en guerre, aucun service affirmé).
+- **Henri Untereiner (1888)** : sa fille Lucie naît le 12/02/1916 à Siewiller, en pleine guerre. Aucune mention de service trouvée en ligne (attention à l'homonyme : un cousin Henri Untereiner, né le 30/07/1888 à Siewiller, fils de Nicolas × Gosse, épouse Anna Steibel en 1920 et meurt en 1948 — personne distincte de notre Henri, époux de Marie Stahl, †1966). Ajouté en `fact` (naissance en guerre uniquement).
+- **Jacques Ahl (1877), famille mennonite** : dans l'Empire allemand, les mennonites étaient exemptés du service combattant depuis l'unification et affectés à des tâches non combattantes (sanitaire, etc.) pendant la Grande Guerre (International Encyclopedia of the First World War, article « Pacifism »). Le parcours précis de Jacques en 1914-1918 n'est pas documenté en ligne (fiche AD67, bureau de Saverne, à consulter) ; aucun service combattant ne doit être affirmé. Étendu le `fact` existant.
+- **Albert Joseph Henri Mohrbach (1921) — confirmé « Mort pour la France »** : né le 26/06/1921 à Talange, caporal, incorporé de force (fichier alsaciens-mosellans incorporés, SHD Caen / Mémoire des Hommes, ARK `m005e44098869c2d`), mort le 22/03/1944 à **Fürstenfeldbrück** (Bavière), transcription à Hagondange. La filiation (fratrie probable d'Albert × Baillot, table décennale de Talange 1913-1922) reste « à vérifier sur les actes », mais l'identité, le grade et les dates sont confirmés par la source primaire. `fact` de Robert Mohrbach enrichi.
+- **Jacques Ahl (1913) — précisions de résistance** : boulanger à Amnéville, membre du parti communiste mosellan (groupe Mario), arrêté le 25/01/1944, interné au fort de Queuleu (cellule 10, n° 464), transféré au Struthof le 21/04/1944 (n° 11956, camp annexe d'Iffezheim), puis à Dachau le 06/09/1944 (n° 103885), libéré le 29/04/1945 (Association du fort de Metz-Queuleu, d'après Léon Burger et Cédric Neveu). `fact` enrichi (profession, groupe, date d'arrestation).
+- **Vérifs v29** : 8 fiches touchées, aucun nœud ajouté ni retiré (195 personnes), JS `node --check` OK, aucun doublon d'id. PDF/PNG à régénérer via impression navigateur.
+- **Pistes restantes** : recherche manuelle DES Verlustlisten (Mohrbach/Talange, Collin/Dieffenbach, Untereiner/Siewiller, Ahl/Eywiller) ; fiches matricules AD67 (bureau de Saverne : Joseph Collin classe 1910, Henri Untereiner classe 1908, Jacques Ahl classe 1897) sur place ou par demande ; dossier combattant AD57 d'Albert Mohrbach (1001W) ; monuments de Siewiller et Talange non relevés sur Geneanet (MemorialGenWeb bloqué par anti-robot, ne pas contourner) ; identifier Wendling Victor/Charles (Dieffenbach) et rattacher à Virginie Wendling.
+
+
+## §8. Prolongement v30 — DES Verlustlisten (listes de pertes allemandes 1914-1918) : Ernest Jessel identifié
+
+Accès agent à `des.genealogy.net` : endpoint de recherche GET fonctionnel (`lastname`/`firstname`/`ort`) ; prénoms **en formes allemandes** dans les listes (« Ernst », « Josef », « Heinrich », « Jakob »).
+
+* **Ernest Jessel — CONFIRMÉ par liste de pertes** : « Jessel Ernst, Diedenbach (Schlettstadt), Infanterie-Leib-Regiment 117, tot — Preußen 90, Ausg. 238 du 01/12/1914, p. 3155 » (DES ID 893879). Cela croise les deux arbres Geneanet (`rama67`, `titi6748` : °17/07/1892 Dieffenbach-au-Val, fils Victor × Ernestine Bengold — naissance acte 8 (1892)) et le monument aux morts de Dieffenbach-au-Val (`2623392`). **Carte propre ajoutée à l'arbre (v30), badge « Mort pour la France 1914 »**, avec parents Victor Jessel × Ernestine Bengold (nouveau couple, rangée 6, groupe `p-victor` ; Victor = frère d'Hyronimus, fils de Fridolin × Sophie Zimmermann). Note : la date précise du décès (23/09/1914) reste portée par les arbres ; la liste allemande ne donne que la publication (01/12/1914). Régiment 117 = régiment du pays de Bade (garnison à Mayence, hommes du Sud de l'Empire — cohérent avec des Alsaciens versés dans les régiments du Reich).
+* **Joseph Collin (°1890)** : aucun « Collin Josef, Dieffenbach » dans les DES (5 résultats : Düsseldorf, Lach/Schlettstadt, sans lieu, Neuf-Moulin, Bechingen/Metz). Il a donc survécu sans mention de perte — cohérent avec †28/09/1957. Service exact toujours non prouvé : piste fiche matricule AD67 (bureau Saverne, classe 1910) sur place navigateur.
+* **Albert Mohrbach (°1884 Talange)** : aucun « Mohrbach Albert » dans les DES. Pas de mention de perte ; fiche matricule AD57 (2R241) à lire au navigateur.
+* **Henri Untereiner (°1888 Siewiller)** : les 3 « Untereiner Heinrich » DES sont de **Rommelfingen (Sarrebourg)**, autre personne (blessé 1914/1915, disparu 1918) — homonyme écarté. Aucun résultat pour Siewiller.
+* **Jacques Ahl (°1877 Eywiller)** : les 2 « Ahl Jakob » DES sont de **Worms** (IR 113, disparus/prisonnier 1915) — homonymes écartés. Contexte mennonite (non-combattant) toujours en attente de fiche AD67 classe 1897.
+* **Wendling de Dieffenbach** : « Wendling Victor » absent des DES (aucune forme) ; recherche par lieu non discriminante (le moteur ignore en partie le lieu). Le lien Victor/Charles Wendling du monument avec Virginie Wendling (°1859) n'est pas prouvé — **ne pas brancher**.
+
+### Propositions pour la suite (à valider)
+1. Fiches matricules AD67/AD57 au navigateur : Joseph Collin (bureau Saverne, classe 1910), Henri Untereiner (classe 1908), Jacques Ahl (classe 1897), + lecture de l'image AD57 Albert Mohrbach (2R241) — services allemands 1914-1918.
+2. Volksbund Gräbersuche pour Ernest Jessel (tombe/régiment/circonstances, si sépulture retrouvée) et pour les Wendling de Dieffenbach.
+3. Base AD57 « Mémoire 1870-1918 » (morts mosellans) : interroger « MOHRBACH Talange » au navigateur pour Albert (même si les DES sont muettes, un Mosellan mort en 1914-18 y serait).
+4. Malgré-nous (archiveenligne MI-MU, recherche par navigateur) : « MOHRBACH Robert Talange » — après réconciliation d'identité (Robert Emile Louis vs Karl Albert sur Geneanet).
+5. Anne Collin (1915, épouse du déporté Jacques Ahl) : recherche Schirmeck / livre-mémorial Queuleu (Landolt & Neveu 2024) — aucune trace en ligne à ce jour.
+
+
+## §9. Prolongement v31 — « fais tout » : les 5 chantiers (25/12/2026)
+
+### 9.1 DES Verlustlisten (suite) : les deux Wendling de Dieffenbach identifiés
+Formes allemandes requises (« Viktor », « Karl ») :
+- **Wendling Viktor, Diefenbach (Kreis Schlettstadt), IR 138** (régiment strasbourgeois) : « verwundet » liste Preußen 31 du 22/09/1914, puis « tot » liste Preußen 203 du 20/04/1915 — c'est le **WENDLING Victor** du monument aux morts de Dieffenbach-au-Val (`2623392`).
+- **Wendling Karl, Diefenbach (Schlettstadt)** : « tot » liste Preußen 1168 du 20/06/1918 — le **WENDLING Charles** du même monument.
+→ **Nouveau `fact` sur la fiche de Virginie Wendling (°1859)** : parenté exacte (nièce/neveu ? cousins ?) **non établie** — aucun branchement, conformément aux règles. Piste : registre paroissial/état civil de Dieffenbach (enfants de Laurent Wendling × Thérèse Gerber, et leurs fratries) pour placer Viktor et Karl.
+
+### 9.2 Malgré-nous : Robert Mohrbach — identité confirmée, incorporation non prouvée
+- GénéaFrance (agrégat INSEE + MdH) tranche : **MOHRBACH Robert Emile Louis, 1914 Talange † 1977 Marange-Silvange** — c'est notre Robert (déjà en arbre : °07/03/1914, †07/02/1977). « Robert Karl Albert » (table décennale) = homonyme distinct.
+- **Aucune fiche MdH à son nom** : GénéaFrance ne lui connaît que l'entrée INSEE ; `malgre-nous.eu` n'a aucun article « Mohrbach » ; la table MI-MU d'archiveenligne (1 070 lignes, pagination JS) n'est lisible que par navigateur humain (« MOHRBACH Robert »). Il était éligible (classe 1914 ; décret mosellan du 19/08/1942, classes 1914-1927) — mais **éligibilité ≠ incorporation** : le `fact` de sa fiche (v31) le dit honnêtement.
+- **Louis Mohrbach °14/12/1915 Talange** : fiche MdH « Titres, homologations et services pour faits de résistance » (ark `m005a2a5c6a066f4`, miroir GénéaFrance) — fratrie candidate de Robert, **parenté à vérifier**. Vigilance : la fiche d'arbre liste « Louise Marie Adeline (17/12/1915) » dans la fratrie probable ; deux naissances à 3 jours d'écart étant incompatibles, il y a probablement **deux foyers Mohrbach à Talange** — trancher par les tables décennales/actes de Talange avant tout ajout de frère/sœur. Idem « Louise Mohrbach » (fiche MdH résistance sans dates, ark `m005a2a5c6a0b532`) : non identifiable en l'état.
+
+### 9.3 Albert Henri Untereiner (1923-1944) : branche cousine — homonymie définitivement écartée
+Malgré-nous de Siewiller tué le 09/07/1944 à Baravukha (Biélorussie), Grenadier-Regiment 102 / 24. Infanterie-Division, « Mort pour la France » (MdH), non retrouvé au VDK ; boulanger, incorporé le 30/10/1942 (arbre `steibel`, copie d'acte d'état civil privée). **Ses parents : Henri (Heinrich) Untereiner 1888-1948, fils de Nicolas Untereiner × Anna Maria Gosse, époux d'Anne Catherine Steibel** (arbres `steibel` + `astridhoffmann` concordants ; fratrie de 12 enfants dont Yvonne Anne). Ce n'est **pas** notre Henri (1888-1966 × Marie Stahl, fils de Georges Victor × Philippine Gérold) : il y a bien **deux Henri Untereiner nés en 1888 à Siewiller** — ne jamais fusionner. À noter : l'autre branche compte aussi une « Hélène Jeanne Lucie » — distincte de notre Lucie Antoinette (°12/02/1916, †16/12/2014 Maizières-lès-Metz, recoupée acte-deces.fr/INSEE).
+
+### 9.4 Autres homonymes DES écartés cette fois
+- **Origas Josef** (Diefenbach, IR 58, « vermisst » 16/01/1919) : notre Joseph Origas (1840-1917, tisserand) est exclu par l'âge et sa mort de 1917 à Neuve-Église. L'arbre `jeannellep` montre un fils Joseph Origas (1867-) et ses enfants : le soldat de 1919 est vraisemblablement un petit-fils homonyme — **non rattaché**.
+- **Joseph Origas (1840)** s'était remarié en 1900 avec Philomène Stenzel (1872-1918) selon `jeannellep` (veuvage d'Adélaïde Durst †1894) — noté ici, pas en arbre (source unique, non-ancêtre direct).
+
+### 9.5 Ernest Jessel : contexte régimentaire précisé ; Volksbund non interrogeable par l'agent
+- IR 117 « Großherzogin » (3e hessois, garnison Mayence) : mobilisé le 02/08/1914, **première bataille de la Marne (août-sept. 1914)**, puis **combats de position devant Roye et Chaulnes (Somme)** 1914/15 (historique du régiment, wiki DE). Ajouté prudemment au `fact` d'Ernest (v31). ⚠️ Piège écarté : les pages « 117e RI » trouvées en français décrivent le régiment **français** homonyme (armée Maunoury) — sans rapport.
+- Volksbund Gräbersuche : formulaire JS, aucune fiche « Jessel » indexée par les moteurs — **navigateur humain** : volksbund.de → Gräbersuche → « Ernst Jessel », né 17/07/1892 à Dieffenbach. Idem pour Viktor/Karl Wendling si l'on veut les sépultures.
+
+### 9.6 Matricules et base AD57 : ce qui attend un navigateur humain
+L'agent ne peut pas lire les images matricules ni les sites archives57/archives67 (blocages/JS). Cotes et liens précis :
+- **Albert Mohrbach** : AD57 `[NUM/2R241]` Metz, classe 1904, n° 501-942 — image Geneanet 23901201, p. 312 : https://en.geneanet.org/archival-registers/view/297619/312?individu_filter=3801834 (lire la colonne « services »). Ses fiches reconstituées 14-18 (AD57, classes 1893-1921, bureaux Metz/Sarrebourg/Thionville/Sarreguemines) indiquent souvent le régiment.
+- **Henri Untereiner (1888, le nôtre)** : Siewiller recrutait au bureau de **Sarrebourg (AD57)** — preuve : l'Albert Untereiner de Siewiller (°1874) figure dans le registre matricules de Sarrebourg `[NUM/2R…]` n° 501-720 (Geneanet view/297642/113). Chercher le registre de la **classe 1908** (AD57 / Geneanet « Registres matricules Sarrebourg »).
+- **Joseph Collin (1890)** : AD67, classe 1910 (Dieffenbach-au-Val) — archives.bas-rhin.fr.
+- **Jacques Ahl (1877)** : AD67, classe 1897 (Eywiller) — idem.
+- **AD57 « Mémoire 1870-1918 »** (morts mosellans 1870-71/1914-18, socle abbé Weber 1927 + enquête dép. 2009-2013, ~15 000 fiches avec unité) : interroger « MOHRBACH / Talange » sur archives57.com — le site refuse l'accès automatisé.
+- **Anne Collin (1915, épouse du déporté Jacques Ahl)** : aucune trace en ligne (fort-queuleu.com ne documente que Jacques ; notices Maitron du groupe Mario : autres femmes). Vérifier dans l'ouvrage (papier) Landolt & Neveu, *Un camp de la Gestapo à Metz. Livre mémorial des détenus du camp spécial SS au fort de Queuleu* (2024) et les fonds Schirmeck.
+
+**Statut v31** : 198 personnes (inchangé), 23 `fact` (+1 Virginie Wendling), enrichissements Ernest/Robert. PDF/PNG toujours à régénérer via impression navigateur.
+
+
+## §10. V32 — Matricule d'Albert Mohrbach : transcription de la capture envoyée par l'utilisateur (25/12/2026)
+
+Capture de l'utilisateur : rubrique « DÉTAIL DES SERVICES ET MUTATIONS DIVERSES » de la fiche reconstituée AD57 (2R241, Metz, classe 1904). Transcription de l'écriture manuscrite :
+
+> « Affecté au titre des réserves au dépôt du 8ᵉ Régiment d'Infanterie. Passé au dépôt le 6ᵉ Régiment d'Infanterie le 21-7-24. Classé sans affectation le 1ᵉʳ avril 1927 — Dégagé de toutes obligations le 15-10-33 »
+
+Imprimé en tête de rubrique : « Français par voie de réclamation : alinéa … du § 2 de l'annexe à la section V du traité de paix » (numéro d'alinéa non lisible sur la capture).
+
+**Lecture d'ensemble** : Albert (°1884), Mosellan réintégré français par réclamation après 1918 ; trop âgé pour le service actif français → affectation aux réserves (dépôts de RI, numéros à confirmer au zoom : 8ᵉ puis 6ᵉ ?), transfert daté « 21-?-24 » (7 ou 1 ?), classé sans affectation le 01/04/1927, dégagé de toutes obligations le **15/10/1933** (à 48 ans). **Cet extrait ne mentionne pas son service allemand 1914-1918** : en attente du recto/autre image de la fiche (campagnes, unité allemande) + zoom sur les numéros de régiments et la date de transfert.
+
+→ `fact` d'Albert enrichi (v32) avec les éléments sûrs ; 198 personnes inchangées.
+
+
+## §11. V33 — Liens directs matricules fournis à l'utilisateur (25/12/2026)
+
+- **Jacques Ahl (1877)** : fiche RETROUVÉE — AD57 Metz `[NUM/2R148]`, classe 1897, n° 1-500, index Geneanet (image 23878180) : **maçon**, né 27/07/1877 Eywiller, fils de Jacques Ahl × Marguerite Burr → https://en.geneanet.org/archival-registers/view/297570/435?individu_filter=3674424 (captures recto/verso attendues : service allemand 1914-1918 + statut mennonite à y lire). Correction : la fiche est à l'AD57 (bureau de Metz), pas AD67. `occ` Maçon + `fact` mis à jour (v33).
+- **Robert Mohrbach (1914)** : registres AD57 Metz classe 1914 sur Geneanet — `[NUM/2R374]` n° 1-500 (view/297569) et `[NUM/2R375]` n° 501-878 (view/297617) ; n° matricule inconnu → recherche « Mohrbach » dans le viewer.
+- **Henri Untereiner (1888)** : le registre Sarrebourg de la classe 1908 n'est **pas** sur Geneanet (la série en ligne saute de 1900 à 1909 [reconstitués 2R300]) → AD57, bureau de Sarrebourg, classe 1908 (archives57.com).
+- **Joseph Collin (1890)** : AD67, matricules reconstitués 1893-1921 (archives.bas-rhin.fr), classe 1910 — aucune fiche indexée sur Geneanet.
+- **Albert Mohrbach** : recto toujours attendu (même viewer 2R241).
+- Bonus transmis : livre *Saga des UNTEREINER* (A. Untereiner, PDF libre `andre.untereiner.free.fr/archives/livre2.pdf`) ; fiche MdH d'A. J. H. Mohrbach (ark `m005e44098869c2d`).
+
+
+## §12. Correction §11 — Robert et Henri : pas de lien direct Geneanet, passer par les répertoires AD57
+
+L'utilisateur signale « pas de 2. ni de 3. » : les registres Metz 1914 s'ouvrent bien sur Geneanet (testés OK en `en.geneanet.org/archival-registers/view/297569`), mais **aucune fiche individuelle n'est trouvée** par la recherche Geneanet — ni « MOHRBACH Robert » (8 résultats sans matricule), ni « MORBACH Robert Talange » (0 résultat), ni « UNTEREINER Henri Siewiller » côté archives. Méthode AD57 (les registres AD57 ne sont pas indexés par noms sur leur propre site ; il faut le **répertoire alphabétique** pour obtenir le n° matricule) :
+- **Robert Mohrbach** : https://www.archivesnumerisees57.com → Registres matricules → bureau **Metz**, classe **1914** → répertoire alphabétique, lettre M → n° matricule → puis Geneanet `[NUM/2R374]` n° 1-500 (view/297569) ou `[NUM/2R375]` n° 501-878 (view/297617). Astuce viewer Geneanet : utiliser la recherche par nom dans le viewer.
+- **Henri Untereiner** : même site → bureau **Sarrebourg**, classe **1908** → répertoire alphabétique, lettre U → n° matricule → registre 1908 (non présent sur Geneanet).
+
+
+## §13. Livre « Saga des Untereiner » (André Untereiner) — notre branche retrouvée, entrées 1057-1059
+
+Vérification le 25/12/2026 sur la version Yumpu du PDF (618 pages, `yumpu.com/de/document/view/21685453/le-livre-en-pdf-andre-untereiner-free/342`) et l'index des patronymes du livre (pages Yumpu 389-401) :
+- **Entrée 1057 (p. Yumpu 342)** : « UNTEREINER Heinrich, fs de U. Georges Victor, Maçon, et GEROLD Philippina ° vers 1890 Siewiller × 19.08.1912 Siewiller STAHL Marie, fe de S. Jean, Maçon, et UNTEREINER Marguerite. Ce couple a eu un fils Emile. » — c'est **notre Henri × Marie Stahl**, avec les mêmes parents que l'arbre (Georges Victor × Philippine Gérold, source Herrenschmidt/Ancestry masquée) : le livre est une **2e source concordante** pour la filiation, sans être un acte AD (donc toujours pas « Confirmé »). Année « vers 1890 » approximative du livre vs 21/11/1888 de l'arbre.
+- **Nouveautés du livre** : mariage Henri × Marie Stahl le **19/08/1912 à Siewiller** ; parents de Marie Stahl : **Jean Stahl, maçon × Marguerite Untereiner** (piste « parents Marie Stahl » §6 enfin documentée, source unique livre — à recouper par l'acte de mariage 1912 avant branchement) ; un fils **Emile** (non présent dans l'arbre — source unique, non branché).
+- **Entrée 1058** : Marie Anne, fe de Georges Victor × Gerold Philippina, ° vers 1900, × 12.01.1920 Siewiller STAHL Théophile (frère de Marie ? fils des mêmes Jean × Marguerite) — sœur de notre Henri, non présente dans l'arbre.
+- **Entrée 1059** : Victorine, fe de Georges Victor, Maçon, et **JUNKER Marie** (seconde épouse ?), ° 10/12.11.1905 Siewiller, × 16.05.1932 Alfred Untereiner — demi-sœur présumée de notre Henri.
+- **Entrée 1062** (même page) : l'homonyme « Heinrich, fs de Nicolas × GOSSE Anne Marie, ° 30.07.1888 Siewiller × 09.08.1920 STEIBEL Anne Marie Christine, douze enfants » — le livre distingue bien les deux Henri, comme établi §9.3.
+- **Lucie absente de l'entrée 1057** : le livre ne donne qu'« un fils Emile » pour Henri × Marie Stahl, sans Lucie Antoinette (°12/02/1916). Silence du livre ≠ preuve contraire (compilation patronymique, génération récente incomplète) — la filiation de Lucie reste portée par les arbres/INSEE, à confirmer par son acte de naissance de Siewiller.
+- **Pas de lien direct Ahl/Mohrbach dans le livre** : l'index des patronymes (Yumpu p. 389) ne comporte **aucune entrée AHL** (ACKERMANN, ADOLF, ALBERT…), et les pages M (Yumpu 397-398) **aucune entrée MOHRBACH/MOHR**. Le lien Untereiner→Ahl passe par Lucie × Robert Mohrbach → Yolande × René Ahl, hors du périmètre patronymique du livre. Index STAHL (Yumpu p. 401) : entrées 1057-1058 bien présentes.
+- Aucune modification HTML en v33 (Emile, Marie Anne, Victorine et parents de Marie Stahl = source unique livre, à recouper ; pas de fusion Georges Victor × Junker sans acte).
+
+
+## §14. Répertoire matricule Metz 1914 (image utilisateur 25/12/2026, FRAD057_2R_377_0017) — page M lue, Robert Mohrbach absent
+
+Page « TABLE ALPHABÉTIQUE — M » envoyée par l'utilisateur (registre [NUM/2R377], image 17), lue en zoom des deux colonnes : **aucun « Mohrbach/Morbach/Mohr… » et aucun prénom Robert** sur cette page. Noms en « Mo… » relevés (n° à la liste) : Moico François Louis 135 ; Moescier (?) Camille 142 ; Moatte Jean Marc 143 ; Malmonté François 156 ; Marx Gustave Joseph 165 ; Mélot Georges Pierre 160 ; Markus Michel 176 ; Meunier Lucien 178 ; Marchal Julien 211 ; Marchal Charles Pierre 220 ; Michel René Charles Marie 286 ; Mauer Étienne 380 (?) ; Moritz Henri François 317 ; Moichaeli Albert Georges 364 ; Mangel Victor Eugène 365… Entrées raturées : Manger (Paul Léon/Gaston) 52, Moaire Ernest, Maluzant Albert Paul 440. La page M continue vraisemblablement sur l'image suivante (numéros > 545 en bas de colonne droite, lectures 511/524/526/527/545 à confirmer) : demander l'image 0018 (suite M) pour achever la recherche de Robert Mohrbach, classe 1914 bureau de Metz.
+
+
+## §15. Documents à lien direct transmis à l'utilisateur (25/12/2026, abandon du répertoire Robert)
+
+L'utilisateur renonce au répertoire Metz 1914 (« non je ne trouve pas, donne d'autres documents sur d'autres personnes »). Vérifications agent : Joseph Collin (1890) aucun matricule indexé (seul l'acte de mariage 13/02/1914 Dieffenbach est en ligne, Geneanet collaborative-indexes/view/116272/407) ; Ernest Jessel aucun matricule (monument Dieffenbach view/2623392 seul côté Geneanet) ; Stahl Théophile de Siewiller aucun hit pertinent (homonymes écartés). Rappel : le Bas-Rhin ne publie en ligne que les répertoires alphabétiques (classes 1894-1940), pas les registres matricules eux-mêmes. Liens directs transmis (testés pour DES) :
+1. Jacques Ahl (1877) matricule Metz classe 1897 — https://en.geneanet.org/archival-registers/view/297570/435?individu_filter=3674424 (recto+verso)
+2. Albert Mohrbach (1884) recto — https://en.geneanet.org/archival-registers/view/297619/312?individu_filter=3801834 (page précédente du verso déjà capturé)
+3. Ernest Jessel DES — https://des.genealogy.net/search/show/893879 ; scan https://files.genealogy.net/verlustlisten/03155.jpeg (IR117, tot, Preußen 90, 01/12/1914)
+4. Viktor Wendling DES blessé — https://des.genealogy.net/search/show/435485 ; scan 00312.jpeg (IR138, verwundet 22/09/1914) ; mort — https://des.genealogy.net/search/show/1828864 ; scan 05986.jpeg (tot 20/04/1915)
+5. Karl Wendling DES — https://des.genealogy.net/search/show/8329108 ; scan 24451.jpeg (tot 20/06/1918)
+6. Albert Joseph Henri Mohrbach MdH — ark m005e44098869c2d (https://www.memoiredeshommes.sga.defense.gouv.fr/fr/ark:/40699/m005e44098869c2d)
+7. Joseph Collin × Sophie Jessel, acte mariage 13/02/1914 — https://en.geneanet.org/collaborative-indexes/view/116272/407
+Bonus cités : monument Dieffenbach Ernest (view/2623392), malgre-nous.eu/untereiner-albert (cousin écarté, à ne pas confondre), fort-queuleu.com/jacques-ahl (1913).
+
+## §16 — Panneau « fiche personne » dans l’arbre HTML (v34, 25/12/2026)
+
+- Badge bleu « 📄 Document disponible » dans la case des personnes avec liens (12 personnes) + légende « Document en ligne — cliquez la personne pour ouvrir sa fiche ».
+- Clic sur une case (sans glisser) → panneau latéral droit : copie de la case, section « Documents disponibles » (liens cliquables + notes), fermé par × ou Échap ; les liens « Voir … » du panneau naviguent entre fiches. Glisser/zoomer inchangés.
+- PERSON_DOCS (v34) : jacques-1877 (matricule AD57), albert (matricule recto), joseph-collin + sophie-jessel (acte mariage 13/02/1914), ernest-jessel (DES 893879 + scan 03155 + monument), virginie-wendling (DES 435485 / 1828864 / 8329108, parenté à établir), robert (MdH frère A.J.H. — pas sa fiche), jacques-1913 (fort-queuleu.com), henri + stahl + georg-victor-untereiner + philippine-gerold (Saga Yumpu p. 342).
+- Vérification : 198 nœuds inchangés, 2 scripts node --check OK, HTTP 200. PDF/PNG à régénérer si besoin via impression navigateur.
