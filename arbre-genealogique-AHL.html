@@ -546,37 +546,66 @@
     .pp-no-doc { margin-top: 16px; border-top: 2px solid #e2d9cb; padding-top: 12px; font-size: 0.85rem; color: #665f55; }
     @media print { #personPanel { display: none !important; } .badge-doc { -webkit-print-color-adjust: exact; print-color-adjust: exact; } }
 </style>
+<style>
+    /* v35 : légende allégée + masquage légende / arbre plein écran */
+    header { padding: 12px 28px 10px; }
+    header h1 { font-size: 1.28rem; margin-bottom: 3px; }
+    header p.subtitle { margin-bottom: 6px; font-size: 0.84rem; }
+    .legend.legend-light { font-size: 0.72rem; gap: 5px 10px; margin-bottom: 6px; }
+    .legend-light .swatch { width: 11px; height: 11px; }
+    .legend-light .swatch-br { width: 14px; height: 6px; }
+    .legend-branches { gap: 7px; }
+    .legend-branches .lbr { display: inline-flex; align-items: center; gap: 3px; }
+    header.legend-hidden .legend { display: none !important; }
+    #treeFloatBar { position: absolute; top: 10px; right: 10px; z-index: 60; display: flex; gap: 8px; }
+    #treeFloatBar[hidden] { display: none !important; }
+    #treeFloatBar button { background: #fff; border: 1px solid var(--border); border-radius: 999px; padding: 7px 13px; font-size: 0.82rem; font-weight: 700; color: var(--text); cursor: pointer; box-shadow: 0 4px 14px rgba(0,0,0,0.18); }
+    #treeFloatBar button:hover { background: var(--accent-soft); }
+    body.tree-only { overflow: hidden; }
+    body.tree-only header { display: none !important; }
+    body.tree-only .tree-viewport { height: 100vh !important; height: 100dvh !important; min-height: 0 !important; border-bottom: none; }
+    @media (max-width: 700px) {
+      header { padding: 10px 12px 8px; }
+      header h1 { font-size: 1.05rem; }
+      header p.subtitle { font-size: 0.78rem; }
+    }
+    @media print {
+      body.tree-only { overflow: visible !important; }
+      body.tree-only header, header { display: block !important; }
+      header.legend-hidden .legend { display: flex !important; }
+      body.tree-only .tree-viewport { height: auto !important; min-height: 0 !important; border-bottom: 2px solid var(--border); }
+      #treeFloatBar { display: none !important; }
+    }
+</style>
 </head>
 <body>
-<header>
+<header id="siteHeader">
 <h1>Arbre généalogique — Branche paternelle AHL</h1>
 <p class="subtitle">198 personnes · 13 générations</p>
-<div class="legend">
-<span class="legend-item"><span class="swatch swatch-root"></span> Côme Ahl (★ Moi)</span>
-<span class="legend-item"><span class="swatch swatch-mention"></span> Personne Ahl citée dans l'arbre d'origine sans carte propre (fratrie)</span>
-
-<span class="legend-item"><span class="swatch swatch-found"></span> Personne trouvée en ligne</span>
-<span class="legend-item"><span class="swatch swatch-probable"></span> Probable (plusieurs sources concordantes)</span>
-<span class="legend-item"><span class="swatch swatch-br" style="background:#6b8f3c"></span> Branche Ahl/Burr</span>
-<span class="legend-item"><span class="swatch swatch-br" style="background:#b5651d"></span> Branche Engelmann</span>
-<span class="legend-item"><span class="swatch swatch-br" style="background:#2f6fb0"></span> Branche Collin/Origas/Lentz</span>
-<span class="legend-item"><span class="swatch swatch-br" style="background:#7b4fa3"></span> Branche Jessel/Wendling/Zimmermann</span>
-<span class="legend-item"><span class="swatch swatch-br" style="background:#b03a48"></span> Branche Mohrbach</span>
-<span class="legend-item"><span class="swatch swatch-br" style="background:#0f8a8a"></span> Branche Baillot/Pierson/Laniau/Forfer</span>
-<span class="legend-item"><span class="swatch swatch-br" style="background:#c2185b"></span> Branche Untereiner</span>
-<span class="legend-item"><span class="swatch swatch-br" style="background:#8a6d3b"></span> Branche Stahl</span>
-<span class="legend-item"><span class="swatch swatch-br" style="background:#2b2118"></span> Mort pour la France 1914-1918</span>
-<span class="legend-item"><span class="badge badge-doc">Document disponible</span> Document en ligne — cliquez la personne pour ouvrir sa fiche</span>
+<div class="legend legend-light" id="legend">
+<span class="legend-item"><span class="swatch swatch-root"></span> ★ Moi</span>
+<span class="legend-item"><span class="swatch swatch-found"></span> Trouvée en ligne</span>
+<span class="legend-item"><span class="swatch swatch-probable"></span> Probable</span>
+<span class="legend-item" title="Personne citée dans l'arbre d'origine sans carte propre (fratrie)"><span class="swatch swatch-mention"></span> Citée (fratrie)</span>
+<span class="legend-item"><span class="swatch" style="background:#2b2118"></span> Mort pour la France 1914-1918</span>
+<span class="legend-item"><span class="badge badge-doc">📄 Document</span> Clic = fiche + liens</span>
+<span class="legend-item legend-branches" title="Couleur du haut de la carte = branche : Ahl/Burr · Engelmann · Collin/Origas/Lentz · Jessel/Wendling/Zimmermann · Mohrbach · Baillot/Pierson/Laniau/Forfer · Untereiner · Stahl"><span class="lbr"><span class="swatch swatch-br" style="background:#6b8f3c"></span>Ahl/Burr</span><span class="lbr"><span class="swatch swatch-br" style="background:#b5651d"></span>Engelmann</span><span class="lbr"><span class="swatch swatch-br" style="background:#2f6fb0"></span>Collin</span><span class="lbr"><span class="swatch swatch-br" style="background:#7b4fa3"></span>Jessel</span><span class="lbr"><span class="swatch swatch-br" style="background:#b03a48"></span>Mohrbach</span><span class="lbr"><span class="swatch swatch-br" style="background:#0f8a8a"></span>Baillot</span><span class="lbr"><span class="swatch swatch-br" style="background:#c2185b"></span>Untereiner</span><span class="lbr"><span class="swatch swatch-br" style="background:#8a6d3b"></span>Stahl</span></span>
 </div>
 <div class="toolbar">
 <button id="btnZoomIn" title="Zoom avant">＋ Zoom</button>
 <button id="btnZoomOut" title="Zoom arrière">－ Dézoom</button>
 <span class="zoom-readout" id="zoomReadout">100%</span>
 <button id="btnFit" title="Voir tout l'arbre">Ajuster à l'écran</button>
-<span class="tip" style="font-size:0.78rem;color:#665f55;margin-left:6px;">Astuce : cliquez une personne pour ses infos et documents · glisser pour déplacer · pincer ou molette pour zoomer</span>
+<button id="btnToggleLegend" type="button" title="Masquer la légende pour agrandir l'arbre" aria-expanded="true" aria-controls="legend">Masquer la légende</button>
+<button id="btnFullscreen" type="button" title="Masquer l'entête et afficher l'arbre en plein écran (Échap pour quitter)" aria-pressed="false">⛶ Plein écran</button>
+<span class="tip" style="font-size:0.78rem;color:#665f55;margin-left:6px;">Clic personne = fiche · Glisser = déplacer · Molette/pincer = zoomer</span>
 </div>
 </header>
 <div class="tree-viewport" id="viewport">
+<div id="treeFloatBar" hidden>
+<button id="btnFitFloat" type="button" title="Ajuster tout l'arbre à l'écran">Ajuster à l'écran</button>
+<button id="btnExitTreeFloat" type="button" title="Quitter le plein écran (Échap)">⛶ Quitter plein écran</button>
+</div>
 <div class="tree-stage" id="stage">
 <div class="inv" id="inv"><svg class="links" id="links" xmlns="http://www.w3.org/2000/svg"></svg>
 <div class="grow" data-row="1"><div class="glabel">Moi et ma génération</div><div class="gitems"><div class="grp" data-grp="jk"><div class="node found" data-gen="1" id="emeline"><div class="role">Gén. 1 · Fille de Jacques René Ahl · Cousine de Côme</div><div class="name">Emeline</div><div class="details">Fille de Jacques René Ahl</div><div class="badges"><span class="badge badge-found">Trouvé en ligne</span></div></div><div class="node found" data-gen="1" id="lucile"><div class="role">Gén. 1 · Fille de Jacques René Ahl · Cousine de Côme</div><div class="name">Lucile</div><div class="details">Fille de Jacques René Ahl</div><div class="badges"><span class="badge badge-found">Trouvé en ligne</span></div></div></div><div class="grp" data-grp="ck"><div class="node root moi" data-gen="1" id="n630"><div class="moi-badge">★ Moi</div><div class="role">Gén. 1 · Sosa 1 · Fratrie : Isolde Ahl</div><div class="name">Côme Ahl</div><div class="details">Personne vivante (données privées masquées)</div><div class="badges"><span class="badge badge-confirmed">Confirmé</span></div></div><div class="node mention" data-gen="1" id="isolde"><div class="role">Gén. 1 · Fratrie de Côme</div><div class="name">Isolde Ahl</div><div class="details">Sœur / fratrie de Côme Ahl</div><div class="note-inline">Citée dans l'arbre d'origine sur la fiche de Côme (« Fratrie : Isolde Ahl »), sans carte propre.</div><div class="badges"><span class="badge badge-confirmed">Confirmé</span></div></div></div><div class="grp" data-grp="vk"><div class="node found" data-gen="1" id="laure"><div class="role">Gén. 1 · Fille de Véronique · Cousine de Côme</div><div class="name">Laure Marie Eschrich</div><div class="details">Fille de Véronique <span class="fam">· confirmé par la famille</span> · Nièce de Jacques René Ahl</div><div class="note-inline">Fille de Véronique et de Jean-Paul Armand Eschrich.</div><div class="badges"><span class="badge badge-found">Trouvé en ligne</span></div></div></div></div></div>
@@ -990,6 +1019,82 @@
   document.getElementById('btnZoomIn').addEventListener('click', () => { const vr = viewport.getBoundingClientRect(); zoomAt(1.25, vr.width / 2, vr.height / 2); });
   document.getElementById('btnZoomOut').addEventListener('click', () => { const vr = viewport.getBoundingClientRect(); zoomAt(0.8, vr.width / 2, vr.height / 2); });
   document.getElementById('btnFit').addEventListener('click', fitAll);
+  // v35 : légende masquable + mode arbre en plein écran
+  const headerEl = document.getElementById('siteHeader');
+  const legendEl = document.getElementById('legend');
+  const btnToggleLegend = document.getElementById('btnToggleLegend');
+  const btnFullscreen = document.getElementById('btnFullscreen');
+  const treeFloatBar = document.getElementById('treeFloatBar');
+  const btnExitTreeFloat = document.getElementById('btnExitTreeFloat');
+  const btnFitFloat = document.getElementById('btnFitFloat');
+  function isTreeOnly() { return document.body.classList.contains('tree-only'); }
+  function syncHeaderButtons() {
+    const legendHidden = headerEl.classList.contains('legend-hidden');
+    if (btnToggleLegend) {
+      btnToggleLegend.textContent = legendHidden ? 'Afficher la légende' : 'Masquer la légende';
+      btnToggleLegend.setAttribute('aria-expanded', legendHidden ? 'false' : 'true');
+    }
+    if (legendEl) legendEl.setAttribute('aria-hidden', legendHidden ? 'true' : 'false');
+    if (btnFullscreen) {
+      btnFullscreen.textContent = isTreeOnly() ? '⛶ Quitter plein écran' : '⛶ Plein écran';
+      btnFullscreen.setAttribute('aria-pressed', isTreeOnly() ? 'true' : 'false');
+    }
+    if (treeFloatBar) treeFloatBar.hidden = !isTreeOnly();
+  }
+  function fitToScreen() {
+    layout();
+    const bb = bounds();
+    const w = bb.x2 - bb.x1, h = bb.y2 - bb.y1;
+    const vw = viewport.clientWidth, vh = viewport.clientHeight;
+    if (!w || !h || !vw || !vh) return;
+    scale = Math.max(MIN, Math.min(1.1, (vw - 8) / w, (vh - 8) / h));
+    tx = (vw - w * scale) / 2 - bb.x1 * scale;
+    ty = (vh - h * scale) / 2 - bb.y1 * scale;
+    apply();
+  }
+  function enterTreeOnly() {
+    document.body.classList.add('tree-only');
+    syncHeaderButtons();
+    const de = document.documentElement;
+    if (de.requestFullscreen && !document.fullscreenElement) {
+      try { const p = de.requestFullscreen(); if (p && p.catch) p.catch(function () {}); } catch (e) {}
+    }
+    fitToScreen();
+    setTimeout(function () { if (isTreeOnly()) fitToScreen(); }, 80);
+    setTimeout(function () { if (isTreeOnly()) fitToScreen(); }, 300);
+  }
+  function exitTreeOnly() {
+    const wasTreeOnly = isTreeOnly();
+    document.body.classList.remove('tree-only');
+    syncHeaderButtons();
+    if (document.fullscreenElement) {
+      try { const p = document.exitFullscreen(); if (p && p.catch) p.catch(function () {}); } catch (e) {}
+    }
+    if (wasTreeOnly) {
+      requestAnimationFrame(function () { fitAll(); });
+      setTimeout(function () { if (!isTreeOnly()) fitAll(); }, 80);
+    }
+  }
+  if (btnToggleLegend) btnToggleLegend.addEventListener('click', function () { headerEl.classList.toggle('legend-hidden'); syncHeaderButtons(); });
+  if (btnFullscreen) btnFullscreen.addEventListener('click', function () { if (isTreeOnly()) exitTreeOnly(); else enterTreeOnly(); });
+  if (btnExitTreeFloat) btnExitTreeFloat.addEventListener('click', exitTreeOnly);
+  if (btnFitFloat) btnFitFloat.addEventListener('click', fitToScreen);
+  document.addEventListener('fullscreenchange', function () {
+    if (document.fullscreenElement) {
+      if (isTreeOnly()) {
+        requestAnimationFrame(fitToScreen);
+        setTimeout(function () { if (isTreeOnly()) fitToScreen(); }, 80);
+      }
+    } else if (isTreeOnly()) {
+      document.body.classList.remove('tree-only');
+      syncHeaderButtons();
+      requestAnimationFrame(function () { fitAll(); });
+    }
+  });
+  document.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape' && isTreeOnly() && !document.fullscreenElement) exitTreeOnly();
+  });
+  syncHeaderButtons();
   document.querySelectorAll('.jump-link').forEach(a => {
     a.addEventListener('click', e => {
       e.preventDefault();
@@ -1002,7 +1107,7 @@
   window.fitAll = fitAll;
   window.addEventListener('beforeprint', () => { stage.style.transform = 'none'; layout(); });
   window.addEventListener('load', fitAll);
-  window.addEventListener('resize', fitAll);
+  window.addEventListener('resize', function () { if (isTreeOnly()) fitToScreen(); else fitAll(); });
   if (document.fonts && document.fonts.ready) document.fonts.ready.then(fitAll);
   fitAll();
 })();
