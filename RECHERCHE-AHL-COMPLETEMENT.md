@@ -206,3 +206,31 @@ Bonus cités : monument Dieffenbach Ernest (view/2623392), malgre-nous.eu/untere
 - **v36** : un script « résumé » (placé **avant** le script de l'arbre, pour que le calcul des positions utilise les hauteurs résumées) remplace visuellement, sur ces 10 cartes, le long texte par un **résumé rédigé de 89 à 157 caractères** + la mention « Clic : texte complet. ». L'élément complet reçoit la classe `full-text` : masqué dans l'arbre (`#viewport .node .full-text`), il **réapparaît intégralement dans le panneau latéral** au clic (le clone du panneau affiche `.full-text` et masque le résumé). Les `details` (dates, parents, mariage) restent inchangés sur les cartes.
 - **Impression** : les cartes restent en résumé (cohérent avec les positions calculées) et la mention « Clic » est masquée ; le texte complet se lit dans le panneau à l'écran.
 - Vérification v36 : 198 `.node` inchangés, 3 scripts `node --check` OK, test du script résumé sur DOM simulé **10/10** (texte complet masqué, résumé inséré avec la bonne classe `fact-summary`/`note-summary`, `has-summary` posé), ordre viewport < résumé < arbre < panneau confirmé, HTTP 200 local avec le nouveau script servi.
+
+## §19 — Chaque carte raconte sa personne : réécriture des textes (v37, 25/12/2026)
+
+Demande utilisateur : les textes étaient « fouillis », certains « s’égaraient et ne parlaient plus de la personne concernée ». Réécriture des **23 `fact` et 6 `note-inline`** au sujet de leur personne (phrases complètes, sujet = la personne de la carte), sans rien inventer ; les `details` généalogiques (dates · lieux · parents · mariage) sont inchangés.
+
+### Déplacements d’histoires égarées (chaque fait revient à son propriétaire)
+
+| Fait égaré (anciennement) | Carte d’origine fautive | Nouvelle attribution |
+|---|---|---|
+| Fratrie probable des Mohrbach (table décennale Talange 1913–1922) + Albert Joseph Henri, caporal « Mort pour la France » 22/03/1944 | Carte de **Robert** (son `fact` de 769 car. parlait surtout de ses frère et sœurs) | Carte d’**Albert**, père de famille, avec la réserve conservée « parents à vérifier sur les actes » ; le `fact` de Robert est recentré sur Robert seul (né en Moselle annexée, incorporation de force en 1942, aucune fiche trouvée) |
+| Histoire d’**Ernest Jessel** (IR 117, mort le 23/09/1914 à 22 ans) | Cartes de **Sophie Jessel** (sa cousine) et d’**Hyronimus Jessel** (son oncle) | Carte d’**Ernest** uniquement ; Sophie et Hyronimus ont maintenant leur propre histoire (mariage de 1887/1914, rôles de père et de mère) sans parler d’Ernest |
+| Itinéraire du régiment d’Ernest (première bataille de la Marne, puis Roye et Chaulnes) | Carte d’Ernest (historique de son unité, pas son histoire personnelle) | **Retiré de la carte** d’Ernest (conservé ici en trace) ; sa carte garde : soldat IR 117 à Mayence, « tot » Preußen 90 du 01/12/1914, tué à 22 ans, monument de Dieffenbach-au-Val |
+| Viktor (blessé sept. 1914, mort avril 1915) et Karl Wendling (mort 1918), monument de Dieffenbach | Carte de **Virginie Wendling** (son `fact` ne parlait que d’eux) | Ramené à un point ouvert **sur son propre nom** en fin de sa carte (« parenté exacte avec elle reste à établir »), après son mariage de 1887 et sa fille Sophie ; les fiches DES restent reliées dans son panneau |
+| Naissance de Lucie en 1916 (sujet : la fille) | Carte d’**Henri Untereiner** | Réécrit au sujet d’Henri : « Selon la Saga des Untereiner, Henri épouse Marie Stahl le 19/08/1912 à Siewiller… » puis Lucie comme sa fille |
+
+### Réécritures sujet-par-sujet (exemples)
+
+- **Albert** (984 car. dans le panneau, résumé court sur la carte) : fiche matricule en phrases séparées — tourneur, index « 1881 » vs classe 1904/naissance 1884, absent des DES, « Français par voie de réclamation », sans affectation 01/04/1927, dégagé 15/10/1933, service allemand autre face — puis le paragraphe « Père de famille » (fratrie déplacée, ci-dessus).
+- **Jacques 1877 / Joseph Collin / Jacques 1913** : même contenu sourcé, ordre chronologique clair en phrases courtes.
+- **Facts courts mis au sujet** : Jacob Ahl « est mennonite », Wendelin « meurt à l’asile du Stephanfeld », Marie Louise May « meurt… un mois après la naissance de sa fille Sophie Lentz » (l’identité de « Sophie » est enfin précisée), les remariages et métiers au nom de leur personne, Marie Anne Zimmermann / Antoine (« ancêtre commun de Sophie (1831) et de Marie Anne (1789–1840) »).
+- **Notes** : Jacques René et Isolde (« cité·e comme frère/sœur… sans carte propre »), Laure/Nicole au nom de la personne, Lucie/Engelmann (« Son nom… »).
+- **Résumés v36 mis à jour** pour Robert, Albert, Virginie, Sophie, Hyronimus (les 5 autres résumés déjà conformes sont conservés).
+
+### Vérification v37
+
+- Remplacements en place par décalages HTML vérifiés : 29/29 textes (23 facts + 6 notes) remplacés, longueurs anciennes contrôlées avant remplacement.
+- Tests d’attribution automatisés **10/10** : Sophie/Hyronimus ne mentionnent plus Ernest ; Robert recentré (plus de fratrie) ; fratrie + A.J.H. présents chez Albert avec réserve ; Ernest sans Marne/Roye/Chaulnes ; Henri attribué « Selon la Saga… » ; Virginie commence par son mariage.
+- 198 `.node` inchangés ; 3 scripts `node --check` OK ; test du script résumé (nouvelle version) 10/10 ; HTTP 200 local avec les nouveaux textes servis.
