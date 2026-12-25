@@ -608,3 +608,32 @@ Envoi des messages aux 4 propriétaires d'arbres (§21) par l'utilisateur — d�
 longs, partir tôt.
 
 Total estimé : **≈8 h** de travail effectif, découpé en phases committables ci-dessus.
+
+---
+
+## 30. Journal du programme §29 — premiers résultats (25/12/2026, v47)
+
+- **Phase 1.2 Jacques Ahl — recoupé INSEE** : matchID table, résultat n°1 sur 40 :
+  Ahl Jacques, né 11/05/1913 à Amnéville, †20/12/1992 à Marange-Silvange, **acte n°97** —
+  identique à la carte. Lien ajouté au panneau (v46).
+- **Phase 1.3 Stahl — candidate précise** : STAHL Marie Madeleine, née 31/07/1892 à
+  Siewiller, †20/10/1977 à Metz, **acte n°1814** (vue tableau matchID). Carte inchangée
+  (1888/1977) ; lien « candidate » au panneau (v46) ; décision sur acte Metz 1977 n°1814
+  ou mariage Siewiller 1912 (navigateur, phase 8).
+- **Phase 1.5 Robert/Lucie** : vues tableau matchID restées vides (« Recherche en cours »,
+  rendu JS capricieux) — à retenter en vue compacte. Dates déjà exactes sur les cartes.
+- **Phase 3.2 Amnéville** : le paramètre `lieu=` de la recherche cimetières Geneanet est
+  accepté dans l'URL mais **sans effet** (154 résultats non filtrés pour COLLIN Joseph) ;
+  même l'échec est documenté pour la phase 3 (trouver l'id de la collection « Cimetière
+  d'Amnéville » et y naviguer).
+- **Phase 4.2 Saga — index des patronymes lu (Yumpu p.393-394)** :
+  « **GEROLD 250, 423, 505, 506, 536, 746, 1004, 1056-1058, 1148, 1150, 1228, 1379** ».
+  Contrôle : GOSSE y figure avec « 1062 » — l'entrée 1062 du §13 (Heinrich × Gosse) :
+  les nombres de l'index sont donc bien des **numéros d'entrées**. L'entrée 1379 est donc
+  une entrée GEROLD (famille de Philippina) ; 1056-1058 = Georges Victor / Henri /
+  Marie Anne (§13). Variante orthographique : « GUEROLDE 281, 534-536 ».
+  Reste (phase 4.1) : retrouver la page Yumpu de l'entrée 1379 via la liste des pages
+  (prévisualisations) puis lire son texte (parents de Philippina attendus).
+- **Phase 5.1 MdH** : nouvelle piste Archives nationales (SLV) — listes communales
+  « Morts pour la France » par commune (Moselle), avec nom/prénoms/naissance/unité/décès :
+  la liste de **Talange** trancherait Louis Mohrbach. À consigner en phase 8 (navigateur).
