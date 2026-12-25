@@ -504,3 +504,107 @@ recoupement acte (§13).
 
 Panneau d'Anne Collin : lien matchID (recoupement INSEE) ajouté. Aucune autre carte
 modifiée (Baillot/Sophie : négatifs documentés ci-dessus, pas de « Confirmé » sans acte lu).
+
+---
+
+## 29. Programme de travail étendu — plan en phases, ≈8 h (25-26/12/2026)
+
+Objectif : épuiser toutes les pistes autonomes restantes sur l'arbre, par blocs
+committables (v46, v47…), jusqu'à la clôture et la passation navigateur. Durée totale
+estimée ≈8 h de travail effectif (minimum visé demandé : 5 h). Règle inchangée :
+aucun fait « Confirmé » sans acte/image lu ; un index INSEE concordant = « recoupé »,
+pas « confirmé » ; aucune personne ajoutée sans identité prouvée (nom+dates+lieux).
+
+**Phase 0 — Gel & audit (20 min)** [faite au lancement]
+HEAD/PR vérifiés, 198 nœuds, `node --check` ×3. Inventaire des décès en année seule :
+post-1970 concernés = baillot †1972, stahl †1977 ; albert †1959 et engelmann †vers 1960
+sont pré-1970 (hors fichier INSEE).
+
+**Phase 1 — Recoupements INSEE/matchID exhaustifs (1 h 15)** [entamée]
+1.1 Anne Collin : fait (§28, acte 109 Marange-Silvange).
+1.2 Jacques Ahl (1913) : **fait** — Ahl Jacques, né 11/05/1913 Amnéville, †20/12/1992
+Marange-Silvange, **acte n°97**, identique à la carte ; lien panneau ajouté (v46).
+1.3 Marie Stahl : **candidate forte** — Stahl Marie Madeleine, née 31/07/1892 à
+Siewiller, †20/10/1977 à Metz, **acte n°1814**. Concordances : Siewiller, décès 1977.
+Écarts : naissance 1892 vs 1888 (arbre), 2e prénom Madeleine. Lien « candidate » au
+panneau (v46), dates de carte inchangées. Trancher par l'acte de décès de Metz 1977
+n°1814 (conjoint/parents attendus : Henri Untereiner ; Jean Stahl × Marguerite
+Untereiner) ou l'acte de mariage de Siewiller du 19/08/1912 — navigateur.
+1.4 Baillot : négatif §28 ; variantes restantes (prénoms composés, autre nom de
+naissance INSEE, décès <1970) ; famille Baillot de Talange (Juliette Leonie
+°1894 †1981 attestée INSEE/Geneafrance).
+1.5 Contrôles rapides : Robert Mohrbach (acte 1977) et Lucie Untereiner (2014) —
+dates déjà exactes sur les cartes, relever les n° d'acte.
+1.6 Engelmann (†vers 1960) et Albert (†1959) : pré-1970 → actes Amnéville/Talange
+(navigateur), pas de recoupement INSEE possible.
+
+**Phase 2 — Geneanet fonds & arbres (1 h 30)** [entamée : fonds en échec le 25/12]
+2.1 Re-tenter les recherches fonds à créneaux variés : COLLIN Anne (Dieffenbach),
+BAILLOT Marie Louise (Talange), MOHRBACH Louis (Talange), JESSEL Sophie,
+STAHL Marie (Siewiller).
+2.2 Arbre jeannellep : suivre la branche Laurent Collin jusqu'à la fiche d'Anne
+(°1915) et relever son compteur « Photos et documents » (§24).
+2.3 Arbre cathydeaubonne : section documents d'Albert ; source du « †1972 » de
+Marie Louise Baillot.
+2.4 Arbre rama67 : documents d'Ernest ; famille Wendling (Viktor/Karl).
+2.5 Arbre vero67220 : documents d'Henri/Lucie/Robert ; source des années
+Stahl 1888/1977.
+2.6 Arbre dbrauncourtot (branche Untereiner ancienne) : Georges Victor ? Émile
+(fils d'Henri, cité par la Saga) ?
+Journaliser chaque négatif ; ne pas re-vérifier les fiches « Photos (0) » closes (§20-21).
+
+**Phase 3 — Cimetières & monuments (1 h 15)** [entamée]
+3.1 Talange : deux tombes MOHRBACH au seul patronyme (vues 13810346 — avec GALEOTTI —
+et 13810327) à lire au zoom navigateur ; variantes de recherche d'images côté agent,
+copies scratch supprimées ensuite (§21).
+3.2 Amnéville : recherches par patronyme (Collin, Jessel, Untereiner, Ahl) dans la
+collection du cimetière. Henri Untereiner : **négatif le 25/12** (2 homonymes :
+Pfastatt 1927-1980, Sigolsheim 1902-1934 ; aucun à Amnéville).
+3.3 Marange-Silvange : tombes d'Anne (2003), Jacques (1992) et Robert (1977) —
+même commune de décès, pierre familiale possible.
+3.4 Maizières-lès-Metz : tombe de Lucie (†2014).
+3.5 Dieffenbach-au-Val : monument déjà relié ; plaques au zoom si besoin.
+
+**Phase 4 — Saga des Untereiner, lecture profonde (1 h 00)** [entamée]
+4.1 Entrée ≈1379 (GEROLD) : estimation Yumpu p.418 (§28) ; extraction par pages
+view 415-425 (morceaux 0-3) et images du lecteur ; relever les parents de Philippina.
+4.2 Index des patronymes, lettre G (Yumpu ≈392-396) : n° d'entrée GEROLD exact
+et page du livre.
+4.3 Suite des entrées 1057-1062 (p.342+) : famille de Jean Stahl × Marguerite
+Untereiner, Émile (fils d'Henri), Marie Anne × Théophile Stahl (1058), Victorine (1059).
+4.4 Règle §13 : source livre unique = « Selon la Saga », aucun branchement sans acte.
+
+**Phase 5 — Archives militaires & camps, accès web (1 h 00)** [entamée]
+5.1 MdH Louis/Louise Mohrbach : formulaires et ark ; **nouvelle piste** — Archives
+nationales, salle de lecture virtuelle : listes communales « Morts pour la France »
+(Moselle, Talange) avec nom, prénoms, naissance, unité, décès — trancherait Louis.
+5.2 Volksbund Gräbersuche : Ernest Jessel, Viktor et Karl Wendling (retenter fr/en).
+5.3 Arolsen Archives : patterns de recherche de collections.arolsen-archives.org ;
+Jacques Ahl n°11956 (dossier complet), Anne Collin à Schirmeck.
+5.4 AD57 « Mémoire 1870-1918 » : retenter http/https (« Mohrbach Talange », « Ahl »).
+5.5 AD67 : guide « incorporés de force » (PDF) ; Joseph Collin classe 1910 (navigateur).
+
+**Phase 6 — Homonymes, négatifs & branches latérales (45 min)**
+6.1 Wendling : parenté Viktor/Karl ↔ Virginie — preuve requise avant tout ajout.
+6.2 Baillot de Talange : Juliette Leonie (1894-1981), sœur de Marie Louise ?
+6.3 Origas : le petit-fils Joseph de 1919 (§9.2) — rattachement à prouver.
+6.4 Ne pas refaire les négatifs clos (§21 : homonymes écartés, fiches photo=0).
+
+**Phase 7 — Intégration par paliers (45 min)** [v46 entamée]
+Jacques Ahl : lien INSEE au panneau. Stahl : lien « candidate » (carte inchangée).
+Chaque ajout : concordance exigée, formulation prudente, `node --check`, commit/push
+par palier. Nouvelle personne (Louis/Louise Mohrbach ?) uniquement sur preuve
+(MdH/SLV + acte), puis re-simulation layout complète (198+X, 0 chevauchement).
+
+**Phase 8 — Clôture & passation navigateur (30 min)**
+§34 bilan ; checklist navigateur priorisée : ① matricules (Henri p.155/156,
+Jacques recto/verso, Albert page précédente) ; ② SLV « Morts pour la France Talange »
++ MdH « Mohrbach » ; ③ Volksbund Ernest/Wendling ; ④ Saga read p.417-420 ;
+⑤ acte de décès Metz 1977 n°1814 (Stahl) + mariage Siewiller 1912 ; ⑥ AD57 Mémoire
++ tables décennales de Talange (Baillot) ; ⑦ AD67 Joseph cl.1910 + guide Malgré-nous ;
+⑧ formulaire Arolsen ; ⑨ fiche jeannellep d'Anne (compteur photo) ;
+⑩ zoom des tombes de Talange (vues 13810327/13810346).
+Envoi des messages aux 4 propriétaires d'arbres (§21) par l'utilisateur — délais
+longs, partir tôt.
+
+Total estimé : **≈8 h** de travail effectif, découpé en phases committables ci-dessus.
