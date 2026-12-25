@@ -577,6 +577,21 @@
       #treeFloatBar { display: none !important; }
     }
 </style>
+<style>
+    /* v36 : résumé sur les cartes longues, texte complet dans le panneau latéral */
+    .card-summary { display: none; }
+    #viewport .node .full-text { display: none; }
+    #viewport .node .card-summary { display: block; margin-bottom: 3px; }
+    #viewport .node .fact-summary { font-size: 0.7rem; font-style: italic; color: #5b4b2a; }
+    #viewport .node .note-summary { font-size: 0.66rem; color: #3f3b34; background: #f1eee8; border-radius: 4px; padding: 3px 6px; margin-top: 4px; }
+    .card-more-hint { font-style: normal; font-weight: 700; color: var(--accent); font-size: 0.68rem; }
+    .pp-body .node .card-summary { display: none !important; }
+    .pp-body .node .full-text { display: block !important; }
+    @media print {
+      #viewport .node .full-text { display: none !important; }
+      .card-more-hint { display: none !important; }
+    }
+</style>
 </head>
 <body>
 <header id="siteHeader">
@@ -626,6 +641,40 @@
 </div>
 
 
+<script>
+/* v36 : résumé sur les cartes longues, texte complet uniquement dans le panneau latéral au clic */
+(function () {
+  var SUMMARIES = {
+    "robert": "Moselle annexée (1914) ; classes 1914-1927 appelées en 1942, aucune fiche à son nom. Frère Albert Joseph Henri, « Mort pour la France » (1944).",
+    "albert": "Matricule Metz classe 1904 : tourneur, « Français par voie de réclamation », sans affectation en 1927, dégagé en 1933. Service 1914-1918 : autre face à lire.",
+    "jacques-1877": "Mennonite d’Eywiller : exempté du service combattant en 1914-1918, affecté à des tâches non combattantes. Fiche matricule Metz 1897 retrouvée.",
+    "joseph-collin": "Marié en février 1914, six mois avant la mobilisation ; fille née en 1915 sous l’Empire allemand. Aucune mention aux pertes allemandes.",
+    "ernest-jessel": "Soldat au régiment allemand IR 117, tué en septembre 1914 à 22 ans (liste de pertes allemande, monument de Dieffenbach-au-Val).",
+    "virginie-wendling": "Deux Wendling du village tombés en 1914-1918 (Viktor, IR 138, et Karl) — parenté exacte avec Virginie à établir.",
+    "sophie-jessel": "Son cousin germain Ernest Jessel meurt à 22 ans en septembre 1914, quelques semaines après la mobilisation.",
+    "jacques-1913": "Boulanger, résistant (groupe Mario) : Queuleu (1944), Struthof n°11956, Dachau n°103885, libéré le 29/04/1945.",
+    "hyronimus-jessel": "Son neveu Ernest Jessel, fils de Victor, soldat à l’IR 117, meurt le 23/09/1914 à 22 ans.",
+    "jacques": "Cité sur les fiches de Philippe, René et Yolande, sans carte propre dans l’arbre d’origine."
+  };
+  Object.keys(SUMMARIES).forEach(function (id) {
+    var node = document.getElementById(id);
+    if (!node) return;
+    var fullEl = node.querySelector(".fact, .note-inline");
+    if (!fullEl) return;
+    var isNote = fullEl.classList.contains("note-inline");
+    fullEl.classList.add("full-text");
+    var sum = document.createElement("div");
+    sum.className = "card-summary " + (isNote ? "note-summary" : "fact-summary");
+    sum.textContent = SUMMARIES[id];
+    var hint = document.createElement("span");
+    hint.className = "card-more-hint";
+    hint.textContent = " Clic : texte complet.";
+    sum.appendChild(hint);
+    fullEl.parentNode.insertBefore(sum, fullEl.nextSibling);
+    node.classList.add("has-summary");
+  });
+})();
+</script>
 <script>
 (function() {
   const viewport = document.getElementById('viewport');
