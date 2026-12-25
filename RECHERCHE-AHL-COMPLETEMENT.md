@@ -260,3 +260,36 @@ Fiches consultées le 25/12/2026 : Joseph Collin (jeannellep) « Photos et docum
 ### Modification arbre (v38)
 
 Panneau de Jacques (1913) : lien photo directe ajouté en tête. Panneau d’Ernest : lien photo directe du monument ajouté. 198 personnes inchangées, 3 scripts `node --check` OK, HTTP 200 local avec les nouveaux liens servis. Les copies `photos/*.jpg` sont des copies de vérification locales, **non intégrées au commit** (droits des images à leurs sources).
+
+## §21 — Traque exhaustive des portraits : seule la photo de Jacques est conservée (25/12/2026, v39)
+
+**Décision utilisateur (25/12/2026)** : « garde juste la photo de Jacques Ahl ». Application : `photos/` ne contient plus que `jacques-ahl-1913-fort-queuleu.jpg` ; les copies Amnéville (mairie, église) et monument de Dieffenbach sont **supprimées**, les images génériques de soldats allemands écartées par la recherche d’images sont supprimées, et le lien « photo directe du monument » ajouté en v38 au panneau d’Ernest est **retiré** (le lien vers le relevé Geneanet du monument, présent depuis v34, est conservé). Les §20 ci-dessus restent comme traces de recherche, sans fichiers conservés hormis Jacques.
+
+### Méthode (expert, tous canaux publics accessibles à l’agent)
+
+1. **Geneanet — énumération exhaustive par le fonds individus** (nom + prénom + lieu), pas seulement les arbres connus :
+   - **Albert Mohrbach (1884, Talange)** : 10 résultats, **un seul arbre** pour notre Albert (cathydeaubonne, fiche vérifiée « Photos (0) ») ; les autres arbres Albert de Talange sont un **homonyme né en 1903** (roybatty1, michele540625, jeff25260 — écartés) ; le reste = matricule AD57 (déjà relié) et tables décennales premium.
+   - **Robert Mohrbach (Talange)** : fonds = 3 résultats, **uniquement des index d’archives premium** (tables décennales, INSEE/décès) — aucun arbre, aucune photo.
+   - **Joseph Collin (1890, Dieffenbach)** : **un seul arbre** (jeannellep, « Photos (0) ») + l’acte de mariage 1914 déjà relié ; les autres Joseph Collin du fonds sont d’autres siècles/personnes.
+   - **Henri Untereiner (Siewiller)** : fonds = 155 résultats d’homonymes (1747-1942) ; notre Henri (1888 × Marie Stahl) est dans l’arbre familial **vero67220** (Véronique Ahl), fiche vérifiée le 25/12/2026 : **« Photos (0) »**.
+   - **Ernest Jessel** : fiche rama67 sans section photos (portrait par défaut).
+2. **Recherches nominatives web** (`nom + dates + lieu + photo/portrait`) : Albert/Robert/Gilbert « Mohrbach/Ahl » → homonymes américains (WikiTree Gilbert Ahl : « no photo » explicite ; Frédéric Ahl, professeur à Cornell : écarté) ; **aucun portrait public**. Delcampe : aucun portrait identifié « Jessel » (les cartes de soldats vendues sont anonymes ; la carte de visite des archives de Thionville est un soldat du 135e RI non identifié, ≠ Ernest du IR 117).
+3. **Bases militaires** : MemorialGenWeb est la mauvaise base pour Ernest (soldat allemand du IR 117 — la recherche y remonte Ernest Dieffenbach, naturaliste 1811-1855 : piège d’homonymie écarté) ; DES/Volksbund sans portrait (recherche web Volksbund sans hit nominatif) ; Mémoire des Hommes = fiche d’Albert Joseph Henri déjà reliée, sans portrait public remonté.
+4. **Recherche d’images** : Joseph Collin → aucun résultat ; Henri Untereiner → aucun ; « Ernst Jessel » → portraits génériques de soldats allemands (GHDI, Spiegel/IR 56) **écartés** (ce n’est pas lui).
+5. **Avis de décès illustrés (Libra Memoria / presse)** : **Lucie Mohrbach née Untereiner (98 ans, Amnéville)** est référencée (avis RL) sur https://www.libramemoria.com/avis/nom-mohrbach — site en HTTP 500 pour l’agent, **capture navigateur humain requise** (un avis RL web contient souvent le portrait familial) ; **Jacques René Ahl** : avis direct vérifié https://www.libramemoria.com/defunts/ahl-jacques/1287ca9c841544208f7bb266ada50a00 (RL 03/01/2025, réf. 995979020_LRL_1) — idem, capture au navigateur ; Elfriede Ahl / Gilbert Ahl : aucun avis retrouvé par les recherches menées.
+6. **Arolsen Archives (ITS)** : les fichiers individuels de Natzweiler (cote 1.1.29.2) et du camp de Schirmeck (1.1.40) sont la piste « dossier complet » pour Jacques (et Anne) — recherche nominative au navigateur sur collections.arolsen-archives.org (« Ahl Jacques », « Collin Anne ») ; probabilité photo : moyenne pour Jacques (déjà obtenu via Queuleu), faible pour Schirmeck (listes surtout).
+
+### Résultat net au 25/12/2026
+
+**Un seul portrait public vérifié dans toute la famille : Jacques Ahl (1913)** — conservé et relié dans l’arbre. Pour Albert, Robert, Marie Louise, Joseph, Sophie, Henri, Marie, Ernest, Viktor/Karl, Anne, Elfriede, Gilbert : **aucun portrait accessible en ligne** après les vérifications ci-dessus. Vie privée respectée : René et Yolande (parents cités dans l’avis de janvier 2025) et Philippe sont présumés vivants — aucune traque photo les concernant ; seuls les albums familiaux comptent.
+
+### Actions humaines restantes (navigateur, par ordre de probabilité)
+
+1. Captures Libra Memoria : avis de **Lucie** (via l’index Mohrbach ci-dessus) et avis de **Jacques René Ahl** (lien direct ci-dessus) — photo éventuelle dans l’avis web.
+2. Arolsen : dossiers complets de **Jacques Ahl** (Natzweiler n°11956) et **Anne Collin** (Schirmeck).
+3. Volksbund (Gräbersuche, volksbund.de) : « Jessel Ernst » — tombe éventuelle d’Ernest (1914).
+4. Message aux propriétaires d’arbres Geneanet (la piste n°1 des généalogistes familiaux — les photos dorment dans les albums) : cathydeaubonne (Albert/Marie Louise), jeannellep (Joseph/Sophie), rama67 (Ernest et la famille Jessel/Wendling), vero67220 (Robert/Lucie/Henri — branche familiale proche). Modèle : « Bonjour, je reconstruis l’arbre de la famille Ahl/Mohrbach (Talange, Amnéville, Dieffenbach). Auriez-vous, dans vos archives familiales, une photo (portrait, mariage, groupe) de [prénom nom, dates, lieu] ? Je serais très reconnaissant d’en recevoir une copie pour l’album familial, avec mention de votre source. Merci d’avance ! »
+
+### Modification arbre (v39)
+
+Retrait du seul lien photo directe ajouté en v38 (monument, panneau d’Ernest) ; la photo de Jacques reste reliée dans son panneau. `photos/` = 1 fichier (Jacques), non commité (droits : Association du fort de Queuleu / source ITS). 198 personnes inchangées, scripts `node --check` OK.
