@@ -234,3 +234,29 @@ Demande utilisateur : les textes étaient « fouillis », certains « s’égara
 - Remplacements en place par décalages HTML vérifiés : 29/29 textes (23 facts + 6 notes) remplacés, longueurs anciennes contrôlées avant remplacement.
 - Tests d’attribution automatisés **10/10** : Sophie/Hyronimus ne mentionnent plus Ernest ; Robert recentré (plus de fratrie) ; fratrie + A.J.H. présents chez Albert avec réserve ; Ernest sans Marne/Roye/Chaulnes ; Henri attribué « Selon la Saga… » ; Virginie commence par son mariage.
 - 198 `.node` inchangés ; 3 scripts `node --check` OK ; test du script résumé (nouvelle version) 10/10 ; HTTP 200 local avec les nouveaux textes servis.
+
+## §20 — Photos trouvées et nouveaux documents (25/12/2026, v38)
+
+### Photo vérifiée — Jacques Ahl (1913), fort de Queuleu
+
+- La page de l’Association du fort de Metz-Queuleu publie sa **planche de détenu** : sur l’image récupérée, on lit « 21.4.44 » et le numéro **11956**, son numéro à Natzweiler-Struthof — identité confirmée par le numéro lui-même. Page : https://www.fort-queuleu.com/jacques-ahl/ — image directe pleine taille : https://www.fort-queuleu.com/wp-content/uploads/2020/11/AHL-Jacques1.jpg
+- Ajoutée au panneau de Jacques (1913) dans l’arbre (lien « Photo de Jacques Ahl »). Copie de travail (vignette 216 px récupérée par recherche d’images) : `photos/jacques-ahl-1913-fort-queuleu.jpg` — **non commitée** (droits : association / source ITS citée par elle) ; pour un tirage, télécharger l’image directe ci-dessus.
+
+### Photo du monument — Ernest Jessel (et les Wendling)
+
+- Le relevé Geneanet du monument aux morts de Dieffenbach-au-Val (4 vues, 29 noms) inclut **JESSEL Ernest**, **WENDLING Victor** et **WENDLING Charles** : https://en.geneanet.org/cemetery/view/2623392/persons/?individu_filter=JESSEL%2BErnest
+- Image directe d’une vue du monument (chapelle avec statue, dans le cimetière, vue à l’œil) : https://en.geneanet.org/public/img/cimetieres/pictures/8b/05/2734387/medium.jpg — ajoutée au panneau d’Ernest. Les noms sur les plaques **ne sont pas lisibles** sur la vignette récupérée : zoomer dans le viewer Geneanet (4 vues) pour lire la plaque d’Ernest. Copie de travail : `photos/dieffenbach-au-val-monument-aux-morts.jpg` (non commitée).
+- Référence d’acte relevée sur la fiche rama67 d’Ernest : naissance, **AD67 registre de naissance 1892, acte 8** (capture Archives67 toujours côté navigateur humain).
+
+### Cartes postales anciennes des lieux de vie (vues à l’œil, copies de travail non commitées)
+
+- **Amnéville** (Jacques 1913 y est né et boulanger ; Anne Collin et Joseph Collin y sont morts) : carte ancienne animée « AMNÉVILLE (Moselle) — La Mairie » (rue, cyclistes, passants) et carte de l’église paroissiale (repérée via Cartorum, fiche 303554 : https://cartorum.fr/carte-postale/303554/amneville-amneville-la-mairie) — copies : `photos/amneville-mairie-carte-postale-ancienne.jpg`, `photos/amneville-eglise-paroissiale-carte-postale.jpg`. Galerie Geneanet Amnéville (avec une vue du « premier coup de pioche » de la nouvelle église Saint-Joseph, 02/12/1926, repérée dans les résultats) : https://www.geneanet.org/cartes-postales/search/?country=FRA&go=1&place=Amn%C3%A9ville&region=LOR&size=20&sort=date_depot&subregion=F57
+- **Talange** (Albert y est né, Robert y est né) : recherche Geneanet « cartes postales anciennes Talange » vérifiée = **7 résultats**, dont « Grand-Rue » (vue 8249636), « L’École et le Monument aux Morts » (8249633), « Le Breuil » (8249632) et deux vues aériennes (8249635, 8249634) : https://www.geneanet.org/cartes-postales/search/?country=FRA&go=1&place=Talange&size=20&sort=date_depot (pages « view » : ajouter `/cartes-postales/view/<n°>`). À capturer au navigateur (zoom) puis à me transmettre.
+
+### Négatifs vérifiés (portraits Geneanet)
+
+Fiches consultées le 25/12/2026 : Joseph Collin (jeannellep) « Photos et documents — Voir plus (0) » ; Albert Mohrbach (cathydeaubonne) **(0)** ; Robert Mohrbach (vero67220) **(0)** ; Ernest Jessel (rama67) aucune section photos (portrait par défaut). Les recherches nominatives web « Albert/Robert Mohrbach photo » ne remontent que des homonymes américains (écartés). **Aucun portrait en ligne trouvé pour ces quatre personnes dans cette passe** — les albums familiaux des propriétaires d’arbres (via Geneanet) restent la piste la plus probable, ainsi qu’Arolsen/ITS pour Jacques (Sa fiche complète) et Volksbund/Mémoire des Hommes pour Ernest et Albert Joseph Henri.
+
+### Modification arbre (v38)
+
+Panneau de Jacques (1913) : lien photo directe ajouté en tête. Panneau d’Ernest : lien photo directe du monument ajouté. 198 personnes inchangées, 3 scripts `node --check` OK, HTTP 200 local avec les nouveaux liens servis. Les copies `photos/*.jpg` sont des copies de vérification locales, **non intégrées au commit** (droits des images à leurs sources).
