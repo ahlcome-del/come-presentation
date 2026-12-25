@@ -293,3 +293,15 @@ Panneau de Jacques (1913) : lien photo directe ajouté en tête. Panneau d’Ern
 ### Modification arbre (v39)
 
 Retrait du seul lien photo directe ajouté en v38 (monument, panneau d’Ernest) ; la photo de Jacques reste reliée dans son panneau. `photos/` = 1 fichier (Jacques), non commité (droits : Association du fort de Queuleu / source ITS). 198 personnes inchangées, scripts `node --check` OK.
+
+## 22. Correctif affichage v40 — cartes superposées et lignes rompues (25/12/2026)
+
+**Signalement utilisateur** : « des lignes sont rompues et des cartes se superposent comme celle de Henri Burr et sa famille ».
+
+**Cause diagnostiquée** : l'algorithme `layout()` ne place que les ancêtres directs de Côme (`placeTree('n630')` suit `PAR` vers le haut). Les 9 cartes collatérales — frères/sœurs et conjoints hors ascendance directe — n'obtenaient jamais de coordonnée : leur groupe restait à `left:0`, empilé sur les premières cartes des rangées 6 à 8, et la normalisation automatique était faussée par ces groupes à 0. Cartes concernées : Victor Jessel, Ernestine Bengold, Ernest Jessel (rangée 6) ; Marie-Élisabeth Ahl (1815) et Johan Adam Toussaint (rangée 7) ; Christine Ahl (1774), Jean-Jacques Wetterhold, Henri Burr (1805) et Caroline Freund (rangée 8).
+
+**Correctif (v40)** :
+- Dans `layout()`, après le placement classique : tout groupe contenant des cartes sans coordonnée est rangé en bout de sa rangée (ordre du DOM, écart SGAP=30), avec la largeur réelle mesurée (`offsetLeft`/`offsetWidth`) — aucun chevauchement possible par construction.
+- Dans `draw()`, 5 liaisons latérales `sideBus` ajoutées (même convention que pour Isolde, Jacques René, Véronique, Gilbert/Elfriede, Marie-Thérèse/Nicole) : Victor+Ernestine, Ernest, Marie-Élisabeth+Johan Adam, Christine+Jean-Jacques, Henri+Caroline — raccordées à la verticale des parents (frère/sœur déjà placé).
+
+**Vérifications** : simulation Python du placement (198 nœuds DOM, 100 groupes) — avant : 9 cartes sans coordonnée ; après : 198/198 placées, **zéro chevauchement** dans toutes les rangées. `node --check` OK sur les 3 scripts ; page servie en HTTP 200. Aucune donnée généalogique modifiée (198 personnes inchangées, seuls `layout()`/`draw()` touchés).

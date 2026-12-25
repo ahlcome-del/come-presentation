@@ -849,6 +849,29 @@
     CX['marie-therese'] = CX['n633'] + nw('n633') / 2 + SIDE + nw('marie-therese') / 2;
     CX['christian-legrand'] = CX['marie-therese'] + nw('marie-therese') / 2 + 14 + nw('christian-legrand') / 2;
     CX['nicole'] = CX['christian-legrand'] + nw('christian-legrand') / 2 + SIDE + nw('nicole') / 2;
+    // v40 : cartes collatérales jamais visitées par placeTree (Victor Jessel et son
+    // fils Ernest, Marie-Élisabeth Ahl, Christine Ahl, Henri Burr et leurs conjoints,
+    // rangées 6 à 8) : leur groupe est rangé en bout de rangée, sans chevauchement.
+    const rowRight = {};
+    inv.querySelectorAll('.node').forEach(n => {
+      if (CX[n.id] === undefined) return;
+      const r = rowOf(n.id);
+      rowRight[r] = Math.max(rowRight[r] || 0, CX[n.id] + nw(n.id) / 2);
+    });
+    inv.querySelectorAll('.grp').forEach(g => {
+      const ns = [...g.querySelectorAll('.node')];
+      if (ns.every(n => CX[n.id] !== undefined)) return;
+      const r = rowOf(ns[0].id);
+      let anchor = null;
+      ns.forEach(n => {
+        if (CX[n.id] !== undefined) anchor = CX[n.id] - nw(n.id) / 2 - n.offsetLeft;
+      });
+      if (anchor === null) anchor = (rowRight[r] || 0) + SGAP;
+      ns.forEach(n => {
+        if (CX[n.id] === undefined) CX[n.id] = anchor + n.offsetLeft + nw(n.id) / 2;
+      });
+      rowRight[r] = Math.max(rowRight[r] || 0, anchor + g.offsetWidth);
+    });
     // apply: position groups (and couple gaps) from node centres
     inv.querySelectorAll('.grp').forEach(g => {
       const ns = [...g.querySelectorAll('.node')];
@@ -954,6 +977,12 @@
     sideBus(['elfriede', 'gilbert'], stemX('n632'));
     // Yolande's sisters
     sideBus(['marie-therese', 'nicole'], stemX('n633'));
+    // v40 : frères/sœurs Ahl et Burr, et la famille de Victor Jessel (bout de rangée)
+    sideBus(['victor-jessel', 'ernestine-bengold'], stemX('victor-jessel'));
+    sideBus(['ernest-jessel'], stemX('ernest-jessel'));
+    sideBus(['marie-elisabeth-ahl-1815', 'johan-adam-toussaint'], stemX('marie-elisabeth-ahl-1815'));
+    sideBus(['christine-ahl-1774', 'jean-jacques-wetterhold'], stemX('christine-ahl-1774'));
+    sideBus(['henri-burr-1805', 'caroline-freund-burr'], stemX('henri-burr-1805'));
     // children of Jacques René and of Véronique: light vertical down to the parent
     function downTo(kids, parent) {
       const ps = kids.map(P), Q = P(parent);
