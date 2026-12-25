@@ -372,3 +372,69 @@ ne pas écraser la hauteur plein écran. `resize`/`load` rappellent `fitAll()` c
 
 **Tests conseillés** : molette/boutons zoom avant-arrière (plus de bande vide, plus de
 bas coupé), « Ajuster à l'écran », plein écran, redimensionnement de fenêtre.
+
+---
+
+## 27. Plan de recherche — prochaines étapes (25/12/2026)
+
+Objectif : trouver de **nouveaux documents** (actes, matricules, fiches de sépulture,
+dossiers) et, si l'identité est prouvée, de **nouvelles personnes** — sans jamais passer
+un fait en « Confirmé » sans acte/image lu. Trois canaux : **A** = agent (sandbox),
+**N** = navigateur humain (l'utilisateur ouvre les pages/images), **C** = courriers/famille.
+
+### Étape 1 — Agent, sans navigateur (démarrable tout de suite)
+
+1. **Monument aux morts de Talange** (relevés Geneanet) : vérifier quels Mohrbach y figurent
+   — test rapide de l'hypothèse Louis/Louise (mplf 308145/308146, lien non établi, §24).
+2. **acte-deces.fr / INSEE** (méthode qui a marché pour Lucie, §9.2) : Sophie Jessel Collin
+   (décès Amnéville), Marie Louise Baillot Mohrbach (décès) — recouper dates/lieux des cartes.
+3. **Saga des Untereiner, entrée 1379 (GEROLD)** : ascendante de Philippine Gérold,
+   mère d'Henri Untereiner (l'entrée 1057 ne cite que le fils Émile).
+4. **Branches Collin de l'arbre jeannellep** : isoler la fiche d'Anne Collin (1915) et son
+   compteur photo. *(25/12 : le fetch par morceaux a échoué aujourd'hui — à retenter,
+   sinon bascule en étape 2.)*
+5. **Arolsen Archives** (recherche web) : dossier complet de Jacques Ahl (Natzweiler n°11956) ;
+   Anne Collin à Schirmeck (listes surtout).
+6. **MdH par recherche web** : aucun hit direct « Mohrbach Louis Talange » (25/12) — la piste
+   reste en étape 2.
+
+### Étape 2 — Navigateur humain (pages/images bloquées pour l'agent)
+
+1. **Matricules à lire image par image** : Henri Untereiner (Metz 1908, p.155 recto / p.156
+   verso), Jacques Ahl (Metz 1897, recto+verso), Albert Mohrbach (Metz 1904, page précédente
+   = recto/service allemand). Liens directs déjà dans le panneau « Document disponible ».
+2. **Volksbund Gräbersuche** : Ernest Jessel (17/07/1892, Diefenbach), Viktor et Karl Wendling.
+3. **AD57 « Mémoire 1870-1918 »** : interroger « MOHRBACH » (Talange) et « AHL ».
+4. **AD67** : fiche matricule de Joseph Collin (Saverne, classe 1910, série D) ; guide
+   « État des sources : incorporés de force » pour le dossier Malgré-nous de Robert.
+5. **MdH** : recherche nominative « Mohrbach » (Louis mplf 308145, Louise mplf 308146) —
+   dates/lieux pour trancher le rattachement à Talange.
+6. **INSEE Anne Collin 1915** (notice Premium) et **fiche jeannellep d'Anne** (compteur photo).
+
+### Étape 3 — Courriers et famille (délais longs : partir tôt)
+
+1. **AD57** : demandes écrites de dossiers de retraite/combattant (procédure écrite uniquement).
+2. **AD67** : dossier Malgré-nous de Robert Mohrbach (après lecture du guide, étape 2.4).
+3. **Messages aux propriétaires d'arbres** (modèle §21) : cathydeaubonne (Albert/Marie Louise),
+   jeannellep (Joseph/Sophie/Anne), rama67 (Ernest, Jessel/Wendling), vero67220 (Robert/Lucie/Henri).
+4. **Arolsen** : demande de dossier si la recherche en ligne (étape 1.5) ne suffit pas.
+
+### Étape 4 — Nouvelles branches, selon les résultats des étapes 1-3
+
+1. **Louis/Louise Mohrbach** : si Talange confirmé → actes d'état civil, fratrie d'Albert,
+   inscription éventuelle d'une branche fratrie complète de Robert/A.J.H.
+2. **Baillot** : parents et fratrie de Marie Louise (arbre cathydeaubonne + actes Talange/Metz).
+3. **Stahl / Gérold** : Saga (§13) + actes Siewiller/Drulingen.
+4. **Wendling** : famille de Viktor/Karl — rattachement à prouver avant tout ajout.
+5. **Origas** : le petit-fils homonyme de 1919 (§9.2) seulement si une preuve de rattachement émerge.
+
+### Étape 5 — Intégration (v45+)
+
+Chaque pièce lue → fait mis à jour + lien dans le panneau 📄 + section MD ; nouvelle personne
+uniquement si dates+lieux concordent ; re-simulation du layout si ajout ; commit/push/PR.
+
+### Ne pas refaire (déjà clos)
+
+Fiches Geneanet « Photos (0) » vérifiées (Joseph, Albert, Robert, Henri) ; homonymes écartés
+(Henri Untereiner °1892, Gilbert Ahl américain, Ernest Jessel Franklin, Anne Collin ×Leclere…) ;
+répertoire matricule Metz 1914 lu page M — Robert absent (§14) ; DES Mohrbach/Ahl/Untereiner = homonymes.
