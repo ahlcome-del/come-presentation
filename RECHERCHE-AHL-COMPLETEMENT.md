@@ -438,3 +438,69 @@ uniquement si dates+lieux concordent ; re-simulation du layout si ajout ; commit
 Fiches Geneanet « Photos (0) » vérifiées (Joseph, Albert, Robert, Henri) ; homonymes écartés
 (Henri Untereiner °1892, Gilbert Ahl américain, Ernest Jessel Franklin, Anne Collin ×Leclere…) ;
 répertoire matricule Metz 1914 lu page M — Robert absent (§14) ; DES Mohrbach/Ahl/Untereiner = homonymes.
+
+---
+
+## 28. Passe autonome (étape 1 du plan §27) — recoupements INSEE, Talange, Saga (25/12/2026, v45)
+
+### Anne Collin — recoupement INSEE positif (matchID)
+
+Le fichier INSEE des personnes décédées (interrogé via deces.matchid.io) donne, en vue
+tableau : **COLLIN Anne, née le 21/04/1915 à Dieffenbach-au-Val (67092), décédée le
+13/08/2003 à Marange-Silvange (57443), acte n° 109** — concordance exacte avec la carte.
+C'est la notice INSEE « Premium » du §24, ici en clair et gratuitement. Lien ajouté au
+panneau documents d'Anne (v45) avec la mention « index INSEE, acte non lu ».
+
+### Sophie Jessel Collin — négatif expliqué
+
+Décédée le 30/12/1952 (carte, source arbres) : **antérieure au fichier INSEE des décès,
+qui commence en 1970**. matchID « Sophie Jessel » = 11 résultats, aucune n'est la nôtre
+(voie de lecture : acte de décès d'Amnéville, navigateur/AD57). Les dates de la carte
+restent donc portées par les arbres jeannellep/rama67, non recoupées INSEE.
+
+### Marie Louise Baillot — négatif à instruire
+
+Quatre requêtes matchID (nom + 1889 ; nom + Talange ; nom + 1972 ; prénoms inversés) :
+**aucune « Baillot Marie Louise » née à Talange en 1889 dans le fichier 1970+**. Donc,
+soit le « †1972 » de l'arbre cathydeaubonne est inexact, soit le décès est antérieur à
+1970, soit nom/prénoms INSEE différents. Carte inchangée (†1972, source arbre).
+Pistes navigateur : tables décennales de Talange (AD57), acte de décès (Talange/Metz),
+demander sa source à cathydeaubonne. Indice famille : une Juliette Leonie Baillot
+°1894 à Talange †1981 (INSEE via Geneafrance) — sœur possible de Marie Louise, non prouvé.
+
+### Talange — cimetière et monument Mohrbach
+
+Recherche Geneanet « cimetières et monuments » sur MOHRBACH : **13 résultats** (liste
+complète vue). À Talange : deux tombes au cimetière communal indexées **au seul patronyme**
+(vues 13810346 — photo portant aussi le nom GALEOTTI — et 13810327 ; relevés catherineciaux,
+photos thierryz1) : **prénoms non indexés**. Les photos récupérées par recherche d'images
+montraient des tombes voisines (Muller, Pierson, François) ; copies scratch supprimées
+conformément à la décision §21 (seule la photo de Jacques est conservée). **Aucun monument
+aux morts de Talange dans l'index Geneanet** (le seul « monument » des 13 = Anneau de la
+Mémoire, Johann Mohrbach 1914-1918). L'hypothèse « Louis/Louise Mohrbach de Talange »
+(MdH mplf 308145/308146) n'est donc confortée ni par le cimetière ni par un monument :
+elle reste à trancher au navigateur sur MdH ; les deux tombes patronymiques de Talange
+sont à lire en zoom (lien vue 13810327/13810346) avant tout rattachement.
+
+### Saga des Untereiner — entrée GEROLD ≈ Yumpu p. 418
+
+Pente du livre (prévisualisations Yumpu) : entrée 951 p.317, 1035 p.338, 1057 p.342 →
+**l'entrée 1379 tombe vers la p. Yumpu 418** (titre de la page : « X 04.08.1767 Siewiller »).
+L'OCR de la page n'est pas extractible par l'agent (image Yumpu en erreur 500, le texte
+des pages « view » renvoie à l'index du livre) → **navigateur : ouvrir
+`yumpu.com/de/document/read/21685453/.../418` (et voisines 417-420)** et relever l'entrée
+GEROLD (parents présumés de Philippina). Source unique livre : aucun branchement sans
+recoupement acte (§13).
+
+### Resté au navigateur (échecs agent du jour)
+
+- **Fonds Geneanet** (branches Collin jeannellep, fiche d'Anne et compteur photo ; fonds
+  Baillot/Mohrbach Louis) : fetchs en échec répétés (en. et fr.) le 25/12.
+- **Arolsen** : aucun hit direct par recherche web ; formulaire collections.arolsen-archives.org
+  (« Ahl Jacques », n°11956 ; « Collin Anne », Schirmeck) ou demande de dossier par écrit.
+- **MdH Louis/Louise Mohrbach**, **matricules/Volksbund/AD57/AD67** : inchangés (§27 étape 2).
+
+### Modification arbre (v45)
+
+Panneau d'Anne Collin : lien matchID (recoupement INSEE) ajouté. Aucune autre carte
+modifiée (Baillot/Sophie : négatifs documentés ci-dessus, pas de « Confirmé » sans acte lu).
