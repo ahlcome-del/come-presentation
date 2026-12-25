@@ -334,3 +334,16 @@ Retrait du seul lien photo directe ajouté en v38 (monument, panneau d’Ernest)
 **Contexte utile (blog MyHeritage / AD57, 2018)** : les registres matricules allemands 1872-1918 ont été détruits en 1945 ; l'administration française a reconstitué en 1919 des fiches pour les survivants des classes 1893-1918 (série 2R en Moselle, série D dans le Bas-Rhin) — c'est le filon AD57/AD67 pour Joseph Collin (Saverne, 1910) et les autres survivants mosellans/alsaciens. Les fiches reconstituées ne donnent le plus souvent que l'unité principale, sans détail du parcours allemand.
 
 **Bilan v42** : un document nouveau relié (matricule d'Henri, au niveau de l'index), deux négatifs vérifiés (pas de matricule de Joseph Collin indexé sur Geneanet ; pas de détails publics sur l'Anne Collin de 1915), cinq pistes URL-vérifiées pour le navigateur humain. 198 personnes inchangées, aucun fait « Confirmé » ajouté sans acte lu.
+
+## 25. Correctif liaisons pointillées v43 — Jessel et Burr (25/12/2026)
+
+**Signalement utilisateur** : « Les Jessel et Burr sont toujours mal reliés en pointillés, corrige ça ».
+
+**Diagnostic** (simulation des centres, 93 entrées `PAR`) : pour les enfants placés par `placeTree`, l'écart entre le centre de l'enfant et le milieu de la barre des parents (`mx`) vaut **0 px** — partout. Pour les cinq enfants collatéraux, il vaut : Henri Burr **964 px**, Victor Jessel **703 px**, Marie-Élisabeth Ahl **474 px**, Christine Ahl **474 px**, Ernest Jessel **344 px** (ils sont rangés à côté de leur frère/sœur depuis v41, pas au-dessus de leurs parents). Or `draw()` traçait pour *chaque* entrée `PAR` une verticale pleine de la barre de mariage jusqu'à la hauteur du bas de l'enfant concerné : pour un collatéral, cette verticale se termine donc **dans le vide**, sous la carte du frère ou d'un cousin, en traversant sa ligne pointillée — c'est exactement l'impression de « lignes mal reliées / rompues » aux deux familles. Ernest Jessel avait en prime un bout de pointillé flottant (extrémité du bus sans aucun raccord).
+
+**Correctif v43** (`draw()` seul, aucune position changée) :
+- La verticale pleine n'est tracée que si l'enfant est centré sur la barre de mariage (`|cx − mx| ≤ 60 px`, seuil très sûr puisque les cas `placeTree` sont à 0) ; la barre de mariage reste toujours tracée.
+- Ernest Jessel : raccord direct en pointillés de la barre Victor/Ernestine (descente dans l'intervalle du couple) jusqu'à sa carte, via le bus de la rangée 6.
+- Victor/Ernestine, Marie-Élisabeth + Toussaint, Christine + Wetterhold et Henri Burr gardent leur bus latéral, désormais sans la verticale pleine parasite qui le traversait ; le raccordement se fait sur la verticale du frère/de la sœur (Hyronimus pour Victor, Georges Burr pour Henri, Pierre Ahl pour Marie-Élisabeth, Nicolas Ahl pour Christine), qui mène à la barre des parents.
+
+**Vérifications** : écarts recalculés (0 px pour tous les enfants `placeTree` — aucune régression possible sur l'ascendance directe), `node --check` OK sur les 3 scripts, 198 personnes et positions v41 inchangées.

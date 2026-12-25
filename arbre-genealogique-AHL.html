@@ -1004,7 +1004,11 @@
       const mx = (F.x + F.w + M.x) / 2;
       const col = colOf(f) || colOf(c);
       path('M' + f1(F.x + F.w) + ',' + f1(by) + ' H' + f1(M.x), 'mar', col);
-      path('M' + f1(mx) + ',' + f1(by) + ' V' + f1(C.b), 'anc', col);
+      // v43 : les enfants collatéraux (rangés à côté de leur frère/sœur, pas au-dessus
+      // des parents) sont reliés en pointillés plus bas ; leur verticale pleine se
+      // terminerait dans le vide sous une autre carte — on ne la trace que si
+      // l'enfant est bien centré sur la barre de mariage (cas placeTree, écart 0).
+      if (Math.abs(C.cx - mx) <= 60) path('M' + f1(mx) + ',' + f1(by) + ' V' + f1(C.b), 'anc', col);
     });
     // side links (siblings / cousins), lighter dashed
     function sideBus(ids, stemX, parentRow, col) {
@@ -1033,7 +1037,15 @@
     sideBus(['marie-therese', 'nicole'], stemX('n633'));
     // v40 : frères/sœurs Ahl et Burr, et la famille de Victor Jessel (bout de rangée)
     sideBus(['victor-jessel', 'ernestine-bengold'], stemX('victor-jessel'));
-    sideBus(['ernest-jessel'], stemX('ernest-jessel'));
+    // Ernest Jessel : raccord direct de la barre Victor/Ernestine à sa carte
+    // (descente dans l'intervalle du couple, bus de la rangée 6, remontée sous Ernest)
+    (function () {
+      const F = P('victor-jessel'), M = P('ernestine-bengold'), C = P('ernest-jessel');
+      const byE = (F.cy + M.cy) / 2;
+      const bdE = band(rowOf('ernest-jessel'));
+      const busYE = bdE.top + (bdE.bot - bdE.top) * 0.62;
+      path('M' + f1(stemX('ernest-jessel')) + ',' + f1(byE) + ' V' + f1(busYE) + ' H' + f1(C.cx) + ' V' + f1(C.b), 'side');
+    })();
     sideBus(['marie-elisabeth-ahl-1815', 'johan-adam-toussaint'], stemX('marie-elisabeth-ahl-1815'));
     sideBus(['christine-ahl-1774', 'jean-jacques-wetterhold'], stemX('christine-ahl-1774'));
     sideBus(['henri-burr-1805', 'caroline-freund-burr'], stemX('henri-burr-1805'));
