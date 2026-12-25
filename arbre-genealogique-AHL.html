@@ -849,28 +849,77 @@
     CX['marie-therese'] = CX['n633'] + nw('n633') / 2 + SIDE + nw('marie-therese') / 2;
     CX['christian-legrand'] = CX['marie-therese'] + nw('marie-therese') / 2 + 14 + nw('christian-legrand') / 2;
     CX['nicole'] = CX['christian-legrand'] + nw('christian-legrand') / 2 + SIDE + nw('nicole') / 2;
-    // v40 : cartes collatérales jamais visitées par placeTree (Victor Jessel et son
+    // v40/v41 : cartes collatérales jamais visitées par placeTree (Victor Jessel et son
     // fils Ernest, Marie-Élisabeth Ahl, Christine Ahl, Henri Burr et leurs conjoints,
-    // rangées 6 à 8) : leur groupe est rangé en bout de rangée, sans chevauchement.
+    // rangées 6 à 8). v41 : chaque groupe est collé à celui du frère/de la sœur déjà
+    // placé (mêmes parents) quand la place le permet, sinon rangé dans l'espace libre
+    // le plus proche de ce frère/cette sœur — plus de familles éparpillées en bout de rangée.
     const rowRight = {};
-    inv.querySelectorAll('.node').forEach(n => {
-      if (CX[n.id] === undefined) return;
-      const r = rowOf(n.id);
-      rowRight[r] = Math.max(rowRight[r] || 0, CX[n.id] + nw(n.id) / 2);
+    const rowIv = {};   // rangée -> intervalles [gauche, droite] déjà occupés
+    const addIv = (r, a, b) => { (rowIv[r] = rowIv[r] || []).push([a, b]); };
+    inv.querySelectorAll('.grp').forEach(g => {
+      const ns = [...g.querySelectorAll('.node')].filter(n => CX[n.id] !== undefined);
+      if (!ns.length) return;
+      const r = rowOf(ns[0].id);
+      addIv(r, Math.min(...ns.map(n => CX[n.id] - nw(n.id) / 2)), Math.max(...ns.map(n => CX[n.id] + nw(n.id) / 2)));
+      ns.forEach(n => { rowRight[r] = Math.max(rowRight[r] || 0, CX[n.id] + nw(n.id) / 2); });
+    });
+    const kidsByParents = {};
+    Object.keys(PAR).forEach(c => {
+      const k = PAR[c][1] + '|' + PAR[c][2];
+      (kidsByParents[k] = kidsByParents[k] || []).push(c);
     });
     inv.querySelectorAll('.grp').forEach(g => {
       const ns = [...g.querySelectorAll('.node')];
       if (ns.every(n => CX[n.id] !== undefined)) return;
       const r = rowOf(ns[0].id);
+      const W = g.offsetWidth;
       let anchor = null;
-      ns.forEach(n => {
+      ns.forEach(n => {   // un membre déjà placé : aligner le groupe dessus
         if (CX[n.id] !== undefined) anchor = CX[n.id] - nw(n.id) / 2 - n.offsetLeft;
       });
+      if (anchor === null) {   // groupe entièrement collatéral : chercher le frère/la sœur
+        let sib = null;
+        for (const n of ns) {
+          if (!PAR[n.id]) continue;
+          const sibs = (kidsByParents[PAR[n.id][1] + '|' + PAR[n.id][2]] || [])
+            .filter(s => s !== n.id && CX[s] !== undefined);
+          if (sibs.length) { sib = sibs[0]; break; }
+        }
+        if (sib) {
+          const sns = [...node(sib).closest('.grp').querySelectorAll('.node')].filter(x => CX[x.id] !== undefined);
+          const sL = Math.min(...sns.map(x => CX[x.id] - nw(x.id) / 2));
+          const sR = Math.max(...sns.map(x => CX[x.id] + nw(x.id) / 2));
+          const iv = (rowIv[r] || []).slice().sort((a, b) => a[0] - b[0]);
+          const fits = L => iv.every(([a, b]) => L + W <= a - SGAP || L >= b + SGAP);
+          if (fits(sL - SGAP - W)) anchor = sL - SGAP - W;            // juste à gauche du frère
+          else if (fits(sR + SGAP)) anchor = sR + SGAP;              // juste à droite
+          else {                                                     // espace libre le plus proche
+            let best = null, bestD = Infinity;
+            const cand = [];
+            if (iv.length) {
+              cand.push(iv[0][0] - SGAP - W);                        // bord gauche de la rangée
+              cand.push(iv[iv.length - 1][1] + SGAP);                // bord droit
+              for (let i = 0; i + 1 < iv.length; i++) {              // dans un trou, aux deux bords
+                cand.push(iv[i][1] + SGAP);
+                cand.push(iv[i + 1][0] - SGAP - W);
+              }
+            }
+            cand.forEach(L => {
+              if (!fits(L)) return;
+              const d = L >= sR ? L - sR : (L + W <= sL ? sL - (L + W) : 0);
+              if (d < bestD) { bestD = d; best = L; }
+            });
+            if (best !== null) anchor = best;
+          }
+        }
+      }
       if (anchor === null) anchor = (rowRight[r] || 0) + SGAP;
       ns.forEach(n => {
         if (CX[n.id] === undefined) CX[n.id] = anchor + n.offsetLeft + nw(n.id) / 2;
       });
-      rowRight[r] = Math.max(rowRight[r] || 0, anchor + g.offsetWidth);
+      addIv(r, anchor, anchor + W);
+      rowRight[r] = Math.max(rowRight[r] || 0, anchor + W);
     });
     // apply: position groups (and couple gaps) from node centres
     inv.querySelectorAll('.grp').forEach(g => {
@@ -937,6 +986,11 @@
     const roots = { 'jacques-1877': 'ahl', 'engelmann': 'engelmann', 'joseph-collin': 'collin', 'sophie-jessel': 'jessel', 'albert': 'mohrbach', 'baillot': 'baillot', 'henri': 'untereiner', 'stahl': 'stahl' };
     function mark(p, b) { BRANCH[p] = b; if (PAR[p]) { mark(PAR[p][1], b); mark(PAR[p][2], b); } }
     Object.keys(roots).forEach(r => mark(r, roots[r]));
+    // v41 : la famille collatérale (frères/sœurs et conjoints) prend la couleur de sa branche
+    BRANCH['victor-jessel'] = 'jessel'; BRANCH['ernestine-bengold'] = 'jessel'; BRANCH['ernest-jessel'] = 'jessel';
+    BRANCH['marie-elisabeth-ahl-1815'] = 'ahl'; BRANCH['johan-adam-toussaint'] = 'ahl';
+    BRANCH['christine-ahl-1774'] = 'ahl'; BRANCH['jean-jacques-wetterhold'] = 'ahl';
+    BRANCH['henri-burr-1805'] = 'ahl'; BRANCH['caroline-freund-burr'] = 'ahl';
     inv.querySelectorAll('.node').forEach(n => {
       Object.keys(BCOL).forEach(b => n.classList.remove('br-' + b));
       if (BRANCH[n.id]) n.classList.add('br-' + BRANCH[n.id]);
