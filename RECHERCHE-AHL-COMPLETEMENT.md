@@ -2405,3 +2405,56 @@ Contrôle Chromium : 519 nœuds, rangées 1–26, **0 chevauchement**, **0 trait
 traversant**, **0 extrémité flottante**, **0 carte jamais touchée**,
 `PAGEERRORS []`, SVG 1018 → 1026 chemins. Sauvegarde v84 :
 `/tmp/arbre-v84-backup.html` (= commit `fa50f4c`).
+
+---
+
+## §72 — v86 : 12 nouveaux nobles — Juppleu/Bolland (gén. 25), Glymes/Raulet (gén. 26), Brabant/Bourgogne (gén. 27)
+
+Recherche demandée : « de nouveaux nobles, peut-être dans d'autres branches ou plus
+loin dans le temps » (après livraison du lien de téléchargement de l'arbre v85).
+
+### Nouvelles cartes (12 nœuds, 515→531 après v85 ; 519→531)
+
+- **Gén. 25** (parents de Baudouin Buréal de Juppleu et Yolande de Bolland, gén. 24) :
+  **Godefroid de Juppleu** (ca 1330-1346, seigneur de Boneffe) × épouse de Seraing
+  (prénom inconnu) ; **Guillaume de Bolland** (1326-1386, seigneur et avoué de Gesves)
+  × **Marie de Lummen d'Audenaerde** (dame de Gesves). Source : `nobily` (Baudouin,
+  fils de Godefroid × Ne de Seraing ; Yolande, fille de Guillaume × Marie de Lummen).
+  Écart signalé sur la carte de Baudouin : d'autres arbres (Geni/fthibaut) donnent
+  Philippe Louis de Juppleu × Marie de Jamagne — non tranché, `nobily` suivi.
+- **Gén. 26** (parents de Jacques III de Glymes et Ne Raulet, gén. 25) :
+  **Jacques II de Glymes** († ca 1341, seigneur de Glimes) × **Marie Moreau** ;
+  **Walter II Raulet de Jodoigne** († 1371, seigneur de Jodoigne) × **Alice**
+  (nom inconnu, † après 1377). Source : `nobily`, page de Guillaume de Glymes
+  (grands-parents paternels et maternels). Fiches de Jacques III et Ne Raulet complétées.
+- **Gén. 27** (parents d'Henri III de Brabant et Adélaïde de Bourgogne, gén. 26) :
+  **Henri II de Brabant** (1207-1248, duc 1235-1248) × **Marie de Souabe**
+  (1201-1235, fille de Philippe de Souabe, roi des Romains, et d'Irène Ange) ;
+  **Hugues IV de Bourgogne** (1213-1272, duc 1218-1272) × **Yolande de Dreux**
+  (1212-1248). Sources : Wikipédia (« Henri II de Brabant », « Marie de Souabe »,
+  « Henri III de Brabant »), Rodovid (Adélaïde, fille d'Hugues IV et Yolande de Dreux
+  — et non de Robert II, son frère, comme on le croit parfois). Fiches d'Henri III
+  (fils d'Henri II × Marie de Souabe) et d'Adélaïde (fille d'Hugues IV × Yolande
+  de Dreux) complétées.
+
+Placement : pins CX ≥ 42 px des voisines (gén. 25 à droite d'Isabelle de Walhain,
+gén. 26 à droite d'Adélaïde, gén. 27 alignée sur la gén. 26), 6 `sideBus` nouveaux.
+Contrôle Chromium : 531 nœuds, rangées 1–27, **0 chevauchement**, **0 trait
+traversant**, **0 extrémité flottante**, **0 carte jamais touchée**,
+`PAGEERRORS []`, SVG 1026 → 1050 chemins. PAR 291 → 297.
+Sauvegarde v85 : `/tmp/arbre-v85-backup.html` (= commit `dc146d3`).
+
+### Pistes suivantes (§73+)
+
+- Gén. 28 Brabant/Bourgogne : Henri Iᵉʳ × Mathilde de Boulogne (parents d'Henri II) ;
+  Philippe de Souabe × Irène Ange (parents de Marie de Souabe — Irène, fille de
+  l'empereur byzantin Isaac II ; Philippe, fils de Frédéric Barberousse) ;
+  parents d'Hugues IV (Odon III × Alix de Vergy) et de Yolande de Dreux (Robert III).
+- Gén. 26 Bolland : Evrard de Bolland × Julienne d'Ossogne/de Gesves de Vyle ;
+  Arnould II d'Audenaerde (seigneur de Lummen) × Alix de Hermalle (grands-parents
+  de Yolande, vus dans `nobily`).
+- Gén. 26 Juppleu : Wauthier de Sorée de Juppleu (seigneur de Juppleu, 1260-) ×
+  épouse inconnue (grand-père paternel de Baudouin selon `nobily`).
+- Autres branches : parents de Jean de Rixensart de Moreel et d'Isabelle de Walhain
+  (gén. 26) ; suite Druys/Everaerts au-delà de la gén. 21 ; parents de Pierre Moreel
+  et d'Henry de Beaulieu toujours inconnus dans `nobily`.
