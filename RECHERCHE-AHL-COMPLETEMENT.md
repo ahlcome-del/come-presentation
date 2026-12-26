@@ -899,3 +899,59 @@ Correctif : placement forcé en **bout droit de la rangée 5** (après le dernie
 groupe de la rangée, largeur totale recalculée) + `sideBus` pointillé reliant sa
 carte à la verticale Charles Jules Baillot × Marie Pierson → Marie Louise
 (même mécanisme que Christine Ahl et Henri Burr). Aucun changement de données.
+
+---
+
+## 37. « Cherche plus loin chez les Untereiner » (26/12/2026, v52) — générations 7 à 9 retrouvées
+
+Ouvertures : fiches pascnoss (Jean Georges, Georg 1777), dracos60 (Jean-Georges 1810,
+Madeleine, Georges 1843), straric (Jean Georges 1810), pascal67320 (Georg 1776),
+fonds Geneanet (Jean Georges/Siewiller = 159 rés., Georg/Siewiller = 66 rés.),
+Saga p.127-128 (entrées 217-223) et p.341-343 (entrées 1053-1073).
+
+### Conflit d'arbres tranché par recoupement
+
+- **Jean Georges Untereiner (1810-1879)**, laboureur à Siewiller, ×29/01/1836
+  Madeleine (1811-1875) : trois arbres concordants (dracos60, straric, pascnoss sur
+  le mariage et les enfants Georges 1843 + Georges Victor 1858).
+- Ses parents : **Georg (1776-1844) × Anna Magdalena née Untereiner (1788-1859)** —
+  dracos60, straric, steibel, pascal67320, clacaille concordants (mariage 02/02/1809).
+  La version pascnoss (Georg 1777 × Buchholtzer comme parents de Jean Georges) est
+  **écartée** : Georg 1777 × Buchholtzer sont en fait les parents de **Madeleine**
+  (dracos60 + pascnoss concordants sur ce point). Jean Georges et Madeleine sont
+  donc **cousins au second degré** (leurs pères, cousins germains, sont fils des
+  frères Jean (1739) et Henri (1747)) — pascnoss les faisait frère et sœur par
+  erreur de rattachement. Variante straric « Madeleine fille de Jean (1761) »
+  également écartée (2 arbres contre 1, et incohérente avec la fratrie Buchholtzer).
+- Génération 9 : Jean (1739-1801) × Magdalena Bleichner (1743-1808) et
+  Henri (1747-1830) × Christina Sins (1755-1782), concordants (dracos60/straric/
+  pascal67320 ; dracos60/pascnoss). Piste gen. 10 (source unique pascnoss) :
+  Jean Nicolas (ca 1704-1770) × Anne Élisabeth Sins (1715-1786) — non intégré.
+
+### Saga : branches cousines de Siewiller (non intégrées, à ne pas fusionner)
+
+- p.127-128, entrées 217-223 : **Jean-Georges (1736-1816), laboureur × BLEICHNER
+  Maria-Elisabetha** — autre branche que Jean (1739) : ses fils Johann Georg
+  (1769, maçon), Anton (1772), Johannes (1775), Georges (1779, tailleur de pierres,
+  entrée 220). Trois Georges cousins nés à Siewiller en 1776, 1777 et 1779 : vigilance homonymie.
+- p.341, entrées 1053-1056 : enfants de « Georges, Epicier, et DIVINE Catherine »
+  (Laurent 1866, Albert 1874, Maria Anna 1883, Alphonse 1886). Maria Anna (°1883)
+  recoupe la fille unique relevée chez dracos60 pour **Georges (1843)** × Diviné
+  Catherine — identification « Georges 1843 = Georges Epicier de la Saga » **plausible
+  mais non tranchée** (l'arbre laulans donne aussi un Georges épicier, 1836-1916,
+  × Divine, avec d'autres enfants) : aucune fusion, Georges (1843) reste hors cartes.
+- p.342-343, entrées 1063-1073 : Jean Alphonse (épicier, fils du Georges épicier de
+  laulans ?) × Divine Christine Monique ; Steibel × Untereiner (Marie Anne de
+  Veckersviller ; Philippine Untereiner × Steibel Georges) — branches cousines.
+
+### Modifications arbre (v52) : +10 personnes (199 → 209)
+
+Gén. 7 : Jean Georges (1810-1879) × Madeleine (1811-1875) [= Sosa 88/89] ;
+gén. 8 : Georg (1776-1844) × Anna Magdalena (1788-1859) [176/177] et
+Georges (1777-1843) × Anna Maria Buchholtzer (1785-1841) [178/179] ;
+gén. 9 : Jean (1739-1801) × Magdalena Bleichner (1743-1808) [352/353] et
+Henri (1747-1830) × Christina Sins (1755-1782) [354/355].
+Rattachés dans `PAR` (descendance directe, placement automatique) ; panneaux :
+dracos60/straric (Jean Georges), dracos60 (Madeleine), pascal67320 (Georg 1776),
+pascnoss (Georges 1777). Reste navigateur : actes AD67 de Siewiller (liens sur les
+fiches dracos60 : naissance Georges 1843 acte n°5, mariage 1836, décès 1844 4 E 467/6).
