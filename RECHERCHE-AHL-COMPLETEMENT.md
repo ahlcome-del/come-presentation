@@ -2512,3 +2512,18 @@ Sauvegarde v86 : `/tmp/arbre-v86-backup.html` (= commit `d153203`).
 - Autres branches toujours en attente : Henri Iᵉʳ × Mathilde de Boulogne et
   Philippe de Souabe × Irène Ange (gén. 28 Brabant) ; grands-parents Bolland (gén. 26) ;
   parents de Jean de Rixensart de Moreel et d'Isabelle de Walhain.
+
+---
+
+## §74 — Résumé des 28 nouveaux nobles (v85–v87)
+
+À la demande de l'utilisateur (« résume les nouveaux nobles trouvés avec titres,
+terres, origines »), création de `NOUVEAUX-NOBLES-FAMILLE-AHL.md` : les 28 cartes
+ajoutées en v85 (Jean Iᵉʳ de Brabant × Jeanne Meeuwe ; Henri III × Adélaïde de
+Bourgogne), v86 (Juppleu/Bolland gén. 25 ; Glymes/Raulet gén. 26 ; Henri II × Marie
+de Souabe et Hugues IV × Yolande de Dreux gén. 27) et v87 (Bourgogne/Dreux gén. 28-29),
+organisées par maison (Brabant, Bourgogne capétienne, Dreux capétien, Glymes/Raulet,
+Juppleu/Bolland) avec titres, terres, lieux de naissance/mort connus, faits marquants
+(croisades, Bouvines, régences, prisonnier de Saint Louis), tableau récapitulatif et
+limites (prénoms inconnus, écart Baudouin, tradition Glymes/Cordeken, dates variables).
+Aucun changement à l'arbre dans ce §74.
