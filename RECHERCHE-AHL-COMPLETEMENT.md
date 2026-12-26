@@ -1940,3 +1940,71 @@ entre les 580 cartes, sous-titre « 580 personnes · 15 générations ·
 v76 », captures relues (vue d'ensemble, Christian Gerold gén.
 10/11 — le bloc de fratrie gén. 10 a disparu, Jean Bleichner 1698
 et Marie Odile Jung gén. 11). `node --check` OK.
+
+## 62. Remontée dans le temps v77 : génération 16 (Simon, Schneider) (26/12/2026, v77)
+
+Demande : remonter le plus loin possible dans les dates en n'ajoutant que des
+personnes anciennes (parents des sommets actuels), sans fratries récentes ;
+les informations intéressantes (fonctions de maire, métiers…) ensuite. Phase
+« personnes anciennes » seule en v77, avec les occupations relevées au passage.
+
+Méthode : consultation des fiches Geneanet (arbre pfeiffer27) des 82 sommets de
+gén. ≥ 12 sans parents dans l'arbre v76 (24 gén. 12, 41 gén. 13, 11 gén. 14,
+6 gén. 15). Règle d'intégration inchangée : seul un couple dont les deux
+conjoints sont nommés est ajouté (aucun « X » / « ?? »).
+
+Ajouts (+4 cartes, nouvelle rangée 16) :
+
+- **Bartholomé Simon** (sans dates ; occupation « Maire » sur la fiche) ×
+  **Marie Toussaint** (mère, sans dates) → parents de Jean Simon
+  (1583–1643, gén. 15). Homonymie à signaler : cette Marie Toussaint (id
+  `marie-toussaint-mere`) n'est pas son épouse homonyme (gén. 15).
+- **Jacques Schneider** (1590–1662) × **Anna Meier** (1589–1622) → parents
+  d'Eva Schneider (gén. 15).
+
+Branches explorées sans ajout (fiche sans parents nommés des deux côtés) :
+
+- Gén. 15 : Joseph Dufour × Jeannette Vautrin — aucun parent listé ;
+  Paul Schneider — père « X Schneider » (1560–), prénom inconnu, × Marie Linder.
+- Gén. 14 : Jean Vautrin (Paul Vautrin × Marie X inconnue) ; Marie Héraut et
+  Jacques Lutz — aucun parent listé ; Viox Metzger (Peter Metzger × Barbara X,
+  grand-père Zacharias Metzger × épouse inconnue) ; Ottilia Mantz (Carl Mantz
+  × épouse inconnue) ; Elias Bircker × Marie Zelf (Landeck, Tyrol) et
+  Nicolas Leyenberger × Elisabeth Wagner — aucun parent listé.
+- Père seul nommé, mère inconnue (non intégré) : Jean Henri Ott (Jean Henri
+  Ott 1568–1629), Nicolas Guth (Anstett Guth ca 1590), Jean Martzloff
+  (Wolf Martzloff 1575–), Michel Vick (Adolf Vick), Anne Werner (Jean Werner),
+  Anne Elisabeth Medicus (Jacques Medicus †1639 × Maria ?), Nicolas Dintinger
+  (Mathias Dintinger), Jonas Lehmann (Laurent Lehmann ca 1580–1640).
+- Couple sans ascendance relevée : Giancomo Fruibeau, Isaac Balliet ×
+  Marie Boutel, Nicolas Martzlof Pfeiffer × Anne Catherine Becanne, Nicolas
+  Frantz « kuhnickel » × Anne Elisabeth Jeannette Rub, Anne Thomann,
+  Marie Mennel, Jeanne Sagre, Anne Marguerite Wagner (occurrence 3).
+
+Infos intéressantes relevées (enrichissements v77 sur cartes existantes) :
+
+- Jean Simon : **vigneron** (occ ajouté ; né 1583 à Maizeroy, † 1643 à Rennes).
+- Nicolas Martzlof Pfeiffer : **bûcheron** (occ ajouté).
+- Jonas Lehmann : **manchonnier de verre à vitre à Rosteig** (occ ajouté).
+- Jean Vautrin : son père Paul Vautrin était **maire** (né entre 1570 et 1575
+  à Burbach, † 05/03/1633 à Bad Bergzabern) — mention ajoutée à la carte de
+  Jean ; Paul non intégré (mère de Jean inconnue sur la fiche).
+- Déjà présents (vérifié, rien à ajouter) : Nicolas Dintinger, maire de
+  Mackwiller, Berg et Thal ; Veit Bircker, maire de Siewiller (1684–1690) ;
+  Viox Metzger, maire de Sarre-Union. Bartholomé Simon, maire, est le seul
+  nouveau « notable ».
+
+Résultat : **584 personnes · 16 générations · v77** (gén. 16 : 4 cartes).
+Filtres : Document 160 → 164 (4 fiches liées), Notables 10 → 11 (Bartholomé
+Simon), Trouvées 573 → 577, Probable inchangé (51). Lignes SVG : 958 → 961.
+`PAR` : 367 → 369 entrées ; 4 affectations `BRANCH` « untereiner » ajoutées.
+
+Vérification Chromium réel : 0 erreur console, **0 chevauchement** entre les
+584 cartes, rangées 1–16 présentes, captures relues (branches Simon et
+Schneider gén. 15/16 : liens, badges « Document disponible », occ « Maire »
+et « Vigneron » OK). `node --check` OK sur les 3 blocs script. Sauvegarde
+v76 : `/tmp/arbre-v76-backup.html` (= commit `53af11a`).
+
+Étape suivante (phase « infos intéressantes » déjà commencée ci-dessus) :
+ratissage systématique des fonctions relevées sur les fiches consultées et
+des occupations déjà présentes sur les cartes (maires, bourgeois, métiers).
