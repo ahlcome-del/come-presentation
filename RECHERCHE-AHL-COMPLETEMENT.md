@@ -2697,3 +2697,50 @@ meunier).
 
 Audits Chromium : 565 nœuds, 0 chevauchement, `PAGEERRORS []`, notables = 35.
 Sauvegarde v90 : `/tmp/arbre-v90-backup.html` (= commit `20499d4`).
+
+## §79 — v92 : ratissage des branches peu développées — Mathias Untereiner (gen. 13) et Paul Vautrin (gen. 15) (569 pers., 32 gén.)
+
+Consigne : ratisser large dans les branches peu développées et n'ajouter que des
+personnes **vraiment notables et sourcées**. Méthode : recherches NetBDA
+(site:alsace-histoire.org) et web sur une douzaine de patronymes (Untereiner,
+Gerber, Zimmermann, Wendling, Engelmann, Burr, Bleichner, Bleichner, Kurtz,
+Origas/Schaeffer, Collin, Dufour/Everaerts), plus les arbres Geneanet.
+
+### Homonymes célèbres écartés (aucune filiation prouvée avec nos lignes)
+
+- **Erasme Gerber**, capitaine général des paysans révoltés d'Alsace, pendu à
+  Saverne en 1525 (NetBDA) — filiation inconnue, tanneur de Molsheim : non rattaché.
+- **Jacob Kupferschmidt** (v.1723–1813), « ancien » mennonite qui obtint de
+  Robespierre l'exemption du service armé (18/08/1793) ; sa fille Anne épousa
+  Christian Gerber de Gensbourg — mais les parents d'Étienne Gerber de
+  Dieffenbach restent inconnus : lien non prouvé, non intégré.
+- Engelmann de Strasbourg (Antoine Augustin, préfet par intérim 1815), Wendling
+  magistrat de Saverne, Everaerts juriste de Louvain (1462–1532), André
+  Zimmermann cycliste (Maisonsgoutte) : familles distinctes de nos lignées.
+
+### Ajouts (4 cartes)
+
+- **Mathias Untereiner (v.1630–mars 1702) × Anne Marie Krum (†05/11/1700)**,
+  gen. 13, parents de Jean Untereiner (1654–1729). Verrier émigré du Münzthal
+  (pays de Bitche), installé à Veckersviller en 1687 avec ses neuf enfants dans un
+  village ruiné par la guerre de Trente Ans ; aïeul de toute la famille Untereiner
+  d'Alsace Bossue. Source : André Untereiner, *La famille Untereiner depuis le
+  XVIIe siècle* (Éd. de la Commanderie, 2006) — dates du fils concordantes au jour
+  près (Jean °1654 Münzthal, †14/11/1729 Siewiller, × Elisabeth Klein). Fiche de
+  Jean enrichie (catholique implantant le catholicisme à Siewiller, terre
+  protestante de Nassau-Sarrewerden). Occ « fondateur de la lignée » ; le filtre
+  « notables » gagne le mot-clé `fondateur`.
+- **Paul Vautrin (v.1570/75–05/03/1633) × épouse inconnue**, gen. 15, parents de
+  Jean Vautrin — badge « Probable » (recherches Woodring : rootsweb brinker2,
+  genealogy.com). Maire de Goerlingen, colonie huguenote de 1559 ; fuit vers
+  Barbelroth (Palatinat) après l'expulsion des pasteurs réformés en 1629.
+  Fiche de Jean Vautrin enrichie : juge de Kirrberg/Goerlingen/Rauwiller, maire
+  de Kirrberg 1635–1652, meunier (moulin acheté en 1639), émigration à
+  Bischweiler en 1649 ; ⚠️ première épouse inconnue rapportée (1631) — Judith
+  Dufour serait une seconde épouse.
+
+Audits Chromium : 569 nœuds, rangées 1–32, **0 chevauchement** (3 micro-
+chevauchements initiaux en gen. 15 corrigés par décalage des pins CX),
+**0 trait traversant**, **0 flottante**, `PAGEERRORS []`, notables = 37
+(+Mathias Untereiner, +Paul Vautrin). Sauvegarde v91 :
+`/tmp/arbre-v91-backup.html` (= commit `cca5f6b`).
