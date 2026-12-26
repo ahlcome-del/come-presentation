@@ -1286,3 +1286,37 @@ Validation par simulation Python de la même extraction sur les 240 cartes :
 « cordonnier » → 4 (le métier) ; « siewiller » → 31 (lieux de vie) ;
 « 1849 » → 2 (dates) ; « gerold » → 18 (noms affichés/née Gerold).
 `node --check` ×3 OK, 240 personnes inchangées, sous-titre « · v64 ».
+
+---
+
+## 50. Liens AD67 morts (migration du portail) : documents de Jean André Bleichner re-reliés (26/12/2026, v65)
+
+Signalement de l'utilisateur : les liens documents de Jean André Bleichner
+ne fonctionnent pas. Cause : l'ancien portail des Archives départementales
+du Bas-Rhin (`archives.bas-rhin.fr`, visionneuse `#visio/page:...`) a été
+remplacé en **novembre 2025** par `archives67.alsace.eu` (Archives d'Alsace,
+Liego, liens permanents ARK) — les anciens liens profonds sont morts
+(tests de chargement infructueux sur l'ancien domaine ; la page d'entrée du
+nouveau portail est confirmée sur la page d'accueil des Archives d'Alsace).
+
+Fiche pfeiffer27 de Jean André Bleichner relue en entier (4 blocs) :
+- **Baptême** 10/07/1678 Soucht (Verrerie-Hutta), registre 1631-1737,
+  AD67 3 E 434/1 p. 18/75 — transcription complète (« Source certaine ») :
+  fils de Georges Pleickner, bûcheron, et Barbara Freyman ; parrain Jean
+  André Kremer, marraine Anne Marie Hinsberger ; curé Henri Rister.
+- **Sépulture** 22/01/1737 Siewiller (inhumé le 23/01), BMS 1724-1766,
+  AD67 3 E 467/1 p. 89/145 — transcription complète : époux d'Anne Elisabeth
+  Rosenkrantz ; officiant Pierre Krill, curé de Weyer et Siewiller.
+- **Mariages sans acte cité** : vers 1704 « date et lieu à trouver »,
+  vers 1715 « date et lieu à confirmer » — aucun lien possible pour l'instant.
+- Baptêmes d'enfants relevés par cotes seules (3 E 467/1 p. 2/5/10/13).
+
+Correctif v65 (panneau de Jean André Bleichner) : ancien lien AD67 mort
+remplacé par le portail actuel des archives numérisées du Bas-Rhin
+(`archives67.alsace.eu`) avec le chemin exact (commune, cote, page) dans la
+note + transcription de l'acte ; ajout du lien sépulture (même portail,
+transcription incluse) ; lien fiche Geneanet inchangé.
+**Conséquence pour la règle §47** : les URLs AD au format `#visio/` sont
+mortes — lier désormais les portails actuels (67/68 Alsace, 57 Moselle) avec
+cote + page dans la note, et mettre la transcription quand elle est connue.
+240 personnes inchangées, `node --check` ×3 OK, sous-titre « · v65 ».
