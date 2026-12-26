@@ -6,13 +6,15 @@ Usage personnel / généalogie uniquement.
 
 Exemples :
   python telecharger-archives67.py --ark 2122512
-  python telecharger-archives67.py --ark 2122512 --start 9 --end 40 --out ./lorentzen
+  python telecharger-archives67.py --ark 2122512 --start 9 --end 35 --out ./lorentzen
   python telecharger-archives67.py --manifest https://archives67.alsace.eu/ark:/78665/2122512/manifest.json
 
 Prérequis : pip install requests
 Note : si le site bloque l'accès (anti-robot), utilise plutôt le script
 JavaScript dans la console de ton navigateur (telecharger-archives67-console.js),
 qui passe par ton navigateur déjà autorisé.
+Le serveur proteste si on va trop vite (HTTP 429) : pause de 3 s par défaut
+et réessais automatiques avec attente progressive.
 """
 import argparse
 import os
@@ -47,10 +49,34 @@ def image_urls(manifest):
     return urls
 
 
-def full_image_url(u):
+def full_image_url(u, width):
     if re.search(r"\.(jpe?g|png|tif)$", u, re.I):
         return u
+    if width and width > 0:
+        return u.rstrip("/") + f"/full/{width},/0/default.jpg"
     return u.rstrip("/") + "/full/max/0/default.jpg"
+
+
+def get_with_retry(s, url, label, stream=False):
+    """GET avec réessais automatiques en cas de HTTP 429/503 (pause progressive)."""
+    attente = 5.0
+    for essai in range(1, 7):
+        r = s.get(url, stream=stream, timeout=120)
+        if r.status_code in (429, 503):
+            ra = r.headers.get("Retry-After", "")
+            try:
+                att = float(ra)
+            except ValueError:
+                att = attente
+            print(f"{label} : HTTP {r.status_code}, pause {att:.0f}s, réessai {essai}/6…")
+            r.close()
+            time.sleep(att)
+            attente *= 2
+            continue
+        r.raise_for_status()
+        return r
+    raise RuntimeError("HTTP 429 persistant malgré les réessais "
+                       "(attends quelques minutes puis relance)")
 
 
 def main():
@@ -60,7 +86,10 @@ def main():
     ap.add_argument("--start", type=int, default=1, help="première page (défaut 1)")
     ap.add_argument("--end", type=int, default=10**9, help="dernière page (défaut : fin)")
     ap.add_argument("--out", default="registre", help="dossier de sortie (défaut ./registre)")
-    ap.add_argument("--delay", type=float, default=0.7, help="pause entre pages, en secondes")
+    ap.add_argument("--delay", type=float, default=3.0,
+                    help="pause entre pages, en secondes (défaut 3.0 — ne pas trop baisser)")
+    ap.add_argument("--width", type=int, default=2500,
+                    help="largeur d'image en pixels, 0 = maximale (défaut 2500)")
     ap.add_argument("--cookies", help="fichier cookies.txt exporté du navigateur (optionnel)")
     args = ap.parse_args()
 
@@ -83,9 +112,7 @@ def main():
         s.cookies = cj
 
     print("Manifest :", url)
-    r = s.get(url, timeout=60)
-    r.raise_for_status()
-    urls = image_urls(r.json())
+    urls = image_urls(get_with_retry(s, url, "Manifest").json())
     print(f"{len(urls)} pages dans le registre.")
     if not urls:
         print("Aucune image trouvée dans le manifest.")
@@ -98,10 +125,9 @@ def main():
         if os.path.exists(dest):
             print(f"[{i}/{fin}] déjà téléchargée, je saute : {dest}")
             continue
-        u = full_image_url(urls[i - 1])
+        u = full_image_url(urls[i - 1], args.width)
         print(f"[{i}/{fin}] {u}")
-        with s.get(u, stream=True, timeout=120) as resp:
-            resp.raise_for_status()
+        with get_with_retry(s, u, f"Page {i}", stream=True) as resp:
             with open(dest, "wb") as fh:
                 for chunk in resp.iter_content(65536):
                     fh.write(chunk)

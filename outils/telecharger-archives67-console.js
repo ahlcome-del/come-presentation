@@ -5,13 +5,39 @@
 //  Le script lit le manifest IIIF du registre et télécharge
 //  les pages images une à une, à rythme doux, dans le dossier
 //  « Téléchargements » de ton ordinateur.
+//
+//  v2 : le serveur proteste si on va trop vite (HTTP 429).
+//  → pause de 3 s entre pages + attente et réessais automatiques
+//    en cas de HTTP 429/503. Ne lance qu'un registre à la fois.
 // ============================================================
 (async () => {
   // ----- Paramètres (modifie ici selon ce qu'il te faut) -----
   const PAGE_DEBUT = 1;     // première page à télécharger (1 = début du registre)
   const PAGE_FIN   = 9999;  // dernière page (9999 = jusqu'à la fin)
-  const DELAI_MS   = 700;   // pause entre téléchargements — ne pas trop baisser
+  const DELAI_MS   = 3000;  // pause entre pages — NE PAS descendre en dessous
+  const LARGEUR    = 2500;  // largeur d'image en pixels (0 = taille maximale)
+  const MAX_RETRIES = 6;    // réessais automatiques si le serveur proteste (429)
   // ------------------------------------------------------------
+
+  const pause = ms => new Promise(r => setTimeout(r, ms));
+
+  async function fetchRetry(url, label) {
+    let attente = 5000;
+    for (let essai = 1; essai <= MAX_RETRIES; essai++) {
+      const r = await fetch(url, { credentials: "include" });
+      if (r.status === 429 || r.status === 503) {
+        const ra = parseInt(r.headers.get("Retry-After") || "", 10);
+        const att = isFinite(ra) ? ra * 1000 : attente;
+        console.warn(label + " : serveur surchargé (HTTP " + r.status + "), pause de " +
+          Math.round(att / 1000) + " s puis réessai " + essai + "/" + MAX_RETRIES + "…");
+        await pause(att);
+        attente *= 2;
+        continue;
+      }
+      return r;
+    }
+    throw new Error("HTTP 429 persistant malgré les réessais (attends quelques minutes puis relance)");
+  }
 
   const m = location.href.match(/ark:\/78665\/(\d+)/);
   if (!m) {
@@ -23,7 +49,7 @@
 
   let manifest;
   try {
-    const r = await fetch(manifestUrl, { credentials: "include" });
+    const r = await fetchRetry(manifestUrl, "Manifest");
     if (!r.ok) throw new Error("HTTP " + r.status);
     manifest = await r.json();
   } catch (e) {
@@ -49,10 +75,12 @@
   const fin = Math.min(PAGE_FIN, urls.length);
   for (let i = PAGE_DEBUT; i <= fin; i++) {
     let u = urls[i - 1];
-    if (!/\.(jpe?g|png|tif)$/i.test(u)) u = u.replace(/\/?$/, "") + "/full/max/0/default.jpg";
+    if (!/\.(jpe?g|png|tif)$/i.test(u)) {
+      u = u.replace(/\/?$/, "") + (LARGEUR > 0 ? "/full/" + LARGEUR + ",/0/default.jpg" : "/full/max/0/default.jpg");
+    }
     console.log("Page " + i + "/" + fin + " : " + u);
     try {
-      const r = await fetch(u, { credentials: "include" });
+      const r = await fetchRetry(u, "Page " + i);
       if (!r.ok) throw new Error("HTTP " + r.status);
       const blob = await r.blob();
       const a = document.createElement("a");
@@ -63,9 +91,9 @@
       a.remove();
       setTimeout(() => URL.revokeObjectURL(a.href), 4000);
     } catch (e) {
-      console.error("Page " + i + " en erreur :", e.message);
+      console.error("Page " + i + " abandonnée :", e.message);
     }
-    await new Promise(res => setTimeout(res, DELAI_MS));
+    await pause(DELAI_MS);
   }
   console.log("Terminé ! Vérifie ton dossier Téléchargements.");
 })();

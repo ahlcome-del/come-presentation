@@ -210,3 +210,14 @@ L'accès direct de l'assistant aux Archives67 reste bloqué (anti-robot Anubis) 
 - **`telecharger-archives67.py`** (alternative) : Python + `requests`, options `--ark/--manifest/--start/--end/--out/--delay/--cookies`. Peut être bloqué par l'anti-robot → la méthode console reste préférable.
 
 **Objectif immédiat :** récupérer d'un coup les images Lorentzen manquantes **_009 à _019 (1694-1708)** — zone du mariage Anna Elisabetha Aal × Heckel (27/11/1708) et d'un éventuel mariage Anstett × Eva Maria si sa date réelle est ≥1694. En cas d'erreur du script, l'utilisateur recopie le message de la console pour correction.
+
+## 19. Test du script par l'utilisateur : HTTP 429 → scripts v2 (26/12/2026)
+
+Premier essai du script console par l'utilisateur : **HTTP 429 « Too Many Requests »** (le délai initial de 700 ms/page était trop rapide pour le serveur Archives67). Correctif v2 appliqué aux deux scripts (`outils/`) :
+
+- pause par défaut portée à **3 000 ms** entre pages (Python : `--delay 3.0`) — ne pas descendre sous ~2 s ;
+- **réessais automatiques avec attente progressive** en cas de HTTP 429/503, en respectant l'en-tête `Retry-After` si le serveur le fournit (max 6 essais) ;
+- image demandée en **2500 px de large** par défaut (`LARGEUR` / `--width`, 0 = max) pour alléger la charge ;
+- consigne : un seul registre à la fois ; en cas de blocage persistant, attendre quelques minutes, passer à 5 s/page et relancer sur la plage restante.
+
+LISEZ-MOI mis à jour en conséquence. En attente du test v2 par l'utilisateur sur une petite plage (pages Lorentzen manquantes 1694-1708, images _009-_019).

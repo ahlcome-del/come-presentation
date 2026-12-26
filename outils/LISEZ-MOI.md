@@ -6,7 +6,18 @@ demande une petite installation.
 
 > Usage personnel / généalogie. Les images sont celles du registre que tu consultes déjà
 > dans la visionneuse — le script les enregistre juste en série, à rythme doux, pour ne pas
-> déranger le serveur. Ne descends pas le délai en dessous de ~0,5 s/page.
+> déranger le serveur.
+
+⚠️ **HTTP 429 « Too Many Requests »** : le serveur Archives67 proteste si on lui demande
+les pages trop vite. La version actuelle des scripts met donc une **pause de 3 secondes**
+entre chaque page et, en cas de HTTP 429/503, **attend puis réessaie automatiquement**
+(attente croissante, en respectant le délai demandé par le serveur s'il est fourni).
+Règles à respecter :
+- ne lance **qu'un seul registre à la fois** (pas de téléchargements en parallèle) ;
+- **ne descends pas** le paramètre de délai sous 3 s (2 s grand minimum) ;
+- si le script finit quand même par abandonner une page (HTTP 429 persistant), attends
+  quelques minutes, remonte le délai à 5 s (`DELAI_MS = 5000`), efface les pages déjà
+  téléchargées de la plage relancée ou ajuste `PAGE_DEBUT`, et relance.
 
 ---
 
@@ -24,19 +35,21 @@ demande une petite installation.
    (`page_001.jpg`, `page_002.jpg`, …). La console affiche la progression.
 
 **Pour ne télécharger qu'une partie du registre** (utile pour les pages manquantes),
-modifie les 3 paramètres en haut du script avant de le coller :
+modifie les paramètres en haut du script avant de le coller :
 
 ```js
 const PAGE_DEBUT = 1;     // première page
 const PAGE_FIN   = 9999;  // dernière page (9999 = jusqu'à la fin)
-const DELAI_MS   = 700;   // pause entre pages (ms)
+const DELAI_MS   = 3000;  // pause entre pages (ms) — ne pas descendre sous 2000
+const LARGEUR    = 2500;  // largeur d'image en pixels (0 = taille maximale)
 ```
 
 ⚠️ **Attention aux numéros** : `PAGE_DEBUT` compte les **pages du registre** (1, 2, 3…),
 pas les numéros de fichier des Archives (`_001`, `_020`…). Pour les pages manquantes de
-Lorentzen (1694-1708, images `_009` à `_019`), tu peux par exemple mettre `PAGE_DEBUT = 9`
-et `PAGE_FIN = 35` selon le nombre de pages que tu veux — la console t'affichera le total
-des pages du registre pour te repérer.
+Lorentzen (1694-1708, images `_009` à `_019`), mets par exemple `PAGE_DEBUT = 9` et
+`PAGE_FIN = 35` selon le nombre de pages que tu veux — la console t'affichera le total
+des pages du registre pour te repérer. Teste d'abord sur une petite plage (5-10 pages)
+pour vérifier que tout passe.
 
 **En cas d'erreur** : le script affiche un message dans la console (et une fenêtre).
 Recopie-moi ce message tel quel dans la conversation, je corrigerai.
@@ -58,7 +71,8 @@ python telecharger-archives67.py --ark 2122512
 python telecharger-archives67.py --ark 2122512 --start 9 --end 35 --out ./lorentzen
 ```
 
-Options : `--start`, `--end`, `--out`, `--delay`, `--cookies cookies.txt`
+Options : `--start`, `--end`, `--out`, `--delay` (défaut 3.0 s), `--width`
+(largeur d'image, défaut 2500, 0 = maximale), `--cookies cookies.txt`
 (export de cookies du navigateur, seulement si le site bloque l'accès direct —
 dans ce cas, préfère quand même la méthode n°1).
 
