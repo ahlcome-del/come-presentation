@@ -235,3 +235,18 @@ L'utilisateur a utilisé le script console (§18-19) et envoyé **19 pages** (`p
 **État de couverture Lorentzen :** baptêmes 1686-1707 + 1708 (début, titre en bas de `page_019`) + 1709-1713 (§17). **Reste à couvrir : fin 1708** (mariage cible Anna Elisabetha Aal × Nickel Heckel, 27/11/1708 — non encore atteint) **et la section Mariages** du volume, dont l'emplacement reste à repérer.
 
 **Suite demandée :** relancer le script console avec `PAGE_DEBUT = 20` (et `PAGE_FIN` ~60-80) pour couvrir fin 1708 et au-delà, jusqu'à repérer le début éventuel d'une section mariages ; envoyer la suite des pages.
+
+## 21. Lorentzen — suite du téléchargement (26/12/2026) : pages 020-038, baptêmes 1708→1735 puis 1683-1686, aucun Aal ; ce volume = baptêmes uniquement
+
+Images `page_020.jpg` → `page_038.jpg` (téléchargées par script, §18-19). Contenu lu au survol :
+- **1708** (fin d'année, déc. inclus) → **1709, 1710, 1711, 1712, 1713** (déjà vus §17) → **1714, 1715, 1716, 1717, 1718, 1719, 1720, 1721, 1722, 1723, 1724, 1725, 1726, 1727, 1728, 1729, 1730, 1731, 1732, 1733, 1734** (nouveau) ;
+- dernière double page : mention d'extrait datée 1753 (« Extractus fide e Libro baptizatorum Ecclesiae Parochialis de Dompessel/Lorentzen… ») puis **retour au début du volume** : baptêmes **1683-1686** (Domfessel/Lorentzen, pasteur Melchior Ririn [?]).
+
+**Résultat : aucun Aal/Aals/Ahl, aucun Anstett, aucune Eva Maria Aal sur tout le lot.** Aucun acte de mariage non plus (hors les 3 inline de 1687-1688 du §14).
+
+**Bilan du volume Lorentzen 0098NUM27400020 : c'est le volume des BAPTÊMES (1683-~1735) — intégralement survolé, zéro Aal.** Conséquences :
+- les dates tertiaires « Johann Peter °1692 Drulingen » et « Johann Martin °05/02/1710 Berg » sont **réfutées pour ce registre** (aucun baptême Aal correspondant) ;
+- le mariage cible du 27/11/1708 (Anna Elisabetha Aal × Heckel) n'y est évidemment pas : **les mariages de Lorentzen sont dans un autre volume/cahier** (probablement l'item suivant de la paroisse sur le portail), à télécharger avec le même script ;
+- les sépultures (Anstett 1740, Eva Maria 1753) relèveront sans doute d'un troisième volume ou d'une section finale.
+
+**Suite demandée :** repérer sur Archives67 le volume **« Lorentzen — Mariages »** (recherche portail « Lorentzen » + filtrer Mariages, ou liste des registres de la paroisse), le télécharger par script (dès la page 1), et l'envoyer : cibles = mariage ~1691 (date tertiaire à revérifier) et surtout **27/11/1708**. Si le volume mariages couvre une longue période, les pages des années 1690-1710 suffiront dans un premier temps.
