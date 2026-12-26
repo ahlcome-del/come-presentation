@@ -2886,3 +2886,65 @@ traversant**, **0 flottante**, `PAGEERRORS []` (seul non-couvert
 préexistant `ernest-jessel`) ; PAR = 328. Captures gen. 29–30 et 32–33
 propres et colorées par maison. Sauvegarde v95 : `/tmp/arbre-v95-backup.html`
 (= commit `8a1acbf`).
+
+## §84 — v97 : ratissage jeunes générations — parents Schmidt de Hirschland en gen. 11 (595 pers., 33 gén.)
+
+Changement de cap (demande utilisateur) : on ne remonte plus au-delà de la
+gen. 15 ; on bouche les trous des générations basses (5–14) de la ligne
+directe. Inventaire : 132 racines en ligne directe gen. ≤15. Balayage
+systématique des plus jeunes d'abord (gen. 5–10) : Stahl, Mohrbach/Waldura,
+Buchholtzer, Wilhelm, Maenling, Mathieu, Dillenseger, Hulné, Bleichner
+(Magdalena), Valentin, Koenigsaecker, Wendling (Thérèse), Jung, Pierson,
+Untereiner (Anna Magdalena), Marco, Durst — **une seule filiation complète
+confirmée**, mais solide :
+
+### Ajouts (4 cartes, gen. 11)
+
+- **Hans Nickel Schmidt (1677–1733) × Maria Catharina Quirin (ca1691–1735)**,
+  parents de Johann Nicolaus Schmidt (1720–1793), maréchal ferrant.
+- **Johann Jacob der Alte Schmidt (1697–1775) × Anna Christina Martzloff
+  (1702–1766)**, parents d'Anna Christina Schmidt (1721–1751).
+  Source unique mais complète et cohérente : arbre Geneanet **titimary**
+  (fiches détaillées des deux enfants, Hirschland/Wolfskirchen) — le même
+  spécialiste qui avait sourcé les Bieber en v94. Mise en place : la rangée
+  gen. 11 était saturée à cet endroit (couple Wetzstein occupant l'espace
+  au-dessus des Schmidt) ; le couple Burr (Stephan × Eve Zupp) a été décalé
+  de +470 px à droite — espace libre confirmé jusqu'à >4600 — et les deux
+  couples Schmidt insérés dans l'espace libéré, reliés aux gén. 10 par
+  `sideBus` (dont celui d'Eve Zupp vers ses parents gen. 12). Les parents
+  des gen. 12 Schmidt (Johannes × Margret Schuh ; Hans Michael × Anna
+  Christina Weyl, dans titimary) **non intégrés** : rangée gen. 12 saturée
+  par la branche Bieber — piste notée.
+
+### Enrichissements de fiches (sans nouvelle carte)
+
+- Christine Maenling : née 24/12/1781 à Bettwiller, † 27/04/1854 à
+  Gungwiller (arbre yvesleyendecker ; parents toujours inconnus).
+- Anna Maria Buchholtzer : mariée le 12/02/1803 à Siewiller (pfeiffer27 ;
+  fiche inaccessible au fetch malgré 3 tentatives, parents inconnus).
+- Johann Nicolaus Schmidt : maréchal ferrant, dates/lieux précis ;
+  Anna Christina Schmidt : née 06/04/1721 Hirschland, † 10/01/1751.
+
+### Impasses documentées de ce balayage (ne pas refaire)
+
+Stahl (1888) : rien au-delà de vero67220. Jean Joseph Mohrbach × Dorothée
+Waldura : couple confirmé par le matricule d'Albert (AD57, Talange) mais
+aucun parent dans les index. Anna Maria Buchholtzer : fiche pfeiffer27
+inaccessible (3 échecs fetch). Catherine Wilhelm (1793, Berg) : la
+Catherine Wilhelm 1793–1870 des index est une homonyme (× Michel Wilhelm).
+Christine Maenling : l'arbre yvesleyendecker ne donne pas ses parents.
+Marie Anne Mathieu (Jessel) : homonymes. Marie Barbe Dillenseger (1802) :
+homonymes breitenbachiennes non recoupées. Anne Marie Hulné (1775
+Maisonsgoutte) : les Hulné de Breitenbach (bebe9) ne la listent pas —
+non rattachée. Magdalena Bleichner (1743) : deux familles Bleichner à
+Siewiller (Jean × Marie Odile Jung ; Grégoire × Jeanne Schmidt) —
+attribution impossible sans acte (et incohérence de générations si Jean
+1698, gén. 11 chez nous) : **non rattachée**. François Valentin (1747,
+Talange), Jean Koenigsaecker, Thérèse Wendling (pf1969 tronqué), Eve
+Catherine Jung, Christine Pierson (1802), Anna Magdalena Untereiner
+(1788), Marie Madeleine Marco, Dominique Durst × Catherine Müller
+(index dirmark sans parents) : aucun résultat exploitable.
+
+Audits Chromium : 595 nœuds, rangées 1–33, **0 chevauchement**, **0 trait
+traversant**, **0 flottante**, `PAGEERRORS []` ; PAR = 330. Sauvegarde v96 :
+`/tmp/arbre-v96-backup.html` (= commit `46e8918`).
