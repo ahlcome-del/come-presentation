@@ -1258,3 +1258,31 @@ entre collatéraux) : Jeannette à +1 603 px de Philippine (avant 1 783),
 0 chevauchement. L'étalement du couple Georges Victor × Philippine est
 structurel (leurs ascendants gén. 7+) et non compressible sans casser les
 générations supérieures. 240 personnes inchangées, `node --check` ×3 OK.
+
+---
+
+## 49. Recherche restreinte au nom, aux dates, aux lieux de vie et au métier (26/12/2026, v64)
+
+Demande de l'utilisateur : la recherche ne doit porter que sur les noms et
+prénoms de la carte, les dates, le métier et les lieux de vie — « quand je
+cherche Bleichner, ça me met plein de gens qui n'ont aucun rapport mais qui
+sont juste cousins ». Cause : le corpus était `n.textContent` (tout le texte
+de la carte : rôle, détails, anecdote `.fact`, badges), donc toute mention
+d'un cousin dans une anecdote ou d'un conjoint/parent dans les lignes de
+parenté faisait ressortir la carte.
+
+Correctif v64 (`searchText()` dans le script 3) : corpus limité à
+- `.name` (nom et prénom affichés sur la carte, nom de naissance inclus) ;
+- `.occ` (métier) ;
+- `.marriage` (dates/lieux du mariage) ;
+- les segments « vie » de `.details` uniquement : commençant par
+  né/née/†/°/baptême/vers/ca/avant/après/un chiffre, ou lieu seul
+  (≤ 5 mots, hors mots de parenté Époux/Épouse/Fils/Fille/Père/Mère/…).
+Exclus : `.role`, `.fact`, badges et segments de parenté. Filtres
+branche/métier/critère inchangés.
+
+Validation par simulation Python de la même extraction sur les 240 cartes :
+« bleichner » → 4 cartes (que des Bleichner de nom) ; « scholler » → 1 ;
+« cordonnier » → 4 (le métier) ; « siewiller » → 31 (lieux de vie) ;
+« 1849 » → 2 (dates) ; « gerold » → 18 (noms affichés/née Gerold).
+`node --check` ×3 OK, 240 personnes inchangées, sous-titre « · v64 ».

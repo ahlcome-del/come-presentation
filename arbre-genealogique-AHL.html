@@ -610,7 +610,7 @@
 <body>
 <header id="siteHeader">
 <h1>Arbre généalogique — Branche paternelle AHL</h1>
-<p class="subtitle">240 personnes · 13 générations · v63</p>
+<p class="subtitle">240 personnes · 13 générations · v64</p>
 <div class="legend legend-light" id="legend">
 <span class="legend-item"><span class="swatch swatch-root"></span> ★ Moi</span>
 <span class="legend-item"><span class="swatch swatch-found"></span> Trouvée en ligne</span>
@@ -1747,6 +1747,32 @@
       if (crit === 'fall') return !!node.querySelector('.badge-fall');
       return true;
     }
+    /* v64 : la recherche ne porte que sur le nom/prénom de la carte (.name),
+       le métier (.occ), la ligne de mariage (.marriage : dates/lieux) et les
+       segments "vie" de .details (dates et lieux, commençant par né/née/†/°/
+       baptême/vers/ca/avant/après/un chiffre, ou lieu seul). Les mentions de
+       parenté (conjoint, parents, enfants) et les anecdotes (.fact) ne sont
+       plus cherchées : fini les faux positifs type "Bleichner" sur des
+       cousins simplement cités. */
+    function searchText(n) {
+      var parts = [];
+      var nm = n.querySelector('.name');
+      if (nm) parts.push(nm.textContent);
+      var oc = n.querySelector('.occ');
+      if (oc) parts.push(oc.textContent);
+      var mg = n.querySelector('.marriage');
+      if (mg) parts.push(mg.textContent);
+      var dt = n.querySelector('.details');
+      if (dt) {
+        dt.textContent.split('·').forEach(function (seg) {
+          var t = seg.trim();
+          if (!t) return;
+          if (/^(né|née|†|°|bapt|vers\s|ca\s|avant\s|après\s|\d)/i.test(t)) { parts.push(t); return; }
+          if (/^[A-ZÀ-Þ]/.test(t) && !/^(Époux|Épouse|Fils|Fille|Père|Mère|Frère|Sœur|Cousin|Cousine|Veuf|Veuve|Neveu|Nièce|Oncle|Tante|Grand|Beau)/.test(t) && t.split(/\s+/).length <= 5) parts.push(t);
+        });
+      }
+      return norm(parts.join(' '));
+    }
     function applyFilter() {
       var tokens = norm(input.value).split(/\s+/).filter(Boolean);
       var b = selBranch.value, occ = norm(selOcc.value), crit = selCrit.value;
@@ -1754,7 +1780,7 @@
       currentMatches = []; matchIdx = -1;
       nodes.forEach(function (n) {
         var ok = true;
-        if (tokens.length) { var hay = norm(n.textContent); ok = tokens.every(function (t) { return hay.indexOf(t) !== -1; }); }
+        if (tokens.length) { var hay = searchText(n); ok = tokens.every(function (t) { return hay.indexOf(t) !== -1; }); }
         if (ok && b) ok = branchOf(n) === b;
         if (ok && occ) { var o = n.querySelector('.occ'); ok = !!o && norm(o.textContent) === occ; }
         if (ok && crit) ok = critOk(n, crit);
