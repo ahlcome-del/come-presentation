@@ -2207,3 +2207,47 @@ Contrôle Chromium : 479 nœuds, **0 chevauchement**, **0 extrémité flottante*
 **0 carte jamais touchée**, `PAGEERRORS []`, SVG 948 chemins (géométrie inchangée,
 rendu CSS seul modifié). Sauvegarde v80 : `/tmp/arbre-v80-backup.html`
 (= commit `dfb590a`).
+
+---
+
+## §67 — v82 : Pierre de Beaulieu identifié — seigneur de Rêves et de Piétrebais (Brabant wallon)
+
+### Recherche (demande utilisateur : « noble ou autre ? »)
+
+L'arbre Geneanet « nobily » (Guy Bastin, généalogie historique belge) corrobore
+point par point l'arbre « junkerdominique » (publ. aschaaf) dont provenaient les
+cartes v78 : Pierre de Beaulieu épouse Catherine de Druys, leur fille Marie
+épouse Jehan du Four le 03/07/1573 à Jodoigne, décès de Pierre en octobre 1601,
+de Marie le 01/01/1619. Le Pierre de la génération 18 est donc bien :
+
+- **seigneur de Rêves** (relief du 19/11/1545) **et de Piétrebais** (15/05/1556),
+  tient aussi Cricourt à Lathuy (Jodoigne, Brabant wallon — alors Pays-Bas
+  espagnols) ; testament conservé à Lathuy (GSN 6363) ;
+- fils de **Jean de Beaulieu**, seigneur de Rêves (†1530), et de **Jeanne Moreel**
+  (fille de Pierre Moreel, seigneur de Rêves, et de Jeanne de Hénin-Liétard,
+  grande maison du Hainaut) ; arrière-grand-père Henry de Beaulieu (ca 1400) ;
+- marié avant 1560 à **Catherine de Druys** († avant 1573, fille d'Aert de Druys),
+  puis vers 1560 à **Marie Bernard de Fauconval** (un fils, Jean †1648) ;
+- la famille « de Beaulieu » (originaire de Beaulieu à Huppaye) figure dans
+  l'Armorial de Wavre de Frédéric Collon (1952) parmi les familles nobles de la
+  région wavrienne. **Réponse : oui, famille noble/seigneuriale** — le « de » et
+  les seigneuries sont réels, pas une particule tardive.
+
+### Écarts relevés (signalés sur les cartes, sans trancher)
+
+- Dates de la carte arrondies : « né après 1510 » (nobily) contre 1516 ; mariage
+  « avant 1560 » contre 1550 ; Catherine « 1520 – » contre † avant 1573.
+- Jehan Dufour : décès 1636 (junkerdominique) contre 1622 (nobily, qui ne lui
+  connaît que deux filles, Dieudonnée †1625 et Marie Anne †1641). La filiation
+  de Florentin Joseph Dufour (1570, Annoeullin selon junkerdominique) n'est
+  attestée que par junkerdominique : à confirmer.
+
+### Application
+
+Badge `.occ` « Seigneur de Rêves et de Piétrebais » ajouté à la carte de Pierre ;
+fiche enrichie (filiation, reliefs 1545/1556, double mariage, testament) ;
+Catherine : « 1520 – avant 1573 », fille d'Aert de Druys ; Marie : mariage précis
+03/07/1573 à Jodoigne ; Jehan : écart nobily signalé. Aucun lien PAR modifié,
+479 personnes inchangées. Contrôle Chromium : 0 chevauchement, 0 flottante,
+0 traversée, `PAGEERRORS []`. Sauvegarde v81 : `/tmp/arbre-v81-backup.html`
+(= commit `347ef74`).
