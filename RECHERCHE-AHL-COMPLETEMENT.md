@@ -1557,3 +1557,89 @@ couple 2 383 px (sous-arbres grandis), Philippine à 0 px du milieu
 de ses parents, Henri à 0 px du milieu du couple. Captures relues :
 Guillaume Engelmann replacé, Viox Metzger (rangée 14), rangées
 11-13 Heitz/Ott/Lutz. `node --check` ×3 OK, sous-titre « · v70 ».
+
+---
+
+## 56. Batch v71 : +32 personnes — arrière-grands-parents Scholler (gén. 11 et 12) et Jonas Lehmann (gén. 13) (26/12/2026, v71)
+
+**288 → 320 personnes, 14 générations** (inchangé). Cinquième
+batch de prolongation de la branche Scholler collatérale :
+parents (gén. 11) et grands-parents (gén. 12) des six couples
+gén. 10 intégrés en v70, plus un couple gén. 13.
+
+Génération 11 (7 couples, 14 cartes) :
+- Jean Georges Oster (1683 Burbach – 1738) × Anne Christine Vick
+  (1682 Weiterswiller – 1724 Burbach) ;
+- Pierre Dintinger (1689–1755, laboureur) × Anne Christine
+  Nonnenmacher (1693–1746), ×11/01/1718 Berg ;
+- Stéphane Martzloff (1691–1724 Metting, aubergiste) × Anne
+  Christine Reeb (1694–1748), ×05/04/1712 Bischtroff-sur-Sarre ;
+- Abraham Balliet (1684–1767, laboureur) × Susanne Catherine
+  Hahn (1683 Fleisheim – 1777 Burbach), ×22/10/1708 Diedendorf ;
+- Jean Adam Lehmann (1694–1772 Veckersviller, manœuvre) × Anne
+  Marie Schmitt (1701–1763 Veckersviller), ×25/10/1718 ;
+- Paul Leyenberger (1668–1725 Rauwiller, cultivateur) × Suzanne
+  Welschhans (1669–1754), ×vers 1690 ;
+- Jean Bleichner (1698–1777 Siewiller, laboureur) × Marie Odile
+  Jung (1704 Brouviller – 1758 Siewiller), ×21/11/1724.
+
+Génération 12 (8 couples, 16 cartes) :
+- Simon Dintinger (1645–1721, maire de Berg puis de Thal) × Anne
+  Cunégonde Frantz, ×19/10/1666 Diemeringen ;
+- Jean Adam Martzloff (1646–1711) × Susanne Marguerite Kurtz
+  (1658 Vibersviller), ×29/10/1678 Schalbach ;
+- Jean Pierre Reeb (1654–1708 Bischtroff) × Anne Marguerite Guth
+  († 1730, seule date relevée) ;
+- Jacques Balliet (vers 1636–1706, échevin de justice) × Anne
+  Fruibeau, ×1675 Burbach ;
+- Jean Jacques Hahn (avant 1657–1723 Fleisheim, aubergiste) ×
+  Marie Vautrin (1660–1707) ;
+- Jean Georges Lehmann (1661 – 1714) × Catherine Christine Muller,
+  ×12/11/1686 Veckersviller ;
+- Jean Jacques Schmitt (1676–1726 Gros) × Elisabeth Sins,
+  ×1701 Gros (données importées WUNDER 2015 — à confirmer) ;
+- Georges Bleichner (vers 1666 Soucht – 1736 Siewiller) × Anne
+  Marie Braun (vers 1664–1739), ×1697 Siewiller. **Confirmé**
+  comme fils de Georges Grégoire × Barbara Freyman (gén. 12
+  ligne directe) et frère aîné de Jean André : ses descendants
+  sont donc par le sang une génération plus bas que leur
+  placement par alliance — expliqué sur les cartes. Pas de
+  `PAR` vers le couple direct (éviter le trait traversant la
+  rangée 12) : mention texte seule.
+
+Génération 13 (1 couple, 2 cartes) : Jonas Lehmann (vers 1625–1662)
+× Odile Anne Marie Meyel (vers 1625–1698), ×1646 — via la ligne
+Lehmann (gén. 12 Jean Georges). Rangée 13 existante.
+
+Non intégrés (dates/lieux insuffisants, mentions seules) :
+Christine Schutz (femme Jean Vendelin Vick), Sarah X
+(Nonnenmacher), Jean Henri Schmidt †1754 × Anne Madeleine Ricard
+(sans dates), Georges Jacques Pfeiffer (sans dates) × Anne Marie
+Marguerite Bleichner (1710–1735) — parents de Sébastien Pfeiffer,
+Marguerite Schwartz (Jung), Mickael Kurtz †1670 × Anne Marguerite
+Hoffmann, Jean Hahn †1711 × Odile Piffer, Nicolas Dintinger ×
+Jeanne Sagre, Isaac Balliet × Marie Boutel, Vincent Schmitt ×
+Marie Gérard et André Sins × Marthe Weber (gén. 13 Schmitt/Sins,
+dates estimées), Durst Ursinus Leyenberger × Anne Christine
+Richard. **Doublon Geneanet** signalé : deux fiches Marie Madeleine
+Leyenberger 1712–1776 (« oc=2 ») — doublon probable de la source.
+
+Documents : +32 entrées `PERSON_DOCS` (17 fiches lues
+directement, 15 liées « non lue directement ») ; sépulture de
+Georges Bleichner citée AD67 Siewiller `3 E 467/1` p. 88/108
+(texte + portail actuel, pagination à vérifier). Enrichissements :
+les 9 cartes gén. 10 concernées renvoient aux parents intégrés ;
+fait de Jean Georges Bleichner (1735) réécrit (le « non intégré »
+de v70 devient faux).
+
+Vérification Chromium réel : 0 erreur console, 0 groupe imbriqué,
+0 chevauchement (contrôle par rangée), 320 nœuds, SVG complet
+(158 barres de mariage, 119 verticales, 97 pointillés), largeur
+23 467 px, hauteur 6 526 px. **Audit offsets exhaustif** : 14
+enfants décentrés > 60 px sans bus — corrigés par 14 `sideBus`
+v71 (le plus long : Jean Georges Lehmann, 3 232 px vers Jonas ;
+Catherine Lehmann, 2 844 px) ; ré-audit à 0 problème. Régression
+Henri inchangée (intervalle du couple 2 383 px, Philippine 0 px,
+Henri 0 px). Captures relues : file gén. 11 Scholler entre gén. 10
+et 12, Jonas Lehmann (rangée 13), chaîne Bleichner. `node --check`
+×3 OK, sous-titre « · v71 ».
