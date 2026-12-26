@@ -2295,3 +2295,55 @@ Hénin-Liétard, seigneur de Mélin (épouse inconnue, bloque le couple). Les au
 branches du sommet (Simon, Schneider, Héraut, Mennel, Vautrin) sont des lignes
 bourgeoises/artisanales documentées (maires de village, vignerons, manchonniers
 de verre) : noblesse improbable.
+
+---
+
+## §69 — v84 : la grande remontée médiévale — Dongelberg, Glymes, Juppleu, Moreel de Rixensart (gén. 22-25) + branche Druys complète
+
+Objectif utilisateur : « le plus de nobles possibles, continues à fond ». Vingt-six
+cartes ajoutées (489 → 515 personnes, 21 → 25 générations), toutes sourcées sur
+l'arbre Geneanet « nobily » (Guy Bastin) :
+
+### Branche Dongelberg / Glymes (la veine médiévale)
+
+- **Gén. 22** : Wautier de Dongelberg, **chevalier** (avant 1383 – avant 1473,
+  Jodoigne) × Gudule de Glymes († après 1470) ; Henri de Hénin-Liétard,
+  seigneur de Mélin (épouse inconnue — carte « nom inconnu » signalée).
+- **Gén. 23** : Louis Ier de Dongelberg, seigneur de Dongelberg (†1383) × Ide de
+  Herbais (†ca 1393) ; Jacques IV de Glymes, seigneur de Jodoigne (ca 1371–1438)
+  × Jeanne Alyze de Juppleu, dame de La Wastinne (ca 1395–1446).
+- **Gén. 24** : **Jean-Baptiste « Meeuwe » de Dongelberg, seigneur de Dongelberg
+  (1275–1312)** × Marguerite de Pamele, dame de Pamele — **plus ancien ancêtre
+  documenté** ; Guillaume de Glymes, chevalier, seigneur de Jodoigne et de
+  Refayt (1345–1416) × Gudule de Moreel de Rixensart (ca 1345–1437) ; Baudouin
+  Buréal de Juppleu, seigneur de Boneffe († avant 1402) × Yolande de Bolland,
+  dame de Gesves (1360–1432).
+- **Gén. 25** : Jacques III de Glymes, seigneur de Jodoigne († avant 1386) ×
+  Raulet de Jodoigne (prénom non relevé) ; Jean de Rixensart, seigneur de
+  Rixensart († avant 1369) × Isabelle de Walhain (†1357).
+
+### Branche Druys (complétée, sans noblesse prouvée)
+
+Gén. 19 : Aert de Druys, **censier** du domaine de Wahanges (épouse inconnue) ;
+gén. 20 : Jaspar de Druys († avant 1536) × Catherine Everaerts (mariés en 1506) ;
+gén. 21 : Henri de Druys († avant 1504) × Marguerite Oliviers (1469) ; Willem II
+Everaerts († avant 1505) × Marguerite Goessens († après 1509). Aucun titre
+relevé : lignée de censiers/tenanciers, pas de noblesse documentée — ajoutée pour
+la complétude de la filiation de Catherine.
+
+Technique : 13 entrées PAR, 26 pins CX (centres calculés pour ≥42 px d'écart
+vallée entre couples dans les rangées denses 20-25), 13 `sideBus` mono-enfant,
+badges `.occ` pour les titres (chevalier ×2, seigneurs ×8, dames ×5).
+
+Contrôle Chromium : 515 nœuds, rangées 1–25, **0 chevauchement**, **0 trait
+traversant**, **0 extrémité flottante**, **0 carte jamais touchée**,
+`PAGEERRORS []`, SVG 966 → 1018 chemins. Décentrés >60 px : 247, dont 246 couverts
+par `sideBus` (+ `ernest-jessel` cas en dur). Sauvegarde v83 :
+`/tmp/arbre-v83-backup.html` (= commit `7b3a3ef`).
+
+Pistes restantes : gén. 26 Glymes/Raulet (Jacques II de Glymes, seigneur de
+Glimes †ca 1341 × Marie Moreau ; Walter II Raulet de Jodoigne, seigneur de
+Jodoigne †1371 × Alice N.) ; parents de Jean-Baptiste Meeuwe (gén. 25), de
+Baudouin Buréal de Juppleu et de Yolande de Bolland ; parents de Pierre Moreel
+(gén. 20) et d'Henry de Beaulieu (gén. 20, piste « Beaulieu à Huppaye » de
+l'Armorial de Wavre, Collon 1952) ; suite Druys au-delà de la gén. 21.
