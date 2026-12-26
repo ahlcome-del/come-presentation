@@ -884,3 +884,18 @@ donc ni « enfant unique » ni fratrie fermée. Les tables décennales de Talang
 Carte Baillot (mention de source + fait réécrit), carte Stahl (fait ajouté),
 carte Albert (source du †1959), panneaux Baillot (×2 notes) et Stahl (candidate
 → homonyme écartée). Aucune date changée ; vérifs : `node --check` ×3.
+
+---
+
+## 36. Correctif affichage v51 — carte de Juliette Baillot orpheline (signalé par l'utilisateur)
+
+Symptôme (utilisateur, 26/12/2026) : la carte de Juliette Leonie Baillot « n'est
+reliée à rien et est au milieu d'une autre famille ». Cause : (1) les liens
+pointillés collatéraux sont codés famille par famille dans `draw()` — Juliette
+n'y figurait pas, et sa verticale pleine est volontairement supprimée pour les
+collatéraux (garde v43 `|cx-mx|<=60`) ; (2) la rangée 5 étant pleine entre les
+couples g9/g10/g11, le placeur collatéral l'avait rangée dans un interstice.
+Correctif : placement forcé en **bout droit de la rangée 5** (après le dernier
+groupe de la rangée, largeur totale recalculée) + `sideBus` pointillé reliant sa
+carte à la verticale Charles Jules Baillot × Marie Pierson → Marie Louise
+(même mécanisme que Christine Ahl et Henri Burr). Aucun changement de données.

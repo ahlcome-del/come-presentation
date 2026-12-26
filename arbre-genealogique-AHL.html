@@ -923,6 +923,19 @@
       addIv(r, anchor, anchor + W);
       rowRight[r] = Math.max(rowRight[r] || 0, anchor + W);
     });
+    // v51 : Juliette Baillot (rangée 5 pleine au centre) — placée en bout droit
+    // de sa rangée, après le dernier groupe ; reliée en pointillés dans draw().
+    (function () {
+      const r = rowOf('juliette-leonie-baillot');
+      let maxR = -Infinity;
+      inv.querySelectorAll('.grp').forEach(g => {
+        if (g.dataset.grp === 'juliette-baillot') return;
+        g.querySelectorAll('.node').forEach(n => {
+          if (rowOf(n.id) === r && CX[n.id] !== undefined) maxR = Math.max(maxR, CX[n.id] + nw(n.id) / 2);
+        });
+      });
+      CX['juliette-leonie-baillot'] = maxR + SGAP + nw('juliette-leonie-baillot') / 2;
+    })();
     // apply: position groups (and couple gaps) from node centres
     inv.querySelectorAll('.grp').forEach(g => {
       const ns = [...g.querySelectorAll('.node')];
@@ -1053,6 +1066,8 @@
     sideBus(['marie-elisabeth-ahl-1815', 'johan-adam-toussaint'], stemX('marie-elisabeth-ahl-1815'));
     sideBus(['christine-ahl-1774', 'jean-jacques-wetterhold'], stemX('christine-ahl-1774'));
     sideBus(['henri-burr-1805', 'caroline-freund-burr'], stemX('henri-burr-1805'));
+    // v51 : Juliette Baillot — pointillés vers la barre Charles Jules × Marie Pierson
+    sideBus(['juliette-leonie-baillot'], stemX('juliette-leonie-baillot'));
     // children of Jacques René and of Véronique: light vertical down to the parent
     function downTo(kids, parent) {
       const ps = kids.map(P), Q = P(parent);
