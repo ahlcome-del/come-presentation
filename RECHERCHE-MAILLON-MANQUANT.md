@@ -111,3 +111,14 @@ Question de l'utilisateur : en regardant l'arbre, Anstett Ahl n'est pas sur le c
 **Tronçon B (ducal/médiéval) :** Louis VI (gen.31) → … → **Pierre de Beaulieu (gen.18)** → Marie de Beaulieu (gen.17) × Jehan Dufour → … → Marie Vautrin (gen.12) → **Susanne Catherine Hahn (gen.11) × Abraham Balliet (gen.11)**. Ce couple est présent dans l'arbre (Susanne fille de Jean-Jacques Hahn × Marie Vautrin ; Abraham fils de Jacques Balliet × Anne Fruibeau), mais **aucun de leurs enfants n'est un ancêtre PAR de Côme** → branche pendante.
 
 **Jonction jamais établie par un acte :** pour que les deux tronçons se rejoignent, il faudrait qu'Eva Maria (gen.11, Sosa 1025) soit la sœur d'Abraham Balliet ou de Susanne Hahn (jonction en gen.12 par leurs parents) — hypothèses écartées à ce jour par les fratries complètes relevées (myseal + palaval), sous réserve d'un acte. Anstett est bien un ancêtre direct de Côme (père de Jean Martin), mais le chemin vers Beaulieu passerait par **sa femme Eva Maria et ses parents inconnus**, pas par Anstett. D'où la recherche en cours dans les registres (Weyer 3 E 528/1 négatif sur les lots lus ; cible probable : registre luthérien de Berg, paroisse de Lorentzen).
+
+## 11. « Un autre chemin par Marie de Beaulieu → (Florentin) Joseph Dufour ? » — vérifié par le graphe (26/12/2026)
+
+Réponse courte : **non, pas dans l'arbre actuel.** Cette lignée est précisément le tronçon B (§10) ; vérification sur `/tmp/arbre110.json` (673 cartes, 370 liens PAR) :
+
+- Descendants PAR de **Marie de Beaulieu** : **6 personnes seulement**, une chaîne unique sans aucun embranchement collatéral :
+  Florentin Joseph Dufour (gen.16) → Joseph Dufour (gen.15) → Judith Vautrin née Dufour (gen.14) → Jean Pierre Vautrin (gen.13) → Marie Hahn née Vautrin (gen.12) → **Susanne Catherine Hahn (gen.11, aucun enfant PAR)**.
+- **Intersection avec les ancêtres de Côme (531 personnes) : 0.** Ni Marie de Beaulieu, ni Pierre de Beaulieu, ni aucun Dufour/Vautrin/Balliet/Hahn n'est un ancêtre PAR de Côme.
+- Reconfirmation globale : descendants PAR de Louis VI le Gros (20 pers.) ∩ ancêtres de Côme = **0** ; idem Adélaïde de Savoie et Philippe Iᵉʳ.
+
+**Nuance théorique (à ne pas confondre avec une preuve) :** le père inconnu d'Eva Maria pourrait en réalité être un descendant collatéral de Marie de Beaulieu (autre enfant de Florentin Joseph Dufour, de Joseph Dufour, ou fratrie Vautrin…) **absent de l'arbre actuel** — mais aucun acte ne le montre. Seuls les registres (Berg luthérien, Weyer) peuvent trancher. En l'état : un seul chemin possible en théorie, zéro chemin prouvé.
