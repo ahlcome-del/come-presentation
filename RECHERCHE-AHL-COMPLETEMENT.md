@@ -997,3 +997,19 @@ Simulation de `placeTree` : largeur de la lignée directe ≈ 14 670 px (SGAP 30
 ≈ 17 148 px (SGAP 72), soit +17 % — les branches sont séparées d'au moins 72 px
 à chaque rangée au lieu de 30. Le zoom initial s'adapte automatiquement
 (`fitToScreen`) ; aucun chevauchement possible (garantie par les contours).
+
+---
+
+## 41. Espacement entre branches de couleurs différentes (26/12/2026, v56)
+
+Précision de l'utilisateur : l'espacement visé est **entre branches de couleurs
+différentes** (pas entre rameaux d'une même famille) — exemple cité : les
+Untereiner (rose) « collés » à Marie Anne Noël (branche Baillot, turquoise) en
+génération 9 (30 px d'écart en v54, 72 px après le SGAP global de la v55).
+Correctif v56, ciblé par couleur : écart de base `SGAP` ramené à 44 px, plus un
+sur-écart `BRANCHGAP = 180 px` dans le calcul de contour quand les ensembles de
+branches des deux sous-arbres joints (couleurs présentes chez le père et chez la
+mère, ancêtres inclus) sont **disjoints**. Simulation (algorithme contour,
+largeurs réelles) : Untereiner ↔ Marie Anne Noël en génération 9 = **224 px** ;
+largeur totale ≈ 16 400 px (moins qu'en v55 : 17 148 px). Les rameaux d'une même
+couleur gardent l'écart de base de 44 px. `SIDE` (collatéraux) inchangé à 64.

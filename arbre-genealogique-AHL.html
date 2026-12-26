@@ -806,10 +806,27 @@
       'mathias-collin-1750': ['p-collin10', 'nicolas-collin-pere', 'marie-marguerite-klein-collin'],
       'henri-burr-1805': ['p-jean-jacques-burr9', 'jean-jacques-burr-1747', 'eve-catherine-jung'],
     };
-    const SGAP = 72;   // v55 : écart minimal entre cartes/sous-arbres voisins (branches mieux séparées, ex-30)
+    const SGAP = 44;   // v56 : écart minimal de base entre cartes/sous-arbres voisins (même branche de couleur)
+    const BRANCHGAP = 180; // v56 : sur-écart entre branches de couleurs différentes (ensembles disjoints)
     const nw = id => node(id).offsetWidth;
     // reset couple gaps
     inv.querySelectorAll('.grp').forEach(g => { g.style.gap = ''; g.style.left = '0px'; });
+    // v56 : branches de couleurs (racines comme dans draw) — pour chaque personne,
+    // l'ensemble des couleurs présentes dans son contour (elle + ses ancêtres)
+    const BRANCHL = {};
+    (function () {
+      const broots = { 'jacques-1877': 'ahl', 'engelmann': 'engelmann', 'joseph-collin': 'collin', 'sophie-jessel': 'jessel', 'albert': 'mohrbach', 'baillot': 'baillot', 'henri': 'untereiner', 'stahl': 'stahl' };
+      function bmark(q, b) { BRANCHL[q] = b; if (PAR[q]) { bmark(PAR[q][1], b); bmark(PAR[q][2], b); } }
+      Object.keys(broots).forEach(r => bmark(r, broots[r]));
+    })();
+    const bsetMemo = {};
+    function bsetL(q) {
+      if (bsetMemo[q]) return bsetMemo[q];
+      const out = new Set();
+      if (BRANCHL[q]) out.add(BRANCHL[q]);
+      if (PAR[q]) { bsetL(PAR[q][1]).forEach(x => out.add(x)); bsetL(PAR[q][2]).forEach(x => out.add(x)); }
+      bsetMemo[q] = out; return out;
+    }
     // contour of a person (the person + all ancestors), relative to the person's centre
     const memo = {}, SEP = {};
     function contour(p) {
@@ -820,7 +837,10 @@
         const f = PAR[p][1], m = PAR[p][2];
         const cf = contour(f), cm = contour(m);
         let D = nw(f) / 2 + 14 + nw(m) / 2;
-        Object.keys(cf).forEach(r => { if (cm[r]) D = Math.max(D, cf[r][1] - cm[r][0] + SGAP); });
+        const bf = bsetL(f), bm = bsetL(m);
+        const interBranch = ![...bf].some(x => bm.has(x));
+        const gapHere = SGAP + (interBranch ? BRANCHGAP : 0);
+        Object.keys(cf).forEach(r => { if (cm[r]) D = Math.max(D, cf[r][1] - cm[r][0] + gapHere); });
         SEP[p] = D;
         [[cf, -D / 2], [cm, D / 2]].forEach(([src, off]) => {
           Object.keys(src).forEach(r => {
