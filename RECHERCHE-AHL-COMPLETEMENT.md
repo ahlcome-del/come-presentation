@@ -2251,3 +2251,47 @@ Catherine : « 1520 – avant 1573 », fille d'Aert de Druys ; Marie : mariage p
 479 personnes inchangées. Contrôle Chromium : 0 chevauchement, 0 flottante,
 0 traversée, `PAGEERRORS []`. Sauvegarde v81 : `/tmp/arbre-v81-backup.html`
 (= commit `347ef74`).
+
+---
+
+## §68 — v83 : remontée noble — les Beaulieu jusqu'à ca 1400, les Hénin-Liétard et Dongelberg (gén. 19-21)
+
+Objectif utilisateur : « trouver le plus de nobles possibles, le plus ancien
+possible ». L'arbre « nobily » (Guy Bastin) documente trois générations
+supplémentaires au-dessus de Pierre de Beaulieu (gen. 18) ; dix cartes ajoutées
+(479 → 489 personnes, 18 → 21 générations) :
+
+- **Gén. 19** : Jean de Beaulieu (seigneur de Rêves, de Ruart et de Piétrebais,
+  †1530, inhumé à Lathuy ; profession à la cour Saint-Servais de Maastricht en
+  1519) × Jeanne Moreel (†ca 1556).
+- **Gén. 20** : Henry de Beaulieu (né ca 1400 — plus ancien Beaulieu documenté,
+  parents inconnus) × Hellevy (nom de famille inconnu) ; Pierre Moreel
+  (seigneur de Rêves, d'Arlu, de Ruart et de Piétrebais, cité dès 1491 AVLv.
+  7391 f°258, porteur d'armes, † avant 1525) × Jeanne de Hénin-Liétard
+  († après 1525).
+- **Gén. 21** : Baudoin de Hénin-Liétard (†1467, fils d'Henri de Hénin-Liétard,
+  seigneur de Mélin) × Jeanne de Dongelberg, dame de Dongelberg (fille de
+  Wautier de Dongelberg, **chevalier**, 1383–1473, et de Gudule de Glymes).
+- **Gén. 18 (gauche)** : parents de Jehan Dufour — Henri du Four × Jehenne de
+  Paix († avant 1573) — sans titre relevé : ajoutés pour compléter la filiation
+  documentée.
+
+Technique : 5 entrées PAR, BRANCH « untereiner », 10 pins CX (couples espacés de
+229 px, rangées 20 sans chevauchement : centre Henry/Hellevy 21899, Moreel/
+Hénin-Liétard 22419), 4 `sideBus` pour les enfants décentrés (Jehan Dufour,
+Jean de Beaulieu, Jeanne Moreel, Jeanne de Hénin-Liétard), 3 badges `.occ`
+(Jean de Beaulieu, Pierre Moreel, Jeanne de Dongelberg).
+
+Contrôle Chromium : 489 nœuds, rangées 1–21, **0 chevauchement**, **0 trait
+traversant**, **0 extrémité flottante**, **0 carte jamais touchée**,
+`PAGEERRORS []`, SVG 948 → 966 chemins. Sauvegarde v82 :
+`/tmp/arbre-v82-backup.html` (= commit `6bcaa3a`).
+
+Pistes restantes (non appliquées) : gén. 22 — Wautier de Dongelberg, chevalier
+(1383–1473) × Gudule de Glymes (parents de Jeanne de Dongelberg, déjà cités en
+fiche) ; côté maternel de Catherine de Druys — Aert de Druys (gén. 19) et
+Jaspar de Druys × Catherine Everaerts (gén. 20), noblesse à vérifier ; Henri de
+Hénin-Liétard, seigneur de Mélin (épouse inconnue, bloque le couple). Les autres
+branches du sommet (Simon, Schneider, Héraut, Mennel, Vautrin) sont des lignes
+bourgeoises/artisanales documentées (maires de village, vignerons, manchonniers
+de verre) : noblesse improbable.
