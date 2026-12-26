@@ -1104,3 +1104,43 @@ sœurs de Philippine documentés chez pfeiffer27), parents Linhardt (Paul
   Règles `@media print` : aucun grisé à l'impression, barre masquée.
 Exports ajoutés (`window.centerOnEl/treeScale/treeMinScale`) pour le script 3 ;
 `node --check` ×3 OK, 217 nœuds uniques.
+
+---
+
+## 45. Volée Gerold/Koenigsaecker/Engelmann : +13 personnes (26/12/2026, v60)
+
+Suite de la demande « ajouter le plus de personnes possibles » — fiches
+pfeiffer27 lues cette session (badge « Trouvé en ligne », actes cités non lus) :
+- Gén. 9 : **Jean Koenigsaecker** (Sosa 362, °vers 1751 Woustviller †09/05/1813
+  Berg, maçon) × **Catherine Heitz** (Sosa 363, °vers 1756 †10/09/1820 Berg,
+  acte AD67 4 E 29/5 cité), parents de Christine Koenigsaecker.
+- Gén. 10 : **Christian Gerold** (Sosa 720, °08/11/1718 Mackwiller, baptisé
+  Lorentzen, †1781 Thal-Drulingen, sellier-bourrelier-journalier, ×vers 1752
+  Eschwiller) × **Anne Marguerite Strauch** (Sosa 721, Thal-Drulingen,
+  †avant 1789), parents de Jean Pierre ; **Mathias Engelmann** (Sosa 722,
+  °1711 †09/05/1773 Siewiller, cordonnier, ×01/06/1735) × **Marguerite
+  Bleichner** (Sosa 723, °1710 †26/05/1789 Siewiller), parents de Christine
+  Dorothée. Vigilance Bleichner : incohérence de dates de la mère supposée
+  signalée par Geneanet — génération 11 Bleichner non intégrée.
+- Gén. 11 : **Jean Martin Gerold** (Sosa 1440, °06/01/1671 Lorentzen,
+  †avant 1733 Mackwiller, **meunier à Butten et au moulin de Klenmühl**,
+  ×vers 1694 Mackwiller) × **Anne Odile Kurtz** (Sosa 1441, °02/11/1676
+  Butten) ; **Jean Michel Engelmann** (Sosa 1444, °1681 †07/01/1733 Siewiller,
+  cordonnier, ×1710 Marie Eve Droll puis ×1723 Anne Baumgart, actes AD67
+  3 E 467/1 cités) × **Marie Eve Droll** (Sosa 1445, 1670–1722, fiche non lue
+  directement — signalé sur la carte).
+- Fratrie de Philippine (gén. 6, collatéraux, `sideBus` vers leurs parents) :
+  **Georges Gerold** (1849–1918, laboureur, ×31/01/1881 **Catherine Scholler**
+  1849–1924, baptisée à Siewiller) et **Henri Gerold** (1865–1926, recensements
+  maison n° 94 à Siewiller). Placement forcé (patron v53) juste à droite de
+  Philippine — simulation de l'ancrage collatéral : Georges partait ~2 000 px
+  à gauche (bus trop long) ; Philippine est la carte directe la plus à droite
+  de la rangée 6, l'espace est libre, bus ≈ 300-600 px.
+Simulation des contours après ajout : directs 205, largeur ≈ 17 770 px,
+0 chevauchement (rangées 9-11 comprises). **217 → 230 personnes.**
+Pistes restantes notées : Heitz génération 10 (Jean Philippe 1722 × Anne Marie
+Lutz), Strauch génération 11 (Jean Jacques 1697 × Anne Marie Walherr),
+Bleichner génération 11 (sous réserve de l'incohérence), fratrie Gerold
+restante (Jeannette 1846–1914, Jacques 1852–, Auguste 1855–, Marguerite 1858–),
+parents Scholler (Chrétien 1821–1861 × Dorothée Engelmann 1822–1891),
+génération 12 Kurtz/Gerold/Metzger.
