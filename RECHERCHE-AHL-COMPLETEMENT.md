@@ -968,3 +968,19 @@ les couples directs sont distants de 1000 à 3000 px (leurs ascendants des rang�
 l'utilisateur. Correctif v53 : Juliette placée **juste à droite de sa sœur**
 (`baillot` + 30 px), bus ramené à ~245 px vers la barre Charles Jules × Marie
 Pierson, directement sous Marie Louise. Le `sideBus` de v51 est conservé.
+
+---
+
+## 39. Lisibilité des cartes (26/12/2026, v54) — métiers en couleur, rôles abrégés
+
+À la demande de l'utilisateur :
+- **Métiers (`.occ`, 48 cartes)** : pastille orange foncé (`#b3541e`), texte blanc
+  gras — la profession saute aux yeux au lieu du simple texte accentué.
+- **Rôles abrégés (199/208)** : ancêtres directs numérotés → « Gén. X · Sosa N »
+  (Lucie reçoit son Sosa 11, absent avant) ; ancêtres directs non numérotés →
+  « Gén. X · Père/Mère » (la filiation est portée par les traits) ; collatéraux →
+  premier segment seul (« Sœur de René », « Époux de Véronique »…), suppression des
+  queues « · Oncle/Tante/Grand-tante de Côme ». Conservés car importants :
+  « branche Clerc » (Sosa 3), « Cousin germain de Sophie Jessel (1892–1914) » (Ernest),
+  « Fratrie de Côme » (Isolde), « Sœur de Marie Louise Baillot » (Juliette).
+Aucune donnée modifiée hors libellés ; `node --check` ×3.
