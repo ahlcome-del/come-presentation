@@ -221,3 +221,17 @@ Premier essai du script console par l'utilisateur : **HTTP 429 « Too Many Reque
 - consigne : un seul registre à la fois ; en cas de blocage persistant, attendre quelques minutes, passer à 5 s/page et relancer sur la plage restante.
 
 LISEZ-MOI mis à jour en conséquence. En attente du test v2 par l'utilisateur sur une petite plage (pages Lorentzen manquantes 1694-1708, images _009-_019).
+
+## 20. Lorentzen — téléchargement automatisé réussi (26/12/2026) : pages 001-019, baptêmes 1686-1707, aucun Aal
+
+L'utilisateur a utilisé le script console (§18-19) et envoyé **19 pages** (`page_001.jpg` → `page_019.jpg`, avec un doublon `page_007`). Le lot recouvre les images _001-_008 déjà lues (1686-1693) **plus le chaînon manquant 1693-1707** (titres d'années 1693, 1694, 1695, 1696, 1697, 1698, 1699, 1700, 1701, 1702, 1703, 1704, 1705, 1706, 1707 lus au survol).
+
+**Résultat : aucun Aal/Aals/Ahl, aucun Anstett, aucune Eva Maria Aal relevé sur 1693-1707.** Aucun mariage inline non plus sur ces années (toutes baptêmes) → les mariages de cette paroisse semblent relégués plus loin dans le volume (section séparée) ou dans un autre cahier ; les 3 mariages inline de 1687-1688 (§14) restent l'exception.
+
+**Faux amis écartés (vérifiés en zoom) :**
+- **Kipöll/Kippel** (1695) : « Jean Michaël Kipöll, fils légitime de Matthieu Kipöll et de Catherine…, demeurant à Schedingen » (acte rédigé en français, 02/08/1695) — famille distincte, **pas Aal**.
+- Knipper (1697), Gaul (1697) : patronymes différents, sans lien.
+
+**État de couverture Lorentzen :** baptêmes 1686-1707 + 1708 (début, titre en bas de `page_019`) + 1709-1713 (§17). **Reste à couvrir : fin 1708** (mariage cible Anna Elisabetha Aal × Nickel Heckel, 27/11/1708 — non encore atteint) **et la section Mariages** du volume, dont l'emplacement reste à repérer.
+
+**Suite demandée :** relancer le script console avec `PAGE_DEBUT = 20` (et `PAGE_FIN` ~60-80) pour couvrir fin 1708 et au-delà, jusqu'à repérer le début éventuel d'une section mariages ; envoyer la suite des pages.
