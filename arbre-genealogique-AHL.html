@@ -634,7 +634,7 @@
 <body>
 <header id="siteHeader">
 <h1>Arbre généalogique — Branche paternelle AHL</h1>
-<p class="subtitle">617 personnes · 33 générations · v106</p><p style="font-size:.82rem;margin-top:4px">Lignes des nobles (gén. 25-32) : <span style="color:#7d3c98;font-weight:bold">━ Brabant</span> · <span style="color:#935116;font-weight:bold">━ Souabe/Byzance</span> · <span style="color:#2471a3;font-weight:bold">━ Bourgogne</span> · <span style="color:#b03a2e;font-weight:bold">━ Dreux/Capet</span> · <span style="color:#b9770e;font-weight:bold">━ Glymes</span> · <span style="color:#117a65;font-weight:bold">━ Raulet</span> · <span style="color:#229954;font-weight:bold">━ Juppleu/Bolland</span> · <span style="color:#7d6608;font-weight:bold">━ Herbais</span> · <span style="color:#76448a;font-weight:bold">━ Pamele</span> · <span style="color:#707b7c;font-weight:bold">━ Walhain</span></p>
+<p class="subtitle">617 personnes · 33 générations · v107</p><p style="font-size:.82rem;margin-top:4px">Lignes des nobles (gén. 25-32) : <span style="color:#7d3c98;font-weight:bold">━ Brabant</span> · <span style="color:#935116;font-weight:bold">━ Souabe/Byzance</span> · <span style="color:#2471a3;font-weight:bold">━ Bourgogne</span> · <span style="color:#b03a2e;font-weight:bold">━ Dreux/Capet</span> · <span style="color:#b9770e;font-weight:bold">━ Glymes</span> · <span style="color:#117a65;font-weight:bold">━ Raulet</span> · <span style="color:#229954;font-weight:bold">━ Juppleu/Bolland</span> · <span style="color:#7d6608;font-weight:bold">━ Herbais</span> · <span style="color:#76448a;font-weight:bold">━ Pamele</span> · <span style="color:#707b7c;font-weight:bold">━ Walhain</span></p>
 <div class="legend legend-light" id="legend">
 <span class="legend-item"><span class="swatch swatch-root"></span> ★ Moi</span>
 <span class="legend-item"><span class="swatch swatch-found"></span> Trouvée en ligne</span>
@@ -2510,6 +2510,12 @@
     sideBus(['claude-origas-1680'], stemX('claude-origas-1680'), null, null, 0.50);
     sideBus(['nicolas-martin-1685'], stemX('nicolas-martin-1685'), null, null, 0.50);
     sideBus(['anne-mathieu'], stemX('anne-mathieu'), null, null, 0.50);
+    // v107 : raccords Bieber (gen.11-13) et Bourgogne/Hollande (gen.32-33) — enfants decentres sans verticale pleine (pins decales v97/v98)
+    sideBus(['anna-maria-bieber-grossmann'], stemX('anna-maria-bieber-grossmann'), null, null, 0.50);
+    sideBus(['christina-bieber-wetzstein'], stemX('christina-bieber-wetzstein'), null, null, 0.50);
+    sideBus(['johann-jacob-bieber-1654', 'dietrich-theobald-bieber-1653'], stemX('johann-jacob-bieber-1654'), null, null, 0.50);
+    sideBus(['beatrice-de-bourgogne'], stemX('beatrice-de-bourgogne'), null, null, 0.50);
+    sideBus(['berthe-de-hollande'], stemX('berthe-de-hollande'), null, null, 0.50);
     svg.innerHTML = out.join('');
     svg.setAttribute("width", inv.offsetWidth); svg.setAttribute('height', inv.offsetHeight);
   }
