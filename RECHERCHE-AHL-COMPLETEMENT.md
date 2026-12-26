@@ -1643,3 +1643,84 @@ Henri inchangée (intervalle du couple 2 383 px, Philippine 0 px,
 Henri 0 px). Captures relues : file gén. 11 Scholler entre gén. 10
 et 12, Jonas Lehmann (rangée 13), chaîne Bleichner. `node --check`
 ×3 OK, sous-titre « · v71 ».
+
+---
+
+## 57. Batch v72 : +28 personnes — arrière-arrière-grands-parents Scholler (gén. 13), parents de Paul Leyenberger (gén. 12), lignée Pfeiffer (gén. 11-13) et Vautrin (gén. 14) (26/12/2026, v72)
+
+Suite de la demande « le plus de personnes possibles » : **320 →
+348 personnes, 14 générations** (la gén. 14 Vautrin rejoint la
+rangée 14 existante, créée en v70 pour les Metzger).
+
+Directs nouveaux (via `PAR`, branche `untereiner`) :
+- gén. 11 : Georges Jacques Pfeiffer (24/07/1706 Veckersviller –
+  30/12/1778 Veckersviller, manœuvre, maire de Veckersviller,
+  buraliste) × Anne Marie Marguerite Bleichner (1710–1735) —
+  parents de Sébastien. La « fiche vide » signalée en v71 était
+  celle sans `oc` ; la fiche `oc=1` est complète, et l'acte de
+  mariage du 07/11/1730 à Siewiller (témoins Pierre Krill, Pierre
+  Pfeiffer, le curé Calhoff) est transcrit dans l'arbre consulté.
+- gén. 12 : Durst Ursinus Leyenberger (09/07/1637 Wangen an der
+  Aare – après 1702, tonnelier, bourgeois de Kirrberg et Rauwiller)
+  × Anne Christine Richard (vers 1641–1725) — parents de Paul ;
+  Mathias Pfeiffer (1685–23/09/1723, laboureur) × Christine
+  Bircker (17/11/1684 Weyer – 22/05/1752) — parents de Georges
+  Jacques.
+- gén. 13 : Nicolas Guth (1620 Rimsdorf – 05/04/1685) × Marie
+  Mennel (1619–1674) ; Isaac Balliet (avant 1616–1642) × Marie
+  Boutel (vers 1618–1637) ; Giancomo Fruibeau (vers 1610–vers 1683)
+  × Jeanne Devoissy Batteux (vers 1614–1685) ; Jean Pierre Vautrin
+  (23/02/1643 Kirrberg – 12/04/1713 Hellering-lès-Fénétrange) ×
+  Marie Margurite Simon (1645–1723) ; André Sins (vers 1650
+  Gros-Rederching – 07/04/1718 Bettviller-Hoelling, laboureur) ×
+  Marthe Weber (1656–1706) ; Vincent Schmitt (vers 1660 –
+  après 1729) × Marie Gérard (1663–1729) ; Nicolas Frantz
+  « kuhnickel » (1625–1671) × Anne Elisabeth Jeannette Rub
+  (1628–1671) ; Nicolas Dintinger (vers 1619 – décès non relevé,
+  maire de Mackwiller, Berg et Thal) × Jeanne Sagre (vers 1623) ;
+  Jean Adam Pfeiffer (1653–1720 estimé) × Madeleine Lehmann
+  (vers 1654–1722) ; Mathias Bircker (1645–1710) × Marie Anne
+  Elisabeth Sins (1650–1727).
+- gén. 14 : Jean Vautrin (vers 1605–vers 1670) × Judith Dufour
+  (vers 1618–vers 1685) — parents de Jean Pierre.
+
+Incohérences de source signalées sur les cartes (non
+« complétées ») : Marie Vautrin née en 1660 mais mariage de ses
+parents en 1673 ; Jean Jacques Schmitt né en 1676, mariage de
+ses parents « vers 1680 » ; l'acte du 07/11/1730 donne l'épouse
+Bleichner « née en 1700 » contre 1710 dans l'en-tête de sa fiche ;
+sépulture d'Anne Marie Braun : en-tête † 1739 / inhumée le
+20/09/1739 contre l'acte transcrit (AD67 Siewiller `3 E 467/1`
+p. 91/108) † 14/03/1737 — à vérifier dans la visionneuse.
+
+Non intégrés (identités trop incomplètes, mentions conservées) :
+Jean Henri Schmidt (né « Suisse ? », † 31/03/1754 Rauwiller) ×
+Anne Madeleine Ricard (sans dates, mariage 17/07/1712) — parents
+de Balthazar ; Mickael Kurtz († 27/04/1670 Vibersviller, mariage
+05/05/1657 à Fénétrange) × Anne Marguerite Hoffmann (sans dates
+ni lieux) — parents de Susanne Marguerite.
+
+Documents : +28 entrées `PERSON_DOCS` (10 fiches lues
+directement, 18 liées « non lue directement »). Enrichissements :
+Anne Cunégonde Frantz (naissance 17/06/1647 Diemeringen, décès
+10/05/1721 Thal-Drulingen, parents intégrés), Catherine Christine
+Muller (née 1666 Oermingen, † 19/01/1736 Veckersviller — aucun
+parent relevé), Marie Vautrin et Elisabeth Sins (parents
+intégrés), Anne Marie Braun (sépulture détaillée) ; faits mis à
+jour sur Paul Leyenberger, Balthazar Schmidt, Sébastien Pfeiffer,
+Jean Jacques Schmitt, Simon Dintinger, Jacques Balliet, Anne
+Fruibeau, Anne Marguerite Guth, Susanne Marguerite Kurtz et
+Georges Bleichner (1666).
+
+Vérification Chromium réel : 0 erreur console, 0 groupe imbriqué,
+0 chevauchement (contrôle par rangée), 348 nœuds, SVG complet
+(173 barres de mariage, 119 verticales, 127 pointillés), largeur
+24 443 px, hauteur 6 639 px. **Audit offsets exhaustif** : 15
+enfants décentrés > 60 px sans bus — corrigés par 15 `sideBus`
+v72 (le plus long : Jean Pierre Vautrin, 4 298 px vers ses parents
+en gén. 14) ; ré-audit à 0 problème (54 enfants décentrés tous
+raccordés, dont Ernest Jessel en raccord custom). Régression
+Henri inchangée (intervalle du couple 2 383 px, Philippine 0 px,
+Henri 0 px). Captures relues : buses Pfeiffer/Bleichner entre
+gén. 11 et 12, file gén. 13 Guth/Balliet/Fruibeau/Vautrin, couple
+Vautrin gén. 14. `node --check` ×3 OK, sous-titre « · v72 ».
