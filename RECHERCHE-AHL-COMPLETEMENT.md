@@ -2825,3 +2825,18 @@ traversant**, **0 flottante**, `PAGEERRORS []` (seul non-couvert préexistant
 (gen. 11–13) propre : les deux verticales du couple gen. 13 montent vers
 les deux fils gen. 12 sans croisement. Sauvegarde v93 :
 `/tmp/arbre-v93-backup.html` (= commit `4140d75`).
+
+## §82 — v95 : traits adaptatifs au zoom (579 pers., 32 gén.)
+
+Demande utilisateur : à fort dézoomage (3–4 %, vue complète), les traits
+de liaison disparaissaient (épaisseur fixe en unités du monde, écrasée par
+le scale). Correctif : les `stroke-width` CSS des classes de traits
+(`anc`/`mar` 3.5, `side` 2.4, base 2, `ref-link-line` 1.6) deviennent
+`calc(base * var(--lw, 1))`, et `apply()` pose `--lw = clamp(1/scale,
+0.4, 10)` sur `#stage` à chaque changement de zoom. Résultat : épaisseur
+écran quasi constante (~3,5 px pour les traits principaux) quel que soit
+le zoom, plafonnée en dézoomage extrême (~1,4 px à 4 % — visibles sans
+former de pâté) et allégée en fort zoom-in. Aucune carte ajoutée ;
+audits inchangés (579 nœuds, 0 chevauchement, `PAGEERRORS []`). Captures
+de contrôle à 4 % (vue complète lisible) et 35 % (zone Bieber). Sauvegarde
+v94 : `/tmp/arbre-v94-backup.html` (= commit `229e919`).
