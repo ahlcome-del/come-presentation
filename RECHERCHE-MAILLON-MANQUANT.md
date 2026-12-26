@@ -188,3 +188,16 @@ Enfants notés au passage (marges) : Christianus Brandel (07/02/1692), Anna Mari
 Confirmation de l'utilisateur : le registre de Lorentzen est **chronologique** et les images envoyées (_001 à _008) couvrent **complètement 1686 → 1693**. Récapitulatif de ce tronçon : baptêmes 1686-1693 + 3 mariages inline (1687, 1688 ×2) — **aucun Aal/Aals/Ahl, aucun Anstett, aucune Eva Maria Aal**. Ni le mariage « ca. 1691 » ni le baptême « Johann Peter 1692 Drulingen » des sources tertiaires n'y figurent : ces dates/lieux sont donc **non corroborés** (arbres en ligne, pas d'actes).
 
 **Suite (même méthode, ordre chronologique dès 1694)** — repères à guetter : mariage d'Anstett × Eva Maria (si date réelle ≥1694), baptêmes d'enfants Aal (1696-1710), **mariage Anna Elisabetha Aal × Nickel Heckel 27/11/1708**, **baptême Johann Martin Aal 05/02/1710 à Berg**. Si rien d'ici ~1712, réévaluer : autre volume/registre (Lorentzen tome suivant, ou baptêmes catholiques de Weyer 1689-1695 jamais envoyés).
+
+## 17. Lorentzen — lot « sauté » (26/12/2026) : images _020-_021, baptêmes 1708-1713, aucun Aal
+
+Images `FRAD067_0098NUM27400020_020` et `_021` reçues **avec un saut** : après _008 (fin 1693), l'utilisateur a jumpé à 1709-1713. **Images _009 à _019 (années 1694-1708) pas encore envoyées.**
+
+Contenu lu (survol, encre pâle) : essentiellement des **baptêmes** —
+- _020 gauche : fin 1708 (Amandus Lugalle [?], Joannes Grisel/Frih [?], Anna Elisabetha Kopp, Maria Krauel [?], Joseph [?], Andreas Franckenberger [?], Anna Maria Sohn, Joannes Martinus Zelinger [?], Joannes Georgius Walch [?]) puis grand titre « 1709 ».
+- _020 droite : 1709 (Joannes Georgius [?], Barbara Gijer [?], Catharina [?], Maria Elisabetha [?], Anna Catharina Franckenberger [?]) puis grand titre « 1710 » : Joannes Georgius Hosser (25/01/1710), Anna Magdalena [?] (février), Joannes Michael [?] (février), Maria [?] (février), Joannes Petrus [?] (février), Joannes [?] (mars).
+- _021 : 1711 (Maria Barbara Jacque [?], Jacobus Schmitt, Nicolaus Geidel [?], Barbara Grisel [?], Anna Mathilda Kopp, Joannes Michael Morlinger [?], Elisabetha Jacque [?], Jacobus Franciscus [?]) ; 1712 (Mathias Igell [?], Maria Catharina [?], Joannes Christianus Philippus [?], Franciscus [?], Joannes Jacobus [?], Ludovicus [?], Maria Margar… [?], [?] Maria [?], Joannes Stephanus [?], Joannes Martinus Matthis [?]).
+
+**Résultat : aucun Aal/Aals/Ahl, aucun Anstett relevé.** Point important : les pages **1710** ont été lues — le baptême « Johann Martin Aal, 05/02/1710 à Berg » des sources tertiaires **n'y figure pas** (aucun Jean Martin/Aal fils d'Anstett en janvier-mars 1710). Comme pour Johann Peter « 1692 Drulingen » (§16), les dates/lieux tertiaires ne sont **pas corroborés** par ce registre : soit les dates sont approximatives/hors registre, soit la famille n'est pas dans ce volume pour ces années.
+
+**Manquant à recevoir (demandé)** : images **_009 → _019 (1694-1708)** dans l'ordre — zone du mariage **Anna Elisabetha Aal × Nickel Heckel (27/11/1708)** et d'un éventuel mariage Anstett × Eva Maria si sa date réelle est ≥1694.
