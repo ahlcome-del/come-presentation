@@ -3027,3 +3027,13 @@ Retour utilisateur : « la plupart des lignes pleines sont grises, mets la bonne
 - Correctif : nouvelle fonction `colDeep(id)` — remonte la parenté (PAR) jusqu'à une branche connue (BRANCH/BCOL) ou une maison noble (NOBLECOL) — utilisée en repli dans la boucle ancêtre (mar/anc), les barres v79, `sideBus`, `downTo` et le raccord sur mesure d'Ernest Jessel. Priorités inchangées (couleur explicite > NOBLECOL > branche du père > branche de l'enfant).
 - Fratries gen. 1–2 (Isolde, Jacques, Véronique, Elfriede, Gilbert, Marie-Thérèse, Nicole, leurs conjoints Jean-Paul et Christian Legrand, et les enfants Emeline/Lucile/Laure) : branche `ahl` assignée manuellement (précédent v41) — leurs raccords `sideBus`/`downTo` et barres de mariage étaient les derniers gris.
 - Résultat DOM final : mar 348/348, anc 46/46, side 814/814 colorés. Audits inchangés : OVERLAPS 0, extrémités flottantes 0, PAGEERRORS []. Aucune géométrie modifiée ; seuls les attributs `stroke` changent (plus la classe `br-ahl` sur les 12 cartes de la fratrie gen. 1–2).
+
+
+## §88 — v101 : fluidité des déplacements et rendu à faible zoom (617 pers., 33 gén.)
+
+Retour utilisateur : l'ordinateur ralentit pendant les déplacements dans l'arbre ; rendu médiocre à 3 % de zoom.
+
+- Cause principale : `apply()` était appelé à chaque `mousemove` et y refaisait tout — `setProperty('--lw')` (invalide le style des 1208 traits), texte du zoom, et surtout `syncViewportHeight()` dont la hauteur dépend de `ty` : reflow complet du viewport à chaque pixel déplacé, plus ombres et transition CSS sur les 617 cartes.
+- Correctif : pendant le pan, `apply()` ne touche plus que le `transform` ; `--lw`, le readout, la hauteur du viewport et les classes LOD ne se recalculent que si le zoom a changé (`lastScale`). La hauteur du viewport est resynchronisée en fin de geste (`mouseup`/`touchend`). Déplacements coalescés en un `requestAnimationFrame` (`scheduleApply`) pour souris, molette et tactile. `#stage` en `will-change: transform`, transition retirée des `.node`.
+- Rendu à faible zoom (LOD par `visibility` — géométrie inchangée) : < 20 % masque faits et badges ; < 8,5 % masque en plus détails, métiers et rôles (seul le nom subsiste) et coupe les ombres de cartes. Plafond `--lw` abaissé de 10 à 8 (traits un peu plus fins à très faible zoom).
+- Mesures (Chromium headless, déplacement simulé au zoom d'ajustement, mêmes conditions) : avant — 73 frames, p95 66,7 ms, 28 frames > 34 ms ; après — 153 frames, p95 16,8 ms, 0 saccade. Audits : OVERLAPS 0, extrémités flottantes 0, PAGEERRORS []. Captures à 5 % avant/après : intérieur des cartes débarrassé du micro-texte, structure lisible en carte.

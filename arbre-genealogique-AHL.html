@@ -195,7 +195,7 @@
       box-shadow: 0 2px 6px rgba(0,0,0,0.06);
       text-align: left;
       position: relative;
-      transition: transform 0.15s, box-shadow 0.15s;
+      
     }
     .node:hover {
       box-shadow: 0 5px 16px rgba(0,0,0,0.14);
@@ -529,6 +529,11 @@
     .inv .links path.anc { stroke-width: calc(3.5 * var(--lw, 1)); }
     .inv .links path.mar { stroke-width: calc(3.5 * var(--lw, 1)); }
     .inv .links path.side { stroke: #a9a295; stroke-width: calc(2.4 * var(--lw, 1)); }
+    /* v101 : fluidite — stage en couche compositee, allege a faible zoom */
+    #stage { will-change: transform; }
+    .zl1 .fact, .zl1 .badges { visibility: hidden; }
+    .zl2 .details, .zl2 .occ, .zl2 .role { visibility: hidden; }
+    .zl1 .node, .zl2 .node { box-shadow: none; }
     .node.br-ahl { box-shadow: inset 0 5px 0 #6b8f3c, 0 2px 6px rgba(0,0,0,0.06); }
     .node.br-engelmann { box-shadow: inset 0 5px 0 #b5651d, 0 2px 6px rgba(0,0,0,0.06); }
     .node.br-collin { box-shadow: inset 0 5px 0 #2f6fb0, 0 2px 6px rgba(0,0,0,0.06); }
@@ -610,7 +615,7 @@
 <body>
 <header id="siteHeader">
 <h1>Arbre généalogique — Branche paternelle AHL</h1>
-<p class="subtitle">617 personnes · 33 générations · v100</p><p style="font-size:.82rem;margin-top:4px">Lignes des nobles (gén. 25-32) : <span style="color:#7d3c98;font-weight:bold">━ Brabant</span> · <span style="color:#935116;font-weight:bold">━ Souabe/Byzance</span> · <span style="color:#2471a3;font-weight:bold">━ Bourgogne</span> · <span style="color:#b03a2e;font-weight:bold">━ Dreux/Capet</span> · <span style="color:#b9770e;font-weight:bold">━ Glymes</span> · <span style="color:#117a65;font-weight:bold">━ Raulet</span> · <span style="color:#229954;font-weight:bold">━ Juppleu/Bolland</span> · <span style="color:#7d6608;font-weight:bold">━ Herbais</span> · <span style="color:#76448a;font-weight:bold">━ Pamele</span> · <span style="color:#707b7c;font-weight:bold">━ Walhain</span></p>
+<p class="subtitle">617 personnes · 33 générations · v101</p><p style="font-size:.82rem;margin-top:4px">Lignes des nobles (gén. 25-32) : <span style="color:#7d3c98;font-weight:bold">━ Brabant</span> · <span style="color:#935116;font-weight:bold">━ Souabe/Byzance</span> · <span style="color:#2471a3;font-weight:bold">━ Bourgogne</span> · <span style="color:#b03a2e;font-weight:bold">━ Dreux/Capet</span> · <span style="color:#b9770e;font-weight:bold">━ Glymes</span> · <span style="color:#117a65;font-weight:bold">━ Raulet</span> · <span style="color:#229954;font-weight:bold">━ Juppleu/Bolland</span> · <span style="color:#7d6608;font-weight:bold">━ Herbais</span> · <span style="color:#76448a;font-weight:bold">━ Pamele</span> · <span style="color:#707b7c;font-weight:bold">━ Walhain</span></p>
 <div class="legend legend-light" id="legend">
 <span class="legend-item"><span class="swatch swatch-root"></span> ★ Moi</span>
 <span class="legend-item"><span class="swatch swatch-found"></span> Trouvée en ligne</span>
@@ -2491,11 +2496,21 @@
   }
 
   var contentH = 0;   // v44 : hauteur du contenu à l'échelle 1 (voir layout/fitAll)
+  let lastScale = -1, applyQueued = false; // v101
   function apply() {
     stage.style.transform = 'translate(' + tx + 'px, ' + ty + 'px) scale(' + scale + ')';
-    readout.textContent = Math.round(scale * 100) + '%';
-    stage.style.setProperty('--lw', (scale > 0 ? Math.max(0.4, Math.min(10, 1 / scale)) : 1)); // v95 : traits adaptatifs au zoom
-    syncViewportHeight();
+    if (scale !== lastScale) { // v101 : --lw/hauteur/LOD seulement si le zoom change (plus de reflow pendant le pan)
+      lastScale = scale;
+      readout.textContent = Math.round(scale * 100) + '%';
+      stage.style.setProperty('--lw', (scale > 0 ? Math.max(0.4, Math.min(8, 1 / scale)) : 1)); // v95 : traits adaptatifs au zoom (plafond 8 en v101)
+      stage.classList.toggle('zl1', scale < 0.20); // v101 : allege a faible zoom (fluidite + lisibilite a 3%)
+      stage.classList.toggle('zl2', scale < 0.085);
+      syncViewportHeight();
+    }
+  }
+  function scheduleApply() { // v101 : au plus un rendu par frame pendant les deplacements
+    if (applyQueued) return; applyQueued = true;
+    requestAnimationFrame(() => { applyQueued = false; apply(); });
   }
   // v44 : la hauteur du viewport suit le zoom. Avant : figée à l'ajustement initial,
   // d'où la bande vide en bas après un dézoom et les générations du bas coupées après un zoom.
@@ -2555,7 +2570,7 @@
     tx = cx - (cx - tx) * ratio;
     ty = cy - (cy - ty) * ratio;
     scale = newScale;
-    apply();
+    scheduleApply(); // v101
   }
   viewport.addEventListener('wheel', e => {
     e.preventDefault();
@@ -2570,9 +2585,9 @@
   });
   window.addEventListener('mousemove', e => {
     if (!dragging) return;
-    tx = e.clientX - startX; ty = e.clientY - startY; apply();
+    tx = e.clientX - startX; ty = e.clientY - startY; scheduleApply(); // v101
   });
-  window.addEventListener('mouseup', () => { dragging = false; viewport.classList.remove('dragging'); });
+  window.addEventListener('mouseup', () => { dragging = false; viewport.classList.remove('dragging'); syncViewportHeight(); }); // v101 : hauteur resynchronisee en fin de drag
   let pinchDist = null, pinchScale = 1, touchPan = null;
   function dist(t) { const dx = t[0].clientX - t[1].clientX, dy = t[0].clientY - t[1].clientY; return Math.sqrt(dx * dx + dy * dy); }
   viewport.addEventListener('touchstart', e => {
@@ -2588,18 +2603,18 @@
       const ns = Math.max(minScale, Math.min(MAX, pinchScale * dist(e.touches) / pinchDist));
       const ratio = ns / scale;
       tx = cx - (cx - tx) * ratio; ty = cy - (cy - ty) * ratio; scale = ns;
-      apply();
+      scheduleApply(); // v101
     } else if (e.touches.length === 1 && touchPan) {
       e.preventDefault();
       tx = e.touches[0].clientX - touchPan.x;
       ty = e.touches[0].clientY - touchPan.y;
-      apply();
+      scheduleApply(); // v101
     }
   }, { passive: false });
   viewport.addEventListener('touchend', e => {
     if (e.touches.length < 2) pinchDist = null;
     if (e.touches.length === 1) touchPan = { x: e.touches[0].clientX - tx, y: e.touches[0].clientY - ty };
-    if (e.touches.length === 0) touchPan = null;
+    if (e.touches.length === 0) { touchPan = null; syncViewportHeight(); } // v101
   }, { passive: true });
   viewport.addEventListener('dblclick', e => {
     const vr = viewport.getBoundingClientRect();
