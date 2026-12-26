@@ -2131,3 +2131,61 @@ Leçon v79 : en rangée saturée, préférer `sideBus` (lien sans déplacement) 
 pins CX couple→enfant, et ne jamais boucler un réordonnancement DOM sans
 contrôle géométrique intermédiaire — les pins finaux doivent viser des trous
 mesurés, pas des espacements supposés.
+
+---
+
+## §65 — v80 : suppression des fratries collatérales de la génération 10 + relaxation globale
+
+### Demande
+
+« Supprime les nombreuses fratries de la GEN. 10, elles sont inutiles, garde juste les
+importantes » — les branches collatérales engendraient de très longs pointillés à
+travers tout l'arbre. Choix acté : supprimer 8 couples collatéraux de génération 10
+et toute leur descendance/leurs conjoints, la génération 10 étant réduite aux
+46 ancêtres directs (23 couples de la lignée).
+
+### Suppressions (594 → 479 personnes)
+
+Cascade par ancêtres collatéraux gen. 10 (110 cartes) : JJ Untereiner (16),
+Engelmann-Guillaume (35), Pfeiffer (48), Oster (24), Martzloff (36), B. Schmidt (26),
+J. Bleichner (3), J.-G. Bleichner (43) — zéro chevauchement avec la lignée directe.
+PAR 374 → 271 ; BRANCH, CX, stemX des cartes supprimées nettoyés ; sideBus filtrés.
+Puis 5 cartes isolées vérifiées sans aucun lien PAR et supprimées :
+`christine-bleichner-1793`, `jean-georges-oster`, `anne-christine-nonnenmacher`,
+`anne-elisabeth-rozenkranz`, `marie-marguerite-sins-1662`.
+
+### Repositionnement (relaxation des rangées)
+
+Les groupes DOM sont traités comme des blocs rigides (écarts internes conservés,
+couples resserrés à ≤229 px entre époux — contre 5952 px avant pour la pire paire) ;
+ancres parents pondérées ×2, enfants et conjoints ×1 ; placement séquentiel
+`SGAP=44` avec inertie. 476 pins CX appliqués. Décentrage enfant/milieu du couple :
+médiane 598 → 297 px, >2000 px : 70 → 9, maximum 3977 px (contre 10742 avant).
+
+### Raccords
+
+93 `sideBus` mono-enfant ajoutés (`stemX` du couple) pour les enfants décentrés
+restés sans lien après relaxation ; 8 `sideBus` larges (span >1800 px : Jung 3731,
+Lehmann 3706, n632/n633, Leyenberger, Untereiner, Gerold, Engelmann) éclatés en
+appels par enfant. `anne-madeleine-sisson`, 2e épouse de
+`georges-jacques-pfeiffer-1706`, épinglée juste à gauche du couple et sa barre de
+mariage restaurée. Retirés : les pointillés v79 André Sins ↔ sa sœur
+`marie-marguerite-sins-1662` (segment horizontal de 7038 px entre deux cartes
+sans parenté dans l'arbre) et la barre `mar` de
+`jean-andre-bleichner × anne-elisabeth-rozenkranz` (5952 px, carte sans
+descendance ni parents dans l'arbre).
+
+### Contrôle qualité final (Chromium réel)
+
+479 nœuds, rangées 1–18, **0 chevauchement**, **0 trait vertical traversant une
+carte**, **0 extrémité flottante**, **0 carte jamais touchée**, `PAGEERRORS []`.
+Enfants décentrés >60 px : 230, dont 229 couverts par un `sideBus` explicite et
+`ernest-jessel` par le cas en dur du moteur. Segments horizontaux : 492, dont
+363 ≤300 px et plus aucun au-delà de 3978 px (contre 119 segments >1200 px et un
+maximum de 17318 px en v79). Sauvegarde v79 : `/tmp/arbre-v79-backup.html`
+(= commit `79ceb4e`).
+
+Leçon v80 : le placement collatéral historique (`rowRight + SGAP`) était la cause
+dominante des lignes géantes — une relaxation par blocs rigides avec ancres
+pondérées la résorbe mieux que des déplacements ponctuels ; les `sideBus`
+mono-enfant restent l'outil de raccord le plus sûr en rangée serrée.
