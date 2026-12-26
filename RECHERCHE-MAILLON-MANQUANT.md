@@ -256,7 +256,7 @@ Images `page_020.jpg` → `page_038.jpg` (téléchargées par script, §18-19). 
 Images `page_039.jpg` → `page_057.jpg`. Contenu lu (mariages lus en détail, marges et dates vérifiées en zoom) :
 
 - **p. 039** : baptêmes de 1686 (fin de la copie collationnée le 27/09/1753 par Schelinger, notaire apostolique) — déjà connu, aucun Aal.
-- **p. 040 (gauche)** : un acte de mariageisolé daté du 13/01/1803 (« Anno Domini millesimo octingentesimo tertio… ») : **Wilhelmus Weidmann × Margaretha Keller** (témoins Jacob Keller, Jacob Weidmann, Tobias Weidmann, Jean Adam Sohn, ludimagister de Lorentzen). Page presque vide en dessous : c'est la **fin d'une autre section « mariages »** (un registre de mariages s'achevant en 1803 existe donc ailleurs dans le volume composite ou dans un autre item), reliée juste avant la section suivante.
+- **p. 040 (gauche)** : un acte de mariage isolé daté du 13/01/1803 (« Anno Domini millesimo octingentesimo tertio… ») : **Wilhelmus Weidmann × Margaretha Keller** (témoins Jacob Keller, Jacob Weidmann, Tobias Weidmann, Jean Adam Sohn, ludimagister de Lorentzen). Page presque vide en dessous : c'est la **fin d'une autre section « mariages »** (un registre de mariages s'achevant en 1803 existe donc ailleurs dans le volume composite ou dans un autre item), reliée juste avant la section suivante.
 - **p. 040 (droite)** : titre « *Hic sequuntur inscriptiones Matrimoniorum junctorum. A 691.* » puis seulement :
   - 10/01/1691 : Laurentius Full (de Bütten) × Anna Maria [?] ;
   - 17/09/1691 : Joannes Jacobus Hertzog × Anna Margaretha Dormeyer (fille de Joannes [?] Dormeyer), paroisse Saint-Laurent, Bernardus parochus ;
