@@ -54,3 +54,8 @@ Geneanet arbres : nastja83, pilif57, dmw, romer, myseal, palaval (+ bombill en s
 
 ## 6. Demande type pour le forum du Cercle Généalogique d'Alsace (entraide)
 « Recherche mariage vers 1691 à Berg (67) : Anstett Aal/Aals/Ahl, charpentier, né vers 1666 à Berg, † 25/09/1740 à Berg, × Eva Maria (1670-1753). Je cherche son nom de naissance et ses parents, ainsi que le baptême de sa fille présumée Anna Elisabetha Aal (mariée le 27/11/1708 à Berg à Johann Nickel Heckel). Relevés Berg luthérien / Weyer 3 E 528/1, tables Kaminske Berg-Thal. Merci d'avance. »
+
+## 7. Relevé des pages reçues le 26/12/2026 (Weyer 3 E 528/1, images 1-13)
+Pages de **baptêmes 1680-1688** lues (curé Fridericus Kauper) : familles Weber, Schmidt/Schmitt, Sins, Klein, Bicker/Birker, Wagner, Quiring, Müller, Hirt, Finck, Bachman, etc. Lieux : Weyer, Drulingen, Hirschland, Weckersweiler, Ottwiller, Asswiller, Rexingen, Eywiller, Lohr, Schalbach (un parrain « Paulus … de Schelbach », un témoin « Nicolaus Reul de Schalbach », une marraine « Anna Catharina Martzlochin », août 1683).
+**Aucun Aal/Aals/Ahl, aucun Anstett, aucune Eva Maria Aal dans ces pages** (les « Eva uxor … de Weyer » relevées sont des femmes d'autres familles : Weber, Isaac, etc.).
+Suite à demander : baptêmes 1689-1695 (fin de la section baptêmes) et surtout la **section mariages** (mariage Anstett × Eva Maria vers 1691) — repérer l'en-tête de section dans la visionneuse.
