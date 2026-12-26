@@ -138,3 +138,24 @@ Réponse courte : **non, pas dans l'arbre actuel.** Cette lignée est précisém
 **Orthographes à guetter :** Aal / Aals / Ahl / All (le nom s'écrit « Aal/Aals » dans les registres de Berg) ; Anstett (Anstätt/Annstett possibles) ; Eva Maria peut apparaître sans nom de famille ou avec suffixe féminin allemand en **-in**. Penser aussi aux villages annexes (Drulingen, Thal-Drulingen, Domfessel) dans les mentions de lieu.
 
 **Relais Weyer (secondaire) :** restent les baptêmes 1689-1695 et les mariages dès le fol. 57 (1703+) — priorité basse tant que Lorentzen/Berg n'est pas dépouillé sur les cibles ci-dessus.
+
+## 13. Pages Weyer reçues — lot 4 / FIN de Weyer (26/12/2026)
+
+Images `FRAD067_0098NUM52800020_52` et `_53` = fin de la section Mariages de Weyer (1680-1720), mariages **1706-1713** (fol. 57 visible). Pastures : J. Meyll (jusqu'à 1711), Chr. Calthoff (1712-1713). Transcription (lectures incertaines marquées [?]) :
+
+- **8 juin 1706** : honestus Adolescens **Jacob** [originaire de Bangratus ?, diocèse de Strasbourg] × virtuosa **Anna Margareta Michelin**, originaire de la paroisse de Krichingen (diocèse de Metz), domiciliés depuis quelques années à Weyer.
+- **28 janvier** [1706/07 ?] : **Jacobus Schmidt**, de Lipprichha/Landeck [? territoire de Landeck] × virtuosa filia **Margare**[ta ?] — noté qu'elle était de confession luthérienne et a professé la religion catholique [acte Meyll].
+- **1706, die 5 7bris** [septembre ?] : **Christophorus Russ**, fils légitime de Dominus [?] et Martha [?] de Berthelmingen × virtuosa **Susanna Sins** de Weyer.
+- **23 janvier 1711** : **Laurentius Federer** [?] de Hirschland × **Catharina** [?] de Hirschland, copulati dans la paroisse de Weyer avec licence du pasteur, les parents de la mariée y habitant.
+- **13 janvier 1712** : **Conradus Wilhelm**, né à Reuchingen (Comitatus [?]) × honesta **Anna Margaretha Clementa** [?], demeurant à [?]Wala ; « quam et ego ad haeresim Catholicam [?] » [formule de réception, lecture incertaine].
+- **20 mai 1712** : honestus adolescens **Fridericus Sins**, filius legitimus **Hamman Sins**, civis de Weier × honesta Virgine **Anna Maria Simon**, filia Antonij Simon et Christinae Wagener, paroisse de Rommelsing [?].
+- **15 novembre 1712** : Dominus **Steibel** [?] Valus [?] in Hilbertstein [?] × **Anna Maria Fenderich**, filia legitima Henrici Fenderich civis in Weier.
+- **15 novembre 1712** : **Joannes Schmid** et **Eva** [nom de famille illisible, « filia legitima …hansenerin ? »], conjoints à Weier — ⚠️ une « Eva », mais épouse d'un Schmid, **pas** une Aal (et année 1712, hors sujet pour notre Eva Maria ~1670-1753 épouse d'Anstett).
+- **22 novembre 1712** : [?] **Tins** [?], filius legitimus … × honesta Virgine **Maria Francisca** …, filia legitima Ononimi [?] Hin et Margarete [?], de Berthelmingen.
+- **10 janvier 1713** : **Joannes Jacobi Zeis[s]ner** [?] ex Weier × **Anna Maria Listerin** [?] ex Weier.
+- **7 février 1713** : **Thomas Ungel**, originaire de Zellenweiler en Alsace, demeurant depuis des années au pagus de Weier × virtuosa **Maria Ursula Wagenerin**, filia legitima Joannis Wagener de Weier.
+- **13 juin 1713** : **Laurentius Massoran** [?] ex Hirschland × honesta Virgine **Margaretha Wagenerin** ex Hilbertstein [?], avec licence du pasteur de Hilbertstein. — **dernier acte du registre (fin de Weyer, selon l'utilisateur).**
+
+**Résultat du lot 4 : aucun Aal/Aals/Ahl, aucun Anstett.** Une « Eva » (1712, épouse Schmid) sans lien avec Eva Maria Aal.
+
+**BILAN WEYER (3 E 528/1) — registre CLOS :** baptêmes 1680-1688 lus (lot 1, jamais envoyés : 1689-1695) ; mariages 1687-1713 dépouillés intégralement (lots 2-4, fol. 53-58) — **zéro acte Aal/Anstett**. La piste Weyer est épuisée ; confirmation que la famille Aal de Berg relève du **registre protestant de Lorentzen** (§12 : mariage ~1691 cible n°1, mariage du 27/11/1708 cible n°2, baptêmes 1692/1710, sépultures 1740/1753).
