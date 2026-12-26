@@ -2042,3 +2042,92 @@ Décision utilisateur « les deux » : (A) moisson systématique des occupations
 ### Contrôle qualité
 
 Audit Chromium : 594 nœuds, rangées 1–18, 0 chevauchement, 0 erreur de page ; filtres doc174/found587/probable51/mention2/fall1/notable12. SVG 966 lignes.
+
+## §64 — v79 : grand audit visuel et géométrique de la v78, tout est corrigé
+
+Demande : audit complet de l'arbre v78 et correction de **tout** — (a) rangée
+génération 10 entière à réordonner ; (b) supprimer les lignes côté droit
+reliées à rien ou à des personnes absentes ; (c) restaurer les lignes
+manquantes partout ; (d) supprimer ou justifier les pointillés « sans sens »
+partout. **Aucune personne ajoutée ni retirée en v79 (594 inchangées)** :
+uniquement géométrie, ordre des rangées et intégrité des liens.
+
+### Méthode (nouveaux diagnostics Chromium exhaustifs)
+
+- `audit75` (référence historique) : chevauchements 2 à 2, erreurs de page,
+  filtres. Sa liste « ABSENT » sonde des ids périmés (`elisabeth-wasserau-1702`,
+  `jean-pierre-gerold-1696` → ids réels sans suffixe, présents ;
+  `christine-plaignier-bleichner`, `barbe-gerold` déjà absentes en v78) :
+  **faux positifs, aucune perte en v79**.
+- `diag79b` (périmètre fiable) : pour chaque segment SVG, contact aux deux
+  extrémités testé sur le **périmètre** du segment (la v1, testée sur 4 points,
+  donnait 1453 faux flottants — abandonnée). Résultat v78 : 0 flottante mais
+  26 groupes `PAR` absents du DOM (120 enfants orphelins de lien).
+- `diag79` : enfants décentrés >60 px de leur couple, traits verticaux
+  traversant une carte (strike), inversions DOM/centroïde par rangée.
+
+### Passe 1 — intégrité des liens et des rangées
+
+- **26 groupes `PAR` renommés** vers des ids stables (`v75-*` → `p-…`, détail
+  dans `/tmp/edit79a.py`) : 120 enfants retrouvent leur groupe DOM réel.
+- 2ᵉ groupe `p-schmidt10` renommé `p-schmidt10b` (Balthazar Schmidt).
+- 6 déplacements de rangée : `anne-marie-bleichner-1725` gen.10→9 ;
+  `p-lehmann13` gen.13→14 (enfants Lehmann restent gen.13) ;
+  `jean-untereiner-1654` gen.11→12 ; `p-pierson8` 8→7 ; `p-pierson9` 9→8 ;
+  `p-noel9` 9→8.
+- 7 barres `mar` hors-PAR restaurées + lien pointillé entre sœurs Sins ;
+  `catherine-scholler` retirée du bus époux (doublon) ;
+  3 `sideBus` ajoutés (`madeleine-martzloff`, `anne-elisabeth-dintinger`,
+  `joseph-dufour-1600`).
+- 5 alignements CX gen.14-18 : **remplacés dès la passe 2** pour Mennel et
+  Simon par des `sideBus` sans pin (les pins couple→enfant créaient
+  chevauchements et traversées en rangée saturée gen.14).
+
+### Passe 2-3 — cluster Engelmann gen.8/9 et pins ciblés
+
+- Pins Mennel/Simon/Bleichner retirés → `sideBus` (`marie-mennel`,
+  `jean-simon-1583`, `jean-jacques-untereiner-1698`) ; `sideBus` Bleichner
+  dédoublé.
+- **Épouses Engelmann sorties du groupe couple** : Christine Engelmann et
+  Catherine Buchholtzer passent en groupes solo épinglés CX (`PAR` les
+  référence toujours via `p-engelmann8`) — Joseph Engelmann reste seul avec
+  Anne Dorothee Pfeiffer dans le groupe, slots épouses +2/+3 depuis
+  `anne-dorothee-pfeiffer`.
+- `anne-marie-bleichner-1725` réépinglée à droite immédiate de son époux
+  `jean-untereiner-1725`, Masseran à gauche du même couple.
+- Pin absolu `jean-nicolas-martzloff-1781` juste à droite
+  d'`anne-dorothee-pfeiffer` (son stub ne traverse plus Catherine Buchholtzer).
+- **Reverté** : nudge Jonas/Odile `−580` (créait 4 chevauchements gen.14 et
+  3 strikes sur `georg-mennel`/`odile-anne-marie-meyel`) — ne plus décaler
+  une rangée saturée sans vérifier les voisins directs.
+
+### Réordonnancement DOM par centroïde (2 itérations) + pins finaux
+
+Tri des `.grp` de chaque rangée selon le centroïde `cx` des enfants `PAR`
+(régénéré entre itérations) : **gen.10 et gen.11 à 0 inversion** (objectif a
+atteint). La boucle ne converge pas sur gen.9/gen.12 (203 et 14 inversions
+résiduelles, 4 paires figées en chevauchement exact) : correction finale par
+pins CX dans les trous mesurés — `jean-nicolas-engelmann-1751` et
+`marie-eve-linhardt-1747` juste à droite d'`anne-marie-bleichner-1725` ;
+`jean-jacques-metzger-1656` juste à droite d'`anne-marie-gillet` ;
+`jean-jacques-frantz-1645` dans le trou gen.12 après `christine-schirmann`.
+Ajout du `sideBus` manquant pour `abraham-balliet` (PAR `p-balliet12`) et
+`stemX` de `catherine-engelmann-1840` recalé à 24705 (couloir libre entre
+`anne-dorothee-pfeiffer` et `jean-nicolas-martzloff-1781` : son trait ne
+traverse plus aucune carte). Chaque trait restant — plein ou pointillé —
+relie deux cartes réelles ou le milieu d'un couple réel (objectifs b, c, d).
+
+### Contrôle qualité final (Chromium réel)
+
+594 nœuds, rangées 1–18, **0 chevauchement**, **0 trait vertical traversant
+une carte**, **0 extrémité flottante**, **0 carte jamais touchée**,
+`PAGEERRORS []`. Enfants décentrés >60 px : 239, dont 238 couverts par un
+`sideBus` explicite et `ernest-jessel` par le cas en dur du moteur — plus
+aucun décentré sans lien. SVG : 966 → 998 lignes/chemins. Filtres inchangés :
+doc174/found587/probable51/mention2/fall1/notable12. Sauvegarde v78 :
+`/tmp/arbre-v78-backup.html` (= commit `a128086`).
+
+Leçon v79 : en rangée saturée, préférer `sideBus` (lien sans déplacement) aux
+pins CX couple→enfant, et ne jamais boucler un réordonnancement DOM sans
+contrôle géométrique intermédiaire — les pins finaux doivent viser des trous
+mesurés, pas des espacements supposés.
