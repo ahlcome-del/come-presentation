@@ -3017,3 +3017,13 @@ Directive : chercher des notables dans la branche gauche de René Ahl + ratissag
 ### Pistes restantes (branche gauche de René)
 
 Parents de Marguerite Klein (gen. 9, épouse de Martin Ahl), de Madeleine Weidmann (gen. 9), d'Anne Marie Rauscher (gen. 10) ; parents de Joseph Collin (gen. 10, ca1745) ; régiment de Mathias Collin, officier invalide ; nom de famille de Catherine, épouse de Dominique Pierrot (gen. 13).
+
+
+## §87 — v100 : couleurs des lignes pleines (617 pers., 33 gén.)
+
+Retour utilisateur : « la plupart des lignes pleines sont grises, mets la bonne couleur partout ».
+
+- Diagnostic (DOM rendu) : traits `side` 82/814 colorés seulement — les raccords `sideBus`/`downTo` ne recevaient une couleur que pour les maisons nobles (NOBLECOL), sinon le gris CSS par défaut (`#a9a295` de la classe `.side`). Barres `mar` : 342/348 colorées.
+- Correctif : nouvelle fonction `colDeep(id)` — remonte la parenté (PAR) jusqu'à une branche connue (BRANCH/BCOL) ou une maison noble (NOBLECOL) — utilisée en repli dans la boucle ancêtre (mar/anc), les barres v79, `sideBus`, `downTo` et le raccord sur mesure d'Ernest Jessel. Priorités inchangées (couleur explicite > NOBLECOL > branche du père > branche de l'enfant).
+- Fratries gen. 1–2 (Isolde, Jacques, Véronique, Elfriede, Gilbert, Marie-Thérèse, Nicole, leurs conjoints Jean-Paul et Christian Legrand, et les enfants Emeline/Lucile/Laure) : branche `ahl` assignée manuellement (précédent v41) — leurs raccords `sideBus`/`downTo` et barres de mariage étaient les derniers gris.
+- Résultat DOM final : mar 348/348, anc 46/46, side 814/814 colorés. Audits inchangés : OVERLAPS 0, extrémités flottantes 0, PAGEERRORS []. Aucune géométrie modifiée ; seuls les attributs `stroke` changent (plus la classe `br-ahl` sur les 12 cartes de la fratrie gen. 1–2).

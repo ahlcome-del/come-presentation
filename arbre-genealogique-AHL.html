@@ -610,7 +610,7 @@
 <body>
 <header id="siteHeader">
 <h1>Arbre généalogique — Branche paternelle AHL</h1>
-<p class="subtitle">617 personnes · 33 générations · v99</p><p style="font-size:.82rem;margin-top:4px">Lignes des nobles (gén. 25-32) : <span style="color:#7d3c98;font-weight:bold">━ Brabant</span> · <span style="color:#935116;font-weight:bold">━ Souabe/Byzance</span> · <span style="color:#2471a3;font-weight:bold">━ Bourgogne</span> · <span style="color:#b03a2e;font-weight:bold">━ Dreux/Capet</span> · <span style="color:#b9770e;font-weight:bold">━ Glymes</span> · <span style="color:#117a65;font-weight:bold">━ Raulet</span> · <span style="color:#229954;font-weight:bold">━ Juppleu/Bolland</span> · <span style="color:#7d6608;font-weight:bold">━ Herbais</span> · <span style="color:#76448a;font-weight:bold">━ Pamele</span> · <span style="color:#707b7c;font-weight:bold">━ Walhain</span></p>
+<p class="subtitle">617 personnes · 33 générations · v100</p><p style="font-size:.82rem;margin-top:4px">Lignes des nobles (gén. 25-32) : <span style="color:#7d3c98;font-weight:bold">━ Brabant</span> · <span style="color:#935116;font-weight:bold">━ Souabe/Byzance</span> · <span style="color:#2471a3;font-weight:bold">━ Bourgogne</span> · <span style="color:#b03a2e;font-weight:bold">━ Dreux/Capet</span> · <span style="color:#b9770e;font-weight:bold">━ Glymes</span> · <span style="color:#117a65;font-weight:bold">━ Raulet</span> · <span style="color:#229954;font-weight:bold">━ Juppleu/Bolland</span> · <span style="color:#7d6608;font-weight:bold">━ Herbais</span> · <span style="color:#76448a;font-weight:bold">━ Pamele</span> · <span style="color:#707b7c;font-weight:bold">━ Walhain</span></p>
 <div class="legend legend-light" id="legend">
 <span class="legend-item"><span class="swatch swatch-root"></span> ★ Moi</span>
 <span class="legend-item"><span class="swatch swatch-found"></span> Trouvée en ligne</span>
@@ -1875,6 +1875,10 @@
     BRANCH['marie-elisabeth-ahl-1815'] = 'ahl'; BRANCH['johan-adam-toussaint'] = 'ahl';
     BRANCH['christine-ahl-1774'] = 'ahl'; BRANCH['jean-jacques-wetterhold'] = 'ahl';
     BRANCH['henri-burr-1805'] = 'ahl'; BRANCH['caroline-freund-burr'] = 'ahl';
+    // v100 : fratrie gen.1-2 (freres/soeurs de Come/Philippe/Rene/Yolande), leurs conjoints et enfants — branche Ahl
+    BRANCH['isolde'] = 'ahl'; BRANCH['jacques'] = 'ahl'; BRANCH['veronique'] = 'ahl'; BRANCH['elfriede'] = 'ahl'; BRANCH['gilbert'] = 'ahl';
+    BRANCH['marie-therese'] = 'ahl'; BRANCH['nicole'] = 'ahl'; BRANCH['jean-paul'] = 'ahl'; BRANCH['christian-legrand'] = 'ahl';
+    BRANCH['emeline'] = 'ahl'; BRANCH['lucile'] = 'ahl'; BRANCH['laure'] = 'ahl';
     BRANCH['juliette-leonie-baillot'] = 'baillot';
     // v60 : frère et belle-sœur de Philippine Gerold, branche Untereiner
     BRANCH['henri-gerold-1865'] = 'untereiner'; BRANCH['marguerite-gerold-1858'] = 'untereiner'; BRANCH['jacques-gerold-1852'] = 'untereiner'; BRANCH['auguste-gerold'] = 'untereiner'; BRANCH['jeannette-nanette-gerold'] = 'untereiner';
@@ -2085,13 +2089,19 @@
       'eudes2-de-bourgogne': '#2471a3', 'marie-de-blois': '#2471a3', 'hugues3-de-bourgogne': '#2471a3'
     };
     const colOf = id => BRANCH[id] ? BCOL[BRANCH[id]] : null;
+    // v100 : couleur de repli — remonte la parente jusqu'a une branche ou une maison noble connue
+    const colDeep = id => { const seen = new Set(), stack = [id];
+      while (stack.length) { const x = stack.pop(); if (!x || seen.has(x)) continue; seen.add(x);
+        if (NOBLECOL[x]) return NOBLECOL[x]; const cc = colOf(x); if (cc) return cc;
+        if (PAR[x]) stack.push(PAR[x][1], PAR[x][2]); }
+      return null; };
     // ancestor links: marriage bar + one vertical up to the child
     Object.keys(PAR).forEach(c => {
       const f = PAR[c][1], m = PAR[c][2];
       const F = P(f), M = P(m), C = P(c);
       const by = (F.cy + M.cy) / 2;
       const mx = (F.x + F.w + M.x) / 2;
-      const col = NOBLECOL[c] || colOf(f) || colOf(c);
+      const col = NOBLECOL[c] || colOf(f) || colOf(c) || colDeep(f) || colDeep(c); // v100
       path('M' + f1(F.x + F.w) + ',' + f1(by) + ' H' + f1(M.x), 'mar', col);
       // v43 : les enfants collatéraux (rangés à côté de leur frère/sœur, pas au-dessus
       // des parents) sont reliés en pointillés plus bas ; leur verticale pleine se
@@ -2104,11 +2114,12 @@
       const A = P(pr[0]), B = P(pr[1]);
       if (!A || !B) return;
       const L = A.x <= B.x ? A : B, R = A.x <= B.x ? B : A;
-      path('M' + f1(L.x + L.w) + ',' + f1((L.cy + R.cy) / 2) + ' H' + f1(R.x), 'mar', colOf(pr[0]) || colOf(pr[1]));
+      path('M' + f1(L.x + L.w) + ',' + f1((L.cy + R.cy) / 2) + ' H' + f1(R.x), 'mar', colOf(pr[0]) || colOf(pr[1]) || colDeep(pr[0]) || colDeep(pr[1])); // v100
     });
     // side links (siblings / cousins), lighter dashed
     function sideBus(ids, stemX, parentRow, col, frac) {
       if (!col && NOBLECOL[ids[0]]) col = NOBLECOL[ids[0]]; // v89
+      if (!col) { const r0 = ids.find(i => PAR[i]); col = (r0 ? colDeep(PAR[r0][1]) : null) || colDeep(ids[0]) || (r0 ? colDeep(r0) : null); } // v100
       // ids: side cards in row parentRow-? ; bus in the band below the side cards' row
       const ps = ids.map(P);
       const r = rowOf(ids[0]);
@@ -2160,7 +2171,7 @@
       const byE = (F.cy + M.cy) / 2;
       const bdE = band(rowOf('ernest-jessel'));
       const busYE = bdE.top + (bdE.bot - bdE.top) * 0.62;
-      path('M' + f1(stemX('ernest-jessel')) + ',' + f1(byE) + ' V' + f1(busYE) + ' H' + f1(C.cx) + ' V' + f1(C.b), 'side');
+      path('M' + f1(stemX('ernest-jessel')) + ',' + f1(byE) + ' V' + f1(busYE) + ' H' + f1(C.cx) + ' V' + f1(C.b), 'side', colDeep('ernest-jessel')); // v100
     })();
     sideBus(['marie-elisabeth-ahl-1815', 'johan-adam-toussaint'], stemX('marie-elisabeth-ahl-1815'));
     sideBus(['christine-ahl-1774', 'jean-jacques-wetterhold'], stemX('christine-ahl-1774'));
@@ -2293,13 +2304,14 @@
     // children of Jacques René and of Véronique: light vertical down to the parent
     function downTo(kids, parent) {
       const ps = kids.map(P), Q = P(parent);
+      const col = colDeep(parent) || colDeep(kids[0]); // v100
       const r = rowOf(kids[0]);
       const bd = band(r);
       const busY = bd.top + (bd.bot - bd.top) * 0.38;
-      ps.forEach(p => path('M' + f1(p.cx) + ',' + f1(p.b) + ' V' + f1(busY), 'side'));
+      ps.forEach(p => path('M' + f1(p.cx) + ',' + f1(p.b) + ' V' + f1(busY), 'side', col)); // v100
       const xs = ps.map(p => p.cx).concat([Q.cx]);
-      if (Math.max(...xs) - Math.min(...xs) > 0.5) path('M' + f1(Math.min(...xs)) + ',' + f1(busY) + ' H' + f1(Math.max(...xs)), 'side');
-      path('M' + f1(Q.cx) + ',' + f1(busY) + ' V' + f1(Q.y), 'side');
+      if (Math.max(...xs) - Math.min(...xs) > 0.5) path('M' + f1(Math.min(...xs)) + ',' + f1(busY) + ' H' + f1(Math.max(...xs)), 'side', col); // v100
+      path('M' + f1(Q.cx) + ',' + f1(busY) + ' V' + f1(Q.y), 'side', col); // v100
     }
     
     downTo(['emeline', 'lucile'], 'jacques');
