@@ -313,3 +313,17 @@ L'utilisateur a ouvert le **registre de mariages protestant de Berg** (FRAD067_0
 1. **Drulingen protestant** : ouvrir l'ancien livre d'église sur Archives67 (commune Drulingen > paroisse protestante) et télécharger les pages autour de la **p. 107 écrite** (marge large, ex. scans ~90-130, à ajuster selon la pagination) — cible 27/11/1708.
 2. **Berg Hochzeitsbuch 0098NUM02900020** : continuer dès la page 2 (mariages dès 1713).
 3. **Lorentzen protestant 3 E 274/2** (baptêmes 1698-1715) : baptêmes Aal à Berg/Thal jusqu'en 1704.
+
+## 25. Drulingen protestant 3 E 104/1 — scans 001-019 lus : couverture, préambules, baptêmes 1706-1725 ; la section mariages reste à venir (26/12/2026)
+
+Lot reçu : `page_001 (1).jpg` → `page_019 (1).jpg` (le `page_015.jpg` joint sans suffixe est un vieux scan Lorentzen catholique 1698-1700, déjà connu §20 — à ignorer).
+
+**Couverture (scan 001)** : cote **3 E 104/1**, étiquette « Nr 144 — *Kirchen-Protocoll der evangelisch-lutherischen Kirche von Drulingen, Ottweiler [?], Renovirt 1706-1772*. **Berg, Thal, Rexingen 1703-1712** » — confirme que les actes de Berg/Thal/Rexingen 1703-1712 (dont notre mariage de 1708) sont **dans ce volume**.
+
+**Préambules (scans 002-003)** : feuille volante de 1942 (lettre au sujet du pasteur Johann Valentin Rülle de Thrulingen am Kaiserstuhl — sans rapport direct) ; « Pro Memoria » du pasteur **Johann Heinrich Messing** : vocation le 08/07/1703 (Ottweiler/Saarbrücken), arrivée à Drulingen le 01/08/1703, examen/ordination le 12/08/1703 ; note en bas : « *Seine Hochzeit Seite 31 Anno 1703* » (son mariage est inscrit p. 31) → **la section mariages existe dans le volume**, plus loin.
+
+**Note en tête des baptêmes (scan 004, zoom lu)** : « *Nota: Die Casualien von Drulingen, Ottweiler, Siewiler & Mettingen sind für die Jahre 1698-1703 im allersten Hirschländer K. Buch verzeichnet* » — les actes (baptêmes/mariages/sépultures) de Drulingen et annexes pour **1698-1703 sont dans le plus ancien livre d'église de Hirschland**.
+
+**Baptêmes (scans 004-019 = pages écrites 1-18)** : « *Verzeichniss derer Kinder welche in Thrulingen, Oberweiler, Neuweiler und …ettigen geboren und getauft worden* », années **1706 → 1725** (incipit latin du pasteur Meienus [?] en 1706 ; entrées 1707 Finck, Meron… ; 1708 ; 1709-1710 ; 1711-1712 ; 1713-1714 ; 1714-1715 ; 1715 ; 1716-1717 ; 1717-1718 ; 1719-1720 ; 1720-1721 ; 1722-1723 ; 1723-1724 ; 1724-1725). Écriture gothique dense. **Survol des marges : aucun Aal/All/Heckel relevé** (pas de transcription exhaustive) ; de toute façon les villages de cette section baptêmes ne comprennent pas Berg.
+
+**Suite demandée :** continuer le même registre avec le script (`PAGE_DEBUT = 20`, par lots d'environ 19 pages) **jusqu'à la section mariages** (elle doit suivre les baptêmes ; l'annotation du Hochzeitsbuch de Berg vise la « pag. 107 »). Cible : les premiers mariages de la section — **Berg/Thal/Rexingen 1703-1712**, dont le **27/11/1708 Aal × Heckel**. Envoyer aussi une page dès que le titre de la section mariages apparaît, pour caler la pagination.
