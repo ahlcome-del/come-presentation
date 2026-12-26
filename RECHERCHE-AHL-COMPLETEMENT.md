@@ -2614,3 +2614,41 @@ traversant**, **0 extrémité flottante**, **0 carte jamais touchée**, `PAGEERR
 SVG 1098 chemins. Capture de contrôle `/tmp/shot/v89_gen28_29b.png` (zoom 33 % sur
 Philippe de Souabe) : les six raccords 29 → 28 sont lisibles et distincts par couleur.
 Sauvegarde v88 : `/tmp/arbre-v88-backup.html` (= commit `4933d4a`).
+
+## §77 — v90 : les parents d'Ide de Herbais, Marguerite de Pamele et Isabelle de Walhain (565 pers., 32 gén.)
+
+Recherche d'« ancêtres rares » dans les branches déjà ouvertes : aucun saint ancêtre
+trouvé, mais trois butées levées grâce à l'arbre `nobily` (Geneanet), avec une
+découverte de pedigree-collapse signalée en fiche seulement (voir ci-dessous).
+
+### Ajouts (10 cartes, source `nobily`)
+
+- **Parents d'Ide de Herbais** (gen. 23 → gen. 24) : Pierre Ier de Herbais, seigneur
+  de Wysne × Ne de Montferrand. ⚠️ les dates `nobily` (ca1365–/1466, ~100 ans)
+  sont invraisemblables, signalées sur la carte.
+- **Grands-parents d'Ide** (gen. 25) : Simon II de Herbais (ca1300–1371) × Imaine
+  de Wavre (ca1345–1378, md 1362).
+- **Parents de Marguerite de Pamele** (gen. 24 → gen. 25) : Jean de Pamele,
+  seigneur de Pamele lez Ninove (†1296/) × Marguerite de Wedergraete.
+- **Parents d'Isabelle de Walhain** (gen. 25 → gen. 26) : Otton de Walhain,
+  seigneur-banneret (†1298/) × épouse inconnue.
+- **Grands-parents d'Isabelle** (gen. 27) : Arnould IV « Longue Avoine » de Walhain
+  (ca1200–/1261) × Helwide d'Eghezée.
+
+Couleurs de branches ajoutées au `NOBLECOL` : Herbais `#7d6608`, Pamele `#76448a`,
+Walhain `#707b7c` ; légende mise à jour. Total : **565 personnes, 32 générations**,
+33 cartes « notables » (+5). Audits Chromium : 0 chevauchement, 0 flottante,
+0 non touchée, `PAGEERRORS []` (seul non-couvert préexistant `ernest-jessel`).
+
+### ⚠️ Pedigree-collapse repéré (NON dessiné, à confirmer)
+
+Selon `nobily`, Jean de Rixensart de Moreel (gen. 25 dans l'arbre, père de Gudule
+gen. 24) serait un fils de **Jean-Baptiste Meeuwe** (gen. 24, père de Louis Ier
+gen. 23), d'une mère inconnue — donc demi-frère de Louis Ier. De même, Imaine de
+Wavre serait fille de Jean de Wavre de Dongelberg (fils de Jean-Baptiste ×
+Marguerite de Pamele) : Ide de Herbais, petite-fille d'Imaine, aurait épousé Louis
+Ier, **son propre grand-oncle**. Même ancêtre (Jean-Baptiste) à deux profondeurs :
+dessiner ces filiations fausserait les générations. Décision : alerte ⚠️ en fiches
+de Jean de Rixensart et Jean-Baptiste, aucun `PAR` ajouté.
+
+Sauvegarde v89 : `/tmp/arbre-v89-backup.html` (= commit `4cfa951`).
