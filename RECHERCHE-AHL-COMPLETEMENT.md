@@ -2840,3 +2840,49 @@ former de pâté) et allégée en fort zoom-in. Aucune carte ajoutée ;
 audits inchangés (579 nœuds, 0 chevauchement, `PAGEERRORS []`). Captures
 de contrôle à 4 % (vue complète lisible) et 35 % (zone Bieber). Sauvegarde
 v94 : `/tmp/arbre-v94-backup.html` (= commit `229e919`).
+
+## §83 — v96 : ratissage large — amont noble gen. 30 et nouvelle gén. 33 (591 pers., 33 gén.)
+
+### Ajouts nobles (12 cartes)
+
+- **Gén. 30** (quatre couples insérés dans la rangée existante) :
+  - **Frédéric II de Souabe (1090–1147) × Judith de Bavière (1103–1131)**,
+    parents de Frédéric Barberousse. Duc de Souabe dès 1105, bâtisseur de
+    Haguenau. Sources : Wikipédia (FR).
+  - **Renaud III de Bourgogne (1090–1148) × Agathe de Lorraine (1119–1147)**,
+    parents de Béatrice Iʳᵉ. Sources : FMG MedLands, Généalogie.Québec,
+    Wikipédia.
+  - **Andronikos Doukas Angelos (v.1130–ap.1185) × Euphrosyne Kastamonitissa
+    (v.1125–ap.1195)**, parents d'Isaac II Ange. Sources : Wikipédia (EN).
+  - **Eudes II de Bourgogne (1118–1162) × Marie de Blois (1128–1190)**,
+    parents d'Hugues III. Sources : Wikipédia, Académie de Dijon.
+  - Mise en place : la rangée gen. 30 était saturée au centre (pas de
+    place pour 4 couples alignés sur leurs enfants). Solution : pin de
+    Barberousse déplacé à gauche (20233→19980, espace libre à gauche de la
+    rangée 29), couples Frédéric/Renaud alignés, couples Ange/Eudes II
+    décalés à droite et reliés par `sideBus` (même mécanisme que Philippe
+    de Souabe), couleurs Souabe/Bourgogne ajoutées à NOBLECOL.
+- **Gén. 33** (nouvelle rangée, l'arbre passe à 33 générations) :
+  - **Henri Iᵉʳ de France (1008–1060) × Anne de Kiev (v.1024–ap.1075)**,
+    parents de Philippe Iᵉʳ. Mariés le 19 mai 1051 à Reims ; Anne, fille de
+    Iaroslav le Sage, régente 1060–1063. Sources : Wikipédia, Britannica.
+  - **Floris Iᵉʳ de Hollande (v.1017–1061) × Gertrude de Saxe (v.1030–1113)**,
+    parents de Berthe de Hollande. Pins gen. 32 élargis (Philippe 22041,
+    Berthe 22504) pour loger les deux couples gen. 33 sans chevauchement.
+
+### Sondes infructueuses de cette vague (notées pour ne pas les refaire)
+
+Barbe Sutter (1782–1820) : homonymes seulement. Marie Anne Finance :
+l'arbre pf1969 (Dieffenbach-au-Val, d'actes) ne liste qu'une fille
+(Elisabeth, 1764) à Nicolas Finance × Anne Marchal — notre Marie Anne
+(†1816) n'y figure pas : parents toujours inconnus, **non rattachée**.
+Nicolas Kehrer (1769, Ottrott) : aucun résultat exploitable. Anstett Ahl :
+déjà couvert par la recherche Weyer/Aal (`RECHERCHE-WEYER-AHL.md`, aucune
+filiation sans acte). Marie Engelmmann : variante « Engelmann » sondée,
+rien pour notre branche (mur vero67220 confirmé).
+
+Audits Chromium : 591 nœuds, rangées 1–33, **0 chevauchement**, **0 trait
+traversant**, **0 flottante**, `PAGEERRORS []` (seul non-couvert
+préexistant `ernest-jessel`) ; PAR = 328. Captures gen. 29–30 et 32–33
+propres et colorées par maison. Sauvegarde v95 : `/tmp/arbre-v95-backup.html`
+(= commit `8a1acbf`).
