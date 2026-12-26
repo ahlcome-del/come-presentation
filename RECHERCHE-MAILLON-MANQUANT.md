@@ -172,3 +172,13 @@ Mariages inline relevés (vérifiés sur zooms contrastés) :
 Baptêmes 1686-1692 survolés (Lorentzen, Mackweiler, Rexingen, Drulingen, Sottingen [?], Bucken [?], etc.) : **aucun Aal/Aals/Ahl, aucun Anstett relevé** (encre pâle — survol, pas une transcription exhaustive). Le « Catharinam Aham » entrevu au premier regard était une mauvaise lecture (= « Catharinam filiam Matth… »).
 
 **Conséquence stratégique :** le mariage Anstett × Eva Maria (~1691) et le baptême Johann Peter (1692, Drulingen) se trouveront **dans le flux chronologique**, pas dans une section séparée — les pages suivantes (1692+) sont exactement la zone à couvrir. Continuer l'envoi image par image.
+
+## 15. Lorentzen — lot 2 (26/12/2026) : baptêmes 1692-1693, aucun Aal ; la famille « Eva » de Mackweiler ≠ Eva Maria Aal
+
+Images `FRAD067_0098NUM27400020_007` et `_008` : baptêmes de **février 1692 à 1693** (Lorentzen, Mackweiler, Sottingen/Dimmeringen [?], etc.). Aucun mariage inline sur ces pages, **aucun Aal/Aals/Ahl, aucun Anstett** relevé (survol, encre pâle).
+
+**Zoom décisif (haut de page gauche de _007) :** « Anno millesimo sexcentesimo nonagesimo secundo septina Die februarii baptizata est Honesta **Anna Catharina Eva**, Patris **Antonii Eva**, Matris vero **Catharinae Havenerin** Honestorum conjugum De Mackweiler filia Legitima… » — le nom de famille **Eva** existe donc bien ici : c'est **Antonius Eva** (Mackweiler, marié le 27/01/1688 à Catharina — §14), **sans aucun lien** avec Eva Maria Aal (autre personne, autre famille). À ne pas confondre.
+
+Enfants notés au passage (marges) : Christianus Brandel (07/02/1692), Anna Maria Beell, Gertrudis Hildt, Matthias Oswald, Joannes Henricus Brach, Maria Elisabetha Leonard ; 1693 : Maria Francisca Kaar, Christina Kirk[?]may, Joannes Adamus Knipper, Joannes Wilhelmus Clemens, Joannes Philippus [?], Maria Eva [?] (mère/fille à vérifier si besoin), Joannes Martinus Paul.
+
+**État des lieux :** le mariage Anstett × Eva Maria « ca. 1691 » (date **tertiaire**, non vérifiée par acte) n'a pas encore été vu — ni dans les pages 1691 du lot 1 (survol), ni en 1692-1693. Possibilités : acte de mariage inline manqué au survol des pages 1691 (à rezoomer), date réelle autre (1693-1695?), ou mariage hors de ce registre. **Suite : continuer les pages (1694…) ; en parallèle, rezoom ciblé des pages 1691 du lot 1 ; recherche « Aal » du portail si disponible = coupe-circuit.**
