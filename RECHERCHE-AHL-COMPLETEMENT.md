@@ -1418,3 +1418,76 @@ Henri à 1 px du milieu du couple ; fratrie à droite de Philippine avec
 sur Henri, Georges Victor, Philippine et la fratrie relue et conforme.
 240 personnes inchangées, `node --check` ×3 OK, sous-titre « · v68 ».
 
+
+---
+
+## 54. Batch v69 : +24 personnes — générations 12 Gerold/Kurtz/Bleichner, 11 Heitz/Lutz, branche Scholler de Catherine en 7-9 (26/12/2026, v69)
+
+Demande utilisateur : « ajouter le plus de personnes possibles en
+rajoutant le plus de détails possibles ». Batch préparé en v68
+(fiches lues), intégré et vérifié en v69 : **240 → 264 personnes**,
+13 générations inchangées.
+
+Ascendances directes nouvelles (via `PAR`, posées par `placeTree`) :
+- gén. 12 : Jean Martin Gerold (1650–1692, meunier au Klenkmühl) ×
+  Marguerite Metzger, parents de Jean Martin (1671) ;
+  Jean Pierre Kurtz (1611–1683, maire de Butten, conseiller
+  presbytéral, luthérien) × Anne Marie Specht (/1656–/1728,
+  Harskirchen), parents d'Anne Odile — mariage le 06/01/1676 à
+  Butten, **recoupé** entre les arbres pfeiffer27 et xam57
+  (sources : Diemeringen) ;
+  Georges Grégoire « Pleickner » Bleichner (vers 1635–vers 1705,
+  bûcheron-charpentier) × Barbara Freyman, parents de Jean André.
+- gén. 11 : Jean Heitz (1686–1743, cultivateur) × Anne Marie Ott,
+  parents de Jean Philippe (mariage 04/10/1712 à Steinbourg, neuf
+  enfants) ; Jean Lutz (1702–/1762) × Anne Marie Muller
+  (vers 1705–/1763), parents d'Anne Marie Lutz — **vigilance** :
+  le mariage « vers 1750 » (complété en 2015 d'après jfhartmann)
+  est postérieur aux enfants relevés dès 1728, date estimée.
+
+Branche collatérale Scholler de Catherine (14 cartes, gén. 7-9,
+ancrées par le mécanisme `rowIv`/`kidsByParents` en bout droit des
+rangées 7, 8, 9, reliées par `sideBus` à la barre des parents,
+branche visuelle « untereiner » comme Catherine) : Chrétien
+Scholler × Dorothée Engelmann ; Abraham Scholler × Madeleine
+Martzloff et Joseph Engelmann (cordonnier, trois mariages) × Anne
+Dorothée Pfeiffer ; Andréas Scholler × Anne Elisabeth Oster,
+Jean Adam Martzloff × Suzanne Marguerite Schmidt, Jean Martin
+Engelmann × Geneviève Ramm, Jean Anton Pfeiffer (laboureur) ×
+Anne Marguerite Bleichner. Offsets mesurés : Catherine −155 px,
+Chrétien −243, Dorothée −502, Abraham +274, **Madeleine +15 px
+(verticale pleine automatique)**, Joseph −214, Anne Dorothée
+−473 — tous les liens décentrés > 60 px ont leur `sideBus`.
+
+Détails enrichis sur les cartes existantes : fratries (Jean Martin
+1671 : treize enfants 1696–1718 ; Jean André Bleichner : neuf
+enfants 1662–1681), parents désormais intégrés (Anne Odile Kurtz,
+Jean Philippe Heitz, Anne Marie Lutz avec la vigilance de date,
+Catherine Scholler). Mentions seules confirmées après lecture des
+fiches pfeiffer27 : Jacques Koenigsaecker × Marie Schon et Jean
+Strauch × Anne Christine, noms sans dates ni lieux → pas de carte
+(règle : identité nom+dates+lieux).
+
+Documents : +24 entrées `PERSON_DOCS` (fiches Geneanet pfeiffer27,
+xam57 pour le couple Kurtz) et **+1 lien AD67** — baptême de Jean
+Martin Gerold le 06/01/1671 à Bouquenom (3 E 434/1, p. 14/75,
+portail actuel `archives67.alsace.eu/n:124`, même registre que
+l'acte de Jean André Bleichner p. 18/75 ; parrain Jean Martin
+Rest, marraine Marguerite Eberling, officiant P. Georges).
+
+Vigilances : le second Abraham Scholler (fils) de la fiche
+pfeiffer27 — mariage daté 1845 postérieur au décès 1844, signalé
+par Geneanet — **non intégré** (confusion père/fils probable) ;
+mariage Bleichner vers 1661 « à confirmer » ; vigilance Wagner
+(§48) inchangée.
+
+Vérification Chromium réel : 0 erreur console, 0 groupe imbriqué,
+0 chevauchement, 264 nœuds, SVG complet (129 barres de mariage,
+111 verticales, 55 pointillés), largeur 20 738 px. Régression
+Henri : intervalle du couple passé à 2 140 px (sous-arbres
+grandis par les nouvelles générations 11-12), Philippine à 0 px
+du milieu de ses parents, Henri à 1 px du milieu du couple.
+Captures relues : branche Scholler (rangées 6-7), Gerold 1650 ×
+Metzger et Kurtz (rangée 12), Heitz × Ott et Lutz × Muller
+(rangée 11), couple Georges Victor × Philippine. `node --check`
+×3 OK, sous-titre « · v69 ».
