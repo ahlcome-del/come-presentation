@@ -182,3 +182,9 @@ Images `FRAD067_0098NUM27400020_007` et `_008` : baptêmes de **février 1692 à
 Enfants notés au passage (marges) : Christianus Brandel (07/02/1692), Anna Maria Beell, Gertrudis Hildt, Matthias Oswald, Joannes Henricus Brach, Maria Elisabetha Leonard ; 1693 : Maria Francisca Kaar, Christina Kirk[?]may, Joannes Adamus Knipper, Joannes Wilhelmus Clemens, Joannes Philippus [?], Maria Eva [?] (mère/fille à vérifier si besoin), Joannes Martinus Paul.
 
 **État des lieux :** le mariage Anstett × Eva Maria « ca. 1691 » (date **tertiaire**, non vérifiée par acte) n'a pas encore été vu — ni dans les pages 1691 du lot 1 (survol), ni en 1692-1693. Possibilités : acte de mariage inline manqué au survol des pages 1691 (à rezoomer), date réelle autre (1693-1695?), ou mariage hors de ce registre. **Suite : continuer les pages (1694…) ; en parallèle, rezoom ciblé des pages 1691 du lot 1 ; recherche « Aal » du portail si disponible = coupe-circuit.**
+
+## 16. Couverture Lorentzen confirmée jusqu'à 1693 (26/12/2026)
+
+Confirmation de l'utilisateur : le registre de Lorentzen est **chronologique** et les images envoyées (_001 à _008) couvrent **complètement 1686 → 1693**. Récapitulatif de ce tronçon : baptêmes 1686-1693 + 3 mariages inline (1687, 1688 ×2) — **aucun Aal/Aals/Ahl, aucun Anstett, aucune Eva Maria Aal**. Ni le mariage « ca. 1691 » ni le baptême « Johann Peter 1692 Drulingen » des sources tertiaires n'y figurent : ces dates/lieux sont donc **non corroborés** (arbres en ligne, pas d'actes).
+
+**Suite (même méthode, ordre chronologique dès 1694)** — repères à guetter : mariage d'Anstett × Eva Maria (si date réelle ≥1694), baptêmes d'enfants Aal (1696-1710), **mariage Anna Elisabetha Aal × Nickel Heckel 27/11/1708**, **baptême Johann Martin Aal 05/02/1710 à Berg**. Si rien d'ici ~1712, réévaluer : autre volume/registre (Lorentzen tome suivant, ou baptêmes catholiques de Weyer 1689-1695 jamais envoyés).
