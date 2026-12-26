@@ -955,3 +955,16 @@ Rattachés dans `PAR` (descendance directe, placement automatique) ; panneaux :
 dracos60/straric (Jean Georges), dracos60 (Madeleine), pascal67320 (Georg 1776),
 pascnoss (Georges 1777). Reste navigateur : actes AD67 de Siewiller (liens sur les
 fiches dracos60 : naissance Georges 1843 acte n°5, mariage 1836, décès 1844 4 E 467/6).
+
+---
+
+## 38. Correctif v53 — Juliette Baillot : le placement « bout de rangée » (v51) était pire
+
+Simulation du layout (largeurs CSS réelles, `placeTree` + contour) : en rangée 5,
+les couples directs sont distants de 1000 à 3000 px (leurs ascendants des rangées
+6-13 étalent l'arbre) ; Albert et Marie Louise Baillot sont eux-mêmes séparés par
+1171 px. Le placement v51 (bout droit, après Stahl) donnait un bus pointillé de
+**2733 px** traversant tout l'arbre — d'où le bug toujours visible signalé par
+l'utilisateur. Correctif v53 : Juliette placée **juste à droite de sa sœur**
+(`baillot` + 30 px), bus ramené à ~245 px vers la barre Charles Jules × Marie
+Pierson, directement sous Marie Louise. Le `sideBus` de v51 est conservé.

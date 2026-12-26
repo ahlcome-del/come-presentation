@@ -933,19 +933,11 @@
       addIv(r, anchor, anchor + W);
       rowRight[r] = Math.max(rowRight[r] || 0, anchor + W);
     });
-    // v51 : Juliette Baillot (rangée 5 pleine au centre) — placée en bout droit
-    // de sa rangée, après le dernier groupe ; reliée en pointillés dans draw().
-    (function () {
-      const r = rowOf('juliette-leonie-baillot');
-      let maxR = -Infinity;
-      inv.querySelectorAll('.grp').forEach(g => {
-        if (g.dataset.grp === 'juliette-baillot') return;
-        g.querySelectorAll('.node').forEach(n => {
-          if (rowOf(n.id) === r && CX[n.id] !== undefined) maxR = Math.max(maxR, CX[n.id] + nw(n.id) / 2);
-        });
-      });
-      CX['juliette-leonie-baillot'] = maxR + SGAP + nw('juliette-leonie-baillot') / 2;
-    })();
+    // v51/v53 : Juliette Baillot — placée juste à droite de sa sœur Marie Louise
+    // (rangée 5 très étalée : les couples directs y sont distants de 1000-3000 px,
+    // un bout de rangée l'éloignait de sa famille avec un bus de ~2700 px) ;
+    // reliée en pointillés dans draw() vers la barre de ses parents, juste sous sa sœur.
+    CX['juliette-leonie-baillot'] = CX['baillot'] + nw('baillot') / 2 + SGAP + nw('juliette-leonie-baillot') / 2;
     // apply: position groups (and couple gaps) from node centres
     inv.querySelectorAll('.grp').forEach(g => {
       const ns = [...g.querySelectorAll('.node')];
