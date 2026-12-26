@@ -2948,3 +2948,49 @@ Catherine Jung, Christine Pierson (1802), Anna Magdalena Untereiner
 Audits Chromium : 595 nœuds, rangées 1–33, **0 chevauchement**, **0 trait
 traversant**, **0 flottante**, `PAGEERRORS []` ; PAR = 330. Sauvegarde v96 :
 `/tmp/arbre-v96-backup.html` (= commit `46e8918`).
+
+## §85 — v98 : branche gauche de René Ahl — cinq couples gen.10/11 retrouvés (605 pers., 33 gén.)
+
+Sur demande : ratissage concentré sur la branche gauche de René Jacques Ahl
+(sosa 4, fils de Jacques Ahl 1913 × Anne Collin) — 133 ancêtres directs,
+66 racines avant cette salve. Cinq filiations complètes confirmées par fetch
+(détails dans les fiches) :
+
+- **gen.10 : Joseph Collin (ca1745–1774) × Marie Anne Jacquemin (ca1736–1774)**,
+  parents de Marie Anne Collin (arbre jstm1944 ; mariage des parents
+  02/05/1768 Neubois, mariage de Marie Anne avec Mathieu Collin 25/03/1796).
+- **gen.11 : Jean Dominique Jacquemin (ca1690–1762) × Anne Biegel (1692–1755)**,
+  parents de Marie Anne Jacquemin (jstm1944).
+- **gen.11 : Johann Joseph Eulert (ca1694–1769) × Anna Catharina Dintinger
+  (ca1698–1768)**, parents d'Anne Marie Eulert (arbre romer ; Anna-Maria
+  °08/01/1733 †31/05/1809 Berg, m.1764 Mathias Freund).
+- **gen.11 : Mathias Kieffer (1696–) × Christine Kientz (1697–)**, parents
+  d'Odile Kieffer (arbre ddbus91 ; Odile °13/03/1731 Blienschwiller,
+  m.09/09/1755 François Mathias Lentz).
+- **gen.11 : Bartholomé Ulrich (1715–1783) × Marie Barbe Witz (1722–1766)**,
+  parents d'Anne Marie Ulrich (arbre pf1969, fiche de Marie Zimmermann).
+
+Mise en place par décalages en chaîne (+ `sideBus` pour les enfants
+décentrés, technique v96/v97) : gen.10 Nicolas Collin père −229, couples
+Lentz/Mey/Origas +458 ; gen.11 cluster Hirschland (Grossmann/Wetzstein/
+Hans Nickel Schmidt) −229, couples Schmidt Jacob/Burr +458, couple Origas
++229 ; nouveaux couples insérés dans les espaces libérés (gen.11 : grand
+trou 3845–6065 et trou 7597–10089).
+
+Impasse documentées de cette salve (ne pas refaire) : Marie Elisabeth
+Dormeyer (aucun résultat), Dominique Durst × Catherine Müller (couple
+confirmé chez dirmark via Joseph 1836, mais contradiction possible avec
+notre Adélaïde °1842 Dieffenbach — non rattaché sans acte), Marguerite
+Klein × Martin Ahl, Madeleine Weidmann, Anna Maria Gerber × Jean Michel
+May, Rosa Kieffer (parents de Wendelin déjà acquis, pas ceux de Rosa),
+Sébastien Wendling × Catherine Manger, François Antoine Schaeffer ×
+Anne Marie Marcot, Nicolas Kehrer × Catherine Meyer (couple confirmé
+chez jjma, parents absents), Anne Marie Rauscher, Eve Marguerite Scheurer
+(l'épouse reste « X » chez OTT-MASSON), Nicolas Collin de Dieffenbach
+(Vaudémont = homonyme écarté), Jean Jacques Mey × Catherine Rockenburger,
+Sophie Marcot, Jean Pierre Louis × Anna Egly (homonymes auvergnats).
+
+Audits Chromium : 605 nœuds, rangées 1–33, **0 chevauchement**, **0 trait
+traversant**, **0 flottante**, `PAGEERRORS []` ; PAR = 335. Captures des
+zones décalées visionnées (Collin/Lentz/Mey/Origas, Hirschland/Eulert,
+Ulrich). Sauvegarde v97 : `/tmp/arbre-v97-backup.html` (= commit `9a707f9`).
