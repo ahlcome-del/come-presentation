@@ -118,7 +118,7 @@
       position: relative;
       background: radial-gradient(circle at 20px 20px, #e9e2d6 1px, transparent 1px);
       background-size: 24px 24px;
-      border-bottom: 2px solid var(--border);
+      border-bottom: none;   /* v57 : ligne beige sous l'arbre supprimée (demande utilisateur) */
       cursor: grab;
       user-select: none;
     }
@@ -573,7 +573,7 @@
       body.tree-only { overflow: visible !important; }
       body.tree-only header, header { display: block !important; }
       header.legend-hidden .legend { display: flex !important; }
-      body.tree-only .tree-viewport { height: auto !important; min-height: 0 !important; border-bottom: 2px solid var(--border); }
+      body.tree-only .tree-viewport { height: auto !important; min-height: 0 !important; border-bottom: none; }
       #treeFloatBar { display: none !important; }
     }
 </style>
@@ -684,6 +684,7 @@
   const readout = document.getElementById('zoomReadout');
   let scale = 1, tx = 0, ty = 0;
   const MIN = 0.03, MAX = 2.5;
+  let minScale = MIN;   // v57 : plancher de zoom = échelle « tout l'arbre à l'écran » (fixé par fitAll/fitToScreen)
   const GAP = 16, COLGAP = 56;
 
   function layout() {
@@ -1139,7 +1140,8 @@
     const w = bb.x2 - bb.x1, h = bb.y2 - bb.y1;
     const vw = viewport.clientWidth;
     // fit to width, and make the viewport tall enough to show the whole tree (no cut)
-    scale = Math.max(MIN, Math.min(1.1, (vw - 8) / w));
+    minScale = Math.max(MIN, Math.min(1.1, (vw - 8) / w));   // v57 : dézoom bloqué ici (arbre entier, ~4 px de marge latérale)
+    scale = minScale;
     contentH = h;   // v44 : hauteur exacte mesurée (bounds) — syncViewportHeight la suit ensuite au zoom
     viewport.style.height = Math.ceil(h * scale + 16) + 'px';
     viewport.style.minHeight = '0px';
@@ -1156,7 +1158,7 @@
     apply();
   }
   function zoomAt(factor, cx, cy) {
-    const newScale = Math.max(MIN, Math.min(MAX, scale * factor));
+    const newScale = Math.max(minScale, Math.min(MAX, scale * factor));
     const ratio = newScale / scale;
     tx = cx - (cx - tx) * ratio;
     ty = cy - (cy - ty) * ratio;
@@ -1191,7 +1193,7 @@
       const vr = viewport.getBoundingClientRect();
       const cx = (e.touches[0].clientX + e.touches[1].clientX) / 2 - vr.left;
       const cy = (e.touches[0].clientY + e.touches[1].clientY) / 2 - vr.top;
-      const ns = Math.max(MIN, Math.min(MAX, pinchScale * dist(e.touches) / pinchDist));
+      const ns = Math.max(minScale, Math.min(MAX, pinchScale * dist(e.touches) / pinchDist));
       const ratio = ns / scale;
       tx = cx - (cx - tx) * ratio; ty = cy - (cy - ty) * ratio; scale = ns;
       apply();
@@ -1242,7 +1244,8 @@
     const w = bb.x2 - bb.x1, h = bb.y2 - bb.y1;
     const vw = viewport.clientWidth, vh = viewport.clientHeight;
     if (!w || !h || !vw || !vh) return;
-    scale = Math.max(MIN, Math.min(1.1, (vw - 8) / w, (vh - 8) / h));
+    minScale = Math.max(MIN, Math.min(1.1, (vw - 8) / w, (vh - 8) / h));   // v57 : dézoom bloqué à l'arbre entier visible
+    scale = minScale;
     tx = (vw - w * scale) / 2 - bb.x1 * scale;
     ty = (vh - h * scale) / 2 - bb.y1 * scale;
     apply();

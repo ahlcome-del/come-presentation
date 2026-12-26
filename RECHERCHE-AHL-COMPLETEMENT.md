@@ -1013,3 +1013,19 @@ mère, ancêtres inclus) sont **disjoints**. Simulation (algorithme contour,
 largeurs réelles) : Untereiner ↔ Marie Anne Noël en génération 9 = **224 px** ;
 largeur totale ≈ 16 400 px (moins qu'en v55 : 17 148 px). Les rameaux d'une même
 couleur gardent l'écart de base de 44 px. `SIDE` (collatéraux) inchangé à 64.
+
+---
+
+## 42. Ligne beige supprimée + dézoom bloqué à l'arbre entier (26/12/2026, v57)
+
+À la demande de l'utilisateur :
+- **Ligne beige sous l'arbre supprimée** : c'était le `border-bottom: 2px solid
+  var(--border)` (#d5cab8) du `.tree-viewport` (et sa variante `@media print`) —
+  mis à `none`.
+- **Dézoom maximal bloqué** : `minScale` (initialisé à l'ancien `MIN = 0.03`)
+  est fixé à chaque ajustement écran — mode normal : `(vw-8)/largeur` (tout
+  l'arbre en largeur, ~4 px de marge par côté, la hauteur du viewport suit) ;
+  plein écran : `min((vw-8)/l, (vh-8)/h)` (arbre entier visible, la hauteur
+  limite sur écran 16:9 vu l'arbre très large). `zoomAt` (molette/boutons) et le
+  pincement tactile utilisent `Math.max(minScale, …)` au lieu de `MIN`.
+  Le zoom avant reste libre jusqu'à 250 %.
