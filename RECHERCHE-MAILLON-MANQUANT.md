@@ -1,0 +1,56 @@
+# Maillon manquant Côme Ahl ↔ Louis VI — recherche exhaustive à distance
+
+> Mise à jour : 26/12/2026. Question : quel acte relie la ligne d'Anstett Ahl × Eva Maria (Berg, génération 11 de Côme) à la branche Balliet/Hahn descendante de Louis VI (Abraham Balliet × Susanne Catherine Hahn, génération 11) ?
+> Règle inchangée : aucun lien ajouté à l'arbre sans acte ou ≥ 2 sources indépendantes concordantes.
+
+## 1. Ce que la recherche à distance a établi de nouveau
+
+### 1.1 La famille d'Anstett est plus complète qu'on ne pensait
+Arbres Geneanet **nastja83** (Anastasia SCHMIDT) et **pilif57** (Philippe SCHALBART, qui copie nastja83) — source amont unique : arbre FamilySearch « Anstaet or Augustin Ahl or Aal » + Filae, cités en sources par nastja83 :
+
+| Enfant d'Anstett Aal × Eva Maria | Dates / faits |
+|---|---|
+| Johann Peter Ahl | né en 1692 à **Drulingen**, charpentier, † 03/12/1748 à Dehlingen ; marié le 02/11/1717 à Drulingen à Maria Magdalena Ackermann |
+| X Aal | 1696-1708 |
+| X Aal | † 1708 |
+| Catharina Barbara Aals | 1706-1716 |
+| Anna Margretha Aal | 1708-1717 |
+| Johann Martin Aal | 05/02/1710 Berg – 1781 ; marié le 30/11/1734 à Anna Christina Bauerlin, puis le 25/10/1746 à Anna Maria Rauch (1713- ) → Martin Ahl (1751) |
+
+- Mariage Anstett × Eva Maria : **vers 1691 à Berg** (les deux arbres). Eva Maria : **1670-1753**, inhumée le 05/04/1753 à Berg. **Nom de naissance « ? » dans nastja83, « - » dans pilif57, absent aussi de l'arbre FamilySearch source.**
+- Anstett : 1666 Berg – † 25/09/1740 (inhumé 27/09/1740), 74 ans.
+
+### 1.2 Anna Elisabetha Aal (dmw + romer) — la fille aînée probable
+- **dmw** (« Nos racines et notre histoire ») : Anna Elisabetha Aal, née avant 1692 à Berg, † 23/02/1716 à Berg ; mariée le 27/11/1708 à Berg à Johann Nickel Der Alte Heckel (ca 1675-1750) ; enfants Andreas (1708-1776) et Peter (1711-1795). **Aucun parent affiché.**
+- **romer** (Robert MERTZ) : même personne, source citée « reg luth Berg - AD Strasbourg » pour le mariage et le décès ; enfants Hans Peter (1711-1785), Michael (ca 1716-1776), Johann Theobald (1716- ). **Aucun parent affiché non plus.**
+- Elle **n'apparaît pas** dans la fratrie nastja83 (6 enfants) — soit nastja83 est incomplet, soit elle n'est pas fille d'Anstett. Chronologie compatible avec une fille aînée (naissance ~1691-1692, mariage 1708).
+- Geneanet indexe **deux relevés CG Alsace - Mariages** (accès Premium) où Anstett Aal figure comme **parent** : n° **330753** (1675-1725) et n° **330819** (1700-1750). Le format de ces relevés comprend les champs « Père époux » / « Père épouse ». Le n° 330753 correspond très probablement au mariage du 27/11/1708 (Anna Elisabetha Aal × Nickel Heckel) et le n° 330819 à un mariage d'enfant d'Anstett (1717 ou 1734/1746). **Ce sont les deux actes indexés les plus prometteurs.**
+
+## 2. Hypothèses Balliet/Hahn éliminées par les sources
+
+Trois arbres indépendants concordants pour la fratrie de Jacob Balliet × Anna Francesca Fruibeau (mariés 1671 Burbach) : **myseal** (4 enfants), **palaval** (8 enfants), **bombill** (voir rapport complet). Maria (1676, × Johannes Deller selon palaval ; myseal : mariée 1690 sans descendance relevée), Anna Johannetta (1678-1750, mariée 1699, 10 enfants), Hans Nickel/Johann Nikolaus (1680-1745), Anna (1682), Stephan (1682-1742), Nicolas (1684), Abraham (1684), Johannes (1684). **Aucune Eva Maria.** L'hypothèse « Eva Maria = fille de Jacob Balliet » est écartée en l'état des sources.
+
+Enfants d'Abraham Balliet × Susanne Catherine Hahn (mypalaval 10 enfants ; myseal 6) : Samuel (1709-1785, palaval seul), Elisabeth (1713, × Johannes Koch le 13/01/1737 à Rauwiller, 8 enfants), Johann Jacob (1716, × Maria Elisabetha Herrmann le 25/11/1738 à Rauwiller, sans descendance myseal), **Eve/Maria Eva (12/05/1718-03/04/1794 Schalbach, × Johann Adam Martzolff vers le 05/06/1736 à Wintersbourg)**, Anna Magdalena (1720, non mariée selon myseal), Anna Elisabetha (1722-1790, × Johann Heinrich Blaes le 14/02/1746 à Rauwiller), Maria (1726-1786, palaval), Joseph (1729-1804, émigré), Maria Susanna (1732, palaval). **Aucun ancêtre de Côme dans cette fratrie.**
+
+Côté Hahn : Johann Jacob Hahn (ca 1657-1723, aubergiste à Fleisheim) × Maria Elisabetha Vautrin (03/02/1673, Kirrberg) — **Susanne Catherine (ca 1683-1777) est la seule enfant relevée** (myseal, source Bmartine11). « Anne Eve », fille mentionnée sur la carte de l'arbre, = Eve/Maria Eva Balliet (1718), homonyme déjà écartée.
+
+### La piste Martzloff a été suivie jusqu'au bout (3 générations)
+Maria Eva Balliet × Johann Adam Martzolff (?1715 Metting – 1764 Schalbach) → Maria Elisabetha Martzolff (1737-1780, × Johannes Jacob Schmidt 1774 à Rothbach, fille Anna Catherina Schmidt 1779-1844) et Stephan Etienne Martzloff (29/09/1753 Wintersbourg – 01/01/1813, × Katharina Heihmann le 17/07/1792 à Hangviller) → **Maria Elsa Martzloff (11/09/1794 Schalbach – 21/12/1875 Harskirchen, × Johann Georg Lang le 18/04/1822 à Harskirchen)** → Johann Georges Lang (1823-1897). Aucun de ces conjoints/enfants n'est, dans les sources actuelles, un ancêtre de Côme au surnom connu (Lang, Schmidt 1779 non rattachés). Piste documentée, **non concluante**.
+
+## 3. État du graphe de l'arbre (v110, vérifié le 26/12/2026)
+- Abraham Balliet et Susanne Catherine Hahn ont leurs parents en cartes mais **aucun enfant PAR** : branche pendante, non rattachée à Côme.
+- Les Martzloff **sont** des ancêtres de Côme (Anna Christina Martzloff 1702, gen. 11 → Hans Jacob Martzloff gen. 12 → Hänsel gen. 13 → Wolff gen. 14), mais par la ligne Schmidt de Hirschland — aucun lien de sang démontré avec Maria Eva Balliet.
+- Épouses/époux ancêtres de Côme **sans parents connus** aux générations utiles : Eva Maria (gen. 11), Anne Marie Rauscher (gen. 10, née vers 1713), Marguerite Klein (gen. 9, vers 1753-1803), Maria Catharina Quirin (gen. 11), Johann Paulus Grossmann (gen. 11), Jean Michel Engelmann (gen. 11). Le maillon, s'il existe, passe nécessairement par l'identification des parents de l'un d'eux.
+
+## 4. Sources distantes épuisées (26/12/2026)
+Geneanet arbres : nastja83, pilif57, dmw, romer, myseal, palaval (+ bombill en session précédente) — **le nom de naissance d'Eva Maria est inconnu (« ? ») dans toutes** ; Geneanet fonds/archives : relevés CG Alsace Premium (n° 330753 et 330819) ; FamilySearch : arbre agrégé identique, site bloqué sans cookies ; Ancestry/MyHeritage/Filae : résultats indexés sans l'acte ; webtrees public (webgo24) : injoignable ; Gen-Roms « Krummes Elsass » : DVD commercial (liste de patronymes seule en ligne) ; bases bénévoles (routes de généalogie alsacienne, forums) : aucune entrée Aal/Berg ; portails Archives67, archives.bas-rhin.fr, archives57.com : **bloqués depuis la sandbox** (protection anti-bot Anubis / visionneuse JavaScript), alors qu'ils sont consultables normalement depuis un navigateur en France.
+
+## 5. Les actes qui décideront — dans l'ordre
+1. **Geneanet Premium (immédiat)** : relevés CG Alsace - Mariages **colgnecmcgalsacem #330753** et **#330819** — champs « Père épouse / Père époux » : confirment ou infirment qu'Anna Elisabetha Aal (1708) est fille d'Anstett, et identifient le second mariage.
+2. **Archives67 (navigateur)** — registre luthérien de **Berg** (cité par romer : « reg luth Berg - AD Strasbourg ») : baptêmes 1692-1710 des enfants d'Anstett (la mère y est nommée, parfois avec son lieu d'origine), mariage du 27/11/1708 (parents de la mariée), sépulture d'Eva Maria le 04/04/1753 (âge, veuve de qui, origine éventuelle), sépulture d'Anstett le 25/09/1740.
+3. **Archives67** — **Weyer, BMS 1680-1720, 3 E 528/1** (ARK : https://archives67.alsace.eu/ark:/78665/2122509) : mariage vers 1691 (Berg était annexe de Weyer) ; **Drulingen** : baptême de Johann Peter Ahl en 1692.
+4. **Brochures CGA** : tables de mariages Berg-Thal de J.-P. Kaminske (IDF 1037 J) ; reconstitution des familles de Berg 1698-1942 (Cercle de Saint-Avold, B 161).
+5. **Archives57 (navigateur)** — Schalbach, Burbach, Fleisheim : fratries Hahn et Vautrin complètes, enfants Balliet (Johann Nikolaus, Anna Johannetta mariée en 1699 — conjoint et enfants à relever), pour épuiser les hypothèses de cousine.
+
+## 6. Demande type pour le forum du Cercle Généalogique d'Alsace (entraide)
+« Recherche mariage vers 1691 à Berg (67) : Anstett Aal/Aals/Ahl, charpentier, né vers 1666 à Berg, † 25/09/1740 à Berg, × Eva Maria (1670-1753). Je cherche son nom de naissance et ses parents, ainsi que le baptême de sa fille présumée Anna Elisabetha Aal (mariée le 27/11/1708 à Berg à Johann Nickel Heckel). Relevés Berg luthérien / Weyer 3 E 528/1, tables Kaminske Berg-Thal. Merci d'avance. »
