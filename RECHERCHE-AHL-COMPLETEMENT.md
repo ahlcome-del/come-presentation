@@ -1320,3 +1320,28 @@ transcription incluse) ; lien fiche Geneanet inchangé.
 mortes — lier désormais les portails actuels (67/68 Alsace, 57 Moselle) avec
 cote + page dans la note, et mettre la transcription quand elle est connue.
 240 personnes inchangées, `node --check` ×3 OK, sous-titre « · v65 ».
+
+---
+
+## 51. Gerold « toujours à 15 000 km » : déplacement dans le vide du couple (26/12/2026, v66)
+
+Le resserrement v63 (gain ~180 px) n'a pas suffi : la file de 7 cartes à
+droite de Philippine restait hors de l'arbre. Nouvelle analyse : le couple
+**Georges Victor × Philippine** laisse un **vide de ~1 792 px entre leurs
+cartes** en rangée 6 (`SEP[henri]` = 2 007 px — leurs ascendants respectifs
+sont très écartés), alors que la rangée 6 est pleine de directs partout
+ailleurs (simulation : aucun autre espace ≥ carte). Le SVG des liens est
+derrière les cartes (`z-index` 0 < 1) : la barre du couple sera masquée
+derrière les cartes collatérales, visible dans les interstices.
+
+Correctif v66 : chaîne retournée **vers la gauche**, serrée contre
+Philippine dans ce vide — Henri, Catherine, Georges (couple), Marguerite,
+Jacques, Auguste, Jeannette. Jeannette finit à **189 px** du bord droit de
+Georges Victor ; largeur totale revenue à **18 418 px** (celle des directs,
+plus de dépassement à droite) ; **0 chevauchement** (simulation complète).
+`sideBus` inchangés : le bus court maintenant sous le bloc, au centre de
+l'arbre, vers la barre des parents (gén. 7). Défaut mineur accepté : la
+verticale de Henri (milieu de la barre du couple, `mx`) passe à ~20 px dans
+le bord gauche de la carte Marguerite (masquée derrière, elle émerge
+au-dessus) — l'alignement parfait aurait exigé de coller Jeannette à
+Georges Victor. 240 personnes inchangées, `node --check` ×3 OK.
