@@ -610,7 +610,7 @@
 <body>
 <header id="siteHeader">
 <h1>Arbre généalogique — Branche paternelle AHL</h1>
-<p class="subtitle">240 personnes · 13 générations · v67</p>
+<p class="subtitle">240 personnes · 13 générations · v68</p>
 <div class="legend legend-light" id="legend">
 <span class="legend-item"><span class="swatch swatch-root"></span> ★ Moi</span>
 <span class="legend-item"><span class="swatch swatch-found"></span> Trouvée en ligne</span>
@@ -1037,18 +1037,22 @@
     // un bout de rangée l'éloignait de sa famille avec un bus de ~2700 px) ;
     // reliée en pointillés dans draw() vers la barre de ses parents, juste sous sa sœur.
     CX['juliette-leonie-baillot'] = CX['baillot'] + nw('baillot') / 2 + SGAP + nw('juliette-leonie-baillot') / 2;
-    // v66 : fratrie Gerold (gén. 6) placée dans le vide entre Georges Victor et Philippine
-    // (leur couple est étalé sur ~2 000 px par leurs ancêtres respectifs ; la rangée 6 est
-    // pleine de directs ailleurs) — serrée contre Philippine, à gauche, bus court vers leurs
-    // parents (gén. 7). Remplace la file à droite de Philippine (v60/v61, trop éloignée).
-    // Simulation : bloc de 7 cartes dans ~1 790 px de vide, 0 chevauchement.
-    CX['henri-gerold-1865'] = CX['philippine-gerold'] - nw('philippine-gerold') / 2 - 14 - nw('henri-gerold-1865') / 2;
-    CX['catherine-scholler'] = CX['henri-gerold-1865'] - nw('henri-gerold-1865') / 2 - 14 - nw('catherine-scholler') / 2;
-    CX['georges-gerold-1849'] = CX['catherine-scholler'] - nw('catherine-scholler') / 2 - 14 - nw('georges-gerold-1849') / 2;
-    CX['marguerite-gerold-1858'] = CX['georges-gerold-1849'] - nw('georges-gerold-1849') / 2 - 14 - nw('marguerite-gerold-1858') / 2;
-    CX['jacques-gerold-1852'] = CX['marguerite-gerold-1858'] - nw('marguerite-gerold-1858') / 2 - 14 - nw('jacques-gerold-1852') / 2;
-    CX['auguste-gerold'] = CX['jacques-gerold-1852'] - nw('jacques-gerold-1852') / 2 - 14 - nw('auguste-gerold') / 2;
-    CX['jeannette-nanette-gerold'] = CX['auguste-gerold'] - nw('auguste-gerold') / 2 - 14 - nw('jeannette-nanette-gerold') / 2;
+    // v68 : fratrie Gerold (gén. 6) à droite de Philippine, hors de l'intervalle du couple.
+    // v66/v67 l'avait rangée dans le vide entre Georges Victor et Philippine : illisible —
+    // le couple disparaissait dans la file et la verticale de Henri (milieu du couple)
+    // tombait au milieu des cartes collatérales (« tous collés, on ne sait plus qui sont
+    // les parents de Henri » — retour utilisateur). L'intervalle reste vide : la barre de
+    // mariage et la verticale de Henri s'y lisent nettement. À droite de Philippine la
+    // place est libre (aucun direct en rangée 6 par-delà) ; le bug d'imbrication v67
+    // réparé, la file se pose juste après sa carte (bus pointillés vers la barre de ses
+    // parents, gén. 7, dont le centre est Philippine). Écart SGAP (44) entre cartes.
+    CX['henri-gerold-1865'] = CX['philippine-gerold'] + nw('philippine-gerold') / 2 + SGAP + nw('henri-gerold-1865') / 2;
+    CX['georges-gerold-1849'] = CX['henri-gerold-1865'] + nw('henri-gerold-1865') / 2 + SGAP + nw('georges-gerold-1849') / 2;
+    CX['catherine-scholler'] = CX['georges-gerold-1849'] + nw('georges-gerold-1849') / 2 + SGAP + nw('catherine-scholler') / 2;
+    CX['marguerite-gerold-1858'] = CX['catherine-scholler'] + nw('catherine-scholler') / 2 + SGAP + nw('marguerite-gerold-1858') / 2;
+    CX['jacques-gerold-1852'] = CX['marguerite-gerold-1858'] + nw('marguerite-gerold-1858') / 2 + SGAP + nw('jacques-gerold-1852') / 2;
+    CX['auguste-gerold'] = CX['jacques-gerold-1852'] + nw('jacques-gerold-1852') / 2 + SGAP + nw('auguste-gerold') / 2;
+    CX['jeannette-nanette-gerold'] = CX['auguste-gerold'] + nw('auguste-gerold') / 2 + SGAP + nw('jeannette-nanette-gerold') / 2;
     // apply: position groups (and couple gaps) from node centres
     inv.querySelectorAll('.grp').forEach(g => {
       const ns = [...g.querySelectorAll('.node')];

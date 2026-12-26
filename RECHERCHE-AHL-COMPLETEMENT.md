@@ -1386,3 +1386,35 @@ Henri→couple, Georges Victor→Jean Georges×Madeleine,
 Philippine→Georges Jacques×Barbara, pointillés de la fratrie vers la
 barre des parents — tout est présent. `node --check` ×3 OK,
 sous-titre « · v67 ».
+
+---
+
+## 53. Fratrie Gerold sortie de l'intervalle du couple : Henri redevient lisible (26/12/2026, v68)
+
+Après la réparation v67, retour utilisateur : « ils sont tous collés et
+maintenant on ne sait plus qui sont les parents de henri Untereiner ».
+Le déplacement v66/v67 était techniquement sans chevauchement, mais
+visuellement mauvais : la file de sept cartes collatérales remplissait
+l'intervalle Georges Victor × Philippine, la barre du couple passait
+derrière les cartes, et la verticale de Henri arrivait au milieu de cette
+file. On ne distinguait plus le couple direct des frères et sœur de
+Philippine.
+
+Correctif v68 : la fratrie Gerold de génération 6 repart **à droite de
+Philippine**, dans l'ordre Henri Gerold, Georges Gerold × Catherine
+Scholler, Marguerite, Jacques, Auguste, Jeannette, avec l'écart `SGAP`
+(44 px) entre cartes. Le bug d'imbrication HTML réparé en v67, cette file
+se pose désormais immédiatement après la carte de Philippine au lieu
+d'être rejetée loin à droite. L'intervalle du couple reste vide : barre de
+mariage horizontale, verticale de Henri au centre, verticales de Georges
+Victor et Philippine vers leurs propres parents redeviennent évidentes.
+
+Vérification Chromium réel : 0 erreur console, 0 groupe imbriqué,
+0 chevauchement ; Georges Victor–Philippine = 2007 px (`gap` du groupe
+1792,25 px) ; Philippine à 0 px du milieu de Georges Jacques × Barbara ;
+Henri à 1 px du milieu du couple ; fratrie à droite de Philippine avec
+44 px entre cartes ; largeur totale 19747,3 px ; SVG complet
+(117 barres de mariage, 105 verticales, 43 pointillés). Capture centrée
+sur Henri, Georges Victor, Philippine et la fratrie relue et conforme.
+240 personnes inchangées, `node --check` ×3 OK, sous-titre « · v68 ».
+
