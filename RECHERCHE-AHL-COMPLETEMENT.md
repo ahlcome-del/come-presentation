@@ -852,3 +852,35 @@ nouvelle personne du programme, v49).
 Messages aux 4 propriétaires (§21) : cathydeaubonne (acte décès Marie Louise Baillot ?),
 vero67220 (source des années 1959/1972 et 1888 Stahl ?), jeannellep (fiche Anne 1915 :
 Fonck/Leclère ?), pascnoss/pfeiffer27 (actes Siewiller de Georges Victor × Philippine ?).
+
+---
+
+## 35. Décision utilisateur (26/12/2026) — l'arbre vero67220 est déclaré 100 % fiable (v50)
+
+« l'arbre Vero67220 est 100% fiable » (utilisateur, 26/12/2026). Conséquences
+appliquées en v50, au-dessus des doutes consignés en §32/§34 (l'historique reste) :
+
+- **Marie Louise Baillot †1972 : retenu.** Source : vero67220, arbre familial
+  déclaré fiable à 100 %. Le négatif INSEE exhaustif (Baillot/Mohrbach 1970-1985,
+  `bd=1889`) est relevé comme omission probable du fichier des années 1970 ;
+  l'acte de décès (Talange/Metz) ne serait plus qu'une confirmation d'état civil.
+- **Marie Stahl née en 1888 : retenu.** La candidate INSEE Marie Madeleine Stahl
+  (Siewiller 31/07/1892 †1977 Metz acte 1814) devient une **homonyme écartée** ;
+  le panneau est reformulé en ce sens. L'acte de mariage de Siewiller du
+  19/08/1912 reste la confirmation d'état civil attendue.
+- **Albert Mohrbach †1959** : date des cartes inchangée, désormais sourcée
+  explicitement « arbre familial vero67220 » sur la carte.
+- Cohérence générale : les dates vero67220 d'Henri (1888-1966), Lucie (1916-2014)
+  et Robert (1914-1977) concordent avec les recoupements INSEE déjà intégrés.
+
+**Limite maintenue** : fiabilité ≠ exhaustivité. vero67220 ne liste que Robert
+comme enfant d'Albert × Marie Louise, cathydeaubonne ne liste que René — les deux
+arbres peuvent être exacts sur ce qu'ils énoncent sans être complets ; on ne conclut
+donc ni « enfant unique » ni fratrie fermée. Les tables décennales de Talange
+(checklist §34, point 4) gardent leur utilité pour la fratrie complète.
+
+### Modifications arbre (v50)
+
+Carte Baillot (mention de source + fait réécrit), carte Stahl (fait ajouté),
+carte Albert (source du †1959), panneaux Baillot (×2 notes) et Stahl (candidate
+→ homonyme écartée). Aucune date changée ; vérifs : `node --check` ×3.
