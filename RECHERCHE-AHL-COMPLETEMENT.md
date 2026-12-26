@@ -3037,3 +3037,12 @@ Retour utilisateur : l'ordinateur ralentit pendant les déplacements dans l'arbr
 - Correctif : pendant le pan, `apply()` ne touche plus que le `transform` ; `--lw`, le readout, la hauteur du viewport et les classes LOD ne se recalculent que si le zoom a changé (`lastScale`). La hauteur du viewport est resynchronisée en fin de geste (`mouseup`/`touchend`). Déplacements coalescés en un `requestAnimationFrame` (`scheduleApply`) pour souris, molette et tactile. `#stage` en `will-change: transform`, transition retirée des `.node`.
 - Rendu à faible zoom (LOD par `visibility` — géométrie inchangée) : < 20 % masque faits et badges ; < 8,5 % masque en plus détails, métiers et rôles (seul le nom subsiste) et coupe les ombres de cartes. Plafond `--lw` abaissé de 10 à 8 (traits un peu plus fins à très faible zoom).
 - Mesures (Chromium headless, déplacement simulé au zoom d'ajustement, mêmes conditions) : avant — 73 frames, p95 66,7 ms, 28 frames > 34 ms ; après — 153 frames, p95 16,8 ms, 0 saccade. Audits : OVERLAPS 0, extrémités flottantes 0, PAGEERRORS []. Captures à 5 % avant/après : intérieur des cartes débarrassé du micro-texte, structure lisible en carte.
+
+
+## §89 — v102 : encadrement des cartes grossissant au dézoom (617 pers., 33 gén.)
+
+Retour utilisateur : grossir aussi l'encadrement des cartes à grand dézoom, sans surcharger.
+
+- À 3–5 %, la bordure fixe de 1,5 px, rendue à ~0,07 px, disparaissait : les cartes n'étaient plus que des aplats flous.
+- Correctif : variable `--bw = clamp(1/zoom, 1, 16)` posée sur le stage dans `apply()` (seulement quand le zoom change), et anneau intérieur `inset 0 0 0 calc(1.5px * (var(--bw) - 1))` ajouté aux ombres des cartes — règle de base `.node` (couleur `--border`), règle faible zoom `.zl1/.zl2`, et les 8 règles de branche `.node.br-*` (couleur de la branche, liseré supérieur existant conservé). Le plafond 16 borne le rendu à ~1 px à l'écran au zoom d'ajustement (≈4 %) : encadrement visible mais léger. À zoom ≥ 100 %, `--bw` = 1, l'anneau est nul, rendu inchangé. Impact géométrie nul (`box-shadow` n'affecte pas les mesures).
+- Vérifié : calculé DOM au zoom d'ajustement (`--bw` = 16, trois ombres dont l'anneau de branche), captures avant/après à l'ajustement (cartes délimitées, non surchargées) et à 79 % (inchangé) ; audits OVERLAPS 0, PAGEERRORS [].
