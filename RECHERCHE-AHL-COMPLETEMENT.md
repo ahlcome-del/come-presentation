@@ -2774,3 +2774,54 @@ Audits Chromium : 573 nœuds, rangées 1–32, **0 chevauchement**, **0 trait
 traversant**, **0 flottante**, `PAGEERRORS []` (seul non-couvert préexistant
 `ernest-jessel`). Sauvegarde v92 : `/tmp/arbre-v92-backup.html`
 (= commit `380f737`).
+
+## §81 — v94 : ratissage (3e vague) — la famille Bieber de Hirschland aux gen. 12–13 (579 pers., 32 gén.)
+
+Cible : les racines gen. 11–12 (Grossmann, Wetzstein, Strauch, Baillot,
+Marchal) et les épouses gen. 8–10 (Kehrein, Finance, Sutter, Marcot).
+Résultat : la branche Bieber de Hirschland remonte de deux générations
+complètes, les deux épouses gen. 11 « Bieber » — cousines germaines — étant
+filles de deux frères.
+
+### Ajouts (6 cartes)
+
+- **Johann Jacob Bieber (1654–1728) × Anna Ottilia Schmidt (1663–1742)**,
+  gen. 12, parents d'Anna Maria Bieber-Grossmann. Né le 05/11/1654 à
+  Hirschland, † 12/09/1728 à Wolfskirchen ; mariés en 1681 à Hirschland.
+  Source : arbre Geneanet fmuller3 (d'après Filae) — corroboré par Ancestry
+  (Johannes Bieber 1711, fils de Johannes Jacob × Anna Schmidt).
+- **Dietrich Theobald Bieber (1653–1715) × Maria Eve Zenss (v.1660–ap.1750)**,
+  gen. 12, parents de Christina Bieber-Wetzstein (**1687–1761**, mariée en
+  1707 à Johann Martin Wetzstein — dates exactes concordantes dans deux
+  arbres). Laboureur à Hirschland, né le 25/09/1653 à Sarre-Union, † 1715 ;
+  mariés en 1685. ⚠️ Ce n'est **pas** la Christina Anna Bieber (1672–1731)
+  de fmuller3 (fille de Johann Jacob) — les deux Christinas sont cousines.
+  Sources : arbres Geneanet titimary (Marilyn Petermann) et romer (Robert
+  Mertz) ; « Hans Dietrich/Thierry Bieber » des autres arbres (Geni,
+  WikiTree Bieber-73) est le même homme.
+- **Ulrich Simon Bieber (1608–1672) × Anna Eva Weber (1620–1658)**, gen. 13,
+  parents des deux précédents. Mariés en 1648 (à Bockenheim selon WikiTree,
+  après un premier mariage avec Eva Frauel). Filiation de Johann Jacob
+  « incertaine » selon WikiTree (Bieber-762) mais affirmée par fmuller3
+  (Filae) et titimary ; celle de Dietrich Theobald « confiante » (WikiTree
+  Bieber-73). Dates d'Anna Eva selon titimary (WikiTree : v.1625–v.1654).
+  Amont (Johannes Bieber × Aurelia Haber/Willer) trop incertain et
+  contradictoire entre sources : **non intégré** (mur documenté).
+
+Sondes infructueuses de cette vague (notées pour ne pas les refaire) :
+Strauch de Thal-Drulingen (rien) ; Baillot de Talange / Magdeleine François
+(homonymes seulement) ; Rauscher d'Eywiller (cimetière seulement) ;
+**Michel Marchal × Marie Valentin** : la fiche lillou571 (oc=1, enfants
+1735/~1740, aucun parent) ne recoupe pas notre Michel (1702–1771, fille
+née en 1753 à Hagondange) et ne donne de toute façon aucun parent — impasse ;
+**Sophie Marcot** : pitza confirme le mariage de 1783 avec Louis Origas mais
+la fiche reste inaccessible (3 échecs) et l'index ne donne pas ses parents ;
+**Finance** : les « de Finance » vosgiens (genealogie-bisval.net) sont une
+autre famille que notre Marie Anne Finance de Dieffenbach — non intégrés.
+
+Audits Chromium : 579 nœuds, rangées 1–32, **0 chevauchement**, **0 trait
+traversant**, **0 flottante**, `PAGEERRORS []` (seul non-couvert préexistant
+`ernest-jessel`) ; PAR = 322. Capture de contrôle de la zone Bieber
+(gen. 11–13) propre : les deux verticales du couple gen. 13 montent vers
+les deux fils gen. 12 sans croisement. Sauvegarde v93 :
+`/tmp/arbre-v93-backup.html` (= commit `4140d75`).
