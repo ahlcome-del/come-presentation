@@ -1191,3 +1191,39 @@ Lutz génération 11 (Jean Lutz × Anne Marie Muller), Strauch génération 12
 (Jean Strauch × Anne Christine), Bleichner génération 12 (Georges Grégoire
 ca 1635 × Barbara Freyman), Koenigsaecker génération 11 (Jacques × Marie
 Schon, sans dates), Kurtz/Gerold/Metzger génération 12.
+
+---
+
+## 47. Documents reliés aux fiches : audit + 1er lien visionneuse AD67 (26/12/2026, v62)
+
+Demande de l'utilisateur : « si tu as des documents de baptêmes, de l'armée,
+de mariage ou de naissance au nom d'une personne, ajoute le ». Audit du
+panneau `PERSON_DOCS` avant v62 : 52 fiches reliées, 67 liens — 48 arbres
+Geneanet, 7 recherches INSEE décès (Anne acte 109, Jacques acte 97, Robert
+acte 11, Lucie acte 69, Juliette acte 60 + recherches négatives Baillot/Stahl),
+1 fiche Mémoire des Hommes (Albert Joseph Henri Mohrbach, frère de Robert),
+5 listes de pertes allemandes (Ernest Jessel ×2, Viktor et Karl Wendling ×3),
+2 liens photo de Jacques Ahl (1913, fort de Queuleu), 4 liens Saga des
+Untereiner. **Aucun lien direct vers une visionneuse d'archives (AD67/AD57)**.
+
+- **v62** : 1er lien AD67 ajouté au panneau de **Jean André Bleichner** —
+  acte de baptême du 10/07/1678 à Soucht, registre paroissial 1631-1737,
+  AD67 **3 E 434/1, p. 18/75** (URL visionneuse archives.bas-rhin.fr relevée
+  sur la fiche pfeiffer27, relue ce tour ; acte cité « Source certaine »,
+  non lu directement).
+- Fiches re-vérifiées ce tour, actes cités **sans URL visionneuse** (cotes
+  seulement, déjà en fact/note — aucun lien inventé) : Catherine Heitz
+  (décès Berg 10/09/1820, AD67 4 E 29/5 p. 4/7, déclarants Charles Kremer et
+  Georges Koenigsaecker) ; Jean Michel Engelmann (baptêmes de ses enfants
+  Jean Jacques 1724 p. 2/108, Jean 1726 p. 5/108, Nicolas 1729 p. 10/108,
+  AD67 3 E 467/1).
+- **Règle permanente (demandée par l'utilisateur)** : tout document de
+  baptême, naissance, mariage, décès ou armée au nom d'une personne de
+  l'arbre, dès qu'une URL vérifiée est disponible (visionneuse AD, INSEE
+  matchID, Mémoire des Hommes, listes de pertes, photo…), est relié au
+  panneau de la personne. Si l'acte n'est que cité (cote sans URL), seule la
+  mention en fact/note est gardée — jamais d'URL fabriquée de toutes pièces.
+  À appliquer à chaque nouvelle fiche intégrée (relever les URLs des
+  sections Events/Sources) et aux anciennes fiches re-vérifiées.
+
+240 personnes (inchangé), `node --check` ×3 OK, sous-titre « · v62 ».
