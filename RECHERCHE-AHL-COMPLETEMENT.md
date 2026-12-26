@@ -1801,3 +1801,93 @@ fiche) : **Jean Georges Bleichner (1769–1855), maire de
 Siewiller**, cité sur les cartes de son père Jean Georges
 Bleichner (1735) et de sa sœur Anne Marguerite — candidat à une
 carte propre s'il est retrouvé en ligne.
+
+---
+
+## 60. Ratissage massif v75 : +356 cartes, 15 générations (26/12/2026, v75)
+
+Campagne de dépouillement Geneanet (arbre pfeiffer27 principalement,
+batches A à Q, journal de travail tenu au fil des fiches) : fratries
+complètes des fiches déjà en arbre, chaînes grand-parentales,
+oncles/tantes et unions secondes. Intégration : **356 nouvelles
+cartes** (704 personnes, 15 générations), dont les premiers couples
+de génération 15 (Jean Simon × Marie Toussaint, Joseph Dufour ×
+Jeannette Vautrin, Paul Schneider × Eva Schneider) — la rangée 15
+est créée dans la page.
+
+Répartition des ajouts par génération : gén. 5 : +7, 6 : +8, 7 : +13,
+8 : +47, 9 : +52, 10 : +107, 11 : +39, 12 : +40, 13 : +27, 14 : +10,
+15 : +6. Les plus grosses fructifications : fratries Pfeiffer (1734),
+Martzloff (1715), Balliet, Bleichner (1666 et 1698), Heitz (1686),
+Dintinger (Pierre), Leyenberger (Paul), Scholler (Chrétien ×
+Dorothée Engelmann, 8 enfants gén. 6), Untereiner (schéma corrigé :
+Jean ca1654 × Elisabeth Klein, fratrie gén. 10, Jean 1725 × Anne
+Marie Bleichner), Engelmann (Jean Martin 1747), Metzger (Martin
+Pierre), Gerold (Christian 1718 et Jean Martin 1671), Wasserau
+(Jean 1704 × Marie Marguerite Untereiner), Bircker (Jean Mathias
+1705), Baillot (Jules Antoine et Charles Jules, branche Baillot).
+
+Chaînes de rattachement : 490 entrées PAR uniques (203 lignes en
+v74, dont 30 doublons stricts supprimés au passage), 36 nouveaux
+couples `.grp.couple`, 82 appels `sideBus` ajoutés (137 au total),
+356 affectations `BRANCH` (354 Untereiner, 2 Baillot). Le repli sur
+demi-frère/demi-sœur ajouté à l'ancrage générique sert les fratries
+d'unions secondes (Engelmann/Baumgart, Bleichner/Rozenkranz).
+
+Enrichissements de cartes existantes : les trois cartes Frantz
+signalent l'exécution pour sorcellerie à Diemeringen le 20/12/1671
+(Nicolas Frantz, son épouse Anne Elisabeth Jeannette Rub et leur
+fils Nicolas) avec l'écart Rub / « Schönheit (Jenetta) » de la note
+de fiche, non tranché ; écarts signalés sans trancher sur les cartes
+Mathias Pfeiffer (†23/09 vs 28/09/1723), Anne Marie Marguerite
+Bleichner (acte du 07/11/1730 « née en 1700 ») et Marguerite
+Bleichner (alerte Geneanet, mère Wagner ca1650). Les `.occ`
+maire/échevin/aubergiste/laboureur dépouillés (Jacques Balliet,
+Jean Jacques Hahn, Simon et Nicolas Dintinger, André Sins)
+figuraient déjà sur les cartes.
+
+Effet sur les filtres (Chromium) : « Probable » passe de 30 à
+**54 cartes** (badge seul) ; « Notables » de 8 à **10** (Jean
+Georges Bleichner 1769–1855, maire de Siewiller — la piste notée
+au §59 — et Veit Bircker, maire de Siewiller) ; Document inchangé
+(160 fiches liées : les fiches SRC du ratissage étaient déjà
+reliées à leurs racines). Recherche « Bleichner » : 44 cartes.
+
+Correctifs après audit statique et Chromium (premier passage) :
+23 cartes de fratries remises dans leur rangée (Bleichner de
+Georges Grégoire : gén. 12 → 11, comme Jean André ; Droll :
+12 → 11, comme Marie Eve ; enfants de Jean Martin Gerold 1671 :
+9 → 10, comme Christian) ; Elisabeth Wasserau (1702) reparentée
+(fille de Jacques Wasserau × Anne Marie Gillet, sœur de Jean —
+et non de Jean × Marie Marguerite) ; 40 lignes PAR strictement
+dupliquées supprimées ; deux superpositions exactes résorbées par
+CX explicites (Jules Antoine Baillot sur Juliette, Victor
+Christian Scholler sur Marguerite Gerold — l'ancrage générique
+avait travaillé avant les CX v53/v68) ; puis 35 lignes CX « v75b »
+replaçant ~22 cartes/fratries dans les créneaux libres
+(écartements de couples) les plus proches de leurs parents, chaque
+déplacement étant retenu seulement s'il améliore chaque carte de
+plus de 500 px (Anne Baumgart et le couple Jacques Wasserau ×
+Anne Marie Gillet déplacés auprès de leur famille ; fratries
+Scholler gén. 6, Gerold gén. 8, Engelmann gén. 9, Lehmann gén. 10,
+Untereiner gén. 9 replacées).
+
+Reste assumé, documenté : les rangées 10 (157 cartes) et 11 (89)
+sont saturées — 138 cartes collatérales restent en bord de rangée
+avec de longues buses pointillées vers leurs parents (jusqu'à
+~21 000 px pour la fratrie Gerold gén. 10, faute de créneaux
+intérieurs ≥ 300 px ; les mères de fratries déjà bien placées n'ont
+pas été déplacées) ; 15 anomalies de génération subsistent, toutes
+connues (2 préexistantes : Ernest Jessel, Marie Pierson ;
+décalages d'époux entre chaînes cousines : Madeleine Lehmann et
+ses frère/sœur (gén. 13, rangée de sa belle-famille Pfeiffer),
+Marie Marguerite Untereiner (gén. 11, rangée Wasserau), fratrie
+Untereiner gén. 8 (mère Anne Marie Bleichner gén. 10)).
+
+Vérification Chromium réel : 0 erreur console, **0 chevauchement**
+entre les 704 cartes (rangée par rangée), rangée 15 alignée et
+reliée, captures relues (rangée 15 Simon/Dufour/Schneider,
+Wasserau, carte Frantz « sorcellerie », fratrie Engelmann gén. 9
+replacée, couple Scholler gén. 7). `node --check` OK, sous-titre
+« 704 personnes · 15 générations · v75 », largeur totale
+≈ 44 000 px.
