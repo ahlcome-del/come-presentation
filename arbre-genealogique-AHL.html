@@ -806,7 +806,7 @@
       'mathias-collin-1750': ['p-collin10', 'nicolas-collin-pere', 'marie-marguerite-klein-collin'],
       'henri-burr-1805': ['p-jean-jacques-burr9', 'jean-jacques-burr-1747', 'eve-catherine-jung'],
     };
-    const SGAP = 30;   // minimum gap between neighbouring cards / subtrees
+    const SGAP = 72;   // v55 : écart minimal entre cartes/sous-arbres voisins (branches mieux séparées, ex-30)
     const nw = id => node(id).offsetWidth;
     // reset couple gaps
     inv.querySelectorAll('.grp').forEach(g => { g.style.gap = ''; g.style.left = '0px'; });
@@ -843,7 +843,7 @@
     contour('n630');
     placeTree('n630', 0);
     // ---- side cards (siblings / cousins), lighter links ----
-    const SIDE = 44;
+    const SIDE = 64;   // v55 : écart des cartes collatérales (ex-44)
     const gw = g => G[g].offsetWidth;
     // row 2: Jacques René (brother) left of Philippe; Véronique (sister) + husband right of Alexandra
     CX['jacques'] = CX['n631'] - nw('n631') / 2 - SIDE - gw('jp') / 2;

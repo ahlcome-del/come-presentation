@@ -984,3 +984,16 @@ Pierson, directement sous Marie Louise. Le `sideBus` de v51 est conservé.
   « branche Clerc » (Sosa 3), « Cousin germain de Sophie Jessel (1892–1914) » (Ernest),
   « Fratrie de Côme » (Isolde), « Sœur de Marie Louise Baillot » (Juliette).
 Aucune donnée modifiée hors libellés ; `node --check` ×3.
+
+---
+
+## 40. Espacement des branches (26/12/2026, v55)
+
+À la demande de l'utilisateur (« espace encore un peu plus les différentes branches
+afin qu'on ne les confonde pas ») : `SGAP` (écart minimal entre cartes et
+sous-arbres voisins dans l'algorithme de contour) passe de **30 à 72 px**, et
+`SIDE` (décalage des cartes collatérales générations 1-3) de **44 à 64 px**.
+Simulation de `placeTree` : largeur de la lignée directe ≈ 14 670 px (SGAP 30) →
+≈ 17 148 px (SGAP 72), soit +17 % — les branches sont séparées d'au moins 72 px
+à chaque rangée au lieu de 30. Le zoom initial s'adapte automatiquement
+(`fitToScreen`) ; aucun chevauchement possible (garantie par les contours).
