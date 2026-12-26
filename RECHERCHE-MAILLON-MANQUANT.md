@@ -79,3 +79,25 @@ Transcription (noms tels que lus, lectures incertaines marquées [?]) :
 **Résultat du lot 2 : aucun Aal/Aals/Ahl, aucun Anstett, aucune Eva Maria.** Noté en marge : mariage d'un **Joannes Conradus Zimmermann** le 17/10/1690 (lien possible, non prouvé, avec Antoine Zimmermann b. 1691 de notre arbre — parenté inconnue).
 
 **À suivre (demandé à l'utilisateur)** : images suivantes de la section mariages (folios 55+, suite 1691-1694 environ). Le mariage Anstett × Eva Maria est daté « ca. 1691 » par les sources tertiaires — il peut donc être fin 1691, 1692-1694, ou dans le registre luthérien de Berg (paroisse de Lorentzen) plutôt que dans ce registre catholique de Weyer. Si rien d'ici ~1694, basculer sur Berg/Lorentzen.
+
+## 9. Pages Weyer reçues — lot 3 (mariages fol. 55-56, 26/12/2026)
+
+Image `FRAD067_0098NUM52800020_51`, folios 55 (gauche) et 56 (droite, numéro en haut). Suite de la section Mariages. Transcription partielle (écriture plus cursive, lectures incertaines marquées [?]) :
+
+**Fol. 55 :**
+- 12 février [1692] : copulatus Joannes Valentinus [?]burger [Straßburger ?] de Harte [?] ex ?[?]weig [?] cum Anna [L?u?]rin [?] de Wasp[?]... ; témoins [?]bhard [?] de Weyer.
+- **Anno 1693** — 18 juin : modo Romano Catholico, Dominicus Bade de Lohr × Margaretha Krumbacherin, filia molitoris in Hirschland ; testes [?].
+- 30 juin [1693] : in Ecclesia Weyer(iensium) copulatus Adolescens Joannes Wolfgangus [?] ex Murgen[thal ?] in frontalia [?] cum Margaretha Finckin de [?] paroec[ia] Mulsheim ; témoins Joannes Michael freibourger de Boek[?]... civis in Weyer, Joannes Bernardus thius [?] de Barth[ingen ?] paroek sponsae.
+- **Anno 1699** — Die 20a Januarij : in facie Ecclesiae [?] frans Regal de Mo[?]china [?] et [?] de Weyer, omnibus rite observatis [?] (début d'acte en bas de page).
+
+**Fol. 56 :**
+- **Anno 1700** — Die 12a Januarij : [?] Joannes Franc[?] & Anna Elisabetha [?] Rita [?], in facie Ecclesiae [?] P. C. Fride[ndinus ?] ; testes frans Regal de Weyer, Joannes Fintz, Josephus Golt[?].
+- Ao 1700 — Die 28a Maij : in facie Ecclesiae [?] Georgius Wagner et Elisabetha [?] ; testes Daniel Lithub [?] ex Weyer, [?] Josephus Golt[?].
+- **Ao 1701** — Die 25a Januarij : copulatus est in facie [Ecclesiae] Joannes Georgius [?] et Anna Maria, filia Joannis Fintz (?), et Joanna Fintz Parochiana in Weyer ; actum [?] loco [?] Belfa[?]... [?] Emert Linckel [?].
+- **Ao 1703** (16 juin [?]) : trinam proclamationem [?] juxta Statuta SS. Concilij Trid. : in facie Ecclesiae Romanae copulati honestus Matthias [?] de Wilgottheim, etiam post trinam proclamationem loco originis habitam (ut constat ex litteris adhibitis D[omino] Otto Eliges Rectoris Ecclesiae de Wilgottheim), cujus parentes juxta testimonium veri Catholici nominantur [?] Michael [P?]feil et Margareta Lud[?]mannug Conjuges ; et honesta Vidua defuncti Georg Wagner, Elisabetha [Westphalen ?] parochiana hujus Ecclesiae [de Weyer]...
+
+**Résultat du lot 3 : aucun Aal/Aals/Ahl, aucun Anstett, aucune Eva Maria.**
+
+**Bilan section Mariages de Weyer dépouillée à ce jour : fol. 53-56, mariages 1687-1703 (avec deux blancs : aucun mariage en 1689, aucun en 1694-1698).** Le mariage Anstett × Eva Maria « ca. 1691 » des sources tertiaires ne s'y trouve pas. Weyer = registre catholique (« modo Romano/Catholico ») ; Berg était luthérien (source romer : « reg luth Berg - AD Strasbourg »). **Conclusion probable : les actes Aal sont dans le registre protestant de Berg (paroisse de Lorentzen, annexes Berg/Thal-Drulingen), pas à Weyer.**
+
+**Prochaine cible (demandé à l'utilisateur)** : sur Archives67, repérer le registre protestant de Lorentzen/Berg et y chercher (recherche patronymique « Aal » si le portail le permet, sinon dépouillement) : mariage Anstett × Eva Maria (~1691), baptêmes des enfants (1692, 1706, 1708, 1710), mariage Anna Elisabetha Aal × Nickel Heckel 27/11/1708 (les parents de la mariée y sont souvent nommés), sépultures Anstett 1740 et Eva Maria 1753.
