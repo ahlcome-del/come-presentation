@@ -2575,3 +2575,42 @@ Sauvegarde v87 : `/tmp/arbre-v87-backup.html` (= commit `93b9afe`).
   gén. 30) ; parents de Béatrice de Bourgogne (Renaud III × Agathe de Lorraine) ;
   parents d'Isaac II (Andronic Doukas Ange × Euphrosyne Kastamonitissa, à vérifier).
 - Racines capétiennes ultimes : Hugues Capet serait en génération 36 par cette ligne.
+
+---
+
+## §76 — v89 : lignes des générations 28-29 séparées et colorées par maison
+
+À la demande de l'utilisateur (« sépare bien les lignes entre les GEN 28 et 29,
+on ne comprend pas bien, et puis colore les lignes »).
+
+### Diagnostic
+
+En v88, les couples de parents Souabe/Byzance (Frédéric Barberousse × Béatrice de
+Bourgogne ; Isaac II Ange × épouse inconnue) étaient placés tout à droite de la
+génération 29 (CX 23149/23635) alors que leurs enfants Philippe de Souabe et Irène
+Ange sont tout à gauche de la génération 28 (CX 21205/21434) : leurs `sideBus`
+traversaient toute la zone en longues horizontales superposées aux autres branches.
+
+### Corrections
+
+- **Réalignement génération 29** : les deux couples Souabe/Byzance passent à gauche
+  du groupe (pères en CX 20233 et 20719, espacement de 486 conservé), les couples
+  Bourgogne/Dreux retrouvent leurs positions v87. Décalages enfants/parents ramenés
+  de ~2 300 px à 114–857 px. Un premier essai plus resserré (centres de couples à
+  257 px) a été écarté : l'audit Chromium y a détecté 5 chevauchements de cartes.
+- **Hauteurs de bus échelonnées** (`sideBus` étendu avec un paramètre `frac`) :
+  les six raccords génération 29 → 28 ont des hauteurs distinctes
+  (0,30 / 0,40 / 0,50 / 0,58 / 0,66 / 0,74 de gauche à droite), de même que les trois
+  raccords génération 28 → 27 (0,38 / 0,50 / 0,62) — les horizontales ne se
+  superposent plus.
+- **Couleurs par maison** (nouveau `NOBLECOL` dans `draw()`, appliqué aux barres de
+  mariage, aux verticales et aux `sideBus` des enfants nobles) : violet Brabant,
+  bronze Souabe/Byzance, bleu Bourgogne, rouge Dreux/Capet, doré Glymes,
+  vert-bleu Raulet, vert Juppleu/Bolland. Légende ajoutée sous le sous-titre.
+  Le reste de l'arbre garde ses couleurs de branches existantes.
+
+Contrôle Chromium : 555 nœuds, rangées 1–32, **0 chevauchement**, **0 trait
+traversant**, **0 extrémité flottante**, **0 carte jamais touchée**, `PAGEERRORS []`,
+SVG 1098 chemins. Capture de contrôle `/tmp/shot/v89_gen28_29b.png` (zoom 33 % sur
+Philippe de Souabe) : les six raccords 29 → 28 sont lisibles et distincts par couleur.
+Sauvegarde v88 : `/tmp/arbre-v88-backup.html` (= commit `4933d4a`).

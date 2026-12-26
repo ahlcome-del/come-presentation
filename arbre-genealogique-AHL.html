@@ -610,7 +610,7 @@
 <body>
 <header id="siteHeader">
 <h1>Arbre généalogique — Branche paternelle AHL</h1>
-<p class="subtitle">555 personnes · 32 générations · v88</p>
+<p class="subtitle">555 personnes · 32 générations · v89</p><p style="font-size:.82rem;margin-top:4px">Lignes des nobles (gén. 25-32) : <span style="color:#7d3c98;font-weight:bold">━ Brabant</span> · <span style="color:#935116;font-weight:bold">━ Souabe/Byzance</span> · <span style="color:#2471a3;font-weight:bold">━ Bourgogne</span> · <span style="color:#b03a2e;font-weight:bold">━ Dreux/Capet</span> · <span style="color:#b9770e;font-weight:bold">━ Glymes</span> · <span style="color:#117a65;font-weight:bold">━ Raulet</span> · <span style="color:#229954;font-weight:bold">━ Juppleu/Bolland</span></p>
 <div class="legend legend-light" id="legend">
 <span class="legend-item"><span class="swatch swatch-root"></span> ★ Moi</span>
 <span class="legend-item"><span class="swatch swatch-found"></span> Trouvée en ligne</span>
@@ -1759,8 +1759,8 @@
         // v88 : Souabe/Byzance (gen.28 : Philippe de Souabe + Irene Ange ; gen.29 : Frederic Barberousse + Beatrice de Bourgogne, Isaac II Ange + epouse inconnue)
     // et ligne capetienne Dreux (gen.30 : Robert Ier + Agnes de Baudement ; gen.31 : Louis VI le Gros + Adelaide de Savoie ; gen.32 : Philippe Ier + Berthe de Hollande)
     CX['philippe-de-souabe'] = 21205; CX['irene-ange'] = 21434;
-    CX['frederic-barberousse'] = 23149; CX['beatrice-de-bourgogne'] = 23378;
-    CX['isaac2-ange'] = 23635; CX['epouse-isaac2-ange'] = 23864;
+    CX['frederic-barberousse'] = 20233; CX['beatrice-de-bourgogne'] = 20462;
+    CX['isaac2-ange'] = 20719; CX['epouse-isaac2-ange'] = 20948;
     CX['robert1-de-dreux'] = 22177; CX['agnes-de-baudement'] = 22406;
     CX['louis6-le-gros'] = 22177; CX['adelaide-de-savoie'] = 22406;
     CX['philippe1er-de-france'] = 22177; CX['berthe-de-hollande'] = 22406;
@@ -2023,6 +2023,18 @@
       Object.keys(BCOL).forEach(b => n.classList.remove('br-' + b));
       if (BRANCH[n.id]) n.classList.add('br-' + BRANCH[n.id]);
     });
+    // v89 : couleurs des lignes nobles (gen. 25-32) par maison — barre de mariage et verticale
+    // de chaque enfant noble prennent la couleur de sa maison ; idem pour les sideBus associes
+    const NOBLECOL = {
+      'jean-baptiste-de-dongelberg': '#7d3c98', 'jean-ier-de-brabant': '#7d3c98', 'henri3-de-brabant': '#7d3c98',
+      'marie-de-souabe': '#935116', 'philippe-de-souabe': '#935116', 'irene-ange': '#935116',
+      'adelaide-de-bourgogne': '#2471a3', 'hugues4-de-bourgogne': '#2471a3', 'eudes3-de-bourgogne': '#2471a3', 'alix-de-vergy': '#2471a3',
+      'yolande-de-dreux': '#b03a2e', 'robert3-de-dreux': '#b03a2e', 'aenor-de-saint-valery': '#b03a2e',
+      'robert2-de-dreux': '#b03a2e', 'robert1-de-dreux': '#b03a2e', 'louis6-le-gros': '#b03a2e',
+      'guillaume-de-glymes': '#b9770e', 'jacques3-de-glymes': '#b9770e',
+      'ne-raulet-de-jodoigne': '#117a65',
+      'baudouin-bureal-de-juppleu': '#229954', 'yolande-de-bolland': '#229954', 'jeanne-alyze-de-juppleu': '#229954'
+    };
     const colOf = id => BRANCH[id] ? BCOL[BRANCH[id]] : null;
     // ancestor links: marriage bar + one vertical up to the child
     Object.keys(PAR).forEach(c => {
@@ -2030,7 +2042,7 @@
       const F = P(f), M = P(m), C = P(c);
       const by = (F.cy + M.cy) / 2;
       const mx = (F.x + F.w + M.x) / 2;
-      const col = colOf(f) || colOf(c);
+      const col = NOBLECOL[c] || colOf(f) || colOf(c);
       path('M' + f1(F.x + F.w) + ',' + f1(by) + ' H' + f1(M.x), 'mar', col);
       // v43 : les enfants collatéraux (rangés à côté de leur frère/sœur, pas au-dessus
       // des parents) sont reliés en pointillés plus bas ; leur verticale pleine se
@@ -2046,12 +2058,13 @@
       path('M' + f1(L.x + L.w) + ',' + f1((L.cy + R.cy) / 2) + ' H' + f1(R.x), 'mar', colOf(pr[0]) || colOf(pr[1]));
     });
     // side links (siblings / cousins), lighter dashed
-    function sideBus(ids, stemX, parentRow, col) {
+    function sideBus(ids, stemX, parentRow, col, frac) {
+      if (!col && NOBLECOL[ids[0]]) col = NOBLECOL[ids[0]]; // v89
       // ids: side cards in row parentRow-? ; bus in the band below the side cards' row
       const ps = ids.map(P);
       const r = rowOf(ids[0]);
       const bd = band(r);
-      const busY = bd.top + (bd.bot - bd.top) * 0.62;
+      const busY = bd.top + (bd.bot - bd.top) * (frac || 0.62); // v89b
       ps.forEach(p => path('M' + f1(p.cx) + ',' + f1(p.b) + ' V' + f1(busY), 'side', col));
       const xs = ps.map(p => p.cx).concat([stemX]);
       path('M' + f1(Math.min(...xs)) + ',' + f1(busY) + ' H' + f1(Math.max(...xs)), 'side', col);
@@ -2366,19 +2379,20 @@
     sideBus(['henri3-de-brabant'], stemX('henri3-de-brabant'));
     sideBus(['adelaide-de-bourgogne'], stemX('adelaide-de-bourgogne'));
         // v87 : raccords Bourgogne/Dreux (gen.27-28-29)
-    sideBus(['hugues4-de-bourgogne'], stemX('hugues4-de-bourgogne'));
-    sideBus(['yolande-de-dreux'], stemX('yolande-de-dreux'));
-    sideBus(['eudes3-de-bourgogne'], stemX('eudes3-de-bourgogne'));
-    sideBus(['alix-de-vergy'], stemX('alix-de-vergy'));
-    sideBus(['robert3-de-dreux'], stemX('robert3-de-dreux'));
-    sideBus(['aenor-de-saint-valery'], stemX('aenor-de-saint-valery'));
+    sideBus(['hugues4-de-bourgogne'], stemX('hugues4-de-bourgogne'), null, null, 0.38);
+    sideBus(['yolande-de-dreux'], stemX('yolande-de-dreux'), null, null, 0.62);
         // v88 : raccords Souabe/Byzance (gen.27-28-29) et Dreux/Capet (gen.29-30-31-32)
-    sideBus(['marie-de-souabe'], stemX('marie-de-souabe'));
-    sideBus(['philippe-de-souabe'], stemX('philippe-de-souabe'));
-    sideBus(['irene-ange'], stemX('irene-ange'));
+    sideBus(['marie-de-souabe'], stemX('marie-de-souabe'), null, null, 0.50);
     sideBus(['robert2-de-dreux'], stemX('robert2-de-dreux'));
     sideBus(['robert1-de-dreux'], stemX('robert1-de-dreux'));
     sideBus(['louis6-le-gros'], stemX('louis6-le-gros'));
+        // v89b : raccords gen.29->28 separes (hauteurs de bus echelonnees, couleurs par maison)
+    sideBus(['philippe-de-souabe'], stemX('philippe-de-souabe'), null, null, 0.30);
+    sideBus(['irene-ange'], stemX('irene-ange'), null, null, 0.40);
+    sideBus(['eudes3-de-bourgogne'], stemX('eudes3-de-bourgogne'), null, null, 0.50);
+    sideBus(['alix-de-vergy'], stemX('alix-de-vergy'), null, null, 0.58);
+    sideBus(['robert3-de-dreux'], stemX('robert3-de-dreux'), null, null, 0.66);
+    sideBus(['aenor-de-saint-valery'], stemX('aenor-de-saint-valery'), null, null, 0.74);
     svg.innerHTML = out.join('');
     svg.setAttribute("width", inv.offsetWidth); svg.setAttribute('height', inv.offsetHeight);
   }
