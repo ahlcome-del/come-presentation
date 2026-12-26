@@ -2458,3 +2458,57 @@ Sauvegarde v85 : `/tmp/arbre-v85-backup.html` (= commit `dc146d3`).
 - Autres branches : parents de Jean de Rixensart de Moreel et d'Isabelle de Walhain
   (gén. 26) ; suite Druys/Everaerts au-delà de la gén. 21 ; parents de Pierre Moreel
   et d'Henry de Beaulieu toujours inconnus dans `nobily`.
+
+---
+
+## §73 — v87 : la branche de Bourgogne/Dreux poursuivie aux générations 28-29 (12 nouveaux nobles)
+
+À la demande de l'utilisateur (« continue sur de Bourgogne, ça peut être intéressant »),
+poursuite de la lignée d'Adélaïde de Bourgogne (gén. 26) vers le haut, via Hugues IV
+et Yolande de Dreux (gén. 27).
+
+### Nouvelles cartes (12 nœuds ; 531 → 543 personnes, 27 → 29 générations)
+
+- **Gén. 28** (parents d'Hugues IV et de Yolande de Dreux) :
+  **Eudes III de Bourgogne** (1166-1218, duc 1192-1218) × **Alix de Vergy**
+  (1182-1252, régente du jeune Hugues IV, bienfaitrice de Cîteaux) ;
+  **Robert III de Dreux « Gasteblé »** (1185-1234) × **Aénor de Saint-Valéry**
+  (1192-1251). Sources : Wikipédia (« Hugues IV de Bourgogne », « Yolande de Dreux »,
+  « Robert III de Dreux »).
+- **Gén. 29** : **Hugues III de Bourgogne** (1148-1192, mort à Acre) ×
+  **Alix de Lorraine** (1145-1200, fille de Mathieu Iᵉʳ de Lorraine × Judith-Berthe
+  de Hohenstaufen) — parents d'Eudes III. **Correction importante** : la mère
+  d'Eudes III est Alix de Lorraine (1ʳᵉ épouse d'Hugues III, répudiée en 1183),
+  et non Béatrice d'Albon (2ᵉ épouse, simple belle-mère) — Bibale (IRHT) +
+  Wikipédia « Hugues III de Bourgogne ».
+  **Hugues de Vergy** (1141-1217, seigneur de l'impregnable citadelle de Vergy) ×
+  **Gillette de Traînel** (1160-1224) — parents d'Alix de Vergy.
+  **Robert II de Dreux « le Jeune »** (ca 1154-1218, 3ᵉ croisade, fils de Robert Iᵉʳ
+  et d'Agnès de Baudement) × **Yolande de Coucy** (ca 1164-1222, fille de Raoul Iᵉʳ
+  de Coucy × Agnès de Hainaut) — parents de Robert III.
+  **Thomas de Saint-Valéry** (1170-1214, mort à Bouvines) × **Adèle de Ponthieu**
+  (1178-1241, fille de Jean Iᵉʳ de Ponthieu) — parents d'Aénor.
+  Sources : Wikipédia (« Alix de Vergy », « Robert II de Dreux »), pagedhistoire.com.
+
+Fiches d'Hugues IV (fils d'Eudes III × Alix de Vergy ; prisonnier avec Saint Louis à
+la Mansourah en 1250 ; roi titulaire de Thessalonique en 1266) et de Yolande de Dreux
+(fille de Robert III × Aénor, † 30/10/1248 à Cîteaux) complétées. Placement : pins CX
+(alignés sur la gén. 27 pour la gén. 28 ; gén. 29 en quatre couples dès CX 21205),
+6 `sideBus` nouveaux. Contrôle Chromium : 543 nœuds, rangées 1–29, **0 chevauchement**,
+**0 trait traversant**, **0 extrémité flottante**, **0 carte jamais touchée**,
+`PAGEERRORS []`, SVG 1050 → 1074 chemins. PAR 297 → 303.
+Sauvegarde v86 : `/tmp/arbre-v86-backup.html` (= commit `d153203`).
+
+### Pistes suivantes (§74+) — génération 30 de la même lignée
+
+- Eudes II de Bourgogne × Marie de Blois-Champagne (parents d'Hugues III) ;
+  Mathieu Iᵉʳ de Lorraine × Judith-Berthe de Hohenstaufen (parents d'Alix de Lorraine).
+- Robert Iᵉʳ de Dreux × Agnès de Baudement (parents de Robert II) → puis
+  Louis VI le Gros, roi de France (père de Robert Iᵉʳ) en génération 31 ;
+  Raoul Iᵉʳ de Coucy × Agnès de Hainaut (parents de Yolande de Coucy).
+- Bernard V de Saint-Valéry × Éléonore de Dammartin (parents de Thomas, selon
+  genealogie.quebec — variantes à recouper) ; parents d'Adèle de Ponthieu
+  (Jean Iᵉʳ de Ponthieu et son épouse, à vérifier).
+- Autres branches toujours en attente : Henri Iᵉʳ × Mathilde de Boulogne et
+  Philippe de Souabe × Irène Ange (gén. 28 Brabant) ; grands-parents Bolland (gén. 26) ;
+  parents de Jean de Rixensart de Moreel et d'Isabelle de Walhain.
