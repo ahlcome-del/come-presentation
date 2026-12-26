@@ -419,9 +419,19 @@
     .search-bar button { background: #fff; border: 1px solid var(--border); border-radius: 999px; padding: 6px 12px; font-size: 0.8rem; font-weight: 600; cursor: pointer; }
     .search-bar button:hover { background: var(--accent-soft); }
     .filter-count { font-size: 0.82rem; font-weight: 700; color: var(--accent); }
-    .node.dimmed { opacity: 0.14 !important; filter: grayscale(1) contrast(0.92); }
-    .node.match { outline: 3px solid #b3541e; outline-offset: 2px; box-shadow: 0 4px 16px rgba(0,0,0,0.18) !important; }
-    .node.match-focus { outline: 4px solid #b3541e; outline-offset: 3px; }
+    .node.dimmed { opacity: 0.14 !important; } /* v106 : filtre retire (fluidite) — le contraste vient de la surbrillance */
+    .node.match { outline: calc(2.2px * var(--hl, 1)) solid #e8590c; outline-offset: calc(1.5px * var(--hl, 1)); } /* v106 : 2,2 px ecran (evite les blocs en zone dense) */ /* v106 : epaisseur en espace ecran constant, liseré/anneau de branche preserves */
+    .node.match-focus { outline: calc(4px * var(--hl, 1)) solid #d6336c; outline-offset: calc(3px * var(--hl, 1)); animation: matchPulse 0.9s ease-in-out infinite alternate; }
+    @keyframes matchPulse { from { outline-color: #d6336c; } to { outline-color: #ffa8c5; } }
+    #searchBar { position: relative; z-index: 90; }
+    #suggBox { position: absolute; top: calc(100% + 6px); left: 0; width: min(540px, 92vw); background: #fffdf7; border: 1px solid #d8cbb2; border-radius: 10px; box-shadow: 0 12px 32px rgba(60,45,20,0.28); padding: 4px; max-height: 320px; overflow-y: auto; }
+    #suggBox[hidden] { display: none; }
+    .sugg-item { display: flex; align-items: baseline; gap: 8px; padding: 7px 10px; border-radius: 7px; cursor: pointer; font-size: 0.92rem; }
+    .sugg-item .dot { flex: 0 0 auto; width: 10px; height: 10px; border-radius: 50%; align-self: center; border: 1px solid rgba(0,0,0,0.25); }
+    .sugg-item .nm { font-weight: 700; }
+    .sugg-item .dt { color: #8a7a5f; font-size: 0.82rem; }
+    .sugg-item.active { background: #f6e8c8; }
+    .sugg-more { padding: 6px 10px; color: #8a7a5f; font-size: 0.82rem; font-style: italic; }
     #stage.filtering .glabel { opacity: 0.35; }
     #stage.filtering svg.links { opacity: 0.18; }
     @media print { .node.dimmed { opacity: 1 !important; filter: none; } .node.match, .node.match-focus { outline: none; box-shadow: none; } .search-bar { display: none; } }
@@ -624,7 +634,7 @@
 <body>
 <header id="siteHeader">
 <h1>Arbre généalogique — Branche paternelle AHL</h1>
-<p class="subtitle">617 personnes · 33 générations · v105</p><p style="font-size:.82rem;margin-top:4px">Lignes des nobles (gén. 25-32) : <span style="color:#7d3c98;font-weight:bold">━ Brabant</span> · <span style="color:#935116;font-weight:bold">━ Souabe/Byzance</span> · <span style="color:#2471a3;font-weight:bold">━ Bourgogne</span> · <span style="color:#b03a2e;font-weight:bold">━ Dreux/Capet</span> · <span style="color:#b9770e;font-weight:bold">━ Glymes</span> · <span style="color:#117a65;font-weight:bold">━ Raulet</span> · <span style="color:#229954;font-weight:bold">━ Juppleu/Bolland</span> · <span style="color:#7d6608;font-weight:bold">━ Herbais</span> · <span style="color:#76448a;font-weight:bold">━ Pamele</span> · <span style="color:#707b7c;font-weight:bold">━ Walhain</span></p>
+<p class="subtitle">617 personnes · 33 générations · v106</p><p style="font-size:.82rem;margin-top:4px">Lignes des nobles (gén. 25-32) : <span style="color:#7d3c98;font-weight:bold">━ Brabant</span> · <span style="color:#935116;font-weight:bold">━ Souabe/Byzance</span> · <span style="color:#2471a3;font-weight:bold">━ Bourgogne</span> · <span style="color:#b03a2e;font-weight:bold">━ Dreux/Capet</span> · <span style="color:#b9770e;font-weight:bold">━ Glymes</span> · <span style="color:#117a65;font-weight:bold">━ Raulet</span> · <span style="color:#229954;font-weight:bold">━ Juppleu/Bolland</span> · <span style="color:#7d6608;font-weight:bold">━ Herbais</span> · <span style="color:#76448a;font-weight:bold">━ Pamele</span> · <span style="color:#707b7c;font-weight:bold">━ Walhain</span></p>
 <div class="legend legend-light" id="legend">
 <span class="legend-item"><span class="swatch swatch-root"></span> ★ Moi</span>
 <span class="legend-item"><span class="swatch swatch-found"></span> Trouvée en ligne</span>
@@ -2521,6 +2531,7 @@
     readout.textContent = Math.round(scale * 100) + '%';
     stage.style.setProperty('--lw', (scale > 0 ? Math.max(0.4, Math.min(8, 1 / scale)) : 1)); // v95 : traits adaptatifs au zoom (plafond 8 en v101)
     stage.style.setProperty('--bw', (scale > 0 ? Math.max(1, Math.min(8, Math.round(1 / scale))) : 1)); // v102 : encadrement adaptatif ; v104 : plafond 8 (cadres plus petits a fort dezoom) ; v105 : entier (marches invisibles, cadres persistants pendant le geste)
+    stage.style.setProperty('--hl', (scale > 0 ? Math.max(1, Math.min(24, 1 / scale)) : 1)); // v106 : surbrillance des cartes en espace ecran constant
   }
   function finishZoomUI() { // v103 : fin de geste — tout appliquer, une fois
     applyZoomVars();
@@ -3514,8 +3525,106 @@
       var nm = el.querySelector('.name');
       countEl.textContent = 'Résultat ' + (matchIdx + 1) + '/' + currentMatches.length + ' : ' + (nm ? nm.textContent : el.id);
     }
+    /* v106 : suggestions sous la barre de recherche */
+    var BRANCHCOL = { ahl: '#6b8f3c', engelmann: '#b5651d', collin: '#2f6fb0', jessel: '#7b4fa3', mohrbach: '#b03a48', baillot: '#0f8a8a', untereiner: '#c2185b', stahl: '#8a6d3b' };
+    var PERSONS = nodes.map(function (n) {
+      var nm = n.querySelector('.name');
+      var dt = n.querySelector('.details');
+      var col = BRANCHCOL[branchOf(n)] || '';
+      if (!col) {
+        var m = (getComputedStyle(n).boxShadow || '').match(/rgba?\(\d+,\s*\d+,\s*\d+\)/g) || [];
+        for (var i = 0; i < m.length; i++) { if (!/^rgba?\(0,\s*0,\s*0\)/.test(m[i])) { col = m[i]; break; } }
+      }
+      return { el: n, name: nm ? nm.textContent.trim() : n.id, hay: searchText(n), nname: norm(nm ? nm.textContent : ''), dates: dt ? dt.textContent.trim().split('·')[0].trim().replace(/^[—–-]+/, '').trim().slice(0, 40) : '', col: col || '#8a7a5f' };
+    });
+    var suggBox = document.createElement('div');
+    suggBox.id = 'suggBox'; suggBox.hidden = true; suggBox.setAttribute('role', 'listbox');
+    document.getElementById('searchBar').appendChild(suggBox);
+    var suggList = [], suggIdx = -1, suggTotal = 0;
+    function computeSugg() {
+      var q = norm(input.value);
+      if (q.length < 2) return [];
+      var toks = q.split(/\s+/).filter(Boolean);
+      var hits = [];
+      PERSONS.forEach(function (p) {
+        if (!toks.every(function (t) { return p.hay.indexOf(t) !== -1; })) return;
+        var score = 3;
+        if (p.nname.indexOf(q) === 0) score = 0;
+        else if (p.nname.indexOf(q) !== -1) score = p.nname.split(' ').some(function (w) { return w.indexOf(toks[0]) === 0; }) ? 1 : 2;
+        hits.push({ p: p, s: score });
+      });
+      hits.sort(function (a, b) { return a.s - b.s || a.p.name.length - b.p.name.length; });
+      return hits;
+    }
+    function renderSugg() {
+      var hits = computeSugg();
+      suggList = hits.slice(0, 8).map(function (hh) { return hh.p; });
+      suggTotal = hits.length;
+      suggIdx = suggList.length ? 0 : -1;
+      suggBox.innerHTML = '';
+      if (!suggList.length) { suggBox.hidden = true; return; }
+      suggList.forEach(function (p, idx) {
+        var d = document.createElement('div');
+        d.className = 'sugg-item' + (idx === suggIdx ? ' active' : '');
+        d.setAttribute('role', 'option');
+        var dot = document.createElement('span'); dot.className = 'dot'; dot.style.background = p.col;
+        var nm2 = document.createElement('span'); nm2.className = 'nm'; nm2.textContent = p.name;
+        d.appendChild(dot); d.appendChild(nm2);
+        if (p.dates) { var d2 = document.createElement('span'); d2.className = 'dt'; d2.textContent = p.dates; d.appendChild(d2); }
+        d.addEventListener('mousedown', function (e) { e.preventDefault(); gotoPerson(p); });
+        suggBox.appendChild(d);
+      });
+      if (suggTotal > suggList.length) {
+        var more = document.createElement('div'); more.className = 'sugg-more';
+        more.textContent = '+ ' + (suggTotal - suggList.length) + ' autre(s) résultat(s) — Entrée pour les faire défiler';
+        suggBox.appendChild(more);
+      }
+      suggBox.hidden = false;
+    }
+    function paintSugg() {
+      var items = suggBox.querySelectorAll('.sugg-item');
+      items.forEach(function (it, idx) { it.classList.toggle('active', idx === suggIdx); });
+      if (items[suggIdx]) items[suggIdx].scrollIntoView({ block: 'nearest' });
+    }
+    function closeSugg() { suggBox.hidden = true; suggIdx = -1; }
+    function showMatch(el) {
+      currentMatches.forEach(function (n) { n.classList.remove('match-focus'); });
+      el.classList.add('match-focus');
+      if (window.centerOnEl) {
+        var cur = (window.treeScale && window.treeScale()) || 0;
+        var z = Math.max(0.9, cur);
+        try { var ms = window.treeMinScale && window.treeMinScale(); if (ms && ms * 3 > z) z = ms * 3; } catch (e) {}
+        if (cur < 1.1) z = Math.min(1.1, z);
+        window.centerOnEl(el, z);
+      }
+    }
+    function gotoPerson(p) {
+      closeSugg();
+      selBranch.value = ''; selOcc.value = ''; selCrit.value = '';
+      input.value = p.name;
+      applyFilter();
+      var idx = currentMatches.indexOf(p.el);
+      if (idx >= 0) matchIdx = idx;
+      showMatch(p.el);
+      countEl.textContent = (idx >= 0 ? 'Résultat ' + (idx + 1) + '/' + currentMatches.length + ' : ' : '') + p.name;
+    }
+    input.addEventListener('input', renderSugg);
+    document.addEventListener('mousedown', function (e) { if (!suggBox.hidden && !document.getElementById('searchBar').contains(e.target)) closeSugg(); });
     input.addEventListener('input', applyFilter);
-    input.addEventListener('keydown', function (e) { if (e.key === 'Enter') { e.preventDefault(); goNextMatch(); } });
+    input.addEventListener('keydown', function (e) { /* v106 : navigation dans les suggestions */
+      if (e.key === 'ArrowDown' || e.key === 'ArrowUp') {
+        if (suggBox.hidden || !suggList.length) return;
+        e.preventDefault();
+        suggIdx = (suggIdx + (e.key === 'ArrowDown' ? 1 : -1) + suggList.length) % suggList.length;
+        paintSugg();
+      } else if (e.key === 'Enter') {
+        e.preventDefault();
+        if (!suggBox.hidden && suggIdx >= 0 && suggList[suggIdx]) gotoPerson(suggList[suggIdx]);
+        else goNextMatch();
+      } else if (e.key === 'Escape') {
+        closeSugg();
+      }
+    });
     selBranch.addEventListener('change', applyFilter);
     selOcc.addEventListener('change', applyFilter);
     selCrit.addEventListener('change', applyFilter);
