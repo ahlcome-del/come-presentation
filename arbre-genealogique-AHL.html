@@ -596,7 +596,7 @@
 <body>
 <header id="siteHeader">
 <h1>Arbre généalogique — Branche paternelle AHL</h1>
-<p class="subtitle">209 personnes · 13 générations</p>
+<p class="subtitle">209 personnes · 13 générations · v58</p>
 <div class="legend legend-light" id="legend">
 <span class="legend-item"><span class="swatch swatch-root"></span> ★ Moi</span>
 <span class="legend-item"><span class="swatch swatch-found"></span> Trouvée en ligne</span>
@@ -1140,7 +1140,8 @@
     const w = bb.x2 - bb.x1, h = bb.y2 - bb.y1;
     const vw = viewport.clientWidth;
     // fit to width, and make the viewport tall enough to show the whole tree (no cut)
-    minScale = Math.max(MIN, Math.min(1.1, (vw - 8) / w));   // v57 : dézoom bloqué ici (arbre entier, ~4 px de marge latérale)
+    minScale = Math.min(1.1, (vw - 8) / w);   // v57/v58 : dézoom bloqué ici (arbre entier, ~4 px de marge latérale)
+    if (!(minScale > 0)) minScale = MIN;
     scale = minScale;
     contentH = h;   // v44 : hauteur exacte mesurée (bounds) — syncViewportHeight la suit ensuite au zoom
     viewport.style.height = Math.ceil(h * scale + 16) + 'px';
@@ -1158,6 +1159,14 @@
     apply();
   }
   function zoomAt(factor, cx, cy) {
+    if (factor < 1 && minScale <= MIN) {   // v58 : ajustement pas encore calculé -> le recalculer
+      const bb0 = bounds(), vw0 = viewport.clientWidth, vh0 = viewport.clientHeight;
+      if (bb0 && vw0) {
+        const w0 = bb0.x2 - bb0.x1, h0 = bb0.y2 - bb0.y1;
+        const fit0 = (vh0 && typeof isTreeOnly === 'function' && isTreeOnly()) ? Math.min((vw0 - 8) / w0, (vh0 - 8) / h0) : (vw0 - 8) / w0;
+        if (fit0 > 0 && w0 > 0) minScale = Math.max(minScale, Math.min(1.1, fit0));
+      }
+    }
     const newScale = Math.max(minScale, Math.min(MAX, scale * factor));
     const ratio = newScale / scale;
     tx = cx - (cx - tx) * ratio;
@@ -1244,7 +1253,8 @@
     const w = bb.x2 - bb.x1, h = bb.y2 - bb.y1;
     const vw = viewport.clientWidth, vh = viewport.clientHeight;
     if (!w || !h || !vw || !vh) return;
-    minScale = Math.max(MIN, Math.min(1.1, (vw - 8) / w, (vh - 8) / h));   // v57 : dézoom bloqué à l'arbre entier visible
+    minScale = Math.min(1.1, (vw - 8) / w, (vh - 8) / h);   // v57/v58 : dézoom bloqué à l'arbre entier visible
+    if (!(minScale > 0)) minScale = MIN;
     scale = minScale;
     tx = (vw - w * scale) / 2 - bb.x1 * scale;
     ty = (vh - h * scale) / 2 - bb.y1 * scale;

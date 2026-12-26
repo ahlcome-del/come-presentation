@@ -1029,3 +1029,24 @@ couleur gardent l'écart de base de 44 px. `SIDE` (collatéraux) inchangé à 64
   limite sur écran 16:9 vu l'arbre très large). `zoomAt` (molette/boutons) et le
   pincement tactile utilisent `Math.max(minScale, …)` au lieu de `MIN`.
   Le zoom avant reste libre jusqu'à 250 %.
+
+---
+
+## 43. Capture utilisateur : ancienne version servie depuis le cache (26/12/2026, v58)
+
+Capture reçue : ligne beige toujours présente et dézoom maximal à 3 % avec un
+arbre minuscule. Diagnostic : la capture (11 h 00, heure locale) suit d'une
+minute l'envoi de la v57 (10 h 59) ; l'indicateur « 3 % » est l'ancien plancher
+`MIN` et la ligne est l'ancien `border-bottom` du viewport — le navigateur a
+rouvert le fichier d'avant la v57 (cache du navigateur et/ou du CDN GitHub sur
+l'URL brute inchangée), pas un défaut du code v57 (vérifié : plus aucun
+`border-bottom` sur `.tree-viewport`, tous les chemins de zoom passent par
+`minScale`).
+Correctifs v58 de robustesse :
+- **Numéro de version visible** dans le sous-titre (« · v58 ») pour vérifier que
+  le fichier ouvert est bien le nouveau ;
+- `minScale` = échelle d'ajustement exacte (`(vw-8)/largeur`, sans plancher
+  `MIN` masquant) ;
+- `zoomAt` recalcule l'échelle d'ajustement à la volée (depuis `bounds()`) si un
+  dézoom survient avant le premier ajustement écran.
+Lien de téléchargement anti-cache fourni : URL brute + `?v=58`.
