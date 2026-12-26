@@ -3046,3 +3046,12 @@ Retour utilisateur : grossir aussi l'encadrement des cartes à grand dézoom, sa
 - À 3–5 %, la bordure fixe de 1,5 px, rendue à ~0,07 px, disparaissait : les cartes n'étaient plus que des aplats flous.
 - Correctif : variable `--bw = clamp(1/zoom, 1, 16)` posée sur le stage dans `apply()` (seulement quand le zoom change), et anneau intérieur `inset 0 0 0 calc(1.5px * (var(--bw) - 1))` ajouté aux ombres des cartes — règle de base `.node` (couleur `--border`), règle faible zoom `.zl1/.zl2`, et les 8 règles de branche `.node.br-*` (couleur de la branche, liseré supérieur existant conservé). Le plafond 16 borne le rendu à ~1 px à l'écran au zoom d'ajustement (≈4 %) : encadrement visible mais léger. À zoom ≥ 100 %, `--bw` = 1, l'anneau est nul, rendu inchangé. Impact géométrie nul (`box-shadow` n'affecte pas les mesures).
 - Vérifié : calculé DOM au zoom d'ajustement (`--bw` = 16, trois ombres dont l'anneau de branche), captures avant/après à l'ajustement (cartes délimitées, non surchargées) et à 79 % (inchangé) ; audits OVERLAPS 0, PAGEERRORS [].
+
+
+## §90 — v103 : zoom fluide — UI différée en fin de geste (617 pers., 33 gén.)
+
+Retour utilisateur : « quand on zoom, ça reste lent, voire encore plus lent qu'avant ».
+
+- Diagnostic : au zoom, chaque cran de molette déclenchait `apply()` complet — `--lw` (invalidation des 1208 traits), `--bw` v102 (recalcul des ombres des 617 cartes), readout, `syncViewportHeight()` (layout) et bascules LOD. Le raster complet se refaisait à chaque cran.
+- Correctif : pendant un geste de zoom, `apply()` ne fait que le `transform`. Les variables `--lw`/`--bw` et le % affiché sont rafraîchis au fil du geste sans layout ni ombres (`applyZoomVars`, forcé toutes les 350 ms pendant un long geste) ; LOD, restauration des ombres et hauteur du viewport attendent la fin du geste (`finishZoomUI`, calme de 120 ms). Pendant le geste, la classe `.zooming` coupe les ombres des cartes et masque les textes des cartes (détails/faits/métier/badges/rôles — seul le nom reste), ce qui allège fortement le raster par frame ; tout est restauré en fin de geste. `--bw` est arrondi à l'entier.
+- Mesures (Chromium headless, zoom molette continu simulé, mêmes conditions) : v102 — p95 50 ms, max 117 ms, 7 frames > 34 ms ; v103 — p95 16,8 ms, 1 seule frame lourde (la restauration de fin de geste), pan inchangé à 0 saccade. Audits : OVERLAPS 0, PAGEERRORS []. Capture à 79 % après geste : cartes complètes restaurées, identiques à l'avant.
