@@ -1345,3 +1345,44 @@ verticale de Henri (milieu de la barre du couple, `mx`) passe à ~20 px dans
 le bord gauche de la carte Marguerite (masquée derrière, elle émerge
 au-dessus) — l'alignement parfait aurait exigé de coller Jeannette à
 Georges Victor. 240 personnes inchangées, `node --check` ×3 OK.
+
+---
+
+## 52. « Rien n'a changé, il manque des lignes » : `</div>` manquant dans le groupe Georges Victor × Philippine (26/12/2026, v67)
+
+Retour utilisateur après v66 + capture d'écran : Georges Victor et
+Philippine collés l'un à l'autre, aucune verticale Philippine → ses
+parents ni Henri → le couple, fratrie Gerold invisible. Diagnostic par
+rendu réel (Chromium headless contourné : binaire `@sparticuz/chromium`
+de `/tmp/shot` + `libnss3/libnspr4` extraits du tarball `al2023` du même
+package, `LD_LIBRARY_PATH=/tmp/al2023/lib`, puppeteer-core) :
+
+- **Cause racine (depuis v60)** : il manquait un `</div>` fermant le groupe
+  couple `p-georg-unt` dans la rangée 6. Les 6 groupes Gerold suivants
+  (Georges×Catherine, Henri, Marguerite, Jacques, Auguste, Jeannette)
+  étaient donc **imbriqués dans ce groupe** au lieu d'être ses frères dans
+  `.gitems`. Conséquences : `ns.length === 2` faux dans `apply()` → `gap`
+  du couple jamais posé (repli CSS 14 px, cartes collées) ; les `left` des
+  groupes imbriqués s'additionnaient à celui du parent → fratrie reléguée
+  à ~32 000 px, hors arbre ; Philippine rendue à côté de Georges Victor
+  alors que ses parents étaient centrés sur sa vraie position `CX`
+  (~1 800 px plus loin) → écart > 60 px → verticales `anc` de Philippine
+  et de Henri **supprimées par `draw()`** (d'où les « lignes manquantes »).
+  Toutes les simulations Python ne lisaient que `PAR`/rangées : invisibles.
+- Un `</div>` compensateur en fin de rangée 6 masquait le déséquilibre
+  global (profondeur finale inchangée) — d'où la longévité du bug.
+
+Correctif v67 (structure HTML seule, 240 personnes inchangées) : fermeture
+du groupe `p-georg-unt` avant `p-gerold-georges` + retrait du `</div>`
+compensateur en fin de rangée 6. Vérifié dans Chromium réel : **0 erreur
+console**, `gap` couple =
+**1792,25 px**, `SEP` Georges Victor–Philippine = **2007 px**, Philippine
+à **0 px** du milieu de ses parents, Henri à **1 px** du milieu du couple,
+fratrie Gerold dans l'intervalle (Jeannette à 189 px de Georges Victor),
+**0 chevauchement** toutes rangées confondues, SVG complet (117 barres de
+mariage, 105 verticales, 43 pointillés), largeur totale 18 517 px.
+Capture de contrôle centrée sur le couple : lignes pleines
+Henri→couple, Georges Victor→Jean Georges×Madeleine,
+Philippine→Georges Jacques×Barbara, pointillés de la fratrie vers la
+barre des parents — tout est présent. `node --check` ×3 OK,
+sous-titre « · v67 ».
