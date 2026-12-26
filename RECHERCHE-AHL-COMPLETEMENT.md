@@ -1891,3 +1891,52 @@ Wasserau, carte Frantz « sorcellerie », fratrie Engelmann gén. 9
 replacée, couple Scholler gén. 7). `node --check` OK, sous-titre
 « 704 personnes · 15 générations · v75 », largeur totale
 ≈ 44 000 px.
+
+
+---
+
+## 61. Suppression permanente des fratries sans issue (rangées saturées 10-11) (26/12/2026, v76)
+
+Demande utilisateur : rendre l'arbre visible en masquant définitivement
+les personnes sans intérêt — les fratries sans issue — **uniquement
+dans les rangées saturées**. Pas de mode d'affichage : suppression
+réelle des cartes (pas un filtre), limitée aux générations 10 et 11
+(157 et 89 cartes en v75, §60). Les autres rangées sont inchangées
+(même la gén. 9, 110 cartes).
+
+Critère de suppression : carte de gén. 10 ou 11 sans aucun enfant
+dans `PAR` (fratrie sans descendance dans l'arbre). Les ancêtres de
+la lignée n'y figurent jamais par construction (ils sont parents
+dans `PAR`). **124 cartes retirées** (94 en gén. 10, 30 en gén. 11),
+toutes en groupes simples — aucun couple mixte écarté, aucune carte
+notable (`.occ`) ni documentée (`PERSON_DOCS`) parmi elles.
+
+Nettoyage associé : 123 entrées `PAR` retirées (490 → 367 uniques,
+références vérifiées sans casse), 25 appels `sideBus` touchés : 20 supprimés (listes
+entièrement retirées), 5 nettoyés (137 → 117 appels ; les listes ne
+gardent que les cartes conservées), affectations `BRANCH` retirées, 3 lignes CX
+« v75b » retirées (celles des cartes supprimées ; aucune carte
+conservée n'y référençait une carte retirée). Les textes des cartes
+conservées mentionnant encore ces fratries (ex. « neuf enfants
+relevés ») sont inchangés.
+
+Résultat : **580 personnes · 15 générations · v76** ; gén. 10 :
+157 → 63 cartes, gén. 11 : 89 → 59. Largeur totale ≈ 32 687 px
+(43 952 en v75, −26 %) — l'échelle « ajuster à l'écran » gagne
+≈ 34 %. Lignes SVG : 1 231 → 958. Filtres : Probable 54 → 51,
+Notables toujours 10, Document toujours 160 (aucune des 124
+n'avait de document lié). Les plus longues buses restantes sont
+désormais en gén. 9 (rangée non touchée, ex. Jean Untereiner 1725).
+
+Récupération possible : les 124 cartes existent toujours dans la
+version v75 (commit `012bf53`) et sont listées ci-dessous.
+
+Retirées gén. 10 (94) : Abraham Leyenberger ; Anna Bircker ; Anne Barbara Bircker ; Anne Barbara Gerold ; Anne Catherine Bircker ; Anne Christine Gerold ; Anne Elisabeth Balliet ; Anne Elisabeth Bleichner ; Anne Elisabeth Lutz ; Anne Madeleine Bleichner ; Anne Marguerite Bleichner ; Anne Marguerite Bleichner ; Anne Marguerite Engelmann ; Anne Marie Bleichner ; Anne Marie Gerold ; Anne Marie Heitz ; Anne Marie Pfeiffer ; Anne Marie Untereiner ; Anne Odile Gerold ; Antoine Gerold ; Barbe Gerold ; Barbe Heitz ; Barbe Schneider ; Catherine Heitz ; Catherine Marguerite Dintinger ; Christine Bleichner ; Elisabeth Balliet ; François Antoine Heitz ; Françoise Heitz ; Georges Engelmann ; Georges Jacques Pfeiffer ; Gertrude Heitz ; Henri Strauch ; Isaac Dintinger ; Isaac Leyenberger ; Jacques Bircker ; Jacques Leyenberger ; Jean Adam Pfeiffer ; Jean Andreas Untereiner ; Jean Bircker ; Jean Caspar Dintinger ; Jean Daniel Dintinger ; Jean Engelmann ; Jean Georges Lutz ; Jean Gerold ; Jean Jacques Balliet ; Jean Jacques Bleichner ; Jean Jacques Dintinger ; Jean Jacques Engelmann ; Jean Jacques Pfeiffer ; Jean Louis Dintinger ; Jean Léonard Pfeiffer ; Jean Martin Gerold ; Jean Mathias Bircker ; Jean Mathias Bleichner ; Jean Mathias Bleichner ; Jean Nicolas Balliet ; Jean Nicolas Balliet ; Jean Pfeiffer ; Jean Philippe Lehmann ; Jean Pierre Dintinger ; Jean Pierre Gerold ; Jean Pierre Heitz ; Jean Pierre Pfeiffer ; Jean Untereiner ; Johanna Bircker ; Joseph Balliet ; Laurent Engelmann ; Laurent Leyenberger ; Laurent Untereiner ; Ludovic Gerold ; Madeleine Bleichner ; Marie Balliet ; Marie Catherine Bircker ; Marie Catherine Bircker ; Marie Elisabeth Bleichner ; Marie Elisabeth Gerold ; Marie Engelmann ; Marie Madeleine Heitz ; Marie Marguerite Bircker ; Marie Odile Bleichner ; Marie Odile Pfeiffer ; Marie Suzanne Balliet ; Marie Suzanne Leyenberger ; Mathias Lehmann ; Michel Bleichner ; Michel Engelmann ; Nicolas Engelmann ; Nicolas Gerold ; Odile Bleichner ; Paul Leyenberger ; Samuel Balliet ; Simon Dintinger ; Suzanne Marguerite Leyenberger
+
+Retirées gén. 11 (30) : Anne Elisabeth Pfeiffer ; Anne Eve Droll ; Anne Marguerite Pfeiffer ; Anne Marie Bleichner ; Anne Marie Droll ; Anne Marie Gerold ; Anne Marie Pfeiffer ; Catherine Gerold ; Christine Plaignier Bleichner ; Christophe Gerold ; Elisabeth Leyenberger ; Elisabeth Wasserau ; Godfried Gerold ; Grégoire Bleichner ; Jean Bleichner ; Jean Dominique Pfeiffer ; Jean Georges Gerold ; Jean Jacques Bleichner ; Jean Jacques Bleichner ; Jean Jacques Pfeiffer ; Jean Philippe Bircker ; Jean Theobald Droll ; Marie Catherine Droll ; Marie Leyenberger ; Marie Madeleine Leyenberger ; Mathias Pfeiffer ; Nicolas Pfeiffer ; Nicolas Schmitt ; Sébastien Bleichner ; Vitus Valentin Bleichner
+
+Vérification Chromium réel : 0 erreur console, **0 chevauchement**
+entre les 580 cartes, sous-titre « 580 personnes · 15 générations ·
+v76 », captures relues (vue d'ensemble, Christian Gerold gén.
+10/11 — le bloc de fratrie gén. 10 a disparu, Jean Bleichner 1698
+et Marie Odile Jung gén. 11). `node --check` OK.
