@@ -2008,3 +2008,37 @@ v76 : `/tmp/arbre-v76-backup.html` (= commit `53af11a`).
 Étape suivante (phase « infos intéressantes » déjà commencée ci-dessus) :
 ratissage systématique des fonctions relevées sur les fiches consultées et
 des occupations déjà présentes sur les cartes (maires, bourgeois, métiers).
+
+## §63 — v78 : infos intéressantes (métiers/fonctions) + chasse aux ancêtres dans d'autres sources
+
+Décision utilisateur « les deux » : (A) moisson systématique des occupations des fiches déjà consultées ; (B) recherche des ancêtres bloqués dans d'autres sources que pfeiffer27.
+
+### Ajouts (+10 personnes, 584 → 594 ; 16 → 18 générations)
+
+- **Génération 14** — **Georg Mennel × Anna Steyd** → Marie Mennel (1619–1674). Source : Reeb Roots (registres de Bockenheim), arbre Barlow & Burns. Premier couple complet pour la branche Guth.
+- **Génération 15** — **Pierre Héraut (1597–1630) × Jeanne Mantienne** → Marie Héraut (1623–1720), épouse de Claude Simon. Source : arbre junkerdominique (Geneanet). Divergences de lieu de mariage non tranchées : Bischwiller 10/05/1643 (junkerdominique) vs Metz (pfeiffer27) — les deux mentionnées sur la carte.
+- **Génération 16** — **Florentin Joseph Dufour (1570, Annoeullin Nord) × Marie Anne Joseph Guilbert (†1600)** → Joseph Dufour (ca 1590). Source : junkerdominique (publication aschaaf).
+- **Génération 17** — **Jehan Dufour (1550–1636) × Marie de Beaulieu (1550–1619)** → Florentin. Même source ; dates arrondies probablement.
+- **Génération 18** — **Pierre de Beaulieu (1516–1601) × Catherine Dedruys (1520–, mariés en 1550)** → Marie de Beaulieu. Plus ancien ancêtre de l'arbre. Côté Dufour, Bertand Dufour × Emma NN reste bloqué (épouse sans nom).
+
+### Enrichissements « infos intéressantes » (phase A)
+
+- **Nicolas Frantz (1625)** : occ « Vacher » ajoutée (le fait sorcellerie disait « non lue directement » — mention caduque retirée ; dates relevées : né 02/07/1625 Diemeringen).
+- **Mathias Bircker** : occ « Charpentier » ; né 10/09/1645 Schloss-Landeck, † 21/05/1710 Weyer, marié 15/11/1672 Veckersviller.
+- **Jean Vautrin (1605)** : occ « Meunier » (junkerdominique) ; fait complété (maire de Kirrberg après 1635 selon Woodring — non intégré en occ faute de source primaire).
+- **Nicolas Guth** : occ « Maire de Rimsdorf » (Reeb & Norvell) → 12ᵉ carte du filtre « notable ».
+- **Simon Dintinger** : occ complétée « ; fermier » (arbre romer).
+- Faits divers ajoutés : Joseph Dufour recadré (ca 1590, Kirrwiller-Bosselshausen/Kirrberg, mariage 04/08/1606) ; Jeannette Vautrin identifiée à Johanetta Vautrin (1579) du couple 1606 — parenté avec Jean Vautrin (1605) toujours non établie ; Marie Zelf/Zeiff (variante andrescheffl) ; Judith Dufour (divergence junkerdominique 1610–1685 vs pfeiffer27) ; Jacques Lutz (parents Lorentz × Anne n chez lorentz, mariage 24/01/1635 Eckbolsville selon cette source) ; Ulli Leyenberger (origine Wangen an der Aare, CH) ; Jean Martzloff (dates variantes 1626–1672 chez markee/jduhoux).
+
+### Chasse phase B : bloqués confirmés dans d'autres sources (non ajoutés)
+
+- **Paul Schneider de Riquewihr** : père « X SCHNEIDER 1560 × ?? » partout ; les pages lorentz Eva/Nicolaus sont incohérentes (conflation de Nicolaus homonymes, dates impossibles) → **rejetées, ne pas utiliser**.
+- **Épouse de Paul Vautrin** : « Marie NN » uniquement (maire de Goerlingen selon Woodring ; †05/03/1633 Barbelroth chez junkerdominique/Woodring vs Bad Bergzabern chez pfeiffer27 — non tranché).
+- **Jacob Lutz** : parents Lorentz Lutz (†ca1625) × Anne [nom inconnu] → couple incomplet, non ajouté.
+- **Viox Metzger** : conflit non résolu — Geni/Filae donnent pour mère de Peter Metzger une certaine Ottilia Mantz, pfeiffer27 donne Barbara X. Parents d'Ottilia inconnus (Carl × inconnue). Aucune génération Metzger ajoutée.
+- **Elias Bircker × Marie Anne Zeiff/Zelff** : confirmé par andrescheffl/dmw, toujours aucun parent.
+- Autres impasses confirmées : Wolf Martzloff (? ? chez markee) ; Adolf Vick (épouse Margaretha, nom inconnu, Geni) ; Mathias Dintinger (épouse inconnue chez aldin/romer) ; Jacques Medicus × Maria [nom inconnu] ; Jean Werner de Bouxwiller (aucune source) ; Jonas Lehmann (Laurent × ??) ; Nicolas Leyenberger (racine suisse seulement, cohérente avec l'arbre).
+
+### Contrôle qualité
+
+Audit Chromium : 594 nœuds, rangées 1–18, 0 chevauchement, 0 erreur de page ; filtres doc174/found587/probable51/mention2/fall1/notable12. SVG 966 lignes.
