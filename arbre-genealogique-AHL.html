@@ -534,7 +534,15 @@
     .zl1 .fact, .zl1 .badges { visibility: hidden; }
     .zl2 .details, .zl2 .occ, .zl2 .role { visibility: hidden; }
     .zl1 .node, .zl2 .node { box-shadow: inset 0 0 0 calc(1.5px * (var(--bw, 1) - 1)) var(--border); } /* v102 : seul l'encadrement grossi subsiste */
-    .zooming .node { box-shadow: none !important; } /* v103 : aucune ombre pendant les gestes de zoom */
+    .zooming .node { box-shadow: inset 0 0 0 calc(1.5px * (var(--bw, 1) - 1)) var(--border); } /* v105 : pendant le geste, seule l'ombre portee est coupee — l'encadrement ne clignote plus */
+    .zooming .node.br-ahl { box-shadow: inset 0 5px 0 #6b8f3c, inset 0 0 0 calc(1.5px * (var(--bw, 1) - 1)) #6b8f3c; }
+    .zooming .node.br-engelmann { box-shadow: inset 0 5px 0 #b5651d, inset 0 0 0 calc(1.5px * (var(--bw, 1) - 1)) #b5651d; }
+    .zooming .node.br-collin { box-shadow: inset 0 5px 0 #2f6fb0, inset 0 0 0 calc(1.5px * (var(--bw, 1) - 1)) #2f6fb0; }
+    .zooming .node.br-jessel { box-shadow: inset 0 5px 0 #7b4fa3, inset 0 0 0 calc(1.5px * (var(--bw, 1) - 1)) #7b4fa3; }
+    .zooming .node.br-mohrbach { box-shadow: inset 0 5px 0 #b03a48, inset 0 0 0 calc(1.5px * (var(--bw, 1) - 1)) #b03a48; }
+    .zooming .node.br-baillot { box-shadow: inset 0 5px 0 #0f8a8a, inset 0 0 0 calc(1.5px * (var(--bw, 1) - 1)) #0f8a8a; }
+    .zooming .node.br-untereiner { box-shadow: inset 0 5px 0 #c2185b, inset 0 0 0 calc(1.5px * (var(--bw, 1) - 1)) #c2185b; }
+    .zooming .node.br-stahl { box-shadow: inset 0 5px 0 #8a6d3b, inset 0 0 0 calc(1.5px * (var(--bw, 1) - 1)) #8a6d3b; }
     .node.br-ahl { box-shadow: inset 0 5px 0 #6b8f3c, 0 2px 6px rgba(0,0,0,0.06), inset 0 0 0 calc(1.5px * (var(--bw, 1) - 1)) #6b8f3c; } /* v102 : encadrement grossissant au dezoom */
     .node.br-engelmann { box-shadow: inset 0 5px 0 #b5651d, 0 2px 6px rgba(0,0,0,0.06), inset 0 0 0 calc(1.5px * (var(--bw, 1) - 1)) #b5651d; }
     .node.br-collin { box-shadow: inset 0 5px 0 #2f6fb0, 0 2px 6px rgba(0,0,0,0.06), inset 0 0 0 calc(1.5px * (var(--bw, 1) - 1)) #2f6fb0; }
@@ -616,7 +624,7 @@
 <body>
 <header id="siteHeader">
 <h1>Arbre généalogique — Branche paternelle AHL</h1>
-<p class="subtitle">617 personnes · 33 générations · v104</p><p style="font-size:.82rem;margin-top:4px">Lignes des nobles (gén. 25-32) : <span style="color:#7d3c98;font-weight:bold">━ Brabant</span> · <span style="color:#935116;font-weight:bold">━ Souabe/Byzance</span> · <span style="color:#2471a3;font-weight:bold">━ Bourgogne</span> · <span style="color:#b03a2e;font-weight:bold">━ Dreux/Capet</span> · <span style="color:#b9770e;font-weight:bold">━ Glymes</span> · <span style="color:#117a65;font-weight:bold">━ Raulet</span> · <span style="color:#229954;font-weight:bold">━ Juppleu/Bolland</span> · <span style="color:#7d6608;font-weight:bold">━ Herbais</span> · <span style="color:#76448a;font-weight:bold">━ Pamele</span> · <span style="color:#707b7c;font-weight:bold">━ Walhain</span></p>
+<p class="subtitle">617 personnes · 33 générations · v105</p><p style="font-size:.82rem;margin-top:4px">Lignes des nobles (gén. 25-32) : <span style="color:#7d3c98;font-weight:bold">━ Brabant</span> · <span style="color:#935116;font-weight:bold">━ Souabe/Byzance</span> · <span style="color:#2471a3;font-weight:bold">━ Bourgogne</span> · <span style="color:#b03a2e;font-weight:bold">━ Dreux/Capet</span> · <span style="color:#b9770e;font-weight:bold">━ Glymes</span> · <span style="color:#117a65;font-weight:bold">━ Raulet</span> · <span style="color:#229954;font-weight:bold">━ Juppleu/Bolland</span> · <span style="color:#7d6608;font-weight:bold">━ Herbais</span> · <span style="color:#76448a;font-weight:bold">━ Pamele</span> · <span style="color:#707b7c;font-weight:bold">━ Walhain</span></p>
 <div class="legend legend-light" id="legend">
 <span class="legend-item"><span class="swatch swatch-root"></span> ★ Moi</span>
 <span class="legend-item"><span class="swatch swatch-found"></span> Trouvée en ligne</span>
@@ -2512,7 +2520,7 @@
     uiScale = scale;
     readout.textContent = Math.round(scale * 100) + '%';
     stage.style.setProperty('--lw', (scale > 0 ? Math.max(0.4, Math.min(8, 1 / scale)) : 1)); // v95 : traits adaptatifs au zoom (plafond 8 en v101)
-    stage.style.setProperty('--bw', (scale > 0 ? Math.max(1, Math.min(8, Math.round(1 / scale))) : 1)); // v102 : encadrement adaptatif ; v103 : entier ; v104 : plafond 8 (cadres plus petits a fort dezoom)
+    stage.style.setProperty('--bw', (scale > 0 ? Math.max(1, Math.min(8, Math.round(1 / scale))) : 1)); // v102 : encadrement adaptatif ; v104 : plafond 8 (cadres plus petits a fort dezoom) ; v105 : entier (marches invisibles, cadres persistants pendant le geste)
   }
   function finishZoomUI() { // v103 : fin de geste — tout appliquer, une fois
     applyZoomVars();

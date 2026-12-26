@@ -3065,3 +3065,12 @@ Retour utilisateur : cadres trop gros à fort dézoom ; pendant le zoom, rafraî
 - Netteté pendant le geste : suppression du masquage des textes pendant le zoom (v103) — seules les ombres restent coupées pendant le geste. Les variables `--lw`/`--bw` et le % affiché sont rafraîchies dès que l'échelle a bougé de plus de 4 % depuis la dernière mise à jour (netteté quasi continue, sans layout ni retour d'ombres) ; LOD, ombres et hauteur du viewport attendent toujours la fin du geste.
 - Définition plus précoce : seuils LOD abaissés — faits/badges masqués seulement sous 12 % (au lieu de 20 %), détails/métiers/rôles seulement sous 5 % (au lieu de 8,5 %) : en zoomant, le contenu réapparaît bien plus tôt.
 - Mesures (Chromium headless, mêmes conditions) : zoom continu p95 33 ms, médiane 16,7 ms, 2 frames > 34 ms (v102 : p95 50 ms, 7 saccades) ; pan toujours 0 saccade. Le rendu headless est logiciel (majorant) ; sur GPU réel, le transform seul en rAF tient le rythme de l'écran (60/120 Hz). Audits OVERLAPS 0, PAGEERRORS [] ; captures fit (cadres affinés) et 79 % (inchangées) conformes.
+
+
+## §92 — v105 : cadres persistants pendant le zoom (plus de clignotement) (617 pers., 33 gén.)
+
+Retour utilisateur : pendant le zoom, les cadres des cartes clignotent.
+
+- Cause : la classe `.zooming` de la v103 coupait TOUTES les ombres pendant le geste (`box-shadow: none !important`) — le liseré de branche et l'anneau d'encadrement (v102) disparaissaient au premier cran puis réapparaissaient d'un coup en fin de geste.
+- Correctif : pendant le geste, seule l'ombre portée est coupée ; l'encadrement reste en place en permanence — règles `.zooming .node.br-*` reprenant le liseré supérieur et l'anneau dans la couleur de la branche (sans l'ombre portée), plus une règle générique `.zooming .node` (anneau `--border`) pour les cartes sans branche. `--bw` repassé entier : marches d'au plus 1,5 px non mis à l'échelle (invisibles), moins de recalculs d'ombres pendant le geste.
+- Vérifié par test DOM dédié : ombre calculée d'une carte `.br-ahl` avant / pendant (classe `.zooming` active) / après un geste de molette — liseré et anneau présents dans les trois états, seule l'ombre portée s'efface pendant le geste. Zoom continu (headless) : p95 33 ms, médiane 16,7 ms, niveau v104 ; audits OVERLAPS 0, PAGEERRORS [].
