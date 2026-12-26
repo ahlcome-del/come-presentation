@@ -2347,3 +2347,18 @@ Jodoigne †1371 × Alice N.) ; parents de Jean-Baptiste Meeuwe (gén. 25), de
 Baudouin Buréal de Juppleu et de Yolande de Bolland ; parents de Pierre Moreel
 (gén. 20) et d'Henry de Beaulieu (gén. 20, piste « Beaulieu à Huppaye » de
 l'Armorial de Wavre, Collon 1952) ; suite Druys au-delà de la gén. 21.
+
+---
+
+## §70 — v84 (suite) : résumé des nobles de la famille
+
+Document `NOBLES-FAMILLE-AHL.md` rédigé à la demande de l'utilisateur : synthèse
+des ancêtres nobles des générations 18-25 par famille (Beaulieu, Moreel,
+Hénin-Liétard, Dongelberg, Glymes, Juppleu/Bolland), avec titres, terres, lieux
+de naissance connus (Wautier de Dongelberg à Jodoigne avant 1383, Guillaume de
+Glymes à Glimes 1345-1350, Gudule de Moreel à Wavre ca 1345), faits marquants
+(reliefs féodaux 1545/1556, testament de Pierre de Beaulieu à Lathuy, citation de
+Pierre Moreel en 1491, surnom « Meeuwe » des Dongelberg, maison princière de
+Hénin) et limites (épouses inconnues, parents d'Henry de Beaulieu et de Pierre
+Moreel non relevés ; branches Druys — censiers — et du Four non nobles
+documentées).
