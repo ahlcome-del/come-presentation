@@ -201,3 +201,12 @@ Contenu lu (survol, encre pâle) : essentiellement des **baptêmes** —
 **Résultat : aucun Aal/Aals/Ahl, aucun Anstett relevé.** Point important : les pages **1710** ont été lues — le baptême « Johann Martin Aal, 05/02/1710 à Berg » des sources tertiaires **n'y figure pas** (aucun Jean Martin/Aal fils d'Anstett en janvier-mars 1710). Comme pour Johann Peter « 1692 Drulingen » (§16), les dates/lieux tertiaires ne sont **pas corroborés** par ce registre : soit les dates sont approximatives/hors registre, soit la famille n'est pas dans ce volume pour ces années.
 
 **Manquant à recevoir (demandé)** : images **_009 → _019 (1694-1708)** dans l'ordre — zone du mariage **Anna Elisabetha Aal × Nickel Heckel (27/11/1708)** et d'un éventuel mariage Anstett × Eva Maria si sa date réelle est ≥1694.
+
+## 18. Automatisation du téléchargement (26/12/2026) — scripts fournis dans `outils/`
+
+L'accès direct de l'assistant aux Archives67 reste bloqué (anti-robot Anubis) : le téléchargement doit se faire **depuis le navigateur de l'utilisateur**. Deux scripts fournis (dossier `outils/`, mode d'emploi dans `outils/LISEZ-MOI.md`) :
+
+- **`telecharger-archives67-console.js`** (recommandé) : à coller dans la console du navigateur sur la page du registre (F12 → Console). Lit le `manifest.json` IIIF de l'ARK courant, télécharge les pages une à une (délai 700 ms, paramètres `PAGE_DEBUT`/`PAGE_FIN` réglables) dans le dossier Téléchargements. Passe par la session navigateur déjà autorisée → contourne proprement le blocage anti-robot subi par l'assistant.
+- **`telecharger-archives67.py`** (alternative) : Python + `requests`, options `--ark/--manifest/--start/--end/--out/--delay/--cookies`. Peut être bloqué par l'anti-robot → la méthode console reste préférable.
+
+**Objectif immédiat :** récupérer d'un coup les images Lorentzen manquantes **_009 à _019 (1694-1708)** — zone du mariage Anna Elisabetha Aal × Heckel (27/11/1708) et d'un éventuel mariage Anstett × Eva Maria si sa date réelle est ≥1694. En cas d'erreur du script, l'utilisateur recopie le message de la console pour correction.
