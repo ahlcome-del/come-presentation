@@ -1050,3 +1050,57 @@ Correctifs v58 de robustesse :
 - `zoomAt` recalcule l'échelle d'ajustement à la volée (depuis `bounds()`) si un
   dézoom survient avant le premier ajustement écran.
 Lien de téléchargement anti-cache fourni : URL brute + `?v=58`.
+
+---
+
+## 44. Recherche + filtres dans l'arbre, et 8 personnes Gerold/Schneider (26/12/2026, v59)
+
+À la demande de l'utilisateur : « rajouter le maximum de personnes, en priorité
+avec des documents », plus une barre de recherche et des filtres dans le HTML.
+
+**8 personnes ajoutées (209 → 217), branche Untereiner, source pfeiffer27 lue
+intégralement cette session** (filiation de Philippine déjà recoupée v49 par
+proceed/charless ; les fiches ci-dessous citent des actes AD67/AD57 non encore
+lus directement → badge « Trouvé en ligne » inchangé, liens `PERSON_DOCS`) :
+- Gén. 7 — **Georges Jacques Gerold** (Sosa 90, °27/07/1827 Siewiller
+  †12/12/1893, tisserand, ×29/09/1845 Schalbach) × **Barbara Schneider**
+  (Sosa 91, °10/03/1823 Schalbach †10/01/1896 Siewiller), parents de Philippine.
+- Gén. 8 — **Jacques Gerold** (Sosa 180, °09/03/1791 †10/11/1864 Siewiller,
+  tisserand, ×21/01/1815 Siewiller, acte AD67 4 E 467/3 cité) × **Christine
+  Koenigsaecker** (Sosa 181, °23/08/1794 Berg †12/11/1836 Siewiller, acte
+  AD67 4 E 467/5, recensement 1836 maison n° 57) ; **Christophe Schneider**
+  (Sosa 182, °vers 1779 Schalbach, journalier, ×08/05/1802 Schalbach, acte
+  AD57 cité ; décès inconnu dans l'arbre) × **Catherine Linhardt** (Sosa 183,
+  °06/09/1780 †13/10/1834 Schalbach, baptême AD57 cité).
+- Gén. 9 — **Jean Pierre Gerold** (Sosa 360, °vers 1753 Thal-Drulingen
+  †17/02/1809 Siewiller, tisserand, ×25/08/1778) × **Christine Dorothée
+  Engelmann** (Sosa 361, °08/04/1754 †22/04/1808 Siewiller).
+Vigilances consignées sur les cartes : Christine Dorothée Engelmann relève des
+Engelmann de Siewiller (Mathias 1711 × Bleichner), parenté avec Anne Marie
+Engelmann (1881) **non établie**, aucune fusion ; « Jean Le Jeune Gerold
+(ca 1753–1810) » homonyme/frère possible dans le même arbre ; Christophe
+Schneider père (sans dates) non intégré. Simulation des contours après ajout :
+largeur directe ≈ 17 252 px, écart minimal ≥ 44 px aux rangées 7-9, aucun
+chevauchement. Tentative René Baillot (cathydeaubonne) : fiche inaccessible,
+**non ajouté**. Pistes restantes : fratries Gerold/Schneider (7 frères et
+sœurs de Philippine documentés chez pfeiffer27), parents Linhardt (Paul
+1736–1794 × Masseran sans dates), génération 10 Gerold (Christian × Strauch).
+
+**Recherche + filtres (barre sous la barre d'outils, dans le header)** :
+- champ de recherche libre (nom, prénom, lieu, métier… insensible aux accents
+  et à la casse, tous les mots doivent être présents) ;
+- filtre **Famille/branche** (11 options avec effectifs : Ahl/Burr, Engelmann,
+  Collin…, Untereiner/Gerold/Schneider, Stahl, Eschrich (Yolande), Clerc) —
+  basé sur les classes `br-*` de `draw()` + table manuelle pour les
+  générations 1-4 non colorées ;
+- filtre **Profession** (liste déduite des pastilles `.occ`, avec effectifs) ;
+- filtre **Critère** (avec document lié `PERSON_DOCS`, trouvée en ligne,
+  probable, citée (fratrie), mort pour la France 1914-1918) ;
+- comportement : carte correspondante = pleine couleur + contour orange,
+  **toutes les autres grisées** (opacité 0,14, noir et blanc), liens SVG et
+  étiquettes de génération estompés, compteur « N carte(s) sur 217 » ;
+  bouton **Résultat suivant** (+ Entrée dans la recherche) : centre l'arbre
+  sur le résultat et l'entoure plus fort ; **Réinitialiser** tout efface.
+  Règles `@media print` : aucun grisé à l'impression, barre masquée.
+Exports ajoutés (`window.centerOnEl/treeScale/treeMinScale`) pour le script 3 ;
+`node --check` ×3 OK, 217 nœuds uniques.
