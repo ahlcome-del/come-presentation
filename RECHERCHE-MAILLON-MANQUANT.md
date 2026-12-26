@@ -159,3 +159,16 @@ Images `FRAD067_0098NUM52800020_52` et `_53` = fin de la section Mariages de Wey
 **Résultat du lot 4 : aucun Aal/Aals/Ahl, aucun Anstett.** Une « Eva » (1712, épouse Schmid) sans lien avec Eva Maria Aal.
 
 **BILAN WEYER (3 E 528/1) — registre CLOS :** baptêmes 1680-1688 lus (lot 1, jamais envoyés : 1689-1695) ; mariages 1687-1713 dépouillés intégralement (lots 2-4, fol. 53-58) — **zéro acte Aal/Anstett**. La piste Weyer est épuisée ; confirmation que la famille Aal de Berg relève du **registre protestant de Lorentzen** (§12 : mariage ~1691 cible n°1, mariage du 27/11/1708 cible n°2, baptêmes 1692/1710, sépultures 1740/1753).
+
+## 14. Registre de Lorentzen reçu — lot 1 (26/12/2026) : registre MIXTE, baptêmes + mariages mêlés
+
+Images `FRAD067_0098NUM27400020_001` à `_006` (nouveau registre, **Lorentzen**, curé **Bernard de Lorentzen**, « encre pâle »). ⚠️ **Ce ne sont pas que les mariages : le registre est mixte/chronologique** — baptêmes et mariages se suivent au fil des pages (années écrites en toutes lettres : « Anno millesimo sexcentesimo octogesino nono » = 1689…). Couverture lue : **1686 → février 1692**.
+
+Mariages inline relevés (vérifiés sur zooms contrastés) :
+- **1687** : adolescens **Joannes Ulricus Dambach** [fils légitime d'Henrici Dambach] × legitima filia **Elisabetha Schaub** [?] de Lorentzen, in facie Ecclesiae sancti Laurentii Comitatus Saraverensis, après banns trois dimanches ; père de la mariée Henricus Schaub défunt.
+- **27 janvier 1688** : adolescens **Antonius Eva** [?] ex Rimstock [?] × virginem **Catharinam** filiam Matth[aei ?] et Catharinae [?] de Mackweiler, copulata in facie Ecclesiae ibidem in Mackweiler — ⚠️ lecture « Antonius Eva » incertaine ; épouse Catharina, **pas** notre Eva Maria.
+- **1688** (2e jour ?) : nuptiae in facie Ecclesiae sancti Laurentii inter honestum adolescentem **Joannem Michaelem Knuppel** ex Dangolsheim [?] et **Catharinam viduam** ex Lorentzen.
+
+Baptêmes 1686-1692 survolés (Lorentzen, Mackweiler, Rexingen, Drulingen, Sottingen [?], Bucken [?], etc.) : **aucun Aal/Aals/Ahl, aucun Anstett relevé** (encre pâle — survol, pas une transcription exhaustive). Le « Catharinam Aham » entrevu au premier regard était une mauvaise lecture (= « Catharinam filiam Matth… »).
+
+**Conséquence stratégique :** le mariage Anstett × Eva Maria (~1691) et le baptême Johann Peter (1692, Drulingen) se trouveront **dans le flux chronologique**, pas dans une section séparée — les pages suivantes (1692+) sont exactement la zone à couvrir. Continuer l'envoi image par image.
