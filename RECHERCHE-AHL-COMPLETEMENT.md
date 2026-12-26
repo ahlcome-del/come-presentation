@@ -1,0 +1,2133 @@
+# Complément arbre AHL — recherches inventives du 25/12/2026
+
+> Objectif : compléter l'arbre v26 (169 → v27 173 → v28 195 personnes, 13 générations) par actes trouvés en ligne. Règle : Confirmé = acte lu directement. Probable = ≥ 2 sources indépendantes concordantes. Faible = piste hors arbre. Aucun lien ARK inventé. Aucun contact mairie.
+>
+> **Statut : appliqué le 25/12/2026 → v29 (195 personnes, 13 générations — faits de guerre ajoutés, aucune personne nouvelle).** Fichier : `arbre-genealogique-AHL.html`. v27 : 4 badges Probable, correction Pierre 1893, 2 couples Ahl ajoutés ; v28 (§6) : +22 Probables Grossmann-Schmidt/Freund/Burr/Collin ; v29 (§7) : faits 1914-1918/1939-1945 sourcés sur 8 fiches. PDF/PNG à régénérer via impression navigateur (1 page, côté long < ~5000 pt).
+
+## 1. Nouveaux recoupements (Probables, à retenir pour l'arbre)
+
+| Personne (arbre v26) | Fait recoupé | Sources indépendantes concordantes | Fiabilité proposée |
+|---|---|---|---|
+| Jacques (Jacob) Ahl, né 05/03/1844 à Berg, † 30/12/1893 à Eywiller, marié 18/03/1875 à Gungwiller à Marguerite Burr | Dates, lieux, mariage identiques dans 2 arbres distincts. Arobitzer cite « A D du Bas-Rhin » et note « marié le 18 mars 1875 à Gungwiller ». Ginette7 donne parents Pierre Ahl + Catherine Freund, mariage 18/03/1875 Gungwiller, enfants Jacob 1875, Catherine 1881, Peter 1883 | [1](https://gw.geneanet.org/arobitzer?lang=en&n=ahl&p=jacques) ; [2](https://gw.geneanet.org/ginette7?lang=en&n=ahl&p=jacques) ; recherche Geneanet AHL Berg [3](https://en.geneanet.org/fonds/individus/?go=1&nom=AHL&place%5B0%5D=Berg&size=100) | **Probable** (actuellement « Trouvé en ligne » → à passer en Probable). Pas Confirmé tant que l'acte AD67 n'est pas lu. |
+| Pierre (Peter) Ahl, né 30/08/1813 à Eywiller, † 14/07/1872 à Eywiller, marié 11/07/1844 à Eywiller à Catherine Freund née Wilhelm | Papychristian : naissance acte n°11 p.4/8, décès acte n°6 p.3/7 (58 ans), mariage acte n°4 p.3/4. Parents Nicolas Ahl 1779–1833 + Marie Elisabeth Grossmann 1782–1829. Enfant Jacques Ahl 1844–1893. Dates identiques à la v26 | [1](https://gw.geneanet.org/papychristian?lang=en&n=ahl&p=pierre) ; v26 `pierre-ahl-1813` | **Probable** + **correction écart §6.3** : décès 1872 confirmé, la mention « Tagelöhner à son décès (1893) » est fausse (1893 = décès de son fils Jacob). À corriger dans le HTML. |
+| Christine (Christina) Ahl, née 18/10/1774 à Eywiller, † 12/08/1834 à Eywiller, mariée 31/05/1796 à Rauwiller à Jean Jacques Wetterhold. Fille de Martin Ahl + Marguerite Klein, sœur de Nicolas Ahl (1779) | Em4532 : naissance 3 E 135/1 (1746–1822) p.28/60, mariage 3 E 200/3 (1751–1799) p.104/105, décès 1834 p.3/6. Même fiche dans olivierhamel et hamel33380 (recherche Eywiller) | [1](https://gw.geneanet.org/em4532?lang=en&n=ahl&p=christine) ; recherche [2](https://en.geneanet.org/fonds/individus/?go=1&nom=AHL&place%5B0%5D=Eywiller&size=100) | **Probable, absente de la v26** → candidate à l'ajout (G9, sœur de Nicolas). Nécessite : `.node` G9 + entrée `PAR` + position fratrie + compteur 169→170. |
+| Marie Elisabeth Ahl, née 08/06/1815 à Eywiller, † 14/12/1868 à Eywiller, mariée 27/11/1845 à Eywiller à Johan Adam Toussaint. Fille de Nicolas Ahl + Marie Elisabeth Grossmann, sœur de Pierre Ahl (1813) | Blangumier : source « registre d'Eywiller », note décès 53 ans. Titimary : mêmes dates, parents Nicolas + Grossmann (recherche Eywiller) | [1](https://gw.geneanet.org/blangumier?lang=en&n=ahl&p=marie+elisabeth) ; recherche [2](https://en.geneanet.org/fonds/individus/?go=1&nom=AHL&place%5B0%5D=Eywiller&size=100) | **Probable, absente de la v26** → candidate à l'ajout (G8, sœur de Pierre). ⚠️ Écart : blangumier donne Nicolas né en 1788, v26 dit 09/09/1779. À trancher par l'acte de naissance de Nicolas avant tout ajout. |
+
+## 2. Piste forte mais non recoupée (hors arbre)
+
+| Piste | Source | Problème |
+|---|---|---|
+| Hanss Martin Aal (Jean Martin Ahl 1710) : parents « Anstaet or Augustin Ahl or Aal, Eva Maria Ahl or Aal », fratrie Johann Peter Aal, Catharina Barbara Aals, Anna Margretha Aal, Johann Adam Aals. Mariages 30/11/1734 Anna Christina Bäuerlein (Berg-Drulingen) et 25/10/1746 Anna Maria Rauch (Berg). Décès « avant 10/04/1781 Odessa » | [1](https://gw.geneanet.org/felser?lang=en&n=aal&p=hanss+martin) ; [2](https://gw.geneanet.org/felser?lang=en&n=ahl&oc=1&p=johann+martin) | Arbre unique (felser) citant FamilySearch. **Décès Odessa 1781 impossible** (Odessa fondée en 1794) → erreur à ne pas reprendre. Fratrie à recouper par 2e source (baptêmes Weyer/Drulingen/Berg). Les parents Anstett × Eva Maria confirment déjà la v26, mais n'apportent pas le mariage d'Anstett. |
+| Anna Elisabetha Aal (avant 1692–1716 Berg) × Johann Nickel Heckel (1708) | [1](https://gw.geneanet.org/dmw?lang=en&n=aal&p=anna+elisabetha) | Arbre unique dmw, parents inconnus. Reste piste (voir RECHERCHE-WEYER-AHL.md). |
+
+## 3. Confirmations déjà acquises (rappel)
+
+- Jacques Ahl (1913–1992), résistant déporté Struthof n°11956 (21/04/1944) puis Dachau n°103885 (06/09/1944), libéré 29/04/1945 : SHD GR 16 P 4363 + AC 21 P 696051 (v26) et fort-queuleu [1](http://www.fort-queuleu.com/jacques-ahl/). Aucune mention du front russe.
+- Weyer 3 E 528/1 BMS 1680–1720 : voir RECHERCHE-WEYER-AHL.md.
+
+## 4. Voies inventives restantes (en ligne uniquement)
+
+1. **FamilySearch Bas-Rhin 1525–1912** : collection « France, Bas-Rhin, Parish and Civil Registration » [1](https://www.familysearch.org/en/wiki/France,_Bas-Rhin,_Parish_and_Civil_Registration_-_FamilySearch_Historical_Records). Images Weyer 3 E 528/1 probablement via FamilySearch Center (login requis). À tester avec ton compte.
+2. **INSEE matchID** : pour décès post-1970 (Elfriede 2022, Gilbert 2009, Lucie 2014, etc.). Moteur gratuit [1](https://deces.matchid.io/search?fuzzy=false&q=pompidou+georges). À croiser avec les actes.
+3. **SHD Mémoire des hommes** : GR 16 P / AC 21 P déjà utilisés. Fiches matricules G5 (Drulingen, Sarre-Union) aux Archives de la Moselle (piste 4).
+4. **Tables Kaminske Berg–Thal (IDF 1037 J)** et reconstitution Berg 1698–1942 : à consulter en bibliothèque CGA pour les mariages Ahl/Aal 1698–1740.
+5. **Notariat 1685–1787** : si mariage protestant clandestin d'Anstett, chercher contrat de mariage (Sarre-Union/Drulingen) et réhabilitations 1787–1792.
+
+## 5. Proposition pour l'arbre (à valider avant modification)
+
+- Passer `jacob-ahl` (1844) et `pierre-ahl-1813` de « Trouvé en ligne » à « Probable » (2 sources concordantes + n° d'actes cités) — **FAIT en v27**.
+- Corriger `pierre-ahl-1813` : supprimer « dit Tagelöhner à son décès (1893) », garder décès 14/07/1872 — **FAIT en v27**.
+- Ajouter Christine Ahl (1774–1834) et Marie Elisabeth Ahl (1815–1868) en Probable — **FAIT en v27** (badge Probable ; écart Nicolas 1779/1788 non tranché, année « née en 1779 » inchangée).
+- Ne rien ajouter pour Anstett × Eva Maria, Anna Elisabetha Aal, fratrie felser, ni décès Odessa tant qu'un acte n'est pas lu — **toujours d'actualité**.
+- Toute modification : checklist §4 (`.node` + `PAR` + `CX`/`side` + `data-gen` + badge + compteur), puis aperçu + impression 1 page + PNG.
+
+## 6. Extension v28 (25/12/2026, suite « continue ») — appliquée
+
+22 personnes ajoutées en **Probable** (≥ 2 arbres concordants, père à gauche, ancrage au groupe existant), compteur **173 → 195 personnes**, toujours 13 générations. Aucun Confirmé ajouté (aucun acte AD67 lu directement) ; aucun titre de noblesse détecté sur aucune branche.
+
+- **Grossmann-Schmidt (arbre ascendant)** : parents de Marie Elisabeth Grossmann — Johann Jacob Grossmann (13/01/1747 Hirschland–16/11/1828, cultivateur) × 22/11/1768 Elisabeth Catharina Schmidt (27/02/1746–27/03/1814) ; grands-parents paternels Johann Theobald Grossmann (1708–1773) × Maria Eva Wetzstein (1715–1792) ; maternels Johann Nicolaus Schmidt (1720–1793) × Anna Christina Schmidt (1721–1751) ; arrière-paternels Johann Paulus Grossmann (v.1681–1724) × Anna Maria Bieber (remariée 1727 Freyermuth) et Johann Martin Wetzstein (v.1684–1748) × Christina Bieber (1687–1761). Sources concordantes : `pascal67320`, `titimary`, `olfi79` (3 arbres). ⚠️ Écart ouvert conservé tel quel : décès de Marie Elisabeth Grossmann, l'arbre v27 dit 04/11/1829 — `pascal67320` cite 14/03/1829 (Eywiller D-1829, `4 E 135/5`). Vérifier l'acte avant correction.
+- **Freund** : parents de Jean Nicolas Freund — Matthias Freund (05/11/1763 Berg–15/11/1836, journalier) × 23/12/1788 Madeleine Weidmann (1768–1836) ; grands-parents Johann Matthias Freund (22/05/1737–1786) × Anne Marie Eulert (1733–1809), mariage 11/09/1764. Sources : `papychristian` (actes Berg n°67/n°9/n°1) + `pascal67320` ; conflit mère de Jacob (père de Matthias 1737) **Vogelsperger vs Dormeyer non tranché → Jacob non ajouté**.
+- **Burr** : parents de Jean Jacques Burr 1747 — Jean Thiebault Burr (1716–1778) × 1740 Eve Marguerite Scheurer (1720–1791) ; grands-parents Stephan Burr (1678–1738) × 1700 Eve Catherine Zupp (1679–1755). Sources `rhochstrasser` + `edelweiss`. Frère ajouté en G8 : Henri Burr (28/03/1805–12/12/1847, laboureur-aubergiste) × Caroline Sophie Freund, fils de Jean Jacques × Eve Catherine Jung (`edelweiss` + `delgro`). Homonymes écartés : Jacques Burr tailleur 1801–1863 ≠ Jacques 1809 de l'arbre ; Jean Jacques Burr 1724 cordonnier ≠ Jean Jacques 1747.
+- **Collin** : parents de Mathias Collin 1750 — Nicolas Collin († avant 1820) × Marie Marguerite Klein (1722–1773). Sources `bedolil` + `apouzol` (grand-parents paternels de Mathias 1799, cotes `4 E 317/1`, `4 E 91/3`, `4 E 91/7`). Jonathan « ancien officier » déjà en arbre, inchangé.
+- **Précisions sourcées (personnes existantes)** : Jean Jacques Burr (né 16/08/1747 Gungwiller, mariage 08/01/1778 Bettwiller, parents Thiebault × Scheurer) ; Marie Elisabeth Grossmann (née 26/12/1782 Hirschland, parents Grossmann × Schmidt) ; Jean Nicolas Freund (né 20/02/1793 Thal-Drulingen, † 15/11/1856 Berg, mariage 03/03/1815, parents Matthias × Weidmann) ; Dorothée Waldura (variantes « Valdola/Waldora », prénom Adèle, acte mariage Albert 1911).
+- **Vérifs v28** : JS `node --check` OK, aucun doublon id, `PAR` cohérent (tous grps présents, père avant mère, 1 enfant par nouveau grp sauf `p-jean-jacques-burr9` = 2 enfants), 195 nœuds, 13 rangées, serveur local OK. PDF/PNG à régénérer via impression navigateur (1 page, côté long < ~5000 pt).
+
+### Pistes ouvertes v29 (non appliquées)
+Herrenschmidt (Philippine Gerold × Georges Victor Untereiner, parents masqués 1827/1823) ; métier Jean Joseph Mohrbach et rattachement Mathias Emile Mohrbach (serrurier-contremaître, source unique Livre des familles de Talange) ; acte décès Marie Elisabeth Grossmann 1829 ; Jacob Freund père de Matthias 1737 (Vogelsperger/Dormeyer) ; parents Marie Stahl ; Jacques Engelmann ; métier Henri Untereiner (1888) et chaîne Untereiner Jean Georges 1736 → Georges Victor ; parents Origas 2e source ; parents Marguerite Klein-Ahl ; noblesse : aucun indice à ce stade.
+
+## 7. Faits de guerre 1914-1918 (et 1939-1945) — v29, appliqué le 25/12/2026
+
+> Contexte à garder en tête pour toutes les fiches : en 1914, Dieffenbach-au-Val, Siewiller, Eywiller, Talange et Amnéville sont en **Alsace-Moselle annexée à l'Empire allemand** (1871-1918). Les hommes mobilisés servent donc sous **uniforme allemand**, pas français. Les registres matricules allemands d'origine sont détruits (Potsdam, 1945) ; il subsiste : les **listes de pertes allemandes** (Verlustlisten 1914-1919, index DES genealogy.net — recherche en JavaScript pur, non interrogeable par lecture automatisée : à lancer dans un navigateur), les **matricules reconstitués de 1919** (AD57 en ligne, classes 1893-1921, seulement les survivants non encore libérés ; AD67 série D, sur place), les dossiers de combattants de la Grande Guerre (AD57, 1001W/2422W) et, pour 1939-1945, le fichier des incorporés de force (SHD Caen / Mémoire des Hommes).
+
+- **Ernest Jessel, cousin germain de Sophie Jessel (nouveau fait familial, 2 arbres + monument)** : né le 17/07/1892 à Dieffenbach-au-Val (acte 8, AD67), fils de Victor Jessel × Ernestine Bengold, petits-enfants de Fridolin × Sophie Zimmermann — comme Hyronimus, le père de Sophie ; Ernest est donc le neveu d'Hyronimus et le cousin de Sophie. Mort le 23/09/1914 à 22 ans (à Aix-la-Chapelle selon `titi6748`), quelques semaines après la mobilisation d'août 1914 ; nom sur le monument aux morts de Dieffenbach-au-Val (relevé Geneanet `pf1969`/`bgourbin`, 29 noms). Sources concordantes : `rama67`, `titi6748`. Ajouté en `fact` sur les fiches Sophie et Hyronimus. Les Wendling Victor/Charles du même monument n'ont pas été identifiés (famille de Virginie Wendling non recoupée à ce stade).
+- **Albert Mohrbach (1884) — matricule retrouvé** : fiche reconstituée Metz, **classe 1904, AD57 2R241 (n° 501-942)**, indexée sur Geneanet (`archival-registers/view/297619/312`) : profession « tourneur », parents Joseph Mohrbach × Dorothée Waldura — mêmes parents que l'acte de mariage de 1911 (métallurgiste-cheminot), donc même homme. L'index donne une naissance le 22/12/1881, mais le registre est celui de la **classe 1904**, cohérente avec une naissance en **1884** (l'année 1881 de l'index est vraisemblablement une erreur de lecture) — l'écart 1881/1884 est ainsi résolu en faveur de 1884. Ajouté en `fact`. Son service 1914-1918 sous uniforme allemand reste à lire sur la fiche elle-même (AD57) et dans un éventuel dossier de combattant (1001W). Recherche Verlustlisten par nom (« Mohrbach », Talange) à lancer dans un navigateur sur DES.
+- **Joseph Collin (1890) et Sophie Jessel (1889)** : mariés le 13/02/1914 à Dieffenbach-au-Val ; leur fille Anne naît le 21/04/1915 au même lieu, en Empire allemand. Aucun arbre ne mentionne le service du marié (arbre `jeannellep` : naissance acte n°9 `4E91/10`, décès en marge). Sa fiche matricule (bureau de Saverne, AD67 série D) n'est pas en ligne. Ajouté en `fact` (mariage + naissance en guerre, aucun service affirmé).
+- **Henri Untereiner (1888)** : sa fille Lucie naît le 12/02/1916 à Siewiller, en pleine guerre. Aucune mention de service trouvée en ligne (attention à l'homonyme : un cousin Henri Untereiner, né le 30/07/1888 à Siewiller, fils de Nicolas × Gosse, épouse Anna Steibel en 1920 et meurt en 1948 — personne distincte de notre Henri, époux de Marie Stahl, †1966). Ajouté en `fact` (naissance en guerre uniquement).
+- **Jacques Ahl (1877), famille mennonite** : dans l'Empire allemand, les mennonites étaient exemptés du service combattant depuis l'unification et affectés à des tâches non combattantes (sanitaire, etc.) pendant la Grande Guerre (International Encyclopedia of the First World War, article « Pacifism »). Le parcours précis de Jacques en 1914-1918 n'est pas documenté en ligne (fiche AD67, bureau de Saverne, à consulter) ; aucun service combattant ne doit être affirmé. Étendu le `fact` existant.
+- **Albert Joseph Henri Mohrbach (1921) — confirmé « Mort pour la France »** : né le 26/06/1921 à Talange, caporal, incorporé de force (fichier alsaciens-mosellans incorporés, SHD Caen / Mémoire des Hommes, ARK `m005e44098869c2d`), mort le 22/03/1944 à **Fürstenfeldbrück** (Bavière), transcription à Hagondange. La filiation (fratrie probable d'Albert × Baillot, table décennale de Talange 1913-1922) reste « à vérifier sur les actes », mais l'identité, le grade et les dates sont confirmés par la source primaire. `fact` de Robert Mohrbach enrichi.
+- **Jacques Ahl (1913) — précisions de résistance** : boulanger à Amnéville, membre du parti communiste mosellan (groupe Mario), arrêté le 25/01/1944, interné au fort de Queuleu (cellule 10, n° 464), transféré au Struthof le 21/04/1944 (n° 11956, camp annexe d'Iffezheim), puis à Dachau le 06/09/1944 (n° 103885), libéré le 29/04/1945 (Association du fort de Metz-Queuleu, d'après Léon Burger et Cédric Neveu). `fact` enrichi (profession, groupe, date d'arrestation).
+- **Vérifs v29** : 8 fiches touchées, aucun nœud ajouté ni retiré (195 personnes), JS `node --check` OK, aucun doublon d'id. PDF/PNG à régénérer via impression navigateur.
+- **Pistes restantes** : recherche manuelle DES Verlustlisten (Mohrbach/Talange, Collin/Dieffenbach, Untereiner/Siewiller, Ahl/Eywiller) ; fiches matricules AD67 (bureau de Saverne : Joseph Collin classe 1910, Henri Untereiner classe 1908, Jacques Ahl classe 1897) sur place ou par demande ; dossier combattant AD57 d'Albert Mohrbach (1001W) ; monuments de Siewiller et Talange non relevés sur Geneanet (MemorialGenWeb bloqué par anti-robot, ne pas contourner) ; identifier Wendling Victor/Charles (Dieffenbach) et rattacher à Virginie Wendling.
+
+
+## §8. Prolongement v30 — DES Verlustlisten (listes de pertes allemandes 1914-1918) : Ernest Jessel identifié
+
+Accès agent à `des.genealogy.net` : endpoint de recherche GET fonctionnel (`lastname`/`firstname`/`ort`) ; prénoms **en formes allemandes** dans les listes (« Ernst », « Josef », « Heinrich », « Jakob »).
+
+* **Ernest Jessel — CONFIRMÉ par liste de pertes** : « Jessel Ernst, Diedenbach (Schlettstadt), Infanterie-Leib-Regiment 117, tot — Preußen 90, Ausg. 238 du 01/12/1914, p. 3155 » (DES ID 893879). Cela croise les deux arbres Geneanet (`rama67`, `titi6748` : °17/07/1892 Dieffenbach-au-Val, fils Victor × Ernestine Bengold — naissance acte 8 (1892)) et le monument aux morts de Dieffenbach-au-Val (`2623392`). **Carte propre ajoutée à l'arbre (v30), badge « Mort pour la France 1914 »**, avec parents Victor Jessel × Ernestine Bengold (nouveau couple, rangée 6, groupe `p-victor` ; Victor = frère d'Hyronimus, fils de Fridolin × Sophie Zimmermann). Note : la date précise du décès (23/09/1914) reste portée par les arbres ; la liste allemande ne donne que la publication (01/12/1914). Régiment 117 = régiment du pays de Bade (garnison à Mayence, hommes du Sud de l'Empire — cohérent avec des Alsaciens versés dans les régiments du Reich).
+* **Joseph Collin (°1890)** : aucun « Collin Josef, Dieffenbach » dans les DES (5 résultats : Düsseldorf, Lach/Schlettstadt, sans lieu, Neuf-Moulin, Bechingen/Metz). Il a donc survécu sans mention de perte — cohérent avec †28/09/1957. Service exact toujours non prouvé : piste fiche matricule AD67 (bureau Saverne, classe 1910) sur place navigateur.
+* **Albert Mohrbach (°1884 Talange)** : aucun « Mohrbach Albert » dans les DES. Pas de mention de perte ; fiche matricule AD57 (2R241) à lire au navigateur.
+* **Henri Untereiner (°1888 Siewiller)** : les 3 « Untereiner Heinrich » DES sont de **Rommelfingen (Sarrebourg)**, autre personne (blessé 1914/1915, disparu 1918) — homonyme écarté. Aucun résultat pour Siewiller.
+* **Jacques Ahl (°1877 Eywiller)** : les 2 « Ahl Jakob » DES sont de **Worms** (IR 113, disparus/prisonnier 1915) — homonymes écartés. Contexte mennonite (non-combattant) toujours en attente de fiche AD67 classe 1897.
+* **Wendling de Dieffenbach** : « Wendling Victor » absent des DES (aucune forme) ; recherche par lieu non discriminante (le moteur ignore en partie le lieu). Le lien Victor/Charles Wendling du monument avec Virginie Wendling (°1859) n'est pas prouvé — **ne pas brancher**.
+
+### Propositions pour la suite (à valider)
+1. Fiches matricules AD67/AD57 au navigateur : Joseph Collin (bureau Saverne, classe 1910), Henri Untereiner (classe 1908), Jacques Ahl (classe 1897), + lecture de l'image AD57 Albert Mohrbach (2R241) — services allemands 1914-1918.
+2. Volksbund Gräbersuche pour Ernest Jessel (tombe/régiment/circonstances, si sépulture retrouvée) et pour les Wendling de Dieffenbach.
+3. Base AD57 « Mémoire 1870-1918 » (morts mosellans) : interroger « MOHRBACH Talange » au navigateur pour Albert (même si les DES sont muettes, un Mosellan mort en 1914-18 y serait).
+4. Malgré-nous (archiveenligne MI-MU, recherche par navigateur) : « MOHRBACH Robert Talange » — après réconciliation d'identité (Robert Emile Louis vs Karl Albert sur Geneanet).
+5. Anne Collin (1915, épouse du déporté Jacques Ahl) : recherche Schirmeck / livre-mémorial Queuleu (Landolt & Neveu 2024) — aucune trace en ligne à ce jour.
+
+
+## §9. Prolongement v31 — « fais tout » : les 5 chantiers (25/12/2026)
+
+### 9.1 DES Verlustlisten (suite) : les deux Wendling de Dieffenbach identifiés
+Formes allemandes requises (« Viktor », « Karl ») :
+- **Wendling Viktor, Diefenbach (Kreis Schlettstadt), IR 138** (régiment strasbourgeois) : « verwundet » liste Preußen 31 du 22/09/1914, puis « tot » liste Preußen 203 du 20/04/1915 — c'est le **WENDLING Victor** du monument aux morts de Dieffenbach-au-Val (`2623392`).
+- **Wendling Karl, Diefenbach (Schlettstadt)** : « tot » liste Preußen 1168 du 20/06/1918 — le **WENDLING Charles** du même monument.
+→ **Nouveau `fact` sur la fiche de Virginie Wendling (°1859)** : parenté exacte (nièce/neveu ? cousins ?) **non établie** — aucun branchement, conformément aux règles. Piste : registre paroissial/état civil de Dieffenbach (enfants de Laurent Wendling × Thérèse Gerber, et leurs fratries) pour placer Viktor et Karl.
+
+### 9.2 Malgré-nous : Robert Mohrbach — identité confirmée, incorporation non prouvée
+- GénéaFrance (agrégat INSEE + MdH) tranche : **MOHRBACH Robert Emile Louis, 1914 Talange † 1977 Marange-Silvange** — c'est notre Robert (déjà en arbre : °07/03/1914, †07/02/1977). « Robert Karl Albert » (table décennale) = homonyme distinct.
+- **Aucune fiche MdH à son nom** : GénéaFrance ne lui connaît que l'entrée INSEE ; `malgre-nous.eu` n'a aucun article « Mohrbach » ; la table MI-MU d'archiveenligne (1 070 lignes, pagination JS) n'est lisible que par navigateur humain (« MOHRBACH Robert »). Il était éligible (classe 1914 ; décret mosellan du 19/08/1942, classes 1914-1927) — mais **éligibilité ≠ incorporation** : le `fact` de sa fiche (v31) le dit honnêtement.
+- **Louis Mohrbach °14/12/1915 Talange** : fiche MdH « Titres, homologations et services pour faits de résistance » (ark `m005a2a5c6a066f4`, miroir GénéaFrance) — fratrie candidate de Robert, **parenté à vérifier**. Vigilance : la fiche d'arbre liste « Louise Marie Adeline (17/12/1915) » dans la fratrie probable ; deux naissances à 3 jours d'écart étant incompatibles, il y a probablement **deux foyers Mohrbach à Talange** — trancher par les tables décennales/actes de Talange avant tout ajout de frère/sœur. Idem « Louise Mohrbach » (fiche MdH résistance sans dates, ark `m005a2a5c6a0b532`) : non identifiable en l'état.
+
+### 9.3 Albert Henri Untereiner (1923-1944) : branche cousine — homonymie définitivement écartée
+Malgré-nous de Siewiller tué le 09/07/1944 à Baravukha (Biélorussie), Grenadier-Regiment 102 / 24. Infanterie-Division, « Mort pour la France » (MdH), non retrouvé au VDK ; boulanger, incorporé le 30/10/1942 (arbre `steibel`, copie d'acte d'état civil privée). **Ses parents : Henri (Heinrich) Untereiner 1888-1948, fils de Nicolas Untereiner × Anna Maria Gosse, époux d'Anne Catherine Steibel** (arbres `steibel` + `astridhoffmann` concordants ; fratrie de 12 enfants dont Yvonne Anne). Ce n'est **pas** notre Henri (1888-1966 × Marie Stahl, fils de Georges Victor × Philippine Gérold) : il y a bien **deux Henri Untereiner nés en 1888 à Siewiller** — ne jamais fusionner. À noter : l'autre branche compte aussi une « Hélène Jeanne Lucie » — distincte de notre Lucie Antoinette (°12/02/1916, †16/12/2014 Maizières-lès-Metz, recoupée acte-deces.fr/INSEE).
+
+### 9.4 Autres homonymes DES écartés cette fois
+- **Origas Josef** (Diefenbach, IR 58, « vermisst » 16/01/1919) : notre Joseph Origas (1840-1917, tisserand) est exclu par l'âge et sa mort de 1917 à Neuve-Église. L'arbre `jeannellep` montre un fils Joseph Origas (1867-) et ses enfants : le soldat de 1919 est vraisemblablement un petit-fils homonyme — **non rattaché**.
+- **Joseph Origas (1840)** s'était remarié en 1900 avec Philomène Stenzel (1872-1918) selon `jeannellep` (veuvage d'Adélaïde Durst †1894) — noté ici, pas en arbre (source unique, non-ancêtre direct).
+
+### 9.5 Ernest Jessel : contexte régimentaire précisé ; Volksbund non interrogeable par l'agent
+- IR 117 « Großherzogin » (3e hessois, garnison Mayence) : mobilisé le 02/08/1914, **première bataille de la Marne (août-sept. 1914)**, puis **combats de position devant Roye et Chaulnes (Somme)** 1914/15 (historique du régiment, wiki DE). Ajouté prudemment au `fact` d'Ernest (v31). ⚠️ Piège écarté : les pages « 117e RI » trouvées en français décrivent le régiment **français** homonyme (armée Maunoury) — sans rapport.
+- Volksbund Gräbersuche : formulaire JS, aucune fiche « Jessel » indexée par les moteurs — **navigateur humain** : volksbund.de → Gräbersuche → « Ernst Jessel », né 17/07/1892 à Dieffenbach. Idem pour Viktor/Karl Wendling si l'on veut les sépultures.
+
+### 9.6 Matricules et base AD57 : ce qui attend un navigateur humain
+L'agent ne peut pas lire les images matricules ni les sites archives57/archives67 (blocages/JS). Cotes et liens précis :
+- **Albert Mohrbach** : AD57 `[NUM/2R241]` Metz, classe 1904, n° 501-942 — image Geneanet 23901201, p. 312 : https://en.geneanet.org/archival-registers/view/297619/312?individu_filter=3801834 (lire la colonne « services »). Ses fiches reconstituées 14-18 (AD57, classes 1893-1921, bureaux Metz/Sarrebourg/Thionville/Sarreguemines) indiquent souvent le régiment.
+- **Henri Untereiner (1888, le nôtre)** : Siewiller recrutait au bureau de **Sarrebourg (AD57)** — preuve : l'Albert Untereiner de Siewiller (°1874) figure dans le registre matricules de Sarrebourg `[NUM/2R…]` n° 501-720 (Geneanet view/297642/113). Chercher le registre de la **classe 1908** (AD57 / Geneanet « Registres matricules Sarrebourg »).
+- **Joseph Collin (1890)** : AD67, classe 1910 (Dieffenbach-au-Val) — archives.bas-rhin.fr.
+- **Jacques Ahl (1877)** : AD67, classe 1897 (Eywiller) — idem.
+- **AD57 « Mémoire 1870-1918 »** (morts mosellans 1870-71/1914-18, socle abbé Weber 1927 + enquête dép. 2009-2013, ~15 000 fiches avec unité) : interroger « MOHRBACH / Talange » sur archives57.com — le site refuse l'accès automatisé.
+- **Anne Collin (1915, épouse du déporté Jacques Ahl)** : aucune trace en ligne (fort-queuleu.com ne documente que Jacques ; notices Maitron du groupe Mario : autres femmes). Vérifier dans l'ouvrage (papier) Landolt & Neveu, *Un camp de la Gestapo à Metz. Livre mémorial des détenus du camp spécial SS au fort de Queuleu* (2024) et les fonds Schirmeck.
+
+**Statut v31** : 198 personnes (inchangé), 23 `fact` (+1 Virginie Wendling), enrichissements Ernest/Robert. PDF/PNG toujours à régénérer via impression navigateur.
+
+
+## §10. V32 — Matricule d'Albert Mohrbach : transcription de la capture envoyée par l'utilisateur (25/12/2026)
+
+Capture de l'utilisateur : rubrique « DÉTAIL DES SERVICES ET MUTATIONS DIVERSES » de la fiche reconstituée AD57 (2R241, Metz, classe 1904). Transcription de l'écriture manuscrite :
+
+> « Affecté au titre des réserves au dépôt du 8ᵉ Régiment d'Infanterie. Passé au dépôt le 6ᵉ Régiment d'Infanterie le 21-7-24. Classé sans affectation le 1ᵉʳ avril 1927 — Dégagé de toutes obligations le 15-10-33 »
+
+Imprimé en tête de rubrique : « Français par voie de réclamation : alinéa … du § 2 de l'annexe à la section V du traité de paix » (numéro d'alinéa non lisible sur la capture).
+
+**Lecture d'ensemble** : Albert (°1884), Mosellan réintégré français par réclamation après 1918 ; trop âgé pour le service actif français → affectation aux réserves (dépôts de RI, numéros à confirmer au zoom : 8ᵉ puis 6ᵉ ?), transfert daté « 21-?-24 » (7 ou 1 ?), classé sans affectation le 01/04/1927, dégagé de toutes obligations le **15/10/1933** (à 48 ans). **Cet extrait ne mentionne pas son service allemand 1914-1918** : en attente du recto/autre image de la fiche (campagnes, unité allemande) + zoom sur les numéros de régiments et la date de transfert.
+
+→ `fact` d'Albert enrichi (v32) avec les éléments sûrs ; 198 personnes inchangées.
+
+
+## §11. V33 — Liens directs matricules fournis à l'utilisateur (25/12/2026)
+
+- **Jacques Ahl (1877)** : fiche RETROUVÉE — AD57 Metz `[NUM/2R148]`, classe 1897, n° 1-500, index Geneanet (image 23878180) : **maçon**, né 27/07/1877 Eywiller, fils de Jacques Ahl × Marguerite Burr → https://en.geneanet.org/archival-registers/view/297570/435?individu_filter=3674424 (captures recto/verso attendues : service allemand 1914-1918 + statut mennonite à y lire). Correction : la fiche est à l'AD57 (bureau de Metz), pas AD67. `occ` Maçon + `fact` mis à jour (v33).
+- **Robert Mohrbach (1914)** : registres AD57 Metz classe 1914 sur Geneanet — `[NUM/2R374]` n° 1-500 (view/297569) et `[NUM/2R375]` n° 501-878 (view/297617) ; n° matricule inconnu → recherche « Mohrbach » dans le viewer.
+- **Henri Untereiner (1888)** : le registre Sarrebourg de la classe 1908 n'est **pas** sur Geneanet (la série en ligne saute de 1900 à 1909 [reconstitués 2R300]) → AD57, bureau de Sarrebourg, classe 1908 (archives57.com).
+- **Joseph Collin (1890)** : AD67, matricules reconstitués 1893-1921 (archives.bas-rhin.fr), classe 1910 — aucune fiche indexée sur Geneanet.
+- **Albert Mohrbach** : recto toujours attendu (même viewer 2R241).
+- Bonus transmis : livre *Saga des UNTEREINER* (A. Untereiner, PDF libre `andre.untereiner.free.fr/archives/livre2.pdf`) ; fiche MdH d'A. J. H. Mohrbach (ark `m005e44098869c2d`).
+
+
+## §12. Correction §11 — Robert et Henri : pas de lien direct Geneanet, passer par les répertoires AD57
+
+L'utilisateur signale « pas de 2. ni de 3. » : les registres Metz 1914 s'ouvrent bien sur Geneanet (testés OK en `en.geneanet.org/archival-registers/view/297569`), mais **aucune fiche individuelle n'est trouvée** par la recherche Geneanet — ni « MOHRBACH Robert » (8 résultats sans matricule), ni « MORBACH Robert Talange » (0 résultat), ni « UNTEREINER Henri Siewiller » côté archives. Méthode AD57 (les registres AD57 ne sont pas indexés par noms sur leur propre site ; il faut le **répertoire alphabétique** pour obtenir le n° matricule) :
+- **Robert Mohrbach** : https://www.archivesnumerisees57.com → Registres matricules → bureau **Metz**, classe **1914** → répertoire alphabétique, lettre M → n° matricule → puis Geneanet `[NUM/2R374]` n° 1-500 (view/297569) ou `[NUM/2R375]` n° 501-878 (view/297617). Astuce viewer Geneanet : utiliser la recherche par nom dans le viewer.
+- **Henri Untereiner** : même site → bureau **Sarrebourg**, classe **1908** → répertoire alphabétique, lettre U → n° matricule → registre 1908 (non présent sur Geneanet).
+
+
+## §13. Livre « Saga des Untereiner » (André Untereiner) — notre branche retrouvée, entrées 1057-1059
+
+Vérification le 25/12/2026 sur la version Yumpu du PDF (618 pages, `yumpu.com/de/document/view/21685453/le-livre-en-pdf-andre-untereiner-free/342`) et l'index des patronymes du livre (pages Yumpu 389-401) :
+- **Entrée 1057 (p. Yumpu 342)** : « UNTEREINER Heinrich, fs de U. Georges Victor, Maçon, et GEROLD Philippina ° vers 1890 Siewiller × 19.08.1912 Siewiller STAHL Marie, fe de S. Jean, Maçon, et UNTEREINER Marguerite. Ce couple a eu un fils Emile. » — c'est **notre Henri × Marie Stahl**, avec les mêmes parents que l'arbre (Georges Victor × Philippine Gérold, source Herrenschmidt/Ancestry masquée) : le livre est une **2e source concordante** pour la filiation, sans être un acte AD (donc toujours pas « Confirmé »). Année « vers 1890 » approximative du livre vs 21/11/1888 de l'arbre.
+- **Nouveautés du livre** : mariage Henri × Marie Stahl le **19/08/1912 à Siewiller** ; parents de Marie Stahl : **Jean Stahl, maçon × Marguerite Untereiner** (piste « parents Marie Stahl » §6 enfin documentée, source unique livre — à recouper par l'acte de mariage 1912 avant branchement) ; un fils **Emile** (non présent dans l'arbre — source unique, non branché).
+- **Entrée 1058** : Marie Anne, fe de Georges Victor × Gerold Philippina, ° vers 1900, × 12.01.1920 Siewiller STAHL Théophile (frère de Marie ? fils des mêmes Jean × Marguerite) — sœur de notre Henri, non présente dans l'arbre.
+- **Entrée 1059** : Victorine, fe de Georges Victor, Maçon, et **JUNKER Marie** (seconde épouse ?), ° 10/12.11.1905 Siewiller, × 16.05.1932 Alfred Untereiner — demi-sœur présumée de notre Henri.
+- **Entrée 1062** (même page) : l'homonyme « Heinrich, fs de Nicolas × GOSSE Anne Marie, ° 30.07.1888 Siewiller × 09.08.1920 STEIBEL Anne Marie Christine, douze enfants » — le livre distingue bien les deux Henri, comme établi §9.3.
+- **Lucie absente de l'entrée 1057** : le livre ne donne qu'« un fils Emile » pour Henri × Marie Stahl, sans Lucie Antoinette (°12/02/1916). Silence du livre ≠ preuve contraire (compilation patronymique, génération récente incomplète) — la filiation de Lucie reste portée par les arbres/INSEE, à confirmer par son acte de naissance de Siewiller.
+- **Pas de lien direct Ahl/Mohrbach dans le livre** : l'index des patronymes (Yumpu p. 389) ne comporte **aucune entrée AHL** (ACKERMANN, ADOLF, ALBERT…), et les pages M (Yumpu 397-398) **aucune entrée MOHRBACH/MOHR**. Le lien Untereiner→Ahl passe par Lucie × Robert Mohrbach → Yolande × René Ahl, hors du périmètre patronymique du livre. Index STAHL (Yumpu p. 401) : entrées 1057-1058 bien présentes.
+- Aucune modification HTML en v33 (Emile, Marie Anne, Victorine et parents de Marie Stahl = source unique livre, à recouper ; pas de fusion Georges Victor × Junker sans acte).
+
+
+## §14. Répertoire matricule Metz 1914 (image utilisateur 25/12/2026, FRAD057_2R_377_0017) — page M lue, Robert Mohrbach absent
+
+Page « TABLE ALPHABÉTIQUE — M » envoyée par l'utilisateur (registre [NUM/2R377], image 17), lue en zoom des deux colonnes : **aucun « Mohrbach/Morbach/Mohr… » et aucun prénom Robert** sur cette page. Noms en « Mo… » relevés (n° à la liste) : Moico François Louis 135 ; Moescier (?) Camille 142 ; Moatte Jean Marc 143 ; Malmonté François 156 ; Marx Gustave Joseph 165 ; Mélot Georges Pierre 160 ; Markus Michel 176 ; Meunier Lucien 178 ; Marchal Julien 211 ; Marchal Charles Pierre 220 ; Michel René Charles Marie 286 ; Mauer Étienne 380 (?) ; Moritz Henri François 317 ; Moichaeli Albert Georges 364 ; Mangel Victor Eugène 365… Entrées raturées : Manger (Paul Léon/Gaston) 52, Moaire Ernest, Maluzant Albert Paul 440. La page M continue vraisemblablement sur l'image suivante (numéros > 545 en bas de colonne droite, lectures 511/524/526/527/545 à confirmer) : demander l'image 0018 (suite M) pour achever la recherche de Robert Mohrbach, classe 1914 bureau de Metz.
+
+
+## §15. Documents à lien direct transmis à l'utilisateur (25/12/2026, abandon du répertoire Robert)
+
+L'utilisateur renonce au répertoire Metz 1914 (« non je ne trouve pas, donne d'autres documents sur d'autres personnes »). Vérifications agent : Joseph Collin (1890) aucun matricule indexé (seul l'acte de mariage 13/02/1914 Dieffenbach est en ligne, Geneanet collaborative-indexes/view/116272/407) ; Ernest Jessel aucun matricule (monument Dieffenbach view/2623392 seul côté Geneanet) ; Stahl Théophile de Siewiller aucun hit pertinent (homonymes écartés). Rappel : le Bas-Rhin ne publie en ligne que les répertoires alphabétiques (classes 1894-1940), pas les registres matricules eux-mêmes. Liens directs transmis (testés pour DES) :
+1. Jacques Ahl (1877) matricule Metz classe 1897 — https://en.geneanet.org/archival-registers/view/297570/435?individu_filter=3674424 (recto+verso)
+2. Albert Mohrbach (1884) recto — https://en.geneanet.org/archival-registers/view/297619/312?individu_filter=3801834 (page précédente du verso déjà capturé)
+3. Ernest Jessel DES — https://des.genealogy.net/search/show/893879 ; scan https://files.genealogy.net/verlustlisten/03155.jpeg (IR117, tot, Preußen 90, 01/12/1914)
+4. Viktor Wendling DES blessé — https://des.genealogy.net/search/show/435485 ; scan 00312.jpeg (IR138, verwundet 22/09/1914) ; mort — https://des.genealogy.net/search/show/1828864 ; scan 05986.jpeg (tot 20/04/1915)
+5. Karl Wendling DES — https://des.genealogy.net/search/show/8329108 ; scan 24451.jpeg (tot 20/06/1918)
+6. Albert Joseph Henri Mohrbach MdH — ark m005e44098869c2d (https://www.memoiredeshommes.sga.defense.gouv.fr/fr/ark:/40699/m005e44098869c2d)
+7. Joseph Collin × Sophie Jessel, acte mariage 13/02/1914 — https://en.geneanet.org/collaborative-indexes/view/116272/407
+Bonus cités : monument Dieffenbach Ernest (view/2623392), malgre-nous.eu/untereiner-albert (cousin écarté, à ne pas confondre), fort-queuleu.com/jacques-ahl (1913).
+
+## §16 — Panneau « fiche personne » dans l’arbre HTML (v34, 25/12/2026)
+
+- Badge bleu « 📄 Document disponible » dans la case des personnes avec liens (12 personnes) + légende « Document en ligne — cliquez la personne pour ouvrir sa fiche ».
+- Clic sur une case (sans glisser) → panneau latéral droit : copie de la case, section « Documents disponibles » (liens cliquables + notes), fermé par × ou Échap ; les liens « Voir … » du panneau naviguent entre fiches. Glisser/zoomer inchangés.
+- PERSON_DOCS (v34) : jacques-1877 (matricule AD57), albert (matricule recto), joseph-collin + sophie-jessel (acte mariage 13/02/1914), ernest-jessel (DES 893879 + scan 03155 + monument), virginie-wendling (DES 435485 / 1828864 / 8329108, parenté à établir), robert (MdH frère A.J.H. — pas sa fiche), jacques-1913 (fort-queuleu.com), henri + stahl + georg-victor-untereiner + philippine-gerold (Saga Yumpu p. 342).
+- Vérification : 198 nœuds inchangés, 2 scripts node --check OK, HTTP 200. PDF/PNG à régénérer si besoin via impression navigateur.
+
+## §17 — Légende allégée + masquage / plein écran arbre (v35, 25/12/2026)
+
+- **Légende allégée** : 14 libellés longs → 7 items courts (« ★ Moi », « Trouvée en ligne », « Probable », « Citée (fratrie) », « Mort pour la France 1914-1918 », « 📄 Document — Clic = fiche + liens », branches regroupées en pastilles Ahl/Burr·Engelmann·Collin·Jessel·Mohrbach·Baillot·Untereiner·Stahl) ; noms de branches complets conservés en infobulle `title`, explication « Citée » en infobulle. Police 0,72rem, écarts et padding d'entête réduits, astuce raccourcie.
+- **Bouton « Masquer la légende » / « Afficher la légende »** (toolbar, `aria-expanded`) : masque uniquement la légende (`header.legend-hidden`), titre et boutons restent visibles.
+- **Bouton « ⛶ Plein écran »** (`body.tree-only`) : entête masqué, viewport à `100dvh`, tout l'arbre ajusté à l'écran (largeur **et** hauteur, centré — `fitToScreen`). Tente la Fullscreen API ; si refusée (ex. iframe), repli CSS seul. Barre flottante dans l'arbre : « Ajuster à l'écran » + « ⛶ Quitter plein écran » ; **Échap** sort du mode ; `fullscreenchange` resynchronise l'état, et le `resize` choisit `fitToScreen`/`fitAll` selon le mode.
+- **Impression** : les règles `@media print` restaurent entête et légende même si masqués à l'écran, et masquent la barre flottante.
+- Vérification v35 : 198 `.node` inchangés, ids nouveaux uniques (`siteHeader`, `legend`, `btnToggleLegend`, `btnFullscreen`, `treeFloatBar`, `btnFitFloat`, `btnExitTreeFloat`), toutes les références `getElementById` présentes, 2 scripts `node --check` OK, HTTP 200 local avec les nouveaux boutons.
+
+## §18 — Résumé sur les cartes, texte complet dans le panneau (v36, 25/12/2026)
+
+- **Audit des longueurs** : 9 cartes ont une `fact` > 200 caractères (Robert 769, Albert 712, Jacques 1877 : 385, Joseph Collin : 355, Ernest Jessel : 330, Virginie Wendling : 291, Sophie Jessel : 248, Jacques 1913 : 213, Hyronimus Jessel : 202 ; la suivante fait 117) + la note de Jacques René Ahl (182). Ce sont elles qui étirent les rangées de l'arbre.
+- **v36** : un script « résumé » (placé **avant** le script de l'arbre, pour que le calcul des positions utilise les hauteurs résumées) remplace visuellement, sur ces 10 cartes, le long texte par un **résumé rédigé de 89 à 157 caractères** + la mention « Clic : texte complet. ». L'élément complet reçoit la classe `full-text` : masqué dans l'arbre (`#viewport .node .full-text`), il **réapparaît intégralement dans le panneau latéral** au clic (le clone du panneau affiche `.full-text` et masque le résumé). Les `details` (dates, parents, mariage) restent inchangés sur les cartes.
+- **Impression** : les cartes restent en résumé (cohérent avec les positions calculées) et la mention « Clic » est masquée ; le texte complet se lit dans le panneau à l'écran.
+- Vérification v36 : 198 `.node` inchangés, 3 scripts `node --check` OK, test du script résumé sur DOM simulé **10/10** (texte complet masqué, résumé inséré avec la bonne classe `fact-summary`/`note-summary`, `has-summary` posé), ordre viewport < résumé < arbre < panneau confirmé, HTTP 200 local avec le nouveau script servi.
+
+## §19 — Chaque carte raconte sa personne : réécriture des textes (v37, 25/12/2026)
+
+Demande utilisateur : les textes étaient « fouillis », certains « s’égaraient et ne parlaient plus de la personne concernée ». Réécriture des **23 `fact` et 6 `note-inline`** au sujet de leur personne (phrases complètes, sujet = la personne de la carte), sans rien inventer ; les `details` généalogiques (dates · lieux · parents · mariage) sont inchangés.
+
+### Déplacements d’histoires égarées (chaque fait revient à son propriétaire)
+
+| Fait égaré (anciennement) | Carte d’origine fautive | Nouvelle attribution |
+|---|---|---|
+| Fratrie probable des Mohrbach (table décennale Talange 1913–1922) + Albert Joseph Henri, caporal « Mort pour la France » 22/03/1944 | Carte de **Robert** (son `fact` de 769 car. parlait surtout de ses frère et sœurs) | Carte d’**Albert**, père de famille, avec la réserve conservée « parents à vérifier sur les actes » ; le `fact` de Robert est recentré sur Robert seul (né en Moselle annexée, incorporation de force en 1942, aucune fiche trouvée) |
+| Histoire d’**Ernest Jessel** (IR 117, mort le 23/09/1914 à 22 ans) | Cartes de **Sophie Jessel** (sa cousine) et d’**Hyronimus Jessel** (son oncle) | Carte d’**Ernest** uniquement ; Sophie et Hyronimus ont maintenant leur propre histoire (mariage de 1887/1914, rôles de père et de mère) sans parler d’Ernest |
+| Itinéraire du régiment d’Ernest (première bataille de la Marne, puis Roye et Chaulnes) | Carte d’Ernest (historique de son unité, pas son histoire personnelle) | **Retiré de la carte** d’Ernest (conservé ici en trace) ; sa carte garde : soldat IR 117 à Mayence, « tot » Preußen 90 du 01/12/1914, tué à 22 ans, monument de Dieffenbach-au-Val |
+| Viktor (blessé sept. 1914, mort avril 1915) et Karl Wendling (mort 1918), monument de Dieffenbach | Carte de **Virginie Wendling** (son `fact` ne parlait que d’eux) | Ramené à un point ouvert **sur son propre nom** en fin de sa carte (« parenté exacte avec elle reste à établir »), après son mariage de 1887 et sa fille Sophie ; les fiches DES restent reliées dans son panneau |
+| Naissance de Lucie en 1916 (sujet : la fille) | Carte d’**Henri Untereiner** | Réécrit au sujet d’Henri : « Selon la Saga des Untereiner, Henri épouse Marie Stahl le 19/08/1912 à Siewiller… » puis Lucie comme sa fille |
+
+### Réécritures sujet-par-sujet (exemples)
+
+- **Albert** (984 car. dans le panneau, résumé court sur la carte) : fiche matricule en phrases séparées — tourneur, index « 1881 » vs classe 1904/naissance 1884, absent des DES, « Français par voie de réclamation », sans affectation 01/04/1927, dégagé 15/10/1933, service allemand autre face — puis le paragraphe « Père de famille » (fratrie déplacée, ci-dessus).
+- **Jacques 1877 / Joseph Collin / Jacques 1913** : même contenu sourcé, ordre chronologique clair en phrases courtes.
+- **Facts courts mis au sujet** : Jacob Ahl « est mennonite », Wendelin « meurt à l’asile du Stephanfeld », Marie Louise May « meurt… un mois après la naissance de sa fille Sophie Lentz » (l’identité de « Sophie » est enfin précisée), les remariages et métiers au nom de leur personne, Marie Anne Zimmermann / Antoine (« ancêtre commun de Sophie (1831) et de Marie Anne (1789–1840) »).
+- **Notes** : Jacques René et Isolde (« cité·e comme frère/sœur… sans carte propre »), Laure/Nicole au nom de la personne, Lucie/Engelmann (« Son nom… »).
+- **Résumés v36 mis à jour** pour Robert, Albert, Virginie, Sophie, Hyronimus (les 5 autres résumés déjà conformes sont conservés).
+
+### Vérification v37
+
+- Remplacements en place par décalages HTML vérifiés : 29/29 textes (23 facts + 6 notes) remplacés, longueurs anciennes contrôlées avant remplacement.
+- Tests d’attribution automatisés **10/10** : Sophie/Hyronimus ne mentionnent plus Ernest ; Robert recentré (plus de fratrie) ; fratrie + A.J.H. présents chez Albert avec réserve ; Ernest sans Marne/Roye/Chaulnes ; Henri attribué « Selon la Saga… » ; Virginie commence par son mariage.
+- 198 `.node` inchangés ; 3 scripts `node --check` OK ; test du script résumé (nouvelle version) 10/10 ; HTTP 200 local avec les nouveaux textes servis.
+
+## §20 — Photos trouvées et nouveaux documents (25/12/2026, v38)
+
+### Photo vérifiée — Jacques Ahl (1913), fort de Queuleu
+
+- La page de l’Association du fort de Metz-Queuleu publie sa **planche de détenu** : sur l’image récupérée, on lit « 21.4.44 » et le numéro **11956**, son numéro à Natzweiler-Struthof — identité confirmée par le numéro lui-même. Page : https://www.fort-queuleu.com/jacques-ahl/ — image directe pleine taille : https://www.fort-queuleu.com/wp-content/uploads/2020/11/AHL-Jacques1.jpg
+- Ajoutée au panneau de Jacques (1913) dans l’arbre (lien « Photo de Jacques Ahl »). Copie de travail (vignette 216 px récupérée par recherche d’images) : `photos/jacques-ahl-1913-fort-queuleu.jpg` — **non commitée** (droits : association / source ITS citée par elle) ; pour un tirage, télécharger l’image directe ci-dessus.
+
+### Photo du monument — Ernest Jessel (et les Wendling)
+
+- Le relevé Geneanet du monument aux morts de Dieffenbach-au-Val (4 vues, 29 noms) inclut **JESSEL Ernest**, **WENDLING Victor** et **WENDLING Charles** : https://en.geneanet.org/cemetery/view/2623392/persons/?individu_filter=JESSEL%2BErnest
+- Image directe d’une vue du monument (chapelle avec statue, dans le cimetière, vue à l’œil) : https://en.geneanet.org/public/img/cimetieres/pictures/8b/05/2734387/medium.jpg — ajoutée au panneau d’Ernest. Les noms sur les plaques **ne sont pas lisibles** sur la vignette récupérée : zoomer dans le viewer Geneanet (4 vues) pour lire la plaque d’Ernest. Copie de travail : `photos/dieffenbach-au-val-monument-aux-morts.jpg` (non commitée).
+- Référence d’acte relevée sur la fiche rama67 d’Ernest : naissance, **AD67 registre de naissance 1892, acte 8** (capture Archives67 toujours côté navigateur humain).
+
+### Cartes postales anciennes des lieux de vie (vues à l’œil, copies de travail non commitées)
+
+- **Amnéville** (Jacques 1913 y est né et boulanger ; Anne Collin et Joseph Collin y sont morts) : carte ancienne animée « AMNÉVILLE (Moselle) — La Mairie » (rue, cyclistes, passants) et carte de l’église paroissiale (repérée via Cartorum, fiche 303554 : https://cartorum.fr/carte-postale/303554/amneville-amneville-la-mairie) — copies : `photos/amneville-mairie-carte-postale-ancienne.jpg`, `photos/amneville-eglise-paroissiale-carte-postale.jpg`. Galerie Geneanet Amnéville (avec une vue du « premier coup de pioche » de la nouvelle église Saint-Joseph, 02/12/1926, repérée dans les résultats) : https://www.geneanet.org/cartes-postales/search/?country=FRA&go=1&place=Amn%C3%A9ville&region=LOR&size=20&sort=date_depot&subregion=F57
+- **Talange** (Albert y est né, Robert y est né) : recherche Geneanet « cartes postales anciennes Talange » vérifiée = **7 résultats**, dont « Grand-Rue » (vue 8249636), « L’École et le Monument aux Morts » (8249633), « Le Breuil » (8249632) et deux vues aériennes (8249635, 8249634) : https://www.geneanet.org/cartes-postales/search/?country=FRA&go=1&place=Talange&size=20&sort=date_depot (pages « view » : ajouter `/cartes-postales/view/<n°>`). À capturer au navigateur (zoom) puis à me transmettre.
+
+### Négatifs vérifiés (portraits Geneanet)
+
+Fiches consultées le 25/12/2026 : Joseph Collin (jeannellep) « Photos et documents — Voir plus (0) » ; Albert Mohrbach (cathydeaubonne) **(0)** ; Robert Mohrbach (vero67220) **(0)** ; Ernest Jessel (rama67) aucune section photos (portrait par défaut). Les recherches nominatives web « Albert/Robert Mohrbach photo » ne remontent que des homonymes américains (écartés). **Aucun portrait en ligne trouvé pour ces quatre personnes dans cette passe** — les albums familiaux des propriétaires d’arbres (via Geneanet) restent la piste la plus probable, ainsi qu’Arolsen/ITS pour Jacques (Sa fiche complète) et Volksbund/Mémoire des Hommes pour Ernest et Albert Joseph Henri.
+
+### Modification arbre (v38)
+
+Panneau de Jacques (1913) : lien photo directe ajouté en tête. Panneau d’Ernest : lien photo directe du monument ajouté. 198 personnes inchangées, 3 scripts `node --check` OK, HTTP 200 local avec les nouveaux liens servis. Les copies `photos/*.jpg` sont des copies de vérification locales, **non intégrées au commit** (droits des images à leurs sources).
+
+## §21 — Traque exhaustive des portraits : seule la photo de Jacques est conservée (25/12/2026, v39)
+
+**Décision utilisateur (25/12/2026)** : « garde juste la photo de Jacques Ahl ». Application : `photos/` ne contient plus que `jacques-ahl-1913-fort-queuleu.jpg` ; les copies Amnéville (mairie, église) et monument de Dieffenbach sont **supprimées**, les images génériques de soldats allemands écartées par la recherche d’images sont supprimées, et le lien « photo directe du monument » ajouté en v38 au panneau d’Ernest est **retiré** (le lien vers le relevé Geneanet du monument, présent depuis v34, est conservé). Les §20 ci-dessus restent comme traces de recherche, sans fichiers conservés hormis Jacques.
+
+### Méthode (expert, tous canaux publics accessibles à l’agent)
+
+1. **Geneanet — énumération exhaustive par le fonds individus** (nom + prénom + lieu), pas seulement les arbres connus :
+   - **Albert Mohrbach (1884, Talange)** : 10 résultats, **un seul arbre** pour notre Albert (cathydeaubonne, fiche vérifiée « Photos (0) ») ; les autres arbres Albert de Talange sont un **homonyme né en 1903** (roybatty1, michele540625, jeff25260 — écartés) ; le reste = matricule AD57 (déjà relié) et tables décennales premium.
+   - **Robert Mohrbach (Talange)** : fonds = 3 résultats, **uniquement des index d’archives premium** (tables décennales, INSEE/décès) — aucun arbre, aucune photo.
+   - **Joseph Collin (1890, Dieffenbach)** : **un seul arbre** (jeannellep, « Photos (0) ») + l’acte de mariage 1914 déjà relié ; les autres Joseph Collin du fonds sont d’autres siècles/personnes.
+   - **Henri Untereiner (Siewiller)** : fonds = 155 résultats d’homonymes (1747-1942) ; notre Henri (1888 × Marie Stahl) est dans l’arbre familial **vero67220** (Véronique Ahl), fiche vérifiée le 25/12/2026 : **« Photos (0) »**.
+   - **Ernest Jessel** : fiche rama67 sans section photos (portrait par défaut).
+2. **Recherches nominatives web** (`nom + dates + lieu + photo/portrait`) : Albert/Robert/Gilbert « Mohrbach/Ahl » → homonymes américains (WikiTree Gilbert Ahl : « no photo » explicite ; Frédéric Ahl, professeur à Cornell : écarté) ; **aucun portrait public**. Delcampe : aucun portrait identifié « Jessel » (les cartes de soldats vendues sont anonymes ; la carte de visite des archives de Thionville est un soldat du 135e RI non identifié, ≠ Ernest du IR 117).
+3. **Bases militaires** : MemorialGenWeb est la mauvaise base pour Ernest (soldat allemand du IR 117 — la recherche y remonte Ernest Dieffenbach, naturaliste 1811-1855 : piège d’homonymie écarté) ; DES/Volksbund sans portrait (recherche web Volksbund sans hit nominatif) ; Mémoire des Hommes = fiche d’Albert Joseph Henri déjà reliée, sans portrait public remonté.
+4. **Recherche d’images** : Joseph Collin → aucun résultat ; Henri Untereiner → aucun ; « Ernst Jessel » → portraits génériques de soldats allemands (GHDI, Spiegel/IR 56) **écartés** (ce n’est pas lui).
+5. **Avis de décès illustrés (Libra Memoria / presse)** : **Lucie Mohrbach née Untereiner (98 ans, Amnéville)** est référencée (avis RL) sur https://www.libramemoria.com/avis/nom-mohrbach — site en HTTP 500 pour l’agent, **capture navigateur humain requise** (un avis RL web contient souvent le portrait familial) ; **Jacques René Ahl** : avis direct vérifié https://www.libramemoria.com/defunts/ahl-jacques/1287ca9c841544208f7bb266ada50a00 (RL 03/01/2025, réf. 995979020_LRL_1) — idem, capture au navigateur ; Elfriede Ahl / Gilbert Ahl : aucun avis retrouvé par les recherches menées.
+6. **Arolsen Archives (ITS)** : les fichiers individuels de Natzweiler (cote 1.1.29.2) et du camp de Schirmeck (1.1.40) sont la piste « dossier complet » pour Jacques (et Anne) — recherche nominative au navigateur sur collections.arolsen-archives.org (« Ahl Jacques », « Collin Anne ») ; probabilité photo : moyenne pour Jacques (déjà obtenu via Queuleu), faible pour Schirmeck (listes surtout).
+
+### Résultat net au 25/12/2026
+
+**Un seul portrait public vérifié dans toute la famille : Jacques Ahl (1913)** — conservé et relié dans l’arbre. Pour Albert, Robert, Marie Louise, Joseph, Sophie, Henri, Marie, Ernest, Viktor/Karl, Anne, Elfriede, Gilbert : **aucun portrait accessible en ligne** après les vérifications ci-dessus. Vie privée respectée : René et Yolande (parents cités dans l’avis de janvier 2025) et Philippe sont présumés vivants — aucune traque photo les concernant ; seuls les albums familiaux comptent.
+
+### Actions humaines restantes (navigateur, par ordre de probabilité)
+
+1. Captures Libra Memoria : avis de **Lucie** (via l’index Mohrbach ci-dessus) et avis de **Jacques René Ahl** (lien direct ci-dessus) — photo éventuelle dans l’avis web.
+2. Arolsen : dossiers complets de **Jacques Ahl** (Natzweiler n°11956) et **Anne Collin** (Schirmeck).
+3. Volksbund (Gräbersuche, volksbund.de) : « Jessel Ernst » — tombe éventuelle d’Ernest (1914).
+4. Message aux propriétaires d’arbres Geneanet (la piste n°1 des généalogistes familiaux — les photos dorment dans les albums) : cathydeaubonne (Albert/Marie Louise), jeannellep (Joseph/Sophie), rama67 (Ernest et la famille Jessel/Wendling), vero67220 (Robert/Lucie/Henri — branche familiale proche). Modèle : « Bonjour, je reconstruis l’arbre de la famille Ahl/Mohrbach (Talange, Amnéville, Dieffenbach). Auriez-vous, dans vos archives familiales, une photo (portrait, mariage, groupe) de [prénom nom, dates, lieu] ? Je serais très reconnaissant d’en recevoir une copie pour l’album familial, avec mention de votre source. Merci d’avance ! »
+
+### Modification arbre (v39)
+
+Retrait du seul lien photo directe ajouté en v38 (monument, panneau d’Ernest) ; la photo de Jacques reste reliée dans son panneau. `photos/` = 1 fichier (Jacques), non commité (droits : Association du fort de Queuleu / source ITS). 198 personnes inchangées, scripts `node --check` OK.
+
+## 22. Correctif affichage v40 — cartes superposées et lignes rompues (25/12/2026)
+
+**Signalement utilisateur** : « des lignes sont rompues et des cartes se superposent comme celle de Henri Burr et sa famille ».
+
+**Cause diagnostiquée** : l'algorithme `layout()` ne place que les ancêtres directs de Côme (`placeTree('n630')` suit `PAR` vers le haut). Les 9 cartes collatérales — frères/sœurs et conjoints hors ascendance directe — n'obtenaient jamais de coordonnée : leur groupe restait à `left:0`, empilé sur les premières cartes des rangées 6 à 8, et la normalisation automatique était faussée par ces groupes à 0. Cartes concernées : Victor Jessel, Ernestine Bengold, Ernest Jessel (rangée 6) ; Marie-Élisabeth Ahl (1815) et Johan Adam Toussaint (rangée 7) ; Christine Ahl (1774), Jean-Jacques Wetterhold, Henri Burr (1805) et Caroline Freund (rangée 8).
+
+**Correctif (v40)** :
+- Dans `layout()`, après le placement classique : tout groupe contenant des cartes sans coordonnée est rangé en bout de sa rangée (ordre du DOM, écart SGAP=30), avec la largeur réelle mesurée (`offsetLeft`/`offsetWidth`) — aucun chevauchement possible par construction.
+- Dans `draw()`, 5 liaisons latérales `sideBus` ajoutées (même convention que pour Isolde, Jacques René, Véronique, Gilbert/Elfriede, Marie-Thérèse/Nicole) : Victor+Ernestine, Ernest, Marie-Élisabeth+Johan Adam, Christine+Jean-Jacques, Henri+Caroline — raccordées à la verticale des parents (frère/sœur déjà placé).
+
+**Vérifications** : simulation Python du placement (198 nœuds DOM, 100 groupes) — avant : 9 cartes sans coordonnée ; après : 198/198 placées, **zéro chevauchement** dans toutes les rangées. `node --check` OK sur les 3 scripts ; page servie en HTTP 200. Aucune donnée généalogique modifiée (198 personnes inchangées, seuls `layout()`/`draw()` touchés).
+
+## 23. Regroupement des familles collatérales v41 — audit de tout l'arbre (25/12/2026)
+
+**Signalement utilisateur** : « les Jessel sont éparpillés à travers tout l'arbre », « les Toussaints aussi, ainsi que plein d'autres, qui sont reliés en lignes pointillées — vérifie tout l'arbre ».
+
+**Audit complet** : hors `placeTree`, l'arbre ne compte que (a) les 12 cartes latérales des rangées 1-3 (Isolde, Jacques René, Véronique, Gilbert/Elfriede, Marie-Thérèse/Nicole…), déjà collées à leur famille par construction (distance fixe `SIDE` depuis le parent) — rien à corriger ; (b) les 9 cartes collatérales des rangées 6-8, rangées en v40 en **bout de rangée** : Victor/Ernest Jessel tout à droite de la rangée 6 alors qu'Hyronimus, Sophie et Fridolin sont à gauche ; Marie-Élisabeth Ahl et les Toussaint tout à droite de la rangée 7 alors que son frère Pierre est à l'extrême gauche ; Christine Ahl et Henri Burr tout à droite de la rangée 8 alors que Nicolas Ahl et Georges Burr sont à gauche. C'est cet éclatement qui était perçu comme un bug.
+
+**Correctif v41** : dans `layout()`, chaque groupe collatéral est désormais ancré au groupe de son frère/sœur (mêmes parents, retrouvé via `PAR`) : juste à gauche de préférence, sinon juste à droite, sinon dans l'espace libre le plus proche de ce frère/cette sœur (contrôle d'occupation par intervalles, écart minimal SGAP=30) ; le bout de rangée ne sert plus que de dernier recours. De plus, les 9 cartes prennent la couleur de leur branche dans `draw()` (jessel : Victor, Ernestine, Ernest ; ahl : Marie-Élisabeth, Johan Adam Toussaint, Christine, Jean-Jacques Wetterhold, Henri Burr, Caroline Freund).
+
+**Résultat (simulation du placement, 198 nœuds)** : Victor+Ernestine+Ernest collés à gauche d'Hyronimus (écart 30 px) ; Marie-Élisabeth+Johan Adam Toussaint collés à gauche de Pierre Ahl ; Christine+Jean-Jacques Wetterhold collés à gauche de Nicolas Ahl ; Henri Burr dans l'espace libre le plus proche de son frère Georges (520 px, le couple Freund occupe l'intervalle entre les deux — aucun espace libre directement à côté de Georges). 198/198 cartes placées, **zéro chevauchement dans les 11 rangées**, `node --check` OK sur les 3 scripts. Aucune donnée généalogique modifiée : seuls `layout()` et le coloriage des branches changent.
+
+## 24. Chasse documentaire v42 (25/12/2026) — matricule d'Henri retrouvé, nouvelles pistes
+
+**Trouvé — Henri Untereiner, fiche matricule localisée.** La recherche par nom dans les archives indexées de Geneanet (fonds individus) livre l'index de sa fiche : collection [NUM/2R287A], Metz, classe 1908, « Liste matricules n° 1-365 », p. 155 (lien permanent : https://en.geneanet.org/archival-registers/view/297543/155?individu_filter=3595092). L'index donne : naissance le 21/11/1888, père prénommé Georges (le nom de la mère y est illisiblement OCRisé — ne pas le citer). Concordance date exacte + père + Siewiller dans le canton de Drulingen (lieu porté par l'index) : identification très solide au niveau de l'index. Homonymes écartés dans la même recherche : un Henri Untereiner né le 01/11/1892 à Drulingen (fiche Sarrebourg, view/297655/312), un Henri né le 22/09/1887 à Romelfing (Thionville, fils d'un Henri et d'une Sintiff), et l'Henri de 1842 de Siewiller (arbre dracos60, génération antérieure). Reste la lecture de l'image (recto p. 155, verso p. 156 : service 1914-1918) au navigateur humain — l'agent ne peut pas télécharger les images Geneanet depuis le sandbox (seule une vignette 300 px est visible). Panneau « documents » d'Henri et fait de sa carte mis à jour en conséquence (v42), sans surinterpréter l'index.
+
+**Vérifié négatif — Joseph Collin.** La recherche fonds Geneanet (COLLIN Joseph, lieu Dieffenbach-au-Val) ne livre aucun matricule indexé : seuls l'acte de mariage de 1914 (déjà relié) et l'arbre jeannellep. Sa fiche matricule (AD67, bureau de Saverne, classe 1910) reste à lire au navigateur humain (AD67 bloqué pour l'agent). Fiche jeannellep relue : sources AD, acte de naissance n° 9 (4E91/10, 1890), décès en marge ; « Photos et documents (0) » confirmé.
+
+**Anne Collin (1915).** La recherche fonds retrouve sa notice INSEE (naissance à Dieffenbach-au-Val, décès à Marange-Silvange — cohérent avec le †13/08/2003 de la carte) mais les détails sont réservés aux abonnés. Sa fiche dans l'arbre jeannellep n'a pas pu être isolée dans les listes (55 branches Collin ; les deux « Anne Collin » des premiers résultats sont des homonymes anciennes) : le comptage photo de SA fiche reste à vérifier au navigateur (arbre jeannellep → branche Laurent Collin → Joseph → Anne).
+
+**Pistes « navigateur humain » nouvellement vérifiées (URLs contrôlées le 25/12/2026) :**
+1. **Volksbund — recherche de tombes** (tombe d'Ernest Jessel, IR 117 ; Viktor et Karl Wendling) : https://www.volksbund.de/fr/recherche-de-sepulture-en-ligne (le site refuse l'agent). Chercher : Jessel / Ernst / 17.07.1892 / lieu « Diefenbach » (essayer aussi Dieffenbach, Diedenbach) ; puis Wendling / Viktor et Wendling / Karl.
+2. **AD57 « Mémoire 1870-1918 »** (soldats mosellans morts en 1870-1871 et 1914-1918, recherche par nom et par lieux) : http://www.archives57.com/index.php/recherches/memoire-1870-1918 — interroger « Mohrbach » (naissance Talange), aussi « Ahl ». Inaccessible à l'agent (fetch refusé).
+3. **AD67, « État des sources : incorporés de force »** (guide des fonds Malgré-nous) : https://archives.bas-rhin.fr/media/103663/AD67Incorporesdeforce.pdf — non lu par l'agent (fetch en échec) ; à ouvrir au navigateur pour la piste Robert Mohrbach (Moselle : l'équivalent AD57 restera à chercher dans le guide).
+4. **Matricule de Jacques Ahl (1877)** : page Geneanet 297570/435 vérifiée joignable — la lecture complète recto/verso reste au navigateur humain (liens déjà au panneau).
+5. **MdH — Louis et Louise Mohrbach** (mplf 308145/308146, lien non établi) : interrogation « Mohrbach » dans la base nominative de Mémoire des Hommes au navigateur.
+
+**Contexte utile (blog MyHeritage / AD57, 2018)** : les registres matricules allemands 1872-1918 ont été détruits en 1945 ; l'administration française a reconstitué en 1919 des fiches pour les survivants des classes 1893-1918 (série 2R en Moselle, série D dans le Bas-Rhin) — c'est le filon AD57/AD67 pour Joseph Collin (Saverne, 1910) et les autres survivants mosellans/alsaciens. Les fiches reconstituées ne donnent le plus souvent que l'unité principale, sans détail du parcours allemand.
+
+**Bilan v42** : un document nouveau relié (matricule d'Henri, au niveau de l'index), deux négatifs vérifiés (pas de matricule de Joseph Collin indexé sur Geneanet ; pas de détails publics sur l'Anne Collin de 1915), cinq pistes URL-vérifiées pour le navigateur humain. 198 personnes inchangées, aucun fait « Confirmé » ajouté sans acte lu.
+
+## 25. Correctif liaisons pointillées v43 — Jessel et Burr (25/12/2026)
+
+**Signalement utilisateur** : « Les Jessel et Burr sont toujours mal reliés en pointillés, corrige ça ».
+
+**Diagnostic** (simulation des centres, 93 entrées `PAR`) : pour les enfants placés par `placeTree`, l'écart entre le centre de l'enfant et le milieu de la barre des parents (`mx`) vaut **0 px** — partout. Pour les cinq enfants collatéraux, il vaut : Henri Burr **964 px**, Victor Jessel **703 px**, Marie-Élisabeth Ahl **474 px**, Christine Ahl **474 px**, Ernest Jessel **344 px** (ils sont rangés à côté de leur frère/sœur depuis v41, pas au-dessus de leurs parents). Or `draw()` traçait pour *chaque* entrée `PAR` une verticale pleine de la barre de mariage jusqu'à la hauteur du bas de l'enfant concerné : pour un collatéral, cette verticale se termine donc **dans le vide**, sous la carte du frère ou d'un cousin, en traversant sa ligne pointillée — c'est exactement l'impression de « lignes mal reliées / rompues » aux deux familles. Ernest Jessel avait en prime un bout de pointillé flottant (extrémité du bus sans aucun raccord).
+
+**Correctif v43** (`draw()` seul, aucune position changée) :
+- La verticale pleine n'est tracée que si l'enfant est centré sur la barre de mariage (`|cx − mx| ≤ 60 px`, seuil très sûr puisque les cas `placeTree` sont à 0) ; la barre de mariage reste toujours tracée.
+- Ernest Jessel : raccord direct en pointillés de la barre Victor/Ernestine (descente dans l'intervalle du couple) jusqu'à sa carte, via le bus de la rangée 6.
+- Victor/Ernestine, Marie-Élisabeth + Toussaint, Christine + Wetterhold et Henri Burr gardent leur bus latéral, désormais sans la verticale pleine parasite qui le traversait ; le raccordement se fait sur la verticale du frère/de la sœur (Hyronimus pour Victor, Georges Burr pour Henri, Pierre Ahl pour Marie-Élisabeth, Nicolas Ahl pour Christine), qui mène à la barre des parents.
+
+**Vérifications** : écarts recalculés (0 px pour tous les enfants `placeTree` — aucune régression possible sur l'ascendance directe), `node --check` OK sur les 3 scripts, 198 personnes et positions v41 inchangées.
+
+---
+
+## 26. Bande vide en bas de l'arbre — hauteur du viewport synchronisée au zoom (v44, 25/12/2026)
+
+**Signalement utilisateur** (capture annotée) : une grande zone vide à points sous la
+dernière rangée visible dans le viewport de l'arbre ; de plus les generations du bas
+semblaient coupées. Ce n'est pas une barre d'interface (aucun élément ancré en bas :
+`#treeFloatBar` est en haut à droite, `#personPanel` à droite).
+
+**Cause racine** : `fitAll()` fixait une hauteur explicite au viewport
+(`viewport.style.height = h*scale+16`) à l'échelle d'ajustement initial, et **aucun**
+changement de zoom ultérieur (molette, boutons +/−, pincement) ne la mettait à jour :
+- dézoom → hauteur trop grande → bande vide sous le contenu ;
+- zoom avant → hauteur trop petite → bas de l'arbre masqué par le viewport (coupé).
+
+**Correctif v44** : variable `contentH` (hauteur du contenu à l'échelle 1, mesurée
+exactement dans `fitAll()` sur `bounds()`, approximée dans `layoutInv` avant premier
+fit) + `syncViewportHeight()` appelée par `apply()` à chaque changement d'échelle :
+hauteur = `max(ty,8) + contentH*scale + 8` (le terme `ty` garantit que le bas reste
+visible même après un décalage vertical de l'utilisateur). Garde `isTreeOnly()` pour
+ne pas écraser la hauteur plein écran. `resize`/`load` rappellent `fitAll()` comme avant.
+
+**Tests conseillés** : molette/boutons zoom avant-arrière (plus de bande vide, plus de
+bas coupé), « Ajuster à l'écran », plein écran, redimensionnement de fenêtre.
+
+---
+
+## 27. Plan de recherche — prochaines étapes (25/12/2026)
+
+Objectif : trouver de **nouveaux documents** (actes, matricules, fiches de sépulture,
+dossiers) et, si l'identité est prouvée, de **nouvelles personnes** — sans jamais passer
+un fait en « Confirmé » sans acte/image lu. Trois canaux : **A** = agent (sandbox),
+**N** = navigateur humain (l'utilisateur ouvre les pages/images), **C** = courriers/famille.
+
+### Étape 1 — Agent, sans navigateur (démarrable tout de suite)
+
+1. **Monument aux morts de Talange** (relevés Geneanet) : vérifier quels Mohrbach y figurent
+   — test rapide de l'hypothèse Louis/Louise (mplf 308145/308146, lien non établi, §24).
+2. **acte-deces.fr / INSEE** (méthode qui a marché pour Lucie, §9.2) : Sophie Jessel Collin
+   (décès Amnéville), Marie Louise Baillot Mohrbach (décès) — recouper dates/lieux des cartes.
+3. **Saga des Untereiner, entrée 1379 (GEROLD)** : ascendante de Philippine Gérold,
+   mère d'Henri Untereiner (l'entrée 1057 ne cite que le fils Émile).
+4. **Branches Collin de l'arbre jeannellep** : isoler la fiche d'Anne Collin (1915) et son
+   compteur photo. *(25/12 : le fetch par morceaux a échoué aujourd'hui — à retenter,
+   sinon bascule en étape 2.)*
+5. **Arolsen Archives** (recherche web) : dossier complet de Jacques Ahl (Natzweiler n°11956) ;
+   Anne Collin à Schirmeck (listes surtout).
+6. **MdH par recherche web** : aucun hit direct « Mohrbach Louis Talange » (25/12) — la piste
+   reste en étape 2.
+
+### Étape 2 — Navigateur humain (pages/images bloquées pour l'agent)
+
+1. **Matricules à lire image par image** : Henri Untereiner (Metz 1908, p.155 recto / p.156
+   verso), Jacques Ahl (Metz 1897, recto+verso), Albert Mohrbach (Metz 1904, page précédente
+   = recto/service allemand). Liens directs déjà dans le panneau « Document disponible ».
+2. **Volksbund Gräbersuche** : Ernest Jessel (17/07/1892, Diefenbach), Viktor et Karl Wendling.
+3. **AD57 « Mémoire 1870-1918 »** : interroger « MOHRBACH » (Talange) et « AHL ».
+4. **AD67** : fiche matricule de Joseph Collin (Saverne, classe 1910, série D) ; guide
+   « État des sources : incorporés de force » pour le dossier Malgré-nous de Robert.
+5. **MdH** : recherche nominative « Mohrbach » (Louis mplf 308145, Louise mplf 308146) —
+   dates/lieux pour trancher le rattachement à Talange.
+6. **INSEE Anne Collin 1915** (notice Premium) et **fiche jeannellep d'Anne** (compteur photo).
+
+### Étape 3 — Courriers et famille (délais longs : partir tôt)
+
+1. **AD57** : demandes écrites de dossiers de retraite/combattant (procédure écrite uniquement).
+2. **AD67** : dossier Malgré-nous de Robert Mohrbach (après lecture du guide, étape 2.4).
+3. **Messages aux propriétaires d'arbres** (modèle §21) : cathydeaubonne (Albert/Marie Louise),
+   jeannellep (Joseph/Sophie/Anne), rama67 (Ernest, Jessel/Wendling), vero67220 (Robert/Lucie/Henri).
+4. **Arolsen** : demande de dossier si la recherche en ligne (étape 1.5) ne suffit pas.
+
+### Étape 4 — Nouvelles branches, selon les résultats des étapes 1-3
+
+1. **Louis/Louise Mohrbach** : si Talange confirmé → actes d'état civil, fratrie d'Albert,
+   inscription éventuelle d'une branche fratrie complète de Robert/A.J.H.
+2. **Baillot** : parents et fratrie de Marie Louise (arbre cathydeaubonne + actes Talange/Metz).
+3. **Stahl / Gérold** : Saga (§13) + actes Siewiller/Drulingen.
+4. **Wendling** : famille de Viktor/Karl — rattachement à prouver avant tout ajout.
+5. **Origas** : le petit-fils homonyme de 1919 (§9.2) seulement si une preuve de rattachement émerge.
+
+### Étape 5 — Intégration (v45+)
+
+Chaque pièce lue → fait mis à jour + lien dans le panneau 📄 + section MD ; nouvelle personne
+uniquement si dates+lieux concordent ; re-simulation du layout si ajout ; commit/push/PR.
+
+### Ne pas refaire (déjà clos)
+
+Fiches Geneanet « Photos (0) » vérifiées (Joseph, Albert, Robert, Henri) ; homonymes écartés
+(Henri Untereiner °1892, Gilbert Ahl américain, Ernest Jessel Franklin, Anne Collin ×Leclere…) ;
+répertoire matricule Metz 1914 lu page M — Robert absent (§14) ; DES Mohrbach/Ahl/Untereiner = homonymes.
+
+---
+
+## 28. Passe autonome (étape 1 du plan §27) — recoupements INSEE, Talange, Saga (25/12/2026, v45)
+
+### Anne Collin — recoupement INSEE positif (matchID)
+
+Le fichier INSEE des personnes décédées (interrogé via deces.matchid.io) donne, en vue
+tableau : **COLLIN Anne, née le 21/04/1915 à Dieffenbach-au-Val (67092), décédée le
+13/08/2003 à Marange-Silvange (57443), acte n° 109** — concordance exacte avec la carte.
+C'est la notice INSEE « Premium » du §24, ici en clair et gratuitement. Lien ajouté au
+panneau documents d'Anne (v45) avec la mention « index INSEE, acte non lu ».
+
+### Sophie Jessel Collin — négatif expliqué
+
+Décédée le 30/12/1952 (carte, source arbres) : **antérieure au fichier INSEE des décès,
+qui commence en 1970**. matchID « Sophie Jessel » = 11 résultats, aucune n'est la nôtre
+(voie de lecture : acte de décès d'Amnéville, navigateur/AD57). Les dates de la carte
+restent donc portées par les arbres jeannellep/rama67, non recoupées INSEE.
+
+### Marie Louise Baillot — négatif à instruire
+
+Quatre requêtes matchID (nom + 1889 ; nom + Talange ; nom + 1972 ; prénoms inversés) :
+**aucune « Baillot Marie Louise » née à Talange en 1889 dans le fichier 1970+**. Donc,
+soit le « †1972 » de l'arbre cathydeaubonne est inexact, soit le décès est antérieur à
+1970, soit nom/prénoms INSEE différents. Carte inchangée (†1972, source arbre).
+Pistes navigateur : tables décennales de Talange (AD57), acte de décès (Talange/Metz),
+demander sa source à cathydeaubonne. Indice famille : une Juliette Leonie Baillot
+°1894 à Talange †1981 (INSEE via Geneafrance) — sœur possible de Marie Louise, non prouvé.
+
+### Talange — cimetière et monument Mohrbach
+
+Recherche Geneanet « cimetières et monuments » sur MOHRBACH : **13 résultats** (liste
+complète vue). À Talange : deux tombes au cimetière communal indexées **au seul patronyme**
+(vues 13810346 — photo portant aussi le nom GALEOTTI — et 13810327 ; relevés catherineciaux,
+photos thierryz1) : **prénoms non indexés**. Les photos récupérées par recherche d'images
+montraient des tombes voisines (Muller, Pierson, François) ; copies scratch supprimées
+conformément à la décision §21 (seule la photo de Jacques est conservée). **Aucun monument
+aux morts de Talange dans l'index Geneanet** (le seul « monument » des 13 = Anneau de la
+Mémoire, Johann Mohrbach 1914-1918). L'hypothèse « Louis/Louise Mohrbach de Talange »
+(MdH mplf 308145/308146) n'est donc confortée ni par le cimetière ni par un monument :
+elle reste à trancher au navigateur sur MdH ; les deux tombes patronymiques de Talange
+sont à lire en zoom (lien vue 13810327/13810346) avant tout rattachement.
+
+### Saga des Untereiner — entrée GEROLD ≈ Yumpu p. 418
+
+Pente du livre (prévisualisations Yumpu) : entrée 951 p.317, 1035 p.338, 1057 p.342 →
+**l'entrée 1379 tombe vers la p. Yumpu 418** (titre de la page : « X 04.08.1767 Siewiller »).
+L'OCR de la page n'est pas extractible par l'agent (image Yumpu en erreur 500, le texte
+des pages « view » renvoie à l'index du livre) → **navigateur : ouvrir
+`yumpu.com/de/document/read/21685453/.../418` (et voisines 417-420)** et relever l'entrée
+GEROLD (parents présumés de Philippina). Source unique livre : aucun branchement sans
+recoupement acte (§13).
+
+### Resté au navigateur (échecs agent du jour)
+
+- **Fonds Geneanet** (branches Collin jeannellep, fiche d'Anne et compteur photo ; fonds
+  Baillot/Mohrbach Louis) : fetchs en échec répétés (en. et fr.) le 25/12.
+- **Arolsen** : aucun hit direct par recherche web ; formulaire collections.arolsen-archives.org
+  (« Ahl Jacques », n°11956 ; « Collin Anne », Schirmeck) ou demande de dossier par écrit.
+- **MdH Louis/Louise Mohrbach**, **matricules/Volksbund/AD57/AD67** : inchangés (§27 étape 2).
+
+### Modification arbre (v45)
+
+Panneau d'Anne Collin : lien matchID (recoupement INSEE) ajouté. Aucune autre carte
+modifiée (Baillot/Sophie : négatifs documentés ci-dessus, pas de « Confirmé » sans acte lu).
+
+---
+
+## 29. Programme de travail étendu — plan en phases, ≈8 h (25-26/12/2026)
+
+Objectif : épuiser toutes les pistes autonomes restantes sur l'arbre, par blocs
+committables (v46, v47…), jusqu'à la clôture et la passation navigateur. Durée totale
+estimée ≈8 h de travail effectif (minimum visé demandé : 5 h). Règle inchangée :
+aucun fait « Confirmé » sans acte/image lu ; un index INSEE concordant = « recoupé »,
+pas « confirmé » ; aucune personne ajoutée sans identité prouvée (nom+dates+lieux).
+
+**Phase 0 — Gel & audit (20 min)** [faite au lancement]
+HEAD/PR vérifiés, 198 nœuds, `node --check` ×3. Inventaire des décès en année seule :
+post-1970 concernés = baillot †1972, stahl †1977 ; albert †1959 et engelmann †vers 1960
+sont pré-1970 (hors fichier INSEE).
+
+**Phase 1 — Recoupements INSEE/matchID exhaustifs (1 h 15)** [entamée]
+1.1 Anne Collin : fait (§28, acte 109 Marange-Silvange).
+1.2 Jacques Ahl (1913) : **fait** — Ahl Jacques, né 11/05/1913 Amnéville, †20/12/1992
+Marange-Silvange, **acte n°97**, identique à la carte ; lien panneau ajouté (v46).
+1.3 Marie Stahl : **candidate forte** — Stahl Marie Madeleine, née 31/07/1892 à
+Siewiller, †20/10/1977 à Metz, **acte n°1814**. Concordances : Siewiller, décès 1977.
+Écarts : naissance 1892 vs 1888 (arbre), 2e prénom Madeleine. Lien « candidate » au
+panneau (v46), dates de carte inchangées. Trancher par l'acte de décès de Metz 1977
+n°1814 (conjoint/parents attendus : Henri Untereiner ; Jean Stahl × Marguerite
+Untereiner) ou l'acte de mariage de Siewiller du 19/08/1912 — navigateur.
+1.4 Baillot : négatif §28 ; variantes restantes (prénoms composés, autre nom de
+naissance INSEE, décès <1970) ; famille Baillot de Talange (Juliette Leonie
+°1894 †1981 attestée INSEE/Geneafrance).
+1.5 Contrôles rapides : Robert Mohrbach (acte 1977) et Lucie Untereiner (2014) —
+dates déjà exactes sur les cartes, relever les n° d'acte.
+1.6 Engelmann (†vers 1960) et Albert (†1959) : pré-1970 → actes Amnéville/Talange
+(navigateur), pas de recoupement INSEE possible.
+
+**Phase 2 — Geneanet fonds & arbres (1 h 30)** [entamée : fonds en échec le 25/12]
+2.1 Re-tenter les recherches fonds à créneaux variés : COLLIN Anne (Dieffenbach),
+BAILLOT Marie Louise (Talange), MOHRBACH Louis (Talange), JESSEL Sophie,
+STAHL Marie (Siewiller).
+2.2 Arbre jeannellep : suivre la branche Laurent Collin jusqu'à la fiche d'Anne
+(°1915) et relever son compteur « Photos et documents » (§24).
+2.3 Arbre cathydeaubonne : section documents d'Albert ; source du « †1972 » de
+Marie Louise Baillot.
+2.4 Arbre rama67 : documents d'Ernest ; famille Wendling (Viktor/Karl).
+2.5 Arbre vero67220 : documents d'Henri/Lucie/Robert ; source des années
+Stahl 1888/1977.
+2.6 Arbre dbrauncourtot (branche Untereiner ancienne) : Georges Victor ? Émile
+(fils d'Henri, cité par la Saga) ?
+Journaliser chaque négatif ; ne pas re-vérifier les fiches « Photos (0) » closes (§20-21).
+
+**Phase 3 — Cimetières & monuments (1 h 15)** [entamée]
+3.1 Talange : deux tombes MOHRBACH au seul patronyme (vues 13810346 — avec GALEOTTI —
+et 13810327) à lire au zoom navigateur ; variantes de recherche d'images côté agent,
+copies scratch supprimées ensuite (§21).
+3.2 Amnéville : recherches par patronyme (Collin, Jessel, Untereiner, Ahl) dans la
+collection du cimetière. Henri Untereiner : **négatif le 25/12** (2 homonymes :
+Pfastatt 1927-1980, Sigolsheim 1902-1934 ; aucun à Amnéville).
+3.3 Marange-Silvange : tombes d'Anne (2003), Jacques (1992) et Robert (1977) —
+même commune de décès, pierre familiale possible.
+3.4 Maizières-lès-Metz : tombe de Lucie (†2014).
+3.5 Dieffenbach-au-Val : monument déjà relié ; plaques au zoom si besoin.
+
+**Phase 4 — Saga des Untereiner, lecture profonde (1 h 00)** [entamée]
+4.1 Entrée ≈1379 (GEROLD) : estimation Yumpu p.418 (§28) ; extraction par pages
+view 415-425 (morceaux 0-3) et images du lecteur ; relever les parents de Philippina.
+4.2 Index des patronymes, lettre G (Yumpu ≈392-396) : n° d'entrée GEROLD exact
+et page du livre.
+4.3 Suite des entrées 1057-1062 (p.342+) : famille de Jean Stahl × Marguerite
+Untereiner, Émile (fils d'Henri), Marie Anne × Théophile Stahl (1058), Victorine (1059).
+4.4 Règle §13 : source livre unique = « Selon la Saga », aucun branchement sans acte.
+
+**Phase 5 — Archives militaires & camps, accès web (1 h 00)** [entamée]
+5.1 MdH Louis/Louise Mohrbach : formulaires et ark ; **nouvelle piste** — Archives
+nationales, salle de lecture virtuelle : listes communales « Morts pour la France »
+(Moselle, Talange) avec nom, prénoms, naissance, unité, décès — trancherait Louis.
+5.2 Volksbund Gräbersuche : Ernest Jessel, Viktor et Karl Wendling (retenter fr/en).
+5.3 Arolsen Archives : patterns de recherche de collections.arolsen-archives.org ;
+Jacques Ahl n°11956 (dossier complet), Anne Collin à Schirmeck.
+5.4 AD57 « Mémoire 1870-1918 » : retenter http/https (« Mohrbach Talange », « Ahl »).
+5.5 AD67 : guide « incorporés de force » (PDF) ; Joseph Collin classe 1910 (navigateur).
+
+**Phase 6 — Homonymes, négatifs & branches latérales (45 min)**
+6.1 Wendling : parenté Viktor/Karl ↔ Virginie — preuve requise avant tout ajout.
+6.2 Baillot de Talange : Juliette Leonie (1894-1981), sœur de Marie Louise ?
+6.3 Origas : le petit-fils Joseph de 1919 (§9.2) — rattachement à prouver.
+6.4 Ne pas refaire les négatifs clos (§21 : homonymes écartés, fiches photo=0).
+
+**Phase 7 — Intégration par paliers (45 min)** [v46 entamée]
+Jacques Ahl : lien INSEE au panneau. Stahl : lien « candidate » (carte inchangée).
+Chaque ajout : concordance exigée, formulation prudente, `node --check`, commit/push
+par palier. Nouvelle personne (Louis/Louise Mohrbach ?) uniquement sur preuve
+(MdH/SLV + acte), puis re-simulation layout complète (198+X, 0 chevauchement).
+
+**Phase 8 — Clôture & passation navigateur (30 min)**
+§34 bilan ; checklist navigateur priorisée : ① matricules (Henri p.155/156,
+Jacques recto/verso, Albert page précédente) ; ② SLV « Morts pour la France Talange »
++ MdH « Mohrbach » ; ③ Volksbund Ernest/Wendling ; ④ Saga read p.417-420 ;
+⑤ acte de décès Metz 1977 n°1814 (Stahl) + mariage Siewiller 1912 ; ⑥ AD57 Mémoire
++ tables décennales de Talange (Baillot) ; ⑦ AD67 Joseph cl.1910 + guide Malgré-nous ;
+⑧ formulaire Arolsen ; ⑨ fiche jeannellep d'Anne (compteur photo) ;
+⑩ zoom des tombes de Talange (vues 13810327/13810346).
+Envoi des messages aux 4 propriétaires d'arbres (§21) par l'utilisateur — délais
+longs, partir tôt.
+
+Total estimé : **≈8 h** de travail effectif, découpé en phases committables ci-dessus.
+
+---
+
+## 30. Journal du programme §29 — premiers résultats (25/12/2026, v47)
+
+- **Phase 1.2 Jacques Ahl — recoupé INSEE** : matchID table, résultat n°1 sur 40 :
+  Ahl Jacques, né 11/05/1913 à Amnéville, †20/12/1992 à Marange-Silvange, **acte n°97** —
+  identique à la carte. Lien ajouté au panneau (v46).
+- **Phase 1.3 Stahl — candidate précise** : STAHL Marie Madeleine, née 31/07/1892 à
+  Siewiller, †20/10/1977 à Metz, **acte n°1814** (vue tableau matchID). Carte inchangée
+  (1888/1977) ; lien « candidate » au panneau (v46) ; décision sur acte Metz 1977 n°1814
+  ou mariage Siewiller 1912 (navigateur, phase 8).
+- **Phase 1.5 Robert/Lucie** : vues tableau matchID restées vides (« Recherche en cours »,
+  rendu JS capricieux) — à retenter en vue compacte. Dates déjà exactes sur les cartes.
+- **Phase 3.2 Amnéville** : le paramètre `lieu=` de la recherche cimetières Geneanet est
+  accepté dans l'URL mais **sans effet** (154 résultats non filtrés pour COLLIN Joseph) ;
+  même l'échec est documenté pour la phase 3 (trouver l'id de la collection « Cimetière
+  d'Amnéville » et y naviguer).
+- **Phase 4.2 Saga — index des patronymes lu (Yumpu p.393-394)** :
+  « **GEROLD 250, 423, 505, 506, 536, 746, 1004, 1056-1058, 1148, 1150, 1228, 1379** ».
+  Contrôle : GOSSE y figure avec « 1062 » — l'entrée 1062 du §13 (Heinrich × Gosse) :
+  les nombres de l'index sont donc bien des **numéros d'entrées**. L'entrée 1379 est donc
+  une entrée GEROLD (famille de Philippina) ; 1056-1058 = Georges Victor / Henri /
+  Marie Anne (§13). Variante orthographique : « GUEROLDE 281, 534-536 ».
+  Reste (phase 4.1) : retrouver la page Yumpu de l'entrée 1379 via la liste des pages
+  (prévisualisations) puis lire son texte (parents de Philippina attendus).
+- **Phase 5.1 MdH** : nouvelle piste Archives nationales (SLV) — listes communales
+  « Morts pour la France » par commune (Moselle), avec nom/prénoms/naissance/unité/décès :
+  la liste de **Talange** trancherait Louis Mohrbach. À consigner en phase 8 (navigateur).
+
+---
+
+## 31. Journal du programme §29 — bloc 2 (25/12/2026, v48)
+
+### Phase 1.5 — Robert et Lucie recoupés INSEE (liens panneaux v48)
+
+- **Robert Mohrbach** : MOHRBACH Robert Emile Louis, né 07/03/1914 à Talange,
+  †07/02/1977 à Marange-Silvange, **acte n°11** (matchID, permalien
+  `deces.matchid.io/id/tPJnsXYYwam9`) — identique à la carte.
+- **Lucie Untereiner** : UNTEREINER Lucie Antoinette, née 12/02/1916 à Siewiller,
+  †16/12/2014 à Maizières-lès-Metz, **acte n°69** (permalien `.../id/VO65h6nqOeLq`).
+  Homonyme écartée : une autre Lucie Untereiner (Veckersviller 1925-1980), résultat n°1.
+
+### Phase 4 — Saga : l'entrée 1379 lue, ce n'est pas Philippine
+
+**Entrée 1379 (Yumpu p.387)** : « GEROLD Josephine, fe de G. Georges, Laboureur, et
+SCHOLLER Catherine, °17.03.1894 Siewiller, +/inh 14/17.02.1981 Phalsbourg/Siewiller,
+Décédée à l'Hôpital de Phalsbourg. X 13.11.1931 Siewiller UNTEREINER Alphonse Anthon,
+Cultivateur, fs de U. Georges, Epicier, et DIVINE Catherine. Ce couple a eu une fille
+Irène-Marie-Louise. »
+Donc : 1379 = **Josephine Gerold (1894-1981)**, cousine de Philippine, pas Philippine
+elle-même. Entrée 1056 (p.341) : ce même Alphonse ×1 NICOLA Lucie (1919, †1930),
+×2 GEROLD Josephine (1931) — concordant.
+
+**Fratrie d'Henri élargie par les entrées 1053-1056 (p.341)** : Laurent Georges
+(°1866), Albert (°1874), Maria Anna (°1883), Alphonse (°1886) — tous « fs/fe de
+U. Georges, Epicier, et DIVINE Catherine » ; puis Henri (1057) et Marie Anne (1058)
+de « Georges Victor, Maçon, et GEROLD Philippina », Victorine (1059) de JUNKER Marie.
+**Question ouverte** : « Georges Epicier » (époux Divine) = « Georges Victor » (époux
+Philippina puis Junker) ? Professions et épouses diffèrent ; enchaînement chronologique
+compatible avec un même homme remarié, non prouvé — **ne pas fusionner** sans acte.
+La fin de l'entrée 1056 / début p.342 (« Quatre Enfants du 1er mariage et une fille du
+second mariage ») plaiderait pour un Georges unique à mariages successifs — à vérifier.
+
+**Filiation de Philippine Gérold : toujours inconnue.** Entrées GEROLD candidates
+(index p.393) : 250, 423, 505, 506, 536, 746, 1004, 1148, 1150, 1228 (+ GUEROLDE
+281, 534-536). Méthode phase 4 (suite) : localiser leurs pages via les listes de
+prévisualisations Yumpu (morceaux 6-8), lire les entrées — un « fe de G. … » de
+génération ~1860 désignerait ses parents.
+
+### Phase 3 — Cimetières : tombes Ahl candidates à Amnéville
+
+Collection Amnéville-les-Thermes (15444, 909 tombes), recherche intra-collection :
+- **AHL Anne, période indexée 1881-1966** (vue 14053843) et **AHL Jacques, 1877-1958**
+  (vue 14061995) : candidats très probables pour Anne Engelmann (née 1881) et
+  Jacques Ahl (1877), mais **écarts** avec les cartes (†02/01/1953 et « † vers 1960 »).
+  Liens au zoom navigateur ajoutés aux panneaux avec mention d'écart (v48) ; les dates
+  des cartes **ne sont pas modifiées** tant que la pierre n'est pas lue. Photos non
+  récupérées par recherche d'images (2 requêtes : résultats génériques ; scratch supprimé, §21).
+- COLLIN à Amnéville : un seul relevé « THIRY-COLLIN » (vue 14062071), non rattaché ;
+  Joseph Collin / Sophie Jessel : **0 résultat** dans la collection (non indexés).
+  Recherches globales : JESSEL Sophie = 1 résultat (Rorschwihr, autre personne) ;
+  COLLIN Sophie = 5 résultats (aucun des nôtres).
+- Marange-Silvange (collection 30166) : Anne Collin, Jacques Ahl, Robert Mohrbach =
+  **0 résultat** (non indexés dans la collection).
+
+### Phase 5.1 — Correction SLV
+
+Les listes communales « Morts pour la France » des Archives nationales pour la
+Moselle (et Bas-Rhin/Haut-Rhin, départements annexés) sont, selon l'aide AN,
+« **extrêmement réduites, voire inexistantes** ». La piste SLV pour Talange est donc
+secondaire (un essai « Morts pour la France Moselle » reste possible) ; **MdH reste
+la voie principale** pour Louis/Louise Mohrbach.
+
+### Phase 2 — Fonds Geneanet
+
+Toujours en échec le 25/12 (en. COLLIN Anne, BAILLOT Marie Louise). À retenter à
+un autre créneau + navigation gw.geneanet.org (arbre jeannellep) — phase 2 suite.
+
+---
+
+## 32. Journal du programme §29 — bloc 3 (26/12/2026, v49)
+
+### Phase 1 — INSEE/matchID : Baillot bouclée en négatif exhaustif
+
+Recherche avancée (`advanced=true&fuzzy=false`, seule syntaxe fiable : la recherche
+simple `q=` + lieu/année est floue et ignore les paramètres hors formulaire avancé) :
+- **Baillot Marie Louise** (décès 1970-1985) : **30 résultats énumérés, aucun
+  Talange 09/05/1889** ; sous **Mohrbach** : 2 résultats non concordants ;
+  `bd=1889` fuzzy=false : **0** partout (Baillot/Mohrbach × Marie/Louise/sans prénom) ;
+  fuzzy=true : 9 proches, aucun Baillot. → Le « †1972 » de Marie Louise n'est
+  **pas corroboré INSEE** : décès avant 1970, autre nom de naissance ou omission
+  des années 1970. Carte inchangée sur l'année, mention de prudence ajoutée (v49).
+- **Juliette Leonie Baillot** : hit unique exact — née 28/05/1894 Talange,
+  †07/12/1981 Moulins-lès-Metz, **acte n°60** (`dVFabsDKhb7C`).
+- **Stahl Marie** : `bd=1888` = 0 ; `bd=1892` = 1 (candidate Siewiller †1977 Metz
+  acte 1814, inchangée — conflit 1888/1892 ouvert).
+- **Robert Mohrbach** : acte n°11 (`tPJnsXYYwam9`) — **le lien annoncé en §31 était
+  absent du HTML v48** (audit `git show`) ; ajouté en v49, formulation « index
+  concordant, acte non lu ».
+
+### Phase 2 — Geneanet fonds & arbres (fiches gw directes ouvertes)
+
+- **Fonds** (5 recherches) : COLLIN Anne/Dieffenbach = 15 rés. (notre Anne 1915
+  seulement en INSEE Premium obscurci) ; BAILLOT Marie Louise/Talange = 9 rés.
+  concordantes ; MOHRBACH Louis/Talange = 3 rés. (fiche résistance, aucune fiche
+  arbre) ; JESSEL Sophie = 7 rés. ; STAHL Marie/Siewiller = 2 rés.
+- **cathydeaubonne** : Marie Louise Baillot °09/05/1889 Talange, « Deceased »
+  **sans date** — la provenance du †1972 est donc uniquement l'arbre descendant
+  vero67220. Parents Charles Jules Baillot × Marie Pierson ; enfant listé : René
+  Gaston Gabriel (1925-2011) **seul** (discordance avec vero67220 qui ne liste que
+  Robert — fratrie à trancher par actes de Talange, ne pas fusionner).
+  **Juliette Leonie Baillot** : mêmes parents, listée sœur des deux côtés →
+  filiation sœur **établie au niveau arbre** + INSEE acte 60 → **carte ajoutée en
+  v49** (gén. 5, ancrée à sa sœur par le mécanisme collatéral v41).
+- **rama67** : Marie Sophie Jessel °26/06/1889 (jumelle de Marie Thérèse)
+  †30/12/1952 Amnéville ; parents Marie Hyronimus Jessel × **Marie Virginie
+  Wendling °21/09/1859** (×21/10/1887) ; cousin Ernest °17/07/1892 †23/09/1914.
+- **vero67220** (descendant, sparse) : Robert 1914-1977 × Lucie 1916-2014 ;
+  Albert †1959 / Marie Louise †1972 ; Henri 1888-1966 × Marie Stahl 1888-1977.
+- **jeannellep** : Joseph Collin complet et concordant (Laurent × Joséphine Origas).
+  L'« Anne Collin » résolue par défaut = épouse Leclère ; la liste COLLIN par lignée
+  montre deux Anne (× Joseph Fonck, branche 1 ; × Jean Baptiste Leclère, branche 2) —
+  **l'identité de l'Anne de la carte (1915) reste à vérifier**, aucun lien ajouté.
+- **dbrauncourtot** : les lignes UNTEREINER ouvertes ne remontent que la branche
+  ancienne (Mathias 1634-1702, Veckersviller/Siewiller) ; aucun Georges Victor —
+  la branche de Siewiller du XIXe s. n'y est pas documentée.
+
+### Phase 4 — Saga + Geneanet : Georges Victor et Philippine recoupés
+
+- Saga p.341-342 : entrée 1056 = **Alphonse Anthon** (pas Georges Victor) ;
+  1057 = Heinrich × Stahl ; p.387 : 1379 = Josephine Gerold (§31). L'entrée propre
+  de Georges Victor reste à localiser après 1059 ; entrées GEROLD 505/506/536/746/
+  1004/1148/1150/1228 non lues (pages Yumpu non localisées — navigateur/lecture p.417-420).
+- **Geneanet fonds `UNTEREINER Georges Victor/Siewiller`** : 2 résultats
+  (pascnoss, fziebel). Fiche **pascnoss** : Georges Victor °08/10/1858 Siewiller
+  †04/03/1937 Siewiller, fils de Jean Georges × Madeleine Untereiner, ×01/02/1886
+  Philippina Gerold (†/1903). Fiches **pfeiffer27 / proceed / charless** concordantes
+  pour **Philippine Gerold** : °19/02/1861 Siewiller †18/09/1898 (inhumée 19/09),
+  fille de **Georges Jacques Gerold (1827-1893) × Barbara Schneider (1823-1896)**.
+  → Cartes Georges Victor / Philippine enrichies en v49 (dates + filiations),
+  **sans « Confirmé »** : actes de Siewiller à lire (navigateur).
+- **Homonymes Georges Untereiner de Siewiller** (à ne pas fusionner) : le « Georges,
+  épicier » époux de Divine Catherine de la Saga recouvre au moins deux homonymes
+  relevés en arbres (laulans : Georges 1836-1916, garde-champêtre épicier ;
+  dracos60 : Georges 1843-1917 ×1864 Catherine Diviné) — distincts du Georges Victor
+  **maçon** 1858-1937 époux Gerold/Junker. matchID `UNTEREINER Georges †1937` = 0
+  (sans objet : fichier dès 1970).
+
+### Phases 3, 5, 6 — négatifs et voies navigateur-only consignés
+
+- Phase 3 : Amnéville (Ahl candidats, écarts — v48), Marange-Silvange négatif,
+  Talange vues patronymiques MOHRBACH (zoom navigateur) ; pas de nouvelle collection
+  exploitable par l'agent (copies locales interdites par §21).
+- Phase 5 : retentatives **Arolsen** (`collections.arolsen-archives.org` search
+  Jacques Ahl) et **Volksbund** (Ernst Jessel) = échecs de fetch (JS/blocage) →
+  navigateur. MdH Louis/Louise Mohrbach : voie principale inchangée (SLV Moselle
+  réduite, §31). AD57 « Mémoire 1870-1918 », AD67 classe 1910 Joseph Collin : navigateur.
+- Phase 6 : Wendling Viktor/Karl (§9.1, parenté non prouvée, inchangé) ; Origas
+  petit-fils Joseph 1919 non rattaché (inchangé) ; écart fratrie Albert×Marie Louise
+  (René seul chez cathydeaubonne / Robert seul chez vero67220) consigné ci-dessus.
+
+### Modifications arbre (v49)
+
+1. **Robert** : lien INSEE acte 11 ajouté au panneau (correction de l'écart v48/§31).
+2. **Juliette Leonie Baillot** ajoutée (gén. 5, 199e personne) : INSEE acte 60 +
+   fiche cathydeaubonne au panneau ; sœur de Marie Louise (mêmes parents recoupés).
+3. **Marie Louise Baillot** : carte prudente sur le †1972 (source unique vero67220,
+   négatif INSEE exhaustif) ; panneau : fiche cathydeaubonne + recherche INSEE négative.
+4. **Georges Victor / Philippine Gerold** : dates, lieux, mariage 1886 et filiations
+   recoupées Geneanet (3 arbres pour Philippine) ; liens pascnoss/pfeiffer27 au panneau ;
+   homonymes Georges épiciers explicitement écartés sur la carte.
+Vérifs v49 : 199 nœuds, 0 doublon d'id, `node --check` ×3 OK.
+
+---
+
+## 33. Phase 7 — intégration : état des paliers
+
+Paliers appliqués : v45 Anne INSEE ; v46 Jacques INSEE + Stahl candidate ;
+v48 Lucie INSEE + tombes Ahl candidates ; v49 Robert INSEE (rattrapé), Juliette
+Baillot (nouvelle personne, identité nom+dates+lieux+filiation recoupée),
+Georges Victor & Philippine Gerold (enrichissement sans changement de badge).
+Aucune date de carte modifiée sans acte lu ; les écarts (Stahl 1888/1892,
+Ahl Amnéville 1953/1958, Engelmann 1960/1966, Baillot †1972) restent explicites
+sur les cartes/panneaux concernés.
+
+## 34. Bilan du programme §29 (phases 0-8) & checklist navigateur
+
+**Phases 0-8 exécutées.** Ce qui pouvait être fait en autonomie par l'agent l'a été ;
+les voies navigateur-only restantes sont listées ci-dessous par priorité.
+Règles tenues jusqu'au bout : aucun « Confirmé » sans acte/image lu ; index INSEE
+concordant = « recoupé » ; aucune personne sans identité prouvée (Juliette = seule
+nouvelle personne du programme, v49).
+
+### Checklist navigateur (par ordre de probabilité de décision)
+
+1. **Acte de décès Metz 1977 n°1814 (Stahl)** + mariage Siewiller 19/08/1912
+   → tranche la candidate 1892 vs carte 1888.
+2. **Actes de Siewiller** : Georges Victor (naissance 1858, décès 1937,
+   mariage 01/02/1886), Philippine Gerold (naissance 19/02/1861, décès 18/09/1898)
+   → confirmeraient les cartes v49 ; AD67 en ligne si accessible.
+3. **Acte de décès de Marie Louise Baillot** (Talange ou Metz) + recherche
+   pré-1970 → tranche le †1972 (source unique vero67220).
+4. **Tables décennales/actes de Talange** : fratrie Albert × Marie Louise
+   (René 1925 vs Robert 1914 — les deux arbres sont partiels), Louis Mohrbach
+   °14/12/1915 et « Louise » MdH (parenté ?).
+5. **Matricules** : Henri p.155 + verso p.156, Jacques Ahl recto/verso,
+   Albert page précédente (service allemand 1914-1918) — liens aux panneaux.
+6. **MdH** « Mohrbach » (Louis/Louise) ; SLV Talange en appoint (listes Moselle réduites).
+7. **Volksbund Gräbersuche** : Ernst Jessel (IR 117), Viktor/Karl Wendling.
+   **Arolsen** : Jacques Ahl n°11956 (dossier complet), Anne Collin à Schirmeck.
+8. **Saga** : pages Yumpu ≈417-420 (entrée de Georges Victor après 1059 ; entrées
+   GEROLD 505/506/536/746/1004/1148/1150/1228) + confirmation « Epicier ≠ Victor ».
+9. **Zoom pierres** : tombes MOHRBACH de Talange (vues 13810327/13810346) ;
+   pierres Ahl d'Amnéville (vues 14061995 Jacques / 14053843 Anne — écart d'années).
+10. **AD57** « Mémoire 1870-1918 » (Mohrbach Talange) ; **AD67** classe 1910
+    Joseph Collin + guide « incorporés de force » ; fiche **jeannellep** d'Anne
+    (Fonck ou Leclère ?) et son compteur photos/documents.
+
+### Envoi aux propriétaires d'arbres (par l'utilisateur — délais longs, partir tôt)
+
+Messages aux 4 propriétaires (§21) : cathydeaubonne (acte décès Marie Louise Baillot ?),
+vero67220 (source des années 1959/1972 et 1888 Stahl ?), jeannellep (fiche Anne 1915 :
+Fonck/Leclère ?), pascnoss/pfeiffer27 (actes Siewiller de Georges Victor × Philippine ?).
+
+---
+
+## 35. Décision utilisateur (26/12/2026) — l'arbre vero67220 est déclaré 100 % fiable (v50)
+
+« l'arbre Vero67220 est 100% fiable » (utilisateur, 26/12/2026). Conséquences
+appliquées en v50, au-dessus des doutes consignés en §32/§34 (l'historique reste) :
+
+- **Marie Louise Baillot †1972 : retenu.** Source : vero67220, arbre familial
+  déclaré fiable à 100 %. Le négatif INSEE exhaustif (Baillot/Mohrbach 1970-1985,
+  `bd=1889`) est relevé comme omission probable du fichier des années 1970 ;
+  l'acte de décès (Talange/Metz) ne serait plus qu'une confirmation d'état civil.
+- **Marie Stahl née en 1888 : retenu.** La candidate INSEE Marie Madeleine Stahl
+  (Siewiller 31/07/1892 †1977 Metz acte 1814) devient une **homonyme écartée** ;
+  le panneau est reformulé en ce sens. L'acte de mariage de Siewiller du
+  19/08/1912 reste la confirmation d'état civil attendue.
+- **Albert Mohrbach †1959** : date des cartes inchangée, désormais sourcée
+  explicitement « arbre familial vero67220 » sur la carte.
+- Cohérence générale : les dates vero67220 d'Henri (1888-1966), Lucie (1916-2014)
+  et Robert (1914-1977) concordent avec les recoupements INSEE déjà intégrés.
+
+**Limite maintenue** : fiabilité ≠ exhaustivité. vero67220 ne liste que Robert
+comme enfant d'Albert × Marie Louise, cathydeaubonne ne liste que René — les deux
+arbres peuvent être exacts sur ce qu'ils énoncent sans être complets ; on ne conclut
+donc ni « enfant unique » ni fratrie fermée. Les tables décennales de Talange
+(checklist §34, point 4) gardent leur utilité pour la fratrie complète.
+
+### Modifications arbre (v50)
+
+Carte Baillot (mention de source + fait réécrit), carte Stahl (fait ajouté),
+carte Albert (source du †1959), panneaux Baillot (×2 notes) et Stahl (candidate
+→ homonyme écartée). Aucune date changée ; vérifs : `node --check` ×3.
+
+---
+
+## 36. Correctif affichage v51 — carte de Juliette Baillot orpheline (signalé par l'utilisateur)
+
+Symptôme (utilisateur, 26/12/2026) : la carte de Juliette Leonie Baillot « n'est
+reliée à rien et est au milieu d'une autre famille ». Cause : (1) les liens
+pointillés collatéraux sont codés famille par famille dans `draw()` — Juliette
+n'y figurait pas, et sa verticale pleine est volontairement supprimée pour les
+collatéraux (garde v43 `|cx-mx|<=60`) ; (2) la rangée 5 étant pleine entre les
+couples g9/g10/g11, le placeur collatéral l'avait rangée dans un interstice.
+Correctif : placement forcé en **bout droit de la rangée 5** (après le dernier
+groupe de la rangée, largeur totale recalculée) + `sideBus` pointillé reliant sa
+carte à la verticale Charles Jules Baillot × Marie Pierson → Marie Louise
+(même mécanisme que Christine Ahl et Henri Burr). Aucun changement de données.
+
+---
+
+## 37. « Cherche plus loin chez les Untereiner » (26/12/2026, v52) — générations 7 à 9 retrouvées
+
+Ouvertures : fiches pascnoss (Jean Georges, Georg 1777), dracos60 (Jean-Georges 1810,
+Madeleine, Georges 1843), straric (Jean Georges 1810), pascal67320 (Georg 1776),
+fonds Geneanet (Jean Georges/Siewiller = 159 rés., Georg/Siewiller = 66 rés.),
+Saga p.127-128 (entrées 217-223) et p.341-343 (entrées 1053-1073).
+
+### Conflit d'arbres tranché par recoupement
+
+- **Jean Georges Untereiner (1810-1879)**, laboureur à Siewiller, ×29/01/1836
+  Madeleine (1811-1875) : trois arbres concordants (dracos60, straric, pascnoss sur
+  le mariage et les enfants Georges 1843 + Georges Victor 1858).
+- Ses parents : **Georg (1776-1844) × Anna Magdalena née Untereiner (1788-1859)** —
+  dracos60, straric, steibel, pascal67320, clacaille concordants (mariage 02/02/1809).
+  La version pascnoss (Georg 1777 × Buchholtzer comme parents de Jean Georges) est
+  **écartée** : Georg 1777 × Buchholtzer sont en fait les parents de **Madeleine**
+  (dracos60 + pascnoss concordants sur ce point). Jean Georges et Madeleine sont
+  donc **cousins au second degré** (leurs pères, cousins germains, sont fils des
+  frères Jean (1739) et Henri (1747)) — pascnoss les faisait frère et sœur par
+  erreur de rattachement. Variante straric « Madeleine fille de Jean (1761) »
+  également écartée (2 arbres contre 1, et incohérente avec la fratrie Buchholtzer).
+- Génération 9 : Jean (1739-1801) × Magdalena Bleichner (1743-1808) et
+  Henri (1747-1830) × Christina Sins (1755-1782), concordants (dracos60/straric/
+  pascal67320 ; dracos60/pascnoss). Piste gen. 10 (source unique pascnoss) :
+  Jean Nicolas (ca 1704-1770) × Anne Élisabeth Sins (1715-1786) — non intégré.
+
+### Saga : branches cousines de Siewiller (non intégrées, à ne pas fusionner)
+
+- p.127-128, entrées 217-223 : **Jean-Georges (1736-1816), laboureur × BLEICHNER
+  Maria-Elisabetha** — autre branche que Jean (1739) : ses fils Johann Georg
+  (1769, maçon), Anton (1772), Johannes (1775), Georges (1779, tailleur de pierres,
+  entrée 220). Trois Georges cousins nés à Siewiller en 1776, 1777 et 1779 : vigilance homonymie.
+- p.341, entrées 1053-1056 : enfants de « Georges, Epicier, et DIVINE Catherine »
+  (Laurent 1866, Albert 1874, Maria Anna 1883, Alphonse 1886). Maria Anna (°1883)
+  recoupe la fille unique relevée chez dracos60 pour **Georges (1843)** × Diviné
+  Catherine — identification « Georges 1843 = Georges Epicier de la Saga » **plausible
+  mais non tranchée** (l'arbre laulans donne aussi un Georges épicier, 1836-1916,
+  × Divine, avec d'autres enfants) : aucune fusion, Georges (1843) reste hors cartes.
+- p.342-343, entrées 1063-1073 : Jean Alphonse (épicier, fils du Georges épicier de
+  laulans ?) × Divine Christine Monique ; Steibel × Untereiner (Marie Anne de
+  Veckersviller ; Philippine Untereiner × Steibel Georges) — branches cousines.
+
+### Modifications arbre (v52) : +10 personnes (199 → 209)
+
+Gén. 7 : Jean Georges (1810-1879) × Madeleine (1811-1875) [= Sosa 88/89] ;
+gén. 8 : Georg (1776-1844) × Anna Magdalena (1788-1859) [176/177] et
+Georges (1777-1843) × Anna Maria Buchholtzer (1785-1841) [178/179] ;
+gén. 9 : Jean (1739-1801) × Magdalena Bleichner (1743-1808) [352/353] et
+Henri (1747-1830) × Christina Sins (1755-1782) [354/355].
+Rattachés dans `PAR` (descendance directe, placement automatique) ; panneaux :
+dracos60/straric (Jean Georges), dracos60 (Madeleine), pascal67320 (Georg 1776),
+pascnoss (Georges 1777). Reste navigateur : actes AD67 de Siewiller (liens sur les
+fiches dracos60 : naissance Georges 1843 acte n°5, mariage 1836, décès 1844 4 E 467/6).
+
+---
+
+## 38. Correctif v53 — Juliette Baillot : le placement « bout de rangée » (v51) était pire
+
+Simulation du layout (largeurs CSS réelles, `placeTree` + contour) : en rangée 5,
+les couples directs sont distants de 1000 à 3000 px (leurs ascendants des rangées
+6-13 étalent l'arbre) ; Albert et Marie Louise Baillot sont eux-mêmes séparés par
+1171 px. Le placement v51 (bout droit, après Stahl) donnait un bus pointillé de
+**2733 px** traversant tout l'arbre — d'où le bug toujours visible signalé par
+l'utilisateur. Correctif v53 : Juliette placée **juste à droite de sa sœur**
+(`baillot` + 30 px), bus ramené à ~245 px vers la barre Charles Jules × Marie
+Pierson, directement sous Marie Louise. Le `sideBus` de v51 est conservé.
+
+---
+
+## 39. Lisibilité des cartes (26/12/2026, v54) — métiers en couleur, rôles abrégés
+
+À la demande de l'utilisateur :
+- **Métiers (`.occ`, 48 cartes)** : pastille orange foncé (`#b3541e`), texte blanc
+  gras — la profession saute aux yeux au lieu du simple texte accentué.
+- **Rôles abrégés (199/208)** : ancêtres directs numérotés → « Gén. X · Sosa N »
+  (Lucie reçoit son Sosa 11, absent avant) ; ancêtres directs non numérotés →
+  « Gén. X · Père/Mère » (la filiation est portée par les traits) ; collatéraux →
+  premier segment seul (« Sœur de René », « Époux de Véronique »…), suppression des
+  queues « · Oncle/Tante/Grand-tante de Côme ». Conservés car importants :
+  « branche Clerc » (Sosa 3), « Cousin germain de Sophie Jessel (1892–1914) » (Ernest),
+  « Fratrie de Côme » (Isolde), « Sœur de Marie Louise Baillot » (Juliette).
+Aucune donnée modifiée hors libellés ; `node --check` ×3.
+
+---
+
+## 40. Espacement des branches (26/12/2026, v55)
+
+À la demande de l'utilisateur (« espace encore un peu plus les différentes branches
+afin qu'on ne les confonde pas ») : `SGAP` (écart minimal entre cartes et
+sous-arbres voisins dans l'algorithme de contour) passe de **30 à 72 px**, et
+`SIDE` (décalage des cartes collatérales générations 1-3) de **44 à 64 px**.
+Simulation de `placeTree` : largeur de la lignée directe ≈ 14 670 px (SGAP 30) →
+≈ 17 148 px (SGAP 72), soit +17 % — les branches sont séparées d'au moins 72 px
+à chaque rangée au lieu de 30. Le zoom initial s'adapte automatiquement
+(`fitToScreen`) ; aucun chevauchement possible (garantie par les contours).
+
+---
+
+## 41. Espacement entre branches de couleurs différentes (26/12/2026, v56)
+
+Précision de l'utilisateur : l'espacement visé est **entre branches de couleurs
+différentes** (pas entre rameaux d'une même famille) — exemple cité : les
+Untereiner (rose) « collés » à Marie Anne Noël (branche Baillot, turquoise) en
+génération 9 (30 px d'écart en v54, 72 px après le SGAP global de la v55).
+Correctif v56, ciblé par couleur : écart de base `SGAP` ramené à 44 px, plus un
+sur-écart `BRANCHGAP = 180 px` dans le calcul de contour quand les ensembles de
+branches des deux sous-arbres joints (couleurs présentes chez le père et chez la
+mère, ancêtres inclus) sont **disjoints**. Simulation (algorithme contour,
+largeurs réelles) : Untereiner ↔ Marie Anne Noël en génération 9 = **224 px** ;
+largeur totale ≈ 16 400 px (moins qu'en v55 : 17 148 px). Les rameaux d'une même
+couleur gardent l'écart de base de 44 px. `SIDE` (collatéraux) inchangé à 64.
+
+---
+
+## 42. Ligne beige supprimée + dézoom bloqué à l'arbre entier (26/12/2026, v57)
+
+À la demande de l'utilisateur :
+- **Ligne beige sous l'arbre supprimée** : c'était le `border-bottom: 2px solid
+  var(--border)` (#d5cab8) du `.tree-viewport` (et sa variante `@media print`) —
+  mis à `none`.
+- **Dézoom maximal bloqué** : `minScale` (initialisé à l'ancien `MIN = 0.03`)
+  est fixé à chaque ajustement écran — mode normal : `(vw-8)/largeur` (tout
+  l'arbre en largeur, ~4 px de marge par côté, la hauteur du viewport suit) ;
+  plein écran : `min((vw-8)/l, (vh-8)/h)` (arbre entier visible, la hauteur
+  limite sur écran 16:9 vu l'arbre très large). `zoomAt` (molette/boutons) et le
+  pincement tactile utilisent `Math.max(minScale, …)` au lieu de `MIN`.
+  Le zoom avant reste libre jusqu'à 250 %.
+
+---
+
+## 43. Capture utilisateur : ancienne version servie depuis le cache (26/12/2026, v58)
+
+Capture reçue : ligne beige toujours présente et dézoom maximal à 3 % avec un
+arbre minuscule. Diagnostic : la capture (11 h 00, heure locale) suit d'une
+minute l'envoi de la v57 (10 h 59) ; l'indicateur « 3 % » est l'ancien plancher
+`MIN` et la ligne est l'ancien `border-bottom` du viewport — le navigateur a
+rouvert le fichier d'avant la v57 (cache du navigateur et/ou du CDN GitHub sur
+l'URL brute inchangée), pas un défaut du code v57 (vérifié : plus aucun
+`border-bottom` sur `.tree-viewport`, tous les chemins de zoom passent par
+`minScale`).
+Correctifs v58 de robustesse :
+- **Numéro de version visible** dans le sous-titre (« · v58 ») pour vérifier que
+  le fichier ouvert est bien le nouveau ;
+- `minScale` = échelle d'ajustement exacte (`(vw-8)/largeur`, sans plancher
+  `MIN` masquant) ;
+- `zoomAt` recalcule l'échelle d'ajustement à la volée (depuis `bounds()`) si un
+  dézoom survient avant le premier ajustement écran.
+Lien de téléchargement anti-cache fourni : URL brute + `?v=58`.
+
+---
+
+## 44. Recherche + filtres dans l'arbre, et 8 personnes Gerold/Schneider (26/12/2026, v59)
+
+À la demande de l'utilisateur : « rajouter le maximum de personnes, en priorité
+avec des documents », plus une barre de recherche et des filtres dans le HTML.
+
+**8 personnes ajoutées (209 → 217), branche Untereiner, source pfeiffer27 lue
+intégralement cette session** (filiation de Philippine déjà recoupée v49 par
+proceed/charless ; les fiches ci-dessous citent des actes AD67/AD57 non encore
+lus directement → badge « Trouvé en ligne » inchangé, liens `PERSON_DOCS`) :
+- Gén. 7 — **Georges Jacques Gerold** (Sosa 90, °27/07/1827 Siewiller
+  †12/12/1893, tisserand, ×29/09/1845 Schalbach) × **Barbara Schneider**
+  (Sosa 91, °10/03/1823 Schalbach †10/01/1896 Siewiller), parents de Philippine.
+- Gén. 8 — **Jacques Gerold** (Sosa 180, °09/03/1791 †10/11/1864 Siewiller,
+  tisserand, ×21/01/1815 Siewiller, acte AD67 4 E 467/3 cité) × **Christine
+  Koenigsaecker** (Sosa 181, °23/08/1794 Berg †12/11/1836 Siewiller, acte
+  AD67 4 E 467/5, recensement 1836 maison n° 57) ; **Christophe Schneider**
+  (Sosa 182, °vers 1779 Schalbach, journalier, ×08/05/1802 Schalbach, acte
+  AD57 cité ; décès inconnu dans l'arbre) × **Catherine Linhardt** (Sosa 183,
+  °06/09/1780 †13/10/1834 Schalbach, baptême AD57 cité).
+- Gén. 9 — **Jean Pierre Gerold** (Sosa 360, °vers 1753 Thal-Drulingen
+  †17/02/1809 Siewiller, tisserand, ×25/08/1778) × **Christine Dorothée
+  Engelmann** (Sosa 361, °08/04/1754 †22/04/1808 Siewiller).
+Vigilances consignées sur les cartes : Christine Dorothée Engelmann relève des
+Engelmann de Siewiller (Mathias 1711 × Bleichner), parenté avec Anne Marie
+Engelmann (1881) **non établie**, aucune fusion ; « Jean Le Jeune Gerold
+(ca 1753–1810) » homonyme/frère possible dans le même arbre ; Christophe
+Schneider père (sans dates) non intégré. Simulation des contours après ajout :
+largeur directe ≈ 17 252 px, écart minimal ≥ 44 px aux rangées 7-9, aucun
+chevauchement. Tentative René Baillot (cathydeaubonne) : fiche inaccessible,
+**non ajouté**. Pistes restantes : fratries Gerold/Schneider (7 frères et
+sœurs de Philippine documentés chez pfeiffer27), parents Linhardt (Paul
+1736–1794 × Masseran sans dates), génération 10 Gerold (Christian × Strauch).
+
+**Recherche + filtres (barre sous la barre d'outils, dans le header)** :
+- champ de recherche libre (nom, prénom, lieu, métier… insensible aux accents
+  et à la casse, tous les mots doivent être présents) ;
+- filtre **Famille/branche** (11 options avec effectifs : Ahl/Burr, Engelmann,
+  Collin…, Untereiner/Gerold/Schneider, Stahl, Eschrich (Yolande), Clerc) —
+  basé sur les classes `br-*` de `draw()` + table manuelle pour les
+  générations 1-4 non colorées ;
+- filtre **Profession** (liste déduite des pastilles `.occ`, avec effectifs) ;
+- filtre **Critère** (avec document lié `PERSON_DOCS`, trouvée en ligne,
+  probable, citée (fratrie), mort pour la France 1914-1918) ;
+- comportement : carte correspondante = pleine couleur + contour orange,
+  **toutes les autres grisées** (opacité 0,14, noir et blanc), liens SVG et
+  étiquettes de génération estompés, compteur « N carte(s) sur 217 » ;
+  bouton **Résultat suivant** (+ Entrée dans la recherche) : centre l'arbre
+  sur le résultat et l'entoure plus fort ; **Réinitialiser** tout efface.
+  Règles `@media print` : aucun grisé à l'impression, barre masquée.
+Exports ajoutés (`window.centerOnEl/treeScale/treeMinScale`) pour le script 3 ;
+`node --check` ×3 OK, 217 nœuds uniques.
+
+---
+
+## 45. Volée Gerold/Koenigsaecker/Engelmann : +13 personnes (26/12/2026, v60)
+
+Suite de la demande « ajouter le plus de personnes possibles » — fiches
+pfeiffer27 lues cette session (badge « Trouvé en ligne », actes cités non lus) :
+- Gén. 9 : **Jean Koenigsaecker** (Sosa 362, °vers 1751 Woustviller †09/05/1813
+  Berg, maçon) × **Catherine Heitz** (Sosa 363, °vers 1756 †10/09/1820 Berg,
+  acte AD67 4 E 29/5 cité), parents de Christine Koenigsaecker.
+- Gén. 10 : **Christian Gerold** (Sosa 720, °08/11/1718 Mackwiller, baptisé
+  Lorentzen, †1781 Thal-Drulingen, sellier-bourrelier-journalier, ×vers 1752
+  Eschwiller) × **Anne Marguerite Strauch** (Sosa 721, Thal-Drulingen,
+  †avant 1789), parents de Jean Pierre ; **Mathias Engelmann** (Sosa 722,
+  °1711 †09/05/1773 Siewiller, cordonnier, ×01/06/1735) × **Marguerite
+  Bleichner** (Sosa 723, °1710 †26/05/1789 Siewiller), parents de Christine
+  Dorothée. Vigilance Bleichner : incohérence de dates de la mère supposée
+  signalée par Geneanet — génération 11 Bleichner non intégrée.
+- Gén. 11 : **Jean Martin Gerold** (Sosa 1440, °06/01/1671 Lorentzen,
+  †avant 1733 Mackwiller, **meunier à Butten et au moulin de Klenmühl**,
+  ×vers 1694 Mackwiller) × **Anne Odile Kurtz** (Sosa 1441, °02/11/1676
+  Butten) ; **Jean Michel Engelmann** (Sosa 1444, °1681 †07/01/1733 Siewiller,
+  cordonnier, ×1710 Marie Eve Droll puis ×1723 Anne Baumgart, actes AD67
+  3 E 467/1 cités) × **Marie Eve Droll** (Sosa 1445, 1670–1722, fiche non lue
+  directement — signalé sur la carte).
+- Fratrie de Philippine (gén. 6, collatéraux, `sideBus` vers leurs parents) :
+  **Georges Gerold** (1849–1918, laboureur, ×31/01/1881 **Catherine Scholler**
+  1849–1924, baptisée à Siewiller) et **Henri Gerold** (1865–1926, recensements
+  maison n° 94 à Siewiller). Placement forcé (patron v53) juste à droite de
+  Philippine — simulation de l'ancrage collatéral : Georges partait ~2 000 px
+  à gauche (bus trop long) ; Philippine est la carte directe la plus à droite
+  de la rangée 6, l'espace est libre, bus ≈ 300-600 px.
+Simulation des contours après ajout : directs 205, largeur ≈ 17 770 px,
+0 chevauchement (rangées 9-11 comprises). **217 → 230 personnes.**
+Pistes restantes notées : Heitz génération 10 (Jean Philippe 1722 × Anne Marie
+Lutz), Strauch génération 11 (Jean Jacques 1697 × Anne Marie Walherr),
+Bleichner génération 11 (sous réserve de l'incohérence), fratrie Gerold
+restante (Jeannette 1846–1914, Jacques 1852–, Auguste 1855–, Marguerite 1858–),
+parents Scholler (Chrétien 1821–1861 × Dorothée Engelmann 1822–1891),
+génération 12 Kurtz/Gerold/Metzger.
+
+---
+
+## 46. Suite Gerold/Heitz/Strauch/Bleichner : +10 personnes (26/12/2026, v61)
+
+Fiches pfeiffer27 lues cette session (badge « Trouvé en ligne », actes cités non lus) :
+- Gén. 10 : **Jean Philippe Heitz** (Sosa 358, °02/08/1722 Steinbourg,
+  †avant 1792, **cordonnier bottier**, résidant à Berg) × **Anne Marie Lutz**
+  (Sosa 359, °après 1728 Thal-Drulingen, †avant 1792 ; dates complétées le
+  27/11/2015 depuis la publication jfhartmann), parents de Catherine Heitz
+  (génération 9).
+- Gén. 11 : **Jean Jacques Strauch** (Sosa 706, °1697 Thal-Drulingen,
+  †02/03/1754) × **Anne Marie Walherr** (Sosa 707, †après 1767 ; naissance
+  et lieux non relevés), parents d'Anne Marguerite Strauch (génération 10) ;
+  **Jean André Bleichner** (Sosa 710, °10/07/1678 Soucht, **tailleur de
+  pierres**, †22/01/1737 Siewiller, baptême cité AD67 3 E 434/1, remarié
+  vers 1715 à Anne Elisabeth Rozenkrantz) × **Anne Marguerite Wagner**
+  (Sosa 711, ca 1650–ca 1728), parents de Marguerite Bleichner (génération
+  10). **Vigilance maintenue** : l'âge attribué à Wagner serait incompatible
+  avec la naissance de Marguerite en 1710 — couple intégré avec réserve
+  explicite sur les cartes (la mère pourrait être Rozenkrantz, 2e épouse ;
+  à trancher par les actes de Siewiller).
+- Fratrie Gerold restante (génération 6, collatéraux, `sideBus` vers la
+  barre Georges Jacques × Barbara, entrées PAR collatérales nécessaires à
+  `stemX`) : **Jeannette « Nanette » Gerold** (1846–1914), **Jacques Gerold**
+  (1852– , décès non daté), **Auguste Gerold** (1855–) et **Marguerite
+  Gerold** (1858–) × Joseph Furstenberg — **non cartographié** : sa fiche ne
+  donne ni dates ni lieux (conjoint mentionné sur la carte de Marguerite
+  seulement). Chaîne forcée à droite de Catherine Scholler (patron v60
+  prolongé) ; simulation : Jeannette est le dernier élément de la rangée 6,
+  aucun direct à droite — 0 chevauchement.
+
+Simulation des contours après ajout : directs 211, largeur ≈ 18 418 px,
+0 chevauchement (rangées 10-11 comprises). **230 → 240 personnes.**
+Vérifications : 240 nœuds uniques, `node --check` ×3 OK, aucun parent PAR
+absent des cartes.
+
+Parents de Catherine Scholler (Chrétien Scholler 1821–1861 × Dorothée
+Engelmann 1822–1891, fiches lues) non intégrés : collatéraux génération 7
+sans ancrage sûr simulé — à étudier (leurs propres parents Abraham Scholler
+× Madeleine Martzloff et Joseph Engelmann × Anne Dorothée Pfeiffer sont
+aussi connus dans les fiches).
+Pistes restantes : Heitz génération 11 (Jean Heitz 1686 × Anne Marie Ott),
+Lutz génération 11 (Jean Lutz × Anne Marie Muller), Strauch génération 12
+(Jean Strauch × Anne Christine), Bleichner génération 12 (Georges Grégoire
+ca 1635 × Barbara Freyman), Koenigsaecker génération 11 (Jacques × Marie
+Schon, sans dates), Kurtz/Gerold/Metzger génération 12.
+
+---
+
+## 47. Documents reliés aux fiches : audit + 1er lien visionneuse AD67 (26/12/2026, v62)
+
+Demande de l'utilisateur : « si tu as des documents de baptêmes, de l'armée,
+de mariage ou de naissance au nom d'une personne, ajoute le ». Audit du
+panneau `PERSON_DOCS` avant v62 : 52 fiches reliées, 67 liens — 48 arbres
+Geneanet, 7 recherches INSEE décès (Anne acte 109, Jacques acte 97, Robert
+acte 11, Lucie acte 69, Juliette acte 60 + recherches négatives Baillot/Stahl),
+1 fiche Mémoire des Hommes (Albert Joseph Henri Mohrbach, frère de Robert),
+5 listes de pertes allemandes (Ernest Jessel ×2, Viktor et Karl Wendling ×3),
+2 liens photo de Jacques Ahl (1913, fort de Queuleu), 4 liens Saga des
+Untereiner. **Aucun lien direct vers une visionneuse d'archives (AD67/AD57)**.
+
+- **v62** : 1er lien AD67 ajouté au panneau de **Jean André Bleichner** —
+  acte de baptême du 10/07/1678 à Soucht, registre paroissial 1631-1737,
+  AD67 **3 E 434/1, p. 18/75** (URL visionneuse archives.bas-rhin.fr relevée
+  sur la fiche pfeiffer27, relue ce tour ; acte cité « Source certaine »,
+  non lu directement).
+- Fiches re-vérifiées ce tour, actes cités **sans URL visionneuse** (cotes
+  seulement, déjà en fact/note — aucun lien inventé) : Catherine Heitz
+  (décès Berg 10/09/1820, AD67 4 E 29/5 p. 4/7, déclarants Charles Kremer et
+  Georges Koenigsaecker) ; Jean Michel Engelmann (baptêmes de ses enfants
+  Jean Jacques 1724 p. 2/108, Jean 1726 p. 5/108, Nicolas 1729 p. 10/108,
+  AD67 3 E 467/1).
+- **Règle permanente (demandée par l'utilisateur)** : tout document de
+  baptême, naissance, mariage, décès ou armée au nom d'une personne de
+  l'arbre, dès qu'une URL vérifiée est disponible (visionneuse AD, INSEE
+  matchID, Mémoire des Hommes, listes de pertes, photo…), est relié au
+  panneau de la personne. Si l'acte n'est que cité (cote sans URL), seule la
+  mention en fact/note est gardée — jamais d'URL fabriquée de toutes pièces.
+  À appliquer à chaque nouvelle fiche intégrée (relever les URLs des
+  sections Events/Sources) et aux anciennes fiches re-vérifiées.
+
+240 personnes (inchangé), `node --check` ×3 OK, sous-titre « · v62 ».
+
+---
+
+## 48. Ligne Untereiner « perdue » et Gerold éloignés : diagnostic + traits renforcés (26/12/2026, v63)
+
+Signalements de l'utilisateur : « les Untereiner ont perdu leur ligne entre
+la génération 5 et 6 » et « les Gerold sont super éloignés tout à droite ».
+Diagnostic (code de `draw()` relu + simulation placeTree fidèle) :
+- La verticale ancêtre est **dessinée** si l'enfant est centré à ≤60 px de la
+  barre de mariage de ses parents (règle v43, `draw()`) — écart = 0 px pour
+  Georges Victor (barre Jean Georges × Madeleine), Philippine (barre Georges
+  Jacques × Barbara) et Henri (barre Georges Victor × Philippine). Aucun
+  enfant direct de l'arbre ne dépasse 60 px en placeTree pur.
+- En revanche le couple **Georges Victor × Philippine est étalé sur 2 007 px**
+  (`SEP[henri]`) : leurs ancêtres sont très écartés (Jean Georges × Madeleine
+  centrés ~5 800 px, Georges Jacques × Barbara ~7 800 px) — la liaison de
+  Henri part du milieu de cette longue barre, loin des deux cartes. À
+  l'échelle « tout voir » (~9 %), les traits de 2,2 px (`anc`/`mar`) et 1,6 px
+  (`side`, pointillés) sont quasi invisibles : d'où l'impression de ligne
+  « perdue ».
+- Gerold gén. 6 : `stemX` (barre Georges Jacques × Barbara) = 7 804 px =
+  Philippine ; la file part vers la droite jusqu'à Jeannette à +1 783 px
+  (modèle 215 px). La rangée 6 est pleine de directs — seul espace libre
+  sans chevauchement au-delà de Philippine, dernière directe de la rangée.
+
+Correctif v63 : traits `anc`/`mar` 2,2 → **3,5 px**, `side` 1,6 → **2,4 px** ;
+chaîne Gerold resserrée au standard des couples (écart SGAP 44 → **14 px**
+entre collatéraux) : Jeannette à +1 603 px de Philippine (avant 1 783),
+0 chevauchement. L'étalement du couple Georges Victor × Philippine est
+structurel (leurs ascendants gén. 7+) et non compressible sans casser les
+générations supérieures. 240 personnes inchangées, `node --check` ×3 OK.
+
+---
+
+## 49. Recherche restreinte au nom, aux dates, aux lieux de vie et au métier (26/12/2026, v64)
+
+Demande de l'utilisateur : la recherche ne doit porter que sur les noms et
+prénoms de la carte, les dates, le métier et les lieux de vie — « quand je
+cherche Bleichner, ça me met plein de gens qui n'ont aucun rapport mais qui
+sont juste cousins ». Cause : le corpus était `n.textContent` (tout le texte
+de la carte : rôle, détails, anecdote `.fact`, badges), donc toute mention
+d'un cousin dans une anecdote ou d'un conjoint/parent dans les lignes de
+parenté faisait ressortir la carte.
+
+Correctif v64 (`searchText()` dans le script 3) : corpus limité à
+- `.name` (nom et prénom affichés sur la carte, nom de naissance inclus) ;
+- `.occ` (métier) ;
+- `.marriage` (dates/lieux du mariage) ;
+- les segments « vie » de `.details` uniquement : commençant par
+  né/née/†/°/baptême/vers/ca/avant/après/un chiffre, ou lieu seul
+  (≤ 5 mots, hors mots de parenté Époux/Épouse/Fils/Fille/Père/Mère/…).
+Exclus : `.role`, `.fact`, badges et segments de parenté. Filtres
+branche/métier/critère inchangés.
+
+Validation par simulation Python de la même extraction sur les 240 cartes :
+« bleichner » → 4 cartes (que des Bleichner de nom) ; « scholler » → 1 ;
+« cordonnier » → 4 (le métier) ; « siewiller » → 31 (lieux de vie) ;
+« 1849 » → 2 (dates) ; « gerold » → 18 (noms affichés/née Gerold).
+`node --check` ×3 OK, 240 personnes inchangées, sous-titre « · v64 ».
+
+---
+
+## 50. Liens AD67 morts (migration du portail) : documents de Jean André Bleichner re-reliés (26/12/2026, v65)
+
+Signalement de l'utilisateur : les liens documents de Jean André Bleichner
+ne fonctionnent pas. Cause : l'ancien portail des Archives départementales
+du Bas-Rhin (`archives.bas-rhin.fr`, visionneuse `#visio/page:...`) a été
+remplacé en **novembre 2025** par `archives67.alsace.eu` (Archives d'Alsace,
+Liego, liens permanents ARK) — les anciens liens profonds sont morts
+(tests de chargement infructueux sur l'ancien domaine ; la page d'entrée du
+nouveau portail est confirmée sur la page d'accueil des Archives d'Alsace).
+
+Fiche pfeiffer27 de Jean André Bleichner relue en entier (4 blocs) :
+- **Baptême** 10/07/1678 Soucht (Verrerie-Hutta), registre 1631-1737,
+  AD67 3 E 434/1 p. 18/75 — transcription complète (« Source certaine ») :
+  fils de Georges Pleickner, bûcheron, et Barbara Freyman ; parrain Jean
+  André Kremer, marraine Anne Marie Hinsberger ; curé Henri Rister.
+- **Sépulture** 22/01/1737 Siewiller (inhumé le 23/01), BMS 1724-1766,
+  AD67 3 E 467/1 p. 89/145 — transcription complète : époux d'Anne Elisabeth
+  Rosenkrantz ; officiant Pierre Krill, curé de Weyer et Siewiller.
+- **Mariages sans acte cité** : vers 1704 « date et lieu à trouver »,
+  vers 1715 « date et lieu à confirmer » — aucun lien possible pour l'instant.
+- Baptêmes d'enfants relevés par cotes seules (3 E 467/1 p. 2/5/10/13).
+
+Correctif v65 (panneau de Jean André Bleichner) : ancien lien AD67 mort
+remplacé par le portail actuel des archives numérisées du Bas-Rhin
+(`archives67.alsace.eu`) avec le chemin exact (commune, cote, page) dans la
+note + transcription de l'acte ; ajout du lien sépulture (même portail,
+transcription incluse) ; lien fiche Geneanet inchangé.
+**Conséquence pour la règle §47** : les URLs AD au format `#visio/` sont
+mortes — lier désormais les portails actuels (67/68 Alsace, 57 Moselle) avec
+cote + page dans la note, et mettre la transcription quand elle est connue.
+240 personnes inchangées, `node --check` ×3 OK, sous-titre « · v65 ».
+
+---
+
+## 51. Gerold « toujours à 15 000 km » : déplacement dans le vide du couple (26/12/2026, v66)
+
+Le resserrement v63 (gain ~180 px) n'a pas suffi : la file de 7 cartes à
+droite de Philippine restait hors de l'arbre. Nouvelle analyse : le couple
+**Georges Victor × Philippine** laisse un **vide de ~1 792 px entre leurs
+cartes** en rangée 6 (`SEP[henri]` = 2 007 px — leurs ascendants respectifs
+sont très écartés), alors que la rangée 6 est pleine de directs partout
+ailleurs (simulation : aucun autre espace ≥ carte). Le SVG des liens est
+derrière les cartes (`z-index` 0 < 1) : la barre du couple sera masquée
+derrière les cartes collatérales, visible dans les interstices.
+
+Correctif v66 : chaîne retournée **vers la gauche**, serrée contre
+Philippine dans ce vide — Henri, Catherine, Georges (couple), Marguerite,
+Jacques, Auguste, Jeannette. Jeannette finit à **189 px** du bord droit de
+Georges Victor ; largeur totale revenue à **18 418 px** (celle des directs,
+plus de dépassement à droite) ; **0 chevauchement** (simulation complète).
+`sideBus` inchangés : le bus court maintenant sous le bloc, au centre de
+l'arbre, vers la barre des parents (gén. 7). Défaut mineur accepté : la
+verticale de Henri (milieu de la barre du couple, `mx`) passe à ~20 px dans
+le bord gauche de la carte Marguerite (masquée derrière, elle émerge
+au-dessus) — l'alignement parfait aurait exigé de coller Jeannette à
+Georges Victor. 240 personnes inchangées, `node --check` ×3 OK.
+
+---
+
+## 52. « Rien n'a changé, il manque des lignes » : `</div>` manquant dans le groupe Georges Victor × Philippine (26/12/2026, v67)
+
+Retour utilisateur après v66 + capture d'écran : Georges Victor et
+Philippine collés l'un à l'autre, aucune verticale Philippine → ses
+parents ni Henri → le couple, fratrie Gerold invisible. Diagnostic par
+rendu réel (Chromium headless contourné : binaire `@sparticuz/chromium`
+de `/tmp/shot` + `libnss3/libnspr4` extraits du tarball `al2023` du même
+package, `LD_LIBRARY_PATH=/tmp/al2023/lib`, puppeteer-core) :
+
+- **Cause racine (depuis v60)** : il manquait un `</div>` fermant le groupe
+  couple `p-georg-unt` dans la rangée 6. Les 6 groupes Gerold suivants
+  (Georges×Catherine, Henri, Marguerite, Jacques, Auguste, Jeannette)
+  étaient donc **imbriqués dans ce groupe** au lieu d'être ses frères dans
+  `.gitems`. Conséquences : `ns.length === 2` faux dans `apply()` → `gap`
+  du couple jamais posé (repli CSS 14 px, cartes collées) ; les `left` des
+  groupes imbriqués s'additionnaient à celui du parent → fratrie reléguée
+  à ~32 000 px, hors arbre ; Philippine rendue à côté de Georges Victor
+  alors que ses parents étaient centrés sur sa vraie position `CX`
+  (~1 800 px plus loin) → écart > 60 px → verticales `anc` de Philippine
+  et de Henri **supprimées par `draw()`** (d'où les « lignes manquantes »).
+  Toutes les simulations Python ne lisaient que `PAR`/rangées : invisibles.
+- Un `</div>` compensateur en fin de rangée 6 masquait le déséquilibre
+  global (profondeur finale inchangée) — d'où la longévité du bug.
+
+Correctif v67 (structure HTML seule, 240 personnes inchangées) : fermeture
+du groupe `p-georg-unt` avant `p-gerold-georges` + retrait du `</div>`
+compensateur en fin de rangée 6. Vérifié dans Chromium réel : **0 erreur
+console**, `gap` couple =
+**1792,25 px**, `SEP` Georges Victor–Philippine = **2007 px**, Philippine
+à **0 px** du milieu de ses parents, Henri à **1 px** du milieu du couple,
+fratrie Gerold dans l'intervalle (Jeannette à 189 px de Georges Victor),
+**0 chevauchement** toutes rangées confondues, SVG complet (117 barres de
+mariage, 105 verticales, 43 pointillés), largeur totale 18 517 px.
+Capture de contrôle centrée sur le couple : lignes pleines
+Henri→couple, Georges Victor→Jean Georges×Madeleine,
+Philippine→Georges Jacques×Barbara, pointillés de la fratrie vers la
+barre des parents — tout est présent. `node --check` ×3 OK,
+sous-titre « · v67 ».
+
+---
+
+## 53. Fratrie Gerold sortie de l'intervalle du couple : Henri redevient lisible (26/12/2026, v68)
+
+Après la réparation v67, retour utilisateur : « ils sont tous collés et
+maintenant on ne sait plus qui sont les parents de henri Untereiner ».
+Le déplacement v66/v67 était techniquement sans chevauchement, mais
+visuellement mauvais : la file de sept cartes collatérales remplissait
+l'intervalle Georges Victor × Philippine, la barre du couple passait
+derrière les cartes, et la verticale de Henri arrivait au milieu de cette
+file. On ne distinguait plus le couple direct des frères et sœur de
+Philippine.
+
+Correctif v68 : la fratrie Gerold de génération 6 repart **à droite de
+Philippine**, dans l'ordre Henri Gerold, Georges Gerold × Catherine
+Scholler, Marguerite, Jacques, Auguste, Jeannette, avec l'écart `SGAP`
+(44 px) entre cartes. Le bug d'imbrication HTML réparé en v67, cette file
+se pose désormais immédiatement après la carte de Philippine au lieu
+d'être rejetée loin à droite. L'intervalle du couple reste vide : barre de
+mariage horizontale, verticale de Henri au centre, verticales de Georges
+Victor et Philippine vers leurs propres parents redeviennent évidentes.
+
+Vérification Chromium réel : 0 erreur console, 0 groupe imbriqué,
+0 chevauchement ; Georges Victor–Philippine = 2007 px (`gap` du groupe
+1792,25 px) ; Philippine à 0 px du milieu de Georges Jacques × Barbara ;
+Henri à 1 px du milieu du couple ; fratrie à droite de Philippine avec
+44 px entre cartes ; largeur totale 19747,3 px ; SVG complet
+(117 barres de mariage, 105 verticales, 43 pointillés). Capture centrée
+sur Henri, Georges Victor, Philippine et la fratrie relue et conforme.
+240 personnes inchangées, `node --check` ×3 OK, sous-titre « · v68 ».
+
+
+---
+
+## 54. Batch v69 : +24 personnes — générations 12 Gerold/Kurtz/Bleichner, 11 Heitz/Lutz, branche Scholler de Catherine en 7-9 (26/12/2026, v69)
+
+Demande utilisateur : « ajouter le plus de personnes possibles en
+rajoutant le plus de détails possibles ». Batch préparé en v68
+(fiches lues), intégré et vérifié en v69 : **240 → 264 personnes**,
+13 générations inchangées.
+
+Ascendances directes nouvelles (via `PAR`, posées par `placeTree`) :
+- gén. 12 : Jean Martin Gerold (1650–1692, meunier au Klenkmühl) ×
+  Marguerite Metzger, parents de Jean Martin (1671) ;
+  Jean Pierre Kurtz (1611–1683, maire de Butten, conseiller
+  presbytéral, luthérien) × Anne Marie Specht (/1656–/1728,
+  Harskirchen), parents d'Anne Odile — mariage le 06/01/1676 à
+  Butten, **recoupé** entre les arbres pfeiffer27 et xam57
+  (sources : Diemeringen) ;
+  Georges Grégoire « Pleickner » Bleichner (vers 1635–vers 1705,
+  bûcheron-charpentier) × Barbara Freyman, parents de Jean André.
+- gén. 11 : Jean Heitz (1686–1743, cultivateur) × Anne Marie Ott,
+  parents de Jean Philippe (mariage 04/10/1712 à Steinbourg, neuf
+  enfants) ; Jean Lutz (1702–/1762) × Anne Marie Muller
+  (vers 1705–/1763), parents d'Anne Marie Lutz — **vigilance** :
+  le mariage « vers 1750 » (complété en 2015 d'après jfhartmann)
+  est postérieur aux enfants relevés dès 1728, date estimée.
+
+Branche collatérale Scholler de Catherine (14 cartes, gén. 7-9,
+ancrées par le mécanisme `rowIv`/`kidsByParents` en bout droit des
+rangées 7, 8, 9, reliées par `sideBus` à la barre des parents,
+branche visuelle « untereiner » comme Catherine) : Chrétien
+Scholler × Dorothée Engelmann ; Abraham Scholler × Madeleine
+Martzloff et Joseph Engelmann (cordonnier, trois mariages) × Anne
+Dorothée Pfeiffer ; Andréas Scholler × Anne Elisabeth Oster,
+Jean Adam Martzloff × Suzanne Marguerite Schmidt, Jean Martin
+Engelmann × Geneviève Ramm, Jean Anton Pfeiffer (laboureur) ×
+Anne Marguerite Bleichner. Offsets mesurés : Catherine −155 px,
+Chrétien −243, Dorothée −502, Abraham +274, **Madeleine +15 px
+(verticale pleine automatique)**, Joseph −214, Anne Dorothée
+−473 — tous les liens décentrés > 60 px ont leur `sideBus`.
+
+Détails enrichis sur les cartes existantes : fratries (Jean Martin
+1671 : treize enfants 1696–1718 ; Jean André Bleichner : neuf
+enfants 1662–1681), parents désormais intégrés (Anne Odile Kurtz,
+Jean Philippe Heitz, Anne Marie Lutz avec la vigilance de date,
+Catherine Scholler). Mentions seules confirmées après lecture des
+fiches pfeiffer27 : Jacques Koenigsaecker × Marie Schon et Jean
+Strauch × Anne Christine, noms sans dates ni lieux → pas de carte
+(règle : identité nom+dates+lieux).
+
+Documents : +24 entrées `PERSON_DOCS` (fiches Geneanet pfeiffer27,
+xam57 pour le couple Kurtz) et **+1 lien AD67** — baptême de Jean
+Martin Gerold le 06/01/1671 à Bouquenom (3 E 434/1, p. 14/75,
+portail actuel `archives67.alsace.eu/n:124`, même registre que
+l'acte de Jean André Bleichner p. 18/75 ; parrain Jean Martin
+Rest, marraine Marguerite Eberling, officiant P. Georges).
+
+Vigilances : le second Abraham Scholler (fils) de la fiche
+pfeiffer27 — mariage daté 1845 postérieur au décès 1844, signalé
+par Geneanet — **non intégré** (confusion père/fils probable) ;
+mariage Bleichner vers 1661 « à confirmer » ; vigilance Wagner
+(§48) inchangée.
+
+Vérification Chromium réel : 0 erreur console, 0 groupe imbriqué,
+0 chevauchement, 264 nœuds, SVG complet (129 barres de mariage,
+111 verticales, 55 pointillés), largeur 20 738 px. Régression
+Henri : intervalle du couple passé à 2 140 px (sous-arbres
+grandis par les nouvelles générations 11-12), Philippine à 0 px
+du milieu de ses parents, Henri à 1 px du milieu du couple.
+Captures relues : branche Scholler (rangées 6-7), Gerold 1650 ×
+Metzger et Kurtz (rangée 12), Heitz × Ott et Lutz × Muller
+(rangée 11), couple Georges Victor × Philippine. `node --check`
+×3 OK, sous-titre « · v69 ».
+
+---
+
+## 55. Batch v70 : +24 personnes — une génération de plus partout (12 Heitz/Ott/Lutz, 13 Metzger/Lutz, 14 Metzger), grands-parents gen. 10 de la branche Scholler (26/12/2026, v70)
+
+Suite de la demande « le plus de personnes possibles » : **264 →
+288 personnes, 13 → 14 générations** (nouvelle rangée 14 créée).
+
+Directs nouveaux (via `PAR`/`placeTree`) :
+- gén. 12 : Jean Heitz (1655–1694) × Eve Lutz (1665–1720) ;
+  Rodolphe Ott (1642 Berne – vers 1712 Steinbourg) × Elisabeth
+  Brunner († 1680, seule date relevée) ; Christian Lutz
+  (1678–1753, Rimsdorf) × Christine Schirmann (vers 1680, seule
+  date relevée).
+- gén. 13 : Martin Pierre Metzger (1612–1673, marchand-boucher,
+  maire de Sarre-Union en 1645) × Anne Elisabeth Medicus (1616) ;
+  Mathias Lutz (1635–1697, Scherlenheim) × Christine Lutz
+  (1630–1680, même patronyme que l'époux).
+- gén. 14 (nouveau) : Viox Metzger (1585–1644, maire de
+  Sarre-Union) × Ottilia Mantz (1585–1617), mariés le 13/01/1610.
+
+Branche Scholler, gén. 10 (12 cartes, ancrage collatéral + bus) :
+Sébastien Pfeiffer × Elisabeth Wasserau, Jean Michel Oster ×
+Anne Élisabeth Dintinger, Jean Adam Martzloff (1715) × Anne Eve
+Balliet, Guillaume Engelmann × Catherine Lehmann, Balthazar
+Schmidt × Marie Madeleine Leyenberger, Jean Georges Bleichner
+(1735) × Anne Elisabeth Bircker. **Lien nouveau** : Guillaume
+Engelmann est le fils de Jean Michel Engelmann × Marie Eve Droll
+— `PAR['guillaume-engelmann']` pointe sur le groupe existant
+`p-eng11` (génération 11 déjà dans l'arbre). L'ancrage automatique
+l'avait posé à côté de son frère Mathias (bus de 4 392 px vers
+son fils Jean Martin) : **forcé en `CX`** dans le seul créneau
+libre de la rangée 10 (entre Jean Philippe Heitz et Anne Marie
+Lutz, dans l'intervalle SEP du couple Heitz × Lutz) — bus ramenés
+à ~1 300-1 400 px des deux côtés.
+
+Non intégrés (dates/lieux absents après lecture) : Georges Lutz ×
+Anne Marie Fricker, Jacques Medicus × Maria (sans nom), Jean
+Henri Ott × Anne Thomann (Anne sans dates), Jean Heitz ca 1630 ×
+Eve NN, Antoine Ramm × Anne Barbe Fuss ; et Georges Bleichner
+(vers 1666) — frère de Jean André — dont le père Georges Grégoire
+est déjà en génération 12 par l'autre ligne : les deux lignes
+divergent d'une génération à ce niveau, mention seule sur la
+carte de Jean Georges Bleichner (1735) pour éviter le conflit de
+rangée.
+
+Documents : +24 entrées `PERSON_DOCS` (les fiches des épouses
+connues seulement par le lien depuis la fiche du mari sont
+signalées « non lue directement »). Enrichissements : les cartes
+des enfants (Jean Heitz 1686, Anne Marie Ott, Jean Lutz,
+Marguerite Metzger, Jean Anton Pfeiffer, Anne Elisabeth Oster,
+Jean Adam Martzloff 1743, Jean Martin Engelmann, Suzanne
+Marguerite Schmidt, Anne Marguerite Bleichner, Marie Eve Droll)
+renvoient désormais aux parents intégrés.
+
+Vérification Chromium réel : 0 erreur console, 0 groupe imbriqué,
+0 chevauchement (contrôle par rangée), 288 nœuds, SVG complet
+(142 barres de mariage, 117 verticales, 69 pointillés), largeur
+22 003 px, hauteur 6 391 px. **Audit offsets exhaustif** (Python
+sur positions DOM + `PAR` parsé) : 0 enfant décentré > 60 px sans
+`sideBus`, 0 `sideBus` en double (Madeleine Martzloff toujours à
+16 px → verticale pleine). Régression Henri : intervalle du
+couple 2 383 px (sous-arbres grandis), Philippine à 0 px du milieu
+de ses parents, Henri à 0 px du milieu du couple. Captures relues :
+Guillaume Engelmann replacé, Viox Metzger (rangée 14), rangées
+11-13 Heitz/Ott/Lutz. `node --check` ×3 OK, sous-titre « · v70 ».
+
+---
+
+## 56. Batch v71 : +32 personnes — arrière-grands-parents Scholler (gén. 11 et 12) et Jonas Lehmann (gén. 13) (26/12/2026, v71)
+
+**288 → 320 personnes, 14 générations** (inchangé). Cinquième
+batch de prolongation de la branche Scholler collatérale :
+parents (gén. 11) et grands-parents (gén. 12) des six couples
+gén. 10 intégrés en v70, plus un couple gén. 13.
+
+Génération 11 (7 couples, 14 cartes) :
+- Jean Georges Oster (1683 Burbach – 1738) × Anne Christine Vick
+  (1682 Weiterswiller – 1724 Burbach) ;
+- Pierre Dintinger (1689–1755, laboureur) × Anne Christine
+  Nonnenmacher (1693–1746), ×11/01/1718 Berg ;
+- Stéphane Martzloff (1691–1724 Metting, aubergiste) × Anne
+  Christine Reeb (1694–1748), ×05/04/1712 Bischtroff-sur-Sarre ;
+- Abraham Balliet (1684–1767, laboureur) × Susanne Catherine
+  Hahn (1683 Fleisheim – 1777 Burbach), ×22/10/1708 Diedendorf ;
+- Jean Adam Lehmann (1694–1772 Veckersviller, manœuvre) × Anne
+  Marie Schmitt (1701–1763 Veckersviller), ×25/10/1718 ;
+- Paul Leyenberger (1668–1725 Rauwiller, cultivateur) × Suzanne
+  Welschhans (1669–1754), ×vers 1690 ;
+- Jean Bleichner (1698–1777 Siewiller, laboureur) × Marie Odile
+  Jung (1704 Brouviller – 1758 Siewiller), ×21/11/1724.
+
+Génération 12 (8 couples, 16 cartes) :
+- Simon Dintinger (1645–1721, maire de Berg puis de Thal) × Anne
+  Cunégonde Frantz, ×19/10/1666 Diemeringen ;
+- Jean Adam Martzloff (1646–1711) × Susanne Marguerite Kurtz
+  (1658 Vibersviller), ×29/10/1678 Schalbach ;
+- Jean Pierre Reeb (1654–1708 Bischtroff) × Anne Marguerite Guth
+  († 1730, seule date relevée) ;
+- Jacques Balliet (vers 1636–1706, échevin de justice) × Anne
+  Fruibeau, ×1675 Burbach ;
+- Jean Jacques Hahn (avant 1657–1723 Fleisheim, aubergiste) ×
+  Marie Vautrin (1660–1707) ;
+- Jean Georges Lehmann (1661 – 1714) × Catherine Christine Muller,
+  ×12/11/1686 Veckersviller ;
+- Jean Jacques Schmitt (1676–1726 Gros) × Elisabeth Sins,
+  ×1701 Gros (données importées WUNDER 2015 — à confirmer) ;
+- Georges Bleichner (vers 1666 Soucht – 1736 Siewiller) × Anne
+  Marie Braun (vers 1664–1739), ×1697 Siewiller. **Confirmé**
+  comme fils de Georges Grégoire × Barbara Freyman (gén. 12
+  ligne directe) et frère aîné de Jean André : ses descendants
+  sont donc par le sang une génération plus bas que leur
+  placement par alliance — expliqué sur les cartes. Pas de
+  `PAR` vers le couple direct (éviter le trait traversant la
+  rangée 12) : mention texte seule.
+
+Génération 13 (1 couple, 2 cartes) : Jonas Lehmann (vers 1625–1662)
+× Odile Anne Marie Meyel (vers 1625–1698), ×1646 — via la ligne
+Lehmann (gén. 12 Jean Georges). Rangée 13 existante.
+
+Non intégrés (dates/lieux insuffisants, mentions seules) :
+Christine Schutz (femme Jean Vendelin Vick), Sarah X
+(Nonnenmacher), Jean Henri Schmidt †1754 × Anne Madeleine Ricard
+(sans dates), Georges Jacques Pfeiffer (sans dates) × Anne Marie
+Marguerite Bleichner (1710–1735) — parents de Sébastien Pfeiffer,
+Marguerite Schwartz (Jung), Mickael Kurtz †1670 × Anne Marguerite
+Hoffmann, Jean Hahn †1711 × Odile Piffer, Nicolas Dintinger ×
+Jeanne Sagre, Isaac Balliet × Marie Boutel, Vincent Schmitt ×
+Marie Gérard et André Sins × Marthe Weber (gén. 13 Schmitt/Sins,
+dates estimées), Durst Ursinus Leyenberger × Anne Christine
+Richard. **Doublon Geneanet** signalé : deux fiches Marie Madeleine
+Leyenberger 1712–1776 (« oc=2 ») — doublon probable de la source.
+
+Documents : +32 entrées `PERSON_DOCS` (17 fiches lues
+directement, 15 liées « non lue directement ») ; sépulture de
+Georges Bleichner citée AD67 Siewiller `3 E 467/1` p. 88/108
+(texte + portail actuel, pagination à vérifier). Enrichissements :
+les 9 cartes gén. 10 concernées renvoient aux parents intégrés ;
+fait de Jean Georges Bleichner (1735) réécrit (le « non intégré »
+de v70 devient faux).
+
+Vérification Chromium réel : 0 erreur console, 0 groupe imbriqué,
+0 chevauchement (contrôle par rangée), 320 nœuds, SVG complet
+(158 barres de mariage, 119 verticales, 97 pointillés), largeur
+23 467 px, hauteur 6 526 px. **Audit offsets exhaustif** : 14
+enfants décentrés > 60 px sans bus — corrigés par 14 `sideBus`
+v71 (le plus long : Jean Georges Lehmann, 3 232 px vers Jonas ;
+Catherine Lehmann, 2 844 px) ; ré-audit à 0 problème. Régression
+Henri inchangée (intervalle du couple 2 383 px, Philippine 0 px,
+Henri 0 px). Captures relues : file gén. 11 Scholler entre gén. 10
+et 12, Jonas Lehmann (rangée 13), chaîne Bleichner. `node --check`
+×3 OK, sous-titre « · v71 ».
+
+---
+
+## 57. Batch v72 : +28 personnes — arrière-arrière-grands-parents Scholler (gén. 13), parents de Paul Leyenberger (gén. 12), lignée Pfeiffer (gén. 11-13) et Vautrin (gén. 14) (26/12/2026, v72)
+
+Suite de la demande « le plus de personnes possibles » : **320 →
+348 personnes, 14 générations** (la gén. 14 Vautrin rejoint la
+rangée 14 existante, créée en v70 pour les Metzger).
+
+Directs nouveaux (via `PAR`, branche `untereiner`) :
+- gén. 11 : Georges Jacques Pfeiffer (24/07/1706 Veckersviller –
+  30/12/1778 Veckersviller, manœuvre, maire de Veckersviller,
+  buraliste) × Anne Marie Marguerite Bleichner (1710–1735) —
+  parents de Sébastien. La « fiche vide » signalée en v71 était
+  celle sans `oc` ; la fiche `oc=1` est complète, et l'acte de
+  mariage du 07/11/1730 à Siewiller (témoins Pierre Krill, Pierre
+  Pfeiffer, le curé Calhoff) est transcrit dans l'arbre consulté.
+- gén. 12 : Durst Ursinus Leyenberger (09/07/1637 Wangen an der
+  Aare – après 1702, tonnelier, bourgeois de Kirrberg et Rauwiller)
+  × Anne Christine Richard (vers 1641–1725) — parents de Paul ;
+  Mathias Pfeiffer (1685–23/09/1723, laboureur) × Christine
+  Bircker (17/11/1684 Weyer – 22/05/1752) — parents de Georges
+  Jacques.
+- gén. 13 : Nicolas Guth (1620 Rimsdorf – 05/04/1685) × Marie
+  Mennel (1619–1674) ; Isaac Balliet (avant 1616–1642) × Marie
+  Boutel (vers 1618–1637) ; Giancomo Fruibeau (vers 1610–vers 1683)
+  × Jeanne Devoissy Batteux (vers 1614–1685) ; Jean Pierre Vautrin
+  (23/02/1643 Kirrberg – 12/04/1713 Hellering-lès-Fénétrange) ×
+  Marie Margurite Simon (1645–1723) ; André Sins (vers 1650
+  Gros-Rederching – 07/04/1718 Bettviller-Hoelling, laboureur) ×
+  Marthe Weber (1656–1706) ; Vincent Schmitt (vers 1660 –
+  après 1729) × Marie Gérard (1663–1729) ; Nicolas Frantz
+  « kuhnickel » (1625–1671) × Anne Elisabeth Jeannette Rub
+  (1628–1671) ; Nicolas Dintinger (vers 1619 – décès non relevé,
+  maire de Mackwiller, Berg et Thal) × Jeanne Sagre (vers 1623) ;
+  Jean Adam Pfeiffer (1653–1720 estimé) × Madeleine Lehmann
+  (vers 1654–1722) ; Mathias Bircker (1645–1710) × Marie Anne
+  Elisabeth Sins (1650–1727).
+- gén. 14 : Jean Vautrin (vers 1605–vers 1670) × Judith Dufour
+  (vers 1618–vers 1685) — parents de Jean Pierre.
+
+Incohérences de source signalées sur les cartes (non
+« complétées ») : Marie Vautrin née en 1660 mais mariage de ses
+parents en 1673 ; Jean Jacques Schmitt né en 1676, mariage de
+ses parents « vers 1680 » ; l'acte du 07/11/1730 donne l'épouse
+Bleichner « née en 1700 » contre 1710 dans l'en-tête de sa fiche ;
+sépulture d'Anne Marie Braun : en-tête † 1739 / inhumée le
+20/09/1739 contre l'acte transcrit (AD67 Siewiller `3 E 467/1`
+p. 91/108) † 14/03/1737 — à vérifier dans la visionneuse.
+
+Non intégrés (identités trop incomplètes, mentions conservées) :
+Jean Henri Schmidt (né « Suisse ? », † 31/03/1754 Rauwiller) ×
+Anne Madeleine Ricard (sans dates, mariage 17/07/1712) — parents
+de Balthazar ; Mickael Kurtz († 27/04/1670 Vibersviller, mariage
+05/05/1657 à Fénétrange) × Anne Marguerite Hoffmann (sans dates
+ni lieux) — parents de Susanne Marguerite.
+
+Documents : +28 entrées `PERSON_DOCS` (10 fiches lues
+directement, 18 liées « non lue directement »). Enrichissements :
+Anne Cunégonde Frantz (naissance 17/06/1647 Diemeringen, décès
+10/05/1721 Thal-Drulingen, parents intégrés), Catherine Christine
+Muller (née 1666 Oermingen, † 19/01/1736 Veckersviller — aucun
+parent relevé), Marie Vautrin et Elisabeth Sins (parents
+intégrés), Anne Marie Braun (sépulture détaillée) ; faits mis à
+jour sur Paul Leyenberger, Balthazar Schmidt, Sébastien Pfeiffer,
+Jean Jacques Schmitt, Simon Dintinger, Jacques Balliet, Anne
+Fruibeau, Anne Marguerite Guth, Susanne Marguerite Kurtz et
+Georges Bleichner (1666).
+
+Vérification Chromium réel : 0 erreur console, 0 groupe imbriqué,
+0 chevauchement (contrôle par rangée), 348 nœuds, SVG complet
+(173 barres de mariage, 119 verticales, 127 pointillés), largeur
+24 443 px, hauteur 6 639 px. **Audit offsets exhaustif** : 15
+enfants décentrés > 60 px sans bus — corrigés par 15 `sideBus`
+v72 (le plus long : Jean Pierre Vautrin, 4 298 px vers ses parents
+en gén. 14) ; ré-audit à 0 problème (54 enfants décentrés tous
+raccordés, dont Ernest Jessel en raccord custom). Régression
+Henri inchangée (intervalle du couple 2 383 px, Philippine 0 px,
+Henri 0 px). Captures relues : buses Pfeiffer/Bleichner entre
+gén. 11 et 12, file gén. 13 Guth/Balliet/Fruibeau/Vautrin, couple
+Vautrin gén. 14. `node --check` ×3 OK, sous-titre « · v72 ».
+
+---
+
+## 58. Correctif visuel v73 : les bus pointillés se terminaient dans le vide au-dessus des couples (26/12/2026, v73)
+
+Signalement utilisateur après v72 : « il manque pleins de lignes
+et de liaisons dans la branche untereiner et toutes les nouvelles
+cartes ». Diagnostic en captures rapprochées (zoom à la molette
+simulant l'utilisateur, Chromium) : les liaisons **existaient**
+(comptages SVG corrects, audit offsets à 0), mais pour tout
+enfant décentré sans frère/sœur centré — cas quasi général de la
+branche Untereiner/collatérale, rangée par packing et non centrée
+sur ses parents — le bus pointillé s'arrêtait à 62 % de la bande
+entre rangées, sans la verticale de raccord à la barre de mariage
+des parents : la ligne se terminait dans le vide au-dessus du
+couple. Seuls les cas avec un frère/sœur centré (verticale pleine
+`anc` traversant la bande à `stemX`) paraissaient complets.
+
+Correctif dans `sideBus()` : lorsque le couple de référence n'a
+aucun enfant centré (|offset| ≤ 60 px, donc aucune verticale
+pleine à `stemX`), un segment vertical pointillé est ajouté de
+(`stemX`, `busY`) à (`stemX`, barre de mariage des parents).
+**+41 segments `side`** (127 → 168). Aucun changement de
+géométrie des cartes ni des barres de mariage (173) et verticales
+pleines (119).
+
+Vérification Chromium réel : 0 erreur console, 0 groupe imbriqué,
+0 chevauchement, 348 nœuds, dimensions inchangées (24 443 ×
+6 639 px), régression Henri inchangée. Captures avant/après
+relues : Anne Marie Marguerite Bleichner → Georges Bleichner ×
+Anne Marie Braun ; Jean Georges Lehmann → Jonas × Odile ;
+Sébastien Pfeiffer et Jean Pierre Vautrin (longues buses) — les
+pointillés descendent désormais jusqu'aux barres de mariage.
+`node --check` ×3 OK, sous-titre « · v73 ».
+
+---
+
+## 59. Filtre « Notables » v74 : maire, bourgeois, noble… en un clic (26/12/2026, v74)
+
+Demande utilisateur : « rajoute un filtre personnes importantes
+type maire, bourgeois ou noble ». Ajout d'une option au menu
+**Critère** existant (`#filterCrit`) : « Notables (maire,
+bourgeois, noble…) », valeur `notable`, combinable comme les
+autres critères avec Famille/branche, Profession et la recherche
+textuelle (logique AND existante, compteur « N carte(s) sur 348 »
+et boutons Résultat suivant/réinitialiser inchangés).
+
+Critère `critOk(n, 'notable')` : la personne elle-même doit porter
+la fonction dans son badge profession (`.occ`), pour l'un des
+mots-clés (texte normalisé sans accents, bornes de mots) : maire,
+bourgmestre, bourgeois, noble, seigneur, bailli, échevin, notable.
+Le texte libre (`.details`/`.fact`) est volontairement exclu :
+recensement préalable — 4 cartes mentionnent un maire parent ou
+témoin sans l'être elles-mêmes (Chrétien Scholler : témoin Jean
+Untereiner, maire de Siewiller, à son mariage ; Anne Marguerite
+Bleichner et Jean Georges Bleichner (1735) : leur fils/frère Jean
+Georges (1769–1855), maire de Siewiller ; Anne Odile Kurtz : son
+père Jean Pierre Kurtz, maire de Butten) — elles sont correctement
+exclues du filtre.
+
+Résultat testé en Chromium réel (sélection du critère puis
+lecture des cartes `match`) : **8 cartes** — Viox Metzger (maire
+de Sarre-Union), Martin Pierre Metzger (maire de Sarre-Union en
+1645), Nicolas Dintinger (maire de Mackwiller, Berg et Thal),
+Simon Dintinger (maire de Berg 1667–1681, puis de Thal),
+Durst Ursinus Leyenberger (bourgeois de Kirrberg et Rauwiller),
+Jacques Balliet (échevin de justice), Jean Pierre Kurtz (maire
+de Butten), Georges Jacques Pfeiffer (maire de Veckersviller).
+Aucun « noble » dans l'arbre à ce jour (mot-clé conservé pour les
+cartes futures). Réinitialiser efface le critère (0 grisée).
+0 erreur console. `node --check` ×3 OK, sous-titre « · v74 ».
+
+Piste notée au passage (non intégrée, identité à prouver par une
+fiche) : **Jean Georges Bleichner (1769–1855), maire de
+Siewiller**, cité sur les cartes de son père Jean Georges
+Bleichner (1735) et de sa sœur Anne Marguerite — candidat à une
+carte propre s'il est retrouvé en ligne.
+
+---
+
+## 60. Ratissage massif v75 : +356 cartes, 15 générations (26/12/2026, v75)
+
+Campagne de dépouillement Geneanet (arbre pfeiffer27 principalement,
+batches A à Q, journal de travail tenu au fil des fiches) : fratries
+complètes des fiches déjà en arbre, chaînes grand-parentales,
+oncles/tantes et unions secondes. Intégration : **356 nouvelles
+cartes** (704 personnes, 15 générations), dont les premiers couples
+de génération 15 (Jean Simon × Marie Toussaint, Joseph Dufour ×
+Jeannette Vautrin, Paul Schneider × Eva Schneider) — la rangée 15
+est créée dans la page.
+
+Répartition des ajouts par génération : gén. 5 : +7, 6 : +8, 7 : +13,
+8 : +47, 9 : +52, 10 : +107, 11 : +39, 12 : +40, 13 : +27, 14 : +10,
+15 : +6. Les plus grosses fructifications : fratries Pfeiffer (1734),
+Martzloff (1715), Balliet, Bleichner (1666 et 1698), Heitz (1686),
+Dintinger (Pierre), Leyenberger (Paul), Scholler (Chrétien ×
+Dorothée Engelmann, 8 enfants gén. 6), Untereiner (schéma corrigé :
+Jean ca1654 × Elisabeth Klein, fratrie gén. 10, Jean 1725 × Anne
+Marie Bleichner), Engelmann (Jean Martin 1747), Metzger (Martin
+Pierre), Gerold (Christian 1718 et Jean Martin 1671), Wasserau
+(Jean 1704 × Marie Marguerite Untereiner), Bircker (Jean Mathias
+1705), Baillot (Jules Antoine et Charles Jules, branche Baillot).
+
+Chaînes de rattachement : 490 entrées PAR uniques (203 lignes en
+v74, dont 30 doublons stricts supprimés au passage), 36 nouveaux
+couples `.grp.couple`, 82 appels `sideBus` ajoutés (137 au total),
+356 affectations `BRANCH` (354 Untereiner, 2 Baillot). Le repli sur
+demi-frère/demi-sœur ajouté à l'ancrage générique sert les fratries
+d'unions secondes (Engelmann/Baumgart, Bleichner/Rozenkranz).
+
+Enrichissements de cartes existantes : les trois cartes Frantz
+signalent l'exécution pour sorcellerie à Diemeringen le 20/12/1671
+(Nicolas Frantz, son épouse Anne Elisabeth Jeannette Rub et leur
+fils Nicolas) avec l'écart Rub / « Schönheit (Jenetta) » de la note
+de fiche, non tranché ; écarts signalés sans trancher sur les cartes
+Mathias Pfeiffer (†23/09 vs 28/09/1723), Anne Marie Marguerite
+Bleichner (acte du 07/11/1730 « née en 1700 ») et Marguerite
+Bleichner (alerte Geneanet, mère Wagner ca1650). Les `.occ`
+maire/échevin/aubergiste/laboureur dépouillés (Jacques Balliet,
+Jean Jacques Hahn, Simon et Nicolas Dintinger, André Sins)
+figuraient déjà sur les cartes.
+
+Effet sur les filtres (Chromium) : « Probable » passe de 30 à
+**54 cartes** (badge seul) ; « Notables » de 8 à **10** (Jean
+Georges Bleichner 1769–1855, maire de Siewiller — la piste notée
+au §59 — et Veit Bircker, maire de Siewiller) ; Document inchangé
+(160 fiches liées : les fiches SRC du ratissage étaient déjà
+reliées à leurs racines). Recherche « Bleichner » : 44 cartes.
+
+Correctifs après audit statique et Chromium (premier passage) :
+23 cartes de fratries remises dans leur rangée (Bleichner de
+Georges Grégoire : gén. 12 → 11, comme Jean André ; Droll :
+12 → 11, comme Marie Eve ; enfants de Jean Martin Gerold 1671 :
+9 → 10, comme Christian) ; Elisabeth Wasserau (1702) reparentée
+(fille de Jacques Wasserau × Anne Marie Gillet, sœur de Jean —
+et non de Jean × Marie Marguerite) ; 40 lignes PAR strictement
+dupliquées supprimées ; deux superpositions exactes résorbées par
+CX explicites (Jules Antoine Baillot sur Juliette, Victor
+Christian Scholler sur Marguerite Gerold — l'ancrage générique
+avait travaillé avant les CX v53/v68) ; puis 35 lignes CX « v75b »
+replaçant ~22 cartes/fratries dans les créneaux libres
+(écartements de couples) les plus proches de leurs parents, chaque
+déplacement étant retenu seulement s'il améliore chaque carte de
+plus de 500 px (Anne Baumgart et le couple Jacques Wasserau ×
+Anne Marie Gillet déplacés auprès de leur famille ; fratries
+Scholler gén. 6, Gerold gén. 8, Engelmann gén. 9, Lehmann gén. 10,
+Untereiner gén. 9 replacées).
+
+Reste assumé, documenté : les rangées 10 (157 cartes) et 11 (89)
+sont saturées — 138 cartes collatérales restent en bord de rangée
+avec de longues buses pointillées vers leurs parents (jusqu'à
+~21 000 px pour la fratrie Gerold gén. 10, faute de créneaux
+intérieurs ≥ 300 px ; les mères de fratries déjà bien placées n'ont
+pas été déplacées) ; 15 anomalies de génération subsistent, toutes
+connues (2 préexistantes : Ernest Jessel, Marie Pierson ;
+décalages d'époux entre chaînes cousines : Madeleine Lehmann et
+ses frère/sœur (gén. 13, rangée de sa belle-famille Pfeiffer),
+Marie Marguerite Untereiner (gén. 11, rangée Wasserau), fratrie
+Untereiner gén. 8 (mère Anne Marie Bleichner gén. 10)).
+
+Vérification Chromium réel : 0 erreur console, **0 chevauchement**
+entre les 704 cartes (rangée par rangée), rangée 15 alignée et
+reliée, captures relues (rangée 15 Simon/Dufour/Schneider,
+Wasserau, carte Frantz « sorcellerie », fratrie Engelmann gén. 9
+replacée, couple Scholler gén. 7). `node --check` OK, sous-titre
+« 704 personnes · 15 générations · v75 », largeur totale
+≈ 44 000 px.
+
+
+---
+
+## 61. Suppression permanente des fratries sans issue (rangées saturées 10-11) (26/12/2026, v76)
+
+Demande utilisateur : rendre l'arbre visible en masquant définitivement
+les personnes sans intérêt — les fratries sans issue — **uniquement
+dans les rangées saturées**. Pas de mode d'affichage : suppression
+réelle des cartes (pas un filtre), limitée aux générations 10 et 11
+(157 et 89 cartes en v75, §60). Les autres rangées sont inchangées
+(même la gén. 9, 110 cartes).
+
+Critère de suppression : carte de gén. 10 ou 11 sans aucun enfant
+dans `PAR` (fratrie sans descendance dans l'arbre). Les ancêtres de
+la lignée n'y figurent jamais par construction (ils sont parents
+dans `PAR`). **124 cartes retirées** (94 en gén. 10, 30 en gén. 11),
+toutes en groupes simples — aucun couple mixte écarté, aucune carte
+notable (`.occ`) ni documentée (`PERSON_DOCS`) parmi elles.
+
+Nettoyage associé : 123 entrées `PAR` retirées (490 → 367 uniques,
+références vérifiées sans casse), 25 appels `sideBus` touchés : 20 supprimés (listes
+entièrement retirées), 5 nettoyés (137 → 117 appels ; les listes ne
+gardent que les cartes conservées), affectations `BRANCH` retirées, 3 lignes CX
+« v75b » retirées (celles des cartes supprimées ; aucune carte
+conservée n'y référençait une carte retirée). Les textes des cartes
+conservées mentionnant encore ces fratries (ex. « neuf enfants
+relevés ») sont inchangés.
+
+Résultat : **580 personnes · 15 générations · v76** ; gén. 10 :
+157 → 63 cartes, gén. 11 : 89 → 59. Largeur totale ≈ 32 687 px
+(43 952 en v75, −26 %) — l'échelle « ajuster à l'écran » gagne
+≈ 34 %. Lignes SVG : 1 231 → 958. Filtres : Probable 54 → 51,
+Notables toujours 10, Document toujours 160 (aucune des 124
+n'avait de document lié). Les plus longues buses restantes sont
+désormais en gén. 9 (rangée non touchée, ex. Jean Untereiner 1725).
+
+Récupération possible : les 124 cartes existent toujours dans la
+version v75 (commit `012bf53`) et sont listées ci-dessous.
+
+Retirées gén. 10 (94) : Abraham Leyenberger ; Anna Bircker ; Anne Barbara Bircker ; Anne Barbara Gerold ; Anne Catherine Bircker ; Anne Christine Gerold ; Anne Elisabeth Balliet ; Anne Elisabeth Bleichner ; Anne Elisabeth Lutz ; Anne Madeleine Bleichner ; Anne Marguerite Bleichner ; Anne Marguerite Bleichner ; Anne Marguerite Engelmann ; Anne Marie Bleichner ; Anne Marie Gerold ; Anne Marie Heitz ; Anne Marie Pfeiffer ; Anne Marie Untereiner ; Anne Odile Gerold ; Antoine Gerold ; Barbe Gerold ; Barbe Heitz ; Barbe Schneider ; Catherine Heitz ; Catherine Marguerite Dintinger ; Christine Bleichner ; Elisabeth Balliet ; François Antoine Heitz ; Françoise Heitz ; Georges Engelmann ; Georges Jacques Pfeiffer ; Gertrude Heitz ; Henri Strauch ; Isaac Dintinger ; Isaac Leyenberger ; Jacques Bircker ; Jacques Leyenberger ; Jean Adam Pfeiffer ; Jean Andreas Untereiner ; Jean Bircker ; Jean Caspar Dintinger ; Jean Daniel Dintinger ; Jean Engelmann ; Jean Georges Lutz ; Jean Gerold ; Jean Jacques Balliet ; Jean Jacques Bleichner ; Jean Jacques Dintinger ; Jean Jacques Engelmann ; Jean Jacques Pfeiffer ; Jean Louis Dintinger ; Jean Léonard Pfeiffer ; Jean Martin Gerold ; Jean Mathias Bircker ; Jean Mathias Bleichner ; Jean Mathias Bleichner ; Jean Nicolas Balliet ; Jean Nicolas Balliet ; Jean Pfeiffer ; Jean Philippe Lehmann ; Jean Pierre Dintinger ; Jean Pierre Gerold ; Jean Pierre Heitz ; Jean Pierre Pfeiffer ; Jean Untereiner ; Johanna Bircker ; Joseph Balliet ; Laurent Engelmann ; Laurent Leyenberger ; Laurent Untereiner ; Ludovic Gerold ; Madeleine Bleichner ; Marie Balliet ; Marie Catherine Bircker ; Marie Catherine Bircker ; Marie Elisabeth Bleichner ; Marie Elisabeth Gerold ; Marie Engelmann ; Marie Madeleine Heitz ; Marie Marguerite Bircker ; Marie Odile Bleichner ; Marie Odile Pfeiffer ; Marie Suzanne Balliet ; Marie Suzanne Leyenberger ; Mathias Lehmann ; Michel Bleichner ; Michel Engelmann ; Nicolas Engelmann ; Nicolas Gerold ; Odile Bleichner ; Paul Leyenberger ; Samuel Balliet ; Simon Dintinger ; Suzanne Marguerite Leyenberger
+
+Retirées gén. 11 (30) : Anne Elisabeth Pfeiffer ; Anne Eve Droll ; Anne Marguerite Pfeiffer ; Anne Marie Bleichner ; Anne Marie Droll ; Anne Marie Gerold ; Anne Marie Pfeiffer ; Catherine Gerold ; Christine Plaignier Bleichner ; Christophe Gerold ; Elisabeth Leyenberger ; Elisabeth Wasserau ; Godfried Gerold ; Grégoire Bleichner ; Jean Bleichner ; Jean Dominique Pfeiffer ; Jean Georges Gerold ; Jean Jacques Bleichner ; Jean Jacques Bleichner ; Jean Jacques Pfeiffer ; Jean Philippe Bircker ; Jean Theobald Droll ; Marie Catherine Droll ; Marie Leyenberger ; Marie Madeleine Leyenberger ; Mathias Pfeiffer ; Nicolas Pfeiffer ; Nicolas Schmitt ; Sébastien Bleichner ; Vitus Valentin Bleichner
+
+Vérification Chromium réel : 0 erreur console, **0 chevauchement**
+entre les 580 cartes, sous-titre « 580 personnes · 15 générations ·
+v76 », captures relues (vue d'ensemble, Christian Gerold gén.
+10/11 — le bloc de fratrie gén. 10 a disparu, Jean Bleichner 1698
+et Marie Odile Jung gén. 11). `node --check` OK.
+
+## 62. Remontée dans le temps v77 : génération 16 (Simon, Schneider) (26/12/2026, v77)
+
+Demande : remonter le plus loin possible dans les dates en n'ajoutant que des
+personnes anciennes (parents des sommets actuels), sans fratries récentes ;
+les informations intéressantes (fonctions de maire, métiers…) ensuite. Phase
+« personnes anciennes » seule en v77, avec les occupations relevées au passage.
+
+Méthode : consultation des fiches Geneanet (arbre pfeiffer27) des 82 sommets de
+gén. ≥ 12 sans parents dans l'arbre v76 (24 gén. 12, 41 gén. 13, 11 gén. 14,
+6 gén. 15). Règle d'intégration inchangée : seul un couple dont les deux
+conjoints sont nommés est ajouté (aucun « X » / « ?? »).
+
+Ajouts (+4 cartes, nouvelle rangée 16) :
+
+- **Bartholomé Simon** (sans dates ; occupation « Maire » sur la fiche) ×
+  **Marie Toussaint** (mère, sans dates) → parents de Jean Simon
+  (1583–1643, gén. 15). Homonymie à signaler : cette Marie Toussaint (id
+  `marie-toussaint-mere`) n'est pas son épouse homonyme (gén. 15).
+- **Jacques Schneider** (1590–1662) × **Anna Meier** (1589–1622) → parents
+  d'Eva Schneider (gén. 15).
+
+Branches explorées sans ajout (fiche sans parents nommés des deux côtés) :
+
+- Gén. 15 : Joseph Dufour × Jeannette Vautrin — aucun parent listé ;
+  Paul Schneider — père « X Schneider » (1560–), prénom inconnu, × Marie Linder.
+- Gén. 14 : Jean Vautrin (Paul Vautrin × Marie X inconnue) ; Marie Héraut et
+  Jacques Lutz — aucun parent listé ; Viox Metzger (Peter Metzger × Barbara X,
+  grand-père Zacharias Metzger × épouse inconnue) ; Ottilia Mantz (Carl Mantz
+  × épouse inconnue) ; Elias Bircker × Marie Zelf (Landeck, Tyrol) et
+  Nicolas Leyenberger × Elisabeth Wagner — aucun parent listé.
+- Père seul nommé, mère inconnue (non intégré) : Jean Henri Ott (Jean Henri
+  Ott 1568–1629), Nicolas Guth (Anstett Guth ca 1590), Jean Martzloff
+  (Wolf Martzloff 1575–), Michel Vick (Adolf Vick), Anne Werner (Jean Werner),
+  Anne Elisabeth Medicus (Jacques Medicus †1639 × Maria ?), Nicolas Dintinger
+  (Mathias Dintinger), Jonas Lehmann (Laurent Lehmann ca 1580–1640).
+- Couple sans ascendance relevée : Giancomo Fruibeau, Isaac Balliet ×
+  Marie Boutel, Nicolas Martzlof Pfeiffer × Anne Catherine Becanne, Nicolas
+  Frantz « kuhnickel » × Anne Elisabeth Jeannette Rub, Anne Thomann,
+  Marie Mennel, Jeanne Sagre, Anne Marguerite Wagner (occurrence 3).
+
+Infos intéressantes relevées (enrichissements v77 sur cartes existantes) :
+
+- Jean Simon : **vigneron** (occ ajouté ; né 1583 à Maizeroy, † 1643 à Rennes).
+- Nicolas Martzlof Pfeiffer : **bûcheron** (occ ajouté).
+- Jonas Lehmann : **manchonnier de verre à vitre à Rosteig** (occ ajouté).
+- Jean Vautrin : son père Paul Vautrin était **maire** (né entre 1570 et 1575
+  à Burbach, † 05/03/1633 à Bad Bergzabern) — mention ajoutée à la carte de
+  Jean ; Paul non intégré (mère de Jean inconnue sur la fiche).
+- Déjà présents (vérifié, rien à ajouter) : Nicolas Dintinger, maire de
+  Mackwiller, Berg et Thal ; Veit Bircker, maire de Siewiller (1684–1690) ;
+  Viox Metzger, maire de Sarre-Union. Bartholomé Simon, maire, est le seul
+  nouveau « notable ».
+
+Résultat : **584 personnes · 16 générations · v77** (gén. 16 : 4 cartes).
+Filtres : Document 160 → 164 (4 fiches liées), Notables 10 → 11 (Bartholomé
+Simon), Trouvées 573 → 577, Probable inchangé (51). Lignes SVG : 958 → 961.
+`PAR` : 367 → 369 entrées ; 4 affectations `BRANCH` « untereiner » ajoutées.
+
+Vérification Chromium réel : 0 erreur console, **0 chevauchement** entre les
+584 cartes, rangées 1–16 présentes, captures relues (branches Simon et
+Schneider gén. 15/16 : liens, badges « Document disponible », occ « Maire »
+et « Vigneron » OK). `node --check` OK sur les 3 blocs script. Sauvegarde
+v76 : `/tmp/arbre-v76-backup.html` (= commit `53af11a`).
+
+Étape suivante (phase « infos intéressantes » déjà commencée ci-dessus) :
+ratissage systématique des fonctions relevées sur les fiches consultées et
+des occupations déjà présentes sur les cartes (maires, bourgeois, métiers).
+
+## §63 — v78 : infos intéressantes (métiers/fonctions) + chasse aux ancêtres dans d'autres sources
+
+Décision utilisateur « les deux » : (A) moisson systématique des occupations des fiches déjà consultées ; (B) recherche des ancêtres bloqués dans d'autres sources que pfeiffer27.
+
+### Ajouts (+10 personnes, 584 → 594 ; 16 → 18 générations)
+
+- **Génération 14** — **Georg Mennel × Anna Steyd** → Marie Mennel (1619–1674). Source : Reeb Roots (registres de Bockenheim), arbre Barlow & Burns. Premier couple complet pour la branche Guth.
+- **Génération 15** — **Pierre Héraut (1597–1630) × Jeanne Mantienne** → Marie Héraut (1623–1720), épouse de Claude Simon. Source : arbre junkerdominique (Geneanet). Divergences de lieu de mariage non tranchées : Bischwiller 10/05/1643 (junkerdominique) vs Metz (pfeiffer27) — les deux mentionnées sur la carte.
+- **Génération 16** — **Florentin Joseph Dufour (1570, Annoeullin Nord) × Marie Anne Joseph Guilbert (†1600)** → Joseph Dufour (ca 1590). Source : junkerdominique (publication aschaaf).
+- **Génération 17** — **Jehan Dufour (1550–1636) × Marie de Beaulieu (1550–1619)** → Florentin. Même source ; dates arrondies probablement.
+- **Génération 18** — **Pierre de Beaulieu (1516–1601) × Catherine Dedruys (1520–, mariés en 1550)** → Marie de Beaulieu. Plus ancien ancêtre de l'arbre. Côté Dufour, Bertand Dufour × Emma NN reste bloqué (épouse sans nom).
+
+### Enrichissements « infos intéressantes » (phase A)
+
+- **Nicolas Frantz (1625)** : occ « Vacher » ajoutée (le fait sorcellerie disait « non lue directement » — mention caduque retirée ; dates relevées : né 02/07/1625 Diemeringen).
+- **Mathias Bircker** : occ « Charpentier » ; né 10/09/1645 Schloss-Landeck, † 21/05/1710 Weyer, marié 15/11/1672 Veckersviller.
+- **Jean Vautrin (1605)** : occ « Meunier » (junkerdominique) ; fait complété (maire de Kirrberg après 1635 selon Woodring — non intégré en occ faute de source primaire).
+- **Nicolas Guth** : occ « Maire de Rimsdorf » (Reeb & Norvell) → 12ᵉ carte du filtre « notable ».
+- **Simon Dintinger** : occ complétée « ; fermier » (arbre romer).
+- Faits divers ajoutés : Joseph Dufour recadré (ca 1590, Kirrwiller-Bosselshausen/Kirrberg, mariage 04/08/1606) ; Jeannette Vautrin identifiée à Johanetta Vautrin (1579) du couple 1606 — parenté avec Jean Vautrin (1605) toujours non établie ; Marie Zelf/Zeiff (variante andrescheffl) ; Judith Dufour (divergence junkerdominique 1610–1685 vs pfeiffer27) ; Jacques Lutz (parents Lorentz × Anne n chez lorentz, mariage 24/01/1635 Eckbolsville selon cette source) ; Ulli Leyenberger (origine Wangen an der Aare, CH) ; Jean Martzloff (dates variantes 1626–1672 chez markee/jduhoux).
+
+### Chasse phase B : bloqués confirmés dans d'autres sources (non ajoutés)
+
+- **Paul Schneider de Riquewihr** : père « X SCHNEIDER 1560 × ?? » partout ; les pages lorentz Eva/Nicolaus sont incohérentes (conflation de Nicolaus homonymes, dates impossibles) → **rejetées, ne pas utiliser**.
+- **Épouse de Paul Vautrin** : « Marie NN » uniquement (maire de Goerlingen selon Woodring ; †05/03/1633 Barbelroth chez junkerdominique/Woodring vs Bad Bergzabern chez pfeiffer27 — non tranché).
+- **Jacob Lutz** : parents Lorentz Lutz (†ca1625) × Anne [nom inconnu] → couple incomplet, non ajouté.
+- **Viox Metzger** : conflit non résolu — Geni/Filae donnent pour mère de Peter Metzger une certaine Ottilia Mantz, pfeiffer27 donne Barbara X. Parents d'Ottilia inconnus (Carl × inconnue). Aucune génération Metzger ajoutée.
+- **Elias Bircker × Marie Anne Zeiff/Zelff** : confirmé par andrescheffl/dmw, toujours aucun parent.
+- Autres impasses confirmées : Wolf Martzloff (? ? chez markee) ; Adolf Vick (épouse Margaretha, nom inconnu, Geni) ; Mathias Dintinger (épouse inconnue chez aldin/romer) ; Jacques Medicus × Maria [nom inconnu] ; Jean Werner de Bouxwiller (aucune source) ; Jonas Lehmann (Laurent × ??) ; Nicolas Leyenberger (racine suisse seulement, cohérente avec l'arbre).
+
+### Contrôle qualité
+
+Audit Chromium : 594 nœuds, rangées 1–18, 0 chevauchement, 0 erreur de page ; filtres doc174/found587/probable51/mention2/fall1/notable12. SVG 966 lignes.
+
+## §64 — v79 : grand audit visuel et géométrique de la v78, tout est corrigé
+
+Demande : audit complet de l'arbre v78 et correction de **tout** — (a) rangée
+génération 10 entière à réordonner ; (b) supprimer les lignes côté droit
+reliées à rien ou à des personnes absentes ; (c) restaurer les lignes
+manquantes partout ; (d) supprimer ou justifier les pointillés « sans sens »
+partout. **Aucune personne ajoutée ni retirée en v79 (594 inchangées)** :
+uniquement géométrie, ordre des rangées et intégrité des liens.
+
+### Méthode (nouveaux diagnostics Chromium exhaustifs)
+
+- `audit75` (référence historique) : chevauchements 2 à 2, erreurs de page,
+  filtres. Sa liste « ABSENT » sonde des ids périmés (`elisabeth-wasserau-1702`,
+  `jean-pierre-gerold-1696` → ids réels sans suffixe, présents ;
+  `christine-plaignier-bleichner`, `barbe-gerold` déjà absentes en v78) :
+  **faux positifs, aucune perte en v79**.
+- `diag79b` (périmètre fiable) : pour chaque segment SVG, contact aux deux
+  extrémités testé sur le **périmètre** du segment (la v1, testée sur 4 points,
+  donnait 1453 faux flottants — abandonnée). Résultat v78 : 0 flottante mais
+  26 groupes `PAR` absents du DOM (120 enfants orphelins de lien).
+- `diag79` : enfants décentrés >60 px de leur couple, traits verticaux
+  traversant une carte (strike), inversions DOM/centroïde par rangée.
+
+### Passe 1 — intégrité des liens et des rangées
+
+- **26 groupes `PAR` renommés** vers des ids stables (`v75-*` → `p-…`, détail
+  dans `/tmp/edit79a.py`) : 120 enfants retrouvent leur groupe DOM réel.
+- 2ᵉ groupe `p-schmidt10` renommé `p-schmidt10b` (Balthazar Schmidt).
+- 6 déplacements de rangée : `anne-marie-bleichner-1725` gen.10→9 ;
+  `p-lehmann13` gen.13→14 (enfants Lehmann restent gen.13) ;
+  `jean-untereiner-1654` gen.11→12 ; `p-pierson8` 8→7 ; `p-pierson9` 9→8 ;
+  `p-noel9` 9→8.
+- 7 barres `mar` hors-PAR restaurées + lien pointillé entre sœurs Sins ;
+  `catherine-scholler` retirée du bus époux (doublon) ;
+  3 `sideBus` ajoutés (`madeleine-martzloff`, `anne-elisabeth-dintinger`,
+  `joseph-dufour-1600`).
+- 5 alignements CX gen.14-18 : **remplacés dès la passe 2** pour Mennel et
+  Simon par des `sideBus` sans pin (les pins couple→enfant créaient
+  chevauchements et traversées en rangée saturée gen.14).
+
+### Passe 2-3 — cluster Engelmann gen.8/9 et pins ciblés
+
+- Pins Mennel/Simon/Bleichner retirés → `sideBus` (`marie-mennel`,
+  `jean-simon-1583`, `jean-jacques-untereiner-1698`) ; `sideBus` Bleichner
+  dédoublé.
+- **Épouses Engelmann sorties du groupe couple** : Christine Engelmann et
+  Catherine Buchholtzer passent en groupes solo épinglés CX (`PAR` les
+  référence toujours via `p-engelmann8`) — Joseph Engelmann reste seul avec
+  Anne Dorothee Pfeiffer dans le groupe, slots épouses +2/+3 depuis
+  `anne-dorothee-pfeiffer`.
+- `anne-marie-bleichner-1725` réépinglée à droite immédiate de son époux
+  `jean-untereiner-1725`, Masseran à gauche du même couple.
+- Pin absolu `jean-nicolas-martzloff-1781` juste à droite
+  d'`anne-dorothee-pfeiffer` (son stub ne traverse plus Catherine Buchholtzer).
+- **Reverté** : nudge Jonas/Odile `−580` (créait 4 chevauchements gen.14 et
+  3 strikes sur `georg-mennel`/`odile-anne-marie-meyel`) — ne plus décaler
+  une rangée saturée sans vérifier les voisins directs.
+
+### Réordonnancement DOM par centroïde (2 itérations) + pins finaux
+
+Tri des `.grp` de chaque rangée selon le centroïde `cx` des enfants `PAR`
+(régénéré entre itérations) : **gen.10 et gen.11 à 0 inversion** (objectif a
+atteint). La boucle ne converge pas sur gen.9/gen.12 (203 et 14 inversions
+résiduelles, 4 paires figées en chevauchement exact) : correction finale par
+pins CX dans les trous mesurés — `jean-nicolas-engelmann-1751` et
+`marie-eve-linhardt-1747` juste à droite d'`anne-marie-bleichner-1725` ;
+`jean-jacques-metzger-1656` juste à droite d'`anne-marie-gillet` ;
+`jean-jacques-frantz-1645` dans le trou gen.12 après `christine-schirmann`.
+Ajout du `sideBus` manquant pour `abraham-balliet` (PAR `p-balliet12`) et
+`stemX` de `catherine-engelmann-1840` recalé à 24705 (couloir libre entre
+`anne-dorothee-pfeiffer` et `jean-nicolas-martzloff-1781` : son trait ne
+traverse plus aucune carte). Chaque trait restant — plein ou pointillé —
+relie deux cartes réelles ou le milieu d'un couple réel (objectifs b, c, d).
+
+### Contrôle qualité final (Chromium réel)
+
+594 nœuds, rangées 1–18, **0 chevauchement**, **0 trait vertical traversant
+une carte**, **0 extrémité flottante**, **0 carte jamais touchée**,
+`PAGEERRORS []`. Enfants décentrés >60 px : 239, dont 238 couverts par un
+`sideBus` explicite et `ernest-jessel` par le cas en dur du moteur — plus
+aucun décentré sans lien. SVG : 966 → 998 lignes/chemins. Filtres inchangés :
+doc174/found587/probable51/mention2/fall1/notable12. Sauvegarde v78 :
+`/tmp/arbre-v78-backup.html` (= commit `a128086`).
+
+Leçon v79 : en rangée saturée, préférer `sideBus` (lien sans déplacement) aux
+pins CX couple→enfant, et ne jamais boucler un réordonnancement DOM sans
+contrôle géométrique intermédiaire — les pins finaux doivent viser des trous
+mesurés, pas des espacements supposés.
