@@ -706,3 +706,149 @@ la voie principale** pour Louis/Louise Mohrbach.
 
 Toujours en échec le 25/12 (en. COLLIN Anne, BAILLOT Marie Louise). À retenter à
 un autre créneau + navigation gw.geneanet.org (arbre jeannellep) — phase 2 suite.
+
+---
+
+## 32. Journal du programme §29 — bloc 3 (26/12/2026, v49)
+
+### Phase 1 — INSEE/matchID : Baillot bouclée en négatif exhaustif
+
+Recherche avancée (`advanced=true&fuzzy=false`, seule syntaxe fiable : la recherche
+simple `q=` + lieu/année est floue et ignore les paramètres hors formulaire avancé) :
+- **Baillot Marie Louise** (décès 1970-1985) : **30 résultats énumérés, aucun
+  Talange 09/05/1889** ; sous **Mohrbach** : 2 résultats non concordants ;
+  `bd=1889` fuzzy=false : **0** partout (Baillot/Mohrbach × Marie/Louise/sans prénom) ;
+  fuzzy=true : 9 proches, aucun Baillot. → Le « †1972 » de Marie Louise n'est
+  **pas corroboré INSEE** : décès avant 1970, autre nom de naissance ou omission
+  des années 1970. Carte inchangée sur l'année, mention de prudence ajoutée (v49).
+- **Juliette Leonie Baillot** : hit unique exact — née 28/05/1894 Talange,
+  †07/12/1981 Moulins-lès-Metz, **acte n°60** (`dVFabsDKhb7C`).
+- **Stahl Marie** : `bd=1888` = 0 ; `bd=1892` = 1 (candidate Siewiller †1977 Metz
+  acte 1814, inchangée — conflit 1888/1892 ouvert).
+- **Robert Mohrbach** : acte n°11 (`tPJnsXYYwam9`) — **le lien annoncé en §31 était
+  absent du HTML v48** (audit `git show`) ; ajouté en v49, formulation « index
+  concordant, acte non lu ».
+
+### Phase 2 — Geneanet fonds & arbres (fiches gw directes ouvertes)
+
+- **Fonds** (5 recherches) : COLLIN Anne/Dieffenbach = 15 rés. (notre Anne 1915
+  seulement en INSEE Premium obscurci) ; BAILLOT Marie Louise/Talange = 9 rés.
+  concordantes ; MOHRBACH Louis/Talange = 3 rés. (fiche résistance, aucune fiche
+  arbre) ; JESSEL Sophie = 7 rés. ; STAHL Marie/Siewiller = 2 rés.
+- **cathydeaubonne** : Marie Louise Baillot °09/05/1889 Talange, « Deceased »
+  **sans date** — la provenance du †1972 est donc uniquement l'arbre descendant
+  vero67220. Parents Charles Jules Baillot × Marie Pierson ; enfant listé : René
+  Gaston Gabriel (1925-2011) **seul** (discordance avec vero67220 qui ne liste que
+  Robert — fratrie à trancher par actes de Talange, ne pas fusionner).
+  **Juliette Leonie Baillot** : mêmes parents, listée sœur des deux côtés →
+  filiation sœur **établie au niveau arbre** + INSEE acte 60 → **carte ajoutée en
+  v49** (gén. 5, ancrée à sa sœur par le mécanisme collatéral v41).
+- **rama67** : Marie Sophie Jessel °26/06/1889 (jumelle de Marie Thérèse)
+  †30/12/1952 Amnéville ; parents Marie Hyronimus Jessel × **Marie Virginie
+  Wendling °21/09/1859** (×21/10/1887) ; cousin Ernest °17/07/1892 †23/09/1914.
+- **vero67220** (descendant, sparse) : Robert 1914-1977 × Lucie 1916-2014 ;
+  Albert †1959 / Marie Louise †1972 ; Henri 1888-1966 × Marie Stahl 1888-1977.
+- **jeannellep** : Joseph Collin complet et concordant (Laurent × Joséphine Origas).
+  L'« Anne Collin » résolue par défaut = épouse Leclère ; la liste COLLIN par lignée
+  montre deux Anne (× Joseph Fonck, branche 1 ; × Jean Baptiste Leclère, branche 2) —
+  **l'identité de l'Anne de la carte (1915) reste à vérifier**, aucun lien ajouté.
+- **dbrauncourtot** : les lignes UNTEREINER ouvertes ne remontent que la branche
+  ancienne (Mathias 1634-1702, Veckersviller/Siewiller) ; aucun Georges Victor —
+  la branche de Siewiller du XIXe s. n'y est pas documentée.
+
+### Phase 4 — Saga + Geneanet : Georges Victor et Philippine recoupés
+
+- Saga p.341-342 : entrée 1056 = **Alphonse Anthon** (pas Georges Victor) ;
+  1057 = Heinrich × Stahl ; p.387 : 1379 = Josephine Gerold (§31). L'entrée propre
+  de Georges Victor reste à localiser après 1059 ; entrées GEROLD 505/506/536/746/
+  1004/1148/1150/1228 non lues (pages Yumpu non localisées — navigateur/lecture p.417-420).
+- **Geneanet fonds `UNTEREINER Georges Victor/Siewiller`** : 2 résultats
+  (pascnoss, fziebel). Fiche **pascnoss** : Georges Victor °08/10/1858 Siewiller
+  †04/03/1937 Siewiller, fils de Jean Georges × Madeleine Untereiner, ×01/02/1886
+  Philippina Gerold (†/1903). Fiches **pfeiffer27 / proceed / charless** concordantes
+  pour **Philippine Gerold** : °19/02/1861 Siewiller †18/09/1898 (inhumée 19/09),
+  fille de **Georges Jacques Gerold (1827-1893) × Barbara Schneider (1823-1896)**.
+  → Cartes Georges Victor / Philippine enrichies en v49 (dates + filiations),
+  **sans « Confirmé »** : actes de Siewiller à lire (navigateur).
+- **Homonymes Georges Untereiner de Siewiller** (à ne pas fusionner) : le « Georges,
+  épicier » époux de Divine Catherine de la Saga recouvre au moins deux homonymes
+  relevés en arbres (laulans : Georges 1836-1916, garde-champêtre épicier ;
+  dracos60 : Georges 1843-1917 ×1864 Catherine Diviné) — distincts du Georges Victor
+  **maçon** 1858-1937 époux Gerold/Junker. matchID `UNTEREINER Georges †1937` = 0
+  (sans objet : fichier dès 1970).
+
+### Phases 3, 5, 6 — négatifs et voies navigateur-only consignés
+
+- Phase 3 : Amnéville (Ahl candidats, écarts — v48), Marange-Silvange négatif,
+  Talange vues patronymiques MOHRBACH (zoom navigateur) ; pas de nouvelle collection
+  exploitable par l'agent (copies locales interdites par §21).
+- Phase 5 : retentatives **Arolsen** (`collections.arolsen-archives.org` search
+  Jacques Ahl) et **Volksbund** (Ernst Jessel) = échecs de fetch (JS/blocage) →
+  navigateur. MdH Louis/Louise Mohrbach : voie principale inchangée (SLV Moselle
+  réduite, §31). AD57 « Mémoire 1870-1918 », AD67 classe 1910 Joseph Collin : navigateur.
+- Phase 6 : Wendling Viktor/Karl (§9.1, parenté non prouvée, inchangé) ; Origas
+  petit-fils Joseph 1919 non rattaché (inchangé) ; écart fratrie Albert×Marie Louise
+  (René seul chez cathydeaubonne / Robert seul chez vero67220) consigné ci-dessus.
+
+### Modifications arbre (v49)
+
+1. **Robert** : lien INSEE acte 11 ajouté au panneau (correction de l'écart v48/§31).
+2. **Juliette Leonie Baillot** ajoutée (gén. 5, 199e personne) : INSEE acte 60 +
+   fiche cathydeaubonne au panneau ; sœur de Marie Louise (mêmes parents recoupés).
+3. **Marie Louise Baillot** : carte prudente sur le †1972 (source unique vero67220,
+   négatif INSEE exhaustif) ; panneau : fiche cathydeaubonne + recherche INSEE négative.
+4. **Georges Victor / Philippine Gerold** : dates, lieux, mariage 1886 et filiations
+   recoupées Geneanet (3 arbres pour Philippine) ; liens pascnoss/pfeiffer27 au panneau ;
+   homonymes Georges épiciers explicitement écartés sur la carte.
+Vérifs v49 : 199 nœuds, 0 doublon d'id, `node --check` ×3 OK.
+
+---
+
+## 33. Phase 7 — intégration : état des paliers
+
+Paliers appliqués : v45 Anne INSEE ; v46 Jacques INSEE + Stahl candidate ;
+v48 Lucie INSEE + tombes Ahl candidates ; v49 Robert INSEE (rattrapé), Juliette
+Baillot (nouvelle personne, identité nom+dates+lieux+filiation recoupée),
+Georges Victor & Philippine Gerold (enrichissement sans changement de badge).
+Aucune date de carte modifiée sans acte lu ; les écarts (Stahl 1888/1892,
+Ahl Amnéville 1953/1958, Engelmann 1960/1966, Baillot †1972) restent explicites
+sur les cartes/panneaux concernés.
+
+## 34. Bilan du programme §29 (phases 0-8) & checklist navigateur
+
+**Phases 0-8 exécutées.** Ce qui pouvait être fait en autonomie par l'agent l'a été ;
+les voies navigateur-only restantes sont listées ci-dessous par priorité.
+Règles tenues jusqu'au bout : aucun « Confirmé » sans acte/image lu ; index INSEE
+concordant = « recoupé » ; aucune personne sans identité prouvée (Juliette = seule
+nouvelle personne du programme, v49).
+
+### Checklist navigateur (par ordre de probabilité de décision)
+
+1. **Acte de décès Metz 1977 n°1814 (Stahl)** + mariage Siewiller 19/08/1912
+   → tranche la candidate 1892 vs carte 1888.
+2. **Actes de Siewiller** : Georges Victor (naissance 1858, décès 1937,
+   mariage 01/02/1886), Philippine Gerold (naissance 19/02/1861, décès 18/09/1898)
+   → confirmeraient les cartes v49 ; AD67 en ligne si accessible.
+3. **Acte de décès de Marie Louise Baillot** (Talange ou Metz) + recherche
+   pré-1970 → tranche le †1972 (source unique vero67220).
+4. **Tables décennales/actes de Talange** : fratrie Albert × Marie Louise
+   (René 1925 vs Robert 1914 — les deux arbres sont partiels), Louis Mohrbach
+   °14/12/1915 et « Louise » MdH (parenté ?).
+5. **Matricules** : Henri p.155 + verso p.156, Jacques Ahl recto/verso,
+   Albert page précédente (service allemand 1914-1918) — liens aux panneaux.
+6. **MdH** « Mohrbach » (Louis/Louise) ; SLV Talange en appoint (listes Moselle réduites).
+7. **Volksbund Gräbersuche** : Ernst Jessel (IR 117), Viktor/Karl Wendling.
+   **Arolsen** : Jacques Ahl n°11956 (dossier complet), Anne Collin à Schirmeck.
+8. **Saga** : pages Yumpu ≈417-420 (entrée de Georges Victor après 1059 ; entrées
+   GEROLD 505/506/536/746/1004/1148/1150/1228) + confirmation « Epicier ≠ Victor ».
+9. **Zoom pierres** : tombes MOHRBACH de Talange (vues 13810327/13810346) ;
+   pierres Ahl d'Amnéville (vues 14061995 Jacques / 14053843 Anne — écart d'années).
+10. **AD57** « Mémoire 1870-1918 » (Mohrbach Talange) ; **AD67** classe 1910
+    Joseph Collin + guide « incorporés de force » ; fiche **jeannellep** d'Anne
+    (Fonck ou Leclère ?) et son compteur photos/documents.
+
+### Envoi aux propriétaires d'arbres (par l'utilisateur — délais longs, partir tôt)
+
+Messages aux 4 propriétaires (§21) : cathydeaubonne (acte décès Marie Louise Baillot ?),
+vero67220 (source des années 1959/1972 et 1888 Stahl ?), jeannellep (fiche Anne 1915 :
+Fonck/Leclère ?), pascnoss/pfeiffer27 (actes Siewiller de Georges Victor × Philippine ?).
