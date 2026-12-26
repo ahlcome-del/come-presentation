@@ -2131,3 +2131,992 @@ Leçon v79 : en rangée saturée, préférer `sideBus` (lien sans déplacement) 
 pins CX couple→enfant, et ne jamais boucler un réordonnancement DOM sans
 contrôle géométrique intermédiaire — les pins finaux doivent viser des trous
 mesurés, pas des espacements supposés.
+
+---
+
+## §65 — v80 : suppression des fratries collatérales de la génération 10 + relaxation globale
+
+### Demande
+
+« Supprime les nombreuses fratries de la GEN. 10, elles sont inutiles, garde juste les
+importantes » — les branches collatérales engendraient de très longs pointillés à
+travers tout l'arbre. Choix acté : supprimer 8 couples collatéraux de génération 10
+et toute leur descendance/leurs conjoints, la génération 10 étant réduite aux
+46 ancêtres directs (23 couples de la lignée).
+
+### Suppressions (594 → 479 personnes)
+
+Cascade par ancêtres collatéraux gen. 10 (110 cartes) : JJ Untereiner (16),
+Engelmann-Guillaume (35), Pfeiffer (48), Oster (24), Martzloff (36), B. Schmidt (26),
+J. Bleichner (3), J.-G. Bleichner (43) — zéro chevauchement avec la lignée directe.
+PAR 374 → 271 ; BRANCH, CX, stemX des cartes supprimées nettoyés ; sideBus filtrés.
+Puis 5 cartes isolées vérifiées sans aucun lien PAR et supprimées :
+`christine-bleichner-1793`, `jean-georges-oster`, `anne-christine-nonnenmacher`,
+`anne-elisabeth-rozenkranz`, `marie-marguerite-sins-1662`.
+
+### Repositionnement (relaxation des rangées)
+
+Les groupes DOM sont traités comme des blocs rigides (écarts internes conservés,
+couples resserrés à ≤229 px entre époux — contre 5952 px avant pour la pire paire) ;
+ancres parents pondérées ×2, enfants et conjoints ×1 ; placement séquentiel
+`SGAP=44` avec inertie. 476 pins CX appliqués. Décentrage enfant/milieu du couple :
+médiane 598 → 297 px, >2000 px : 70 → 9, maximum 3977 px (contre 10742 avant).
+
+### Raccords
+
+93 `sideBus` mono-enfant ajoutés (`stemX` du couple) pour les enfants décentrés
+restés sans lien après relaxation ; 8 `sideBus` larges (span >1800 px : Jung 3731,
+Lehmann 3706, n632/n633, Leyenberger, Untereiner, Gerold, Engelmann) éclatés en
+appels par enfant. `anne-madeleine-sisson`, 2e épouse de
+`georges-jacques-pfeiffer-1706`, épinglée juste à gauche du couple et sa barre de
+mariage restaurée. Retirés : les pointillés v79 André Sins ↔ sa sœur
+`marie-marguerite-sins-1662` (segment horizontal de 7038 px entre deux cartes
+sans parenté dans l'arbre) et la barre `mar` de
+`jean-andre-bleichner × anne-elisabeth-rozenkranz` (5952 px, carte sans
+descendance ni parents dans l'arbre).
+
+### Contrôle qualité final (Chromium réel)
+
+479 nœuds, rangées 1–18, **0 chevauchement**, **0 trait vertical traversant une
+carte**, **0 extrémité flottante**, **0 carte jamais touchée**, `PAGEERRORS []`.
+Enfants décentrés >60 px : 230, dont 229 couverts par un `sideBus` explicite et
+`ernest-jessel` par le cas en dur du moteur. Segments horizontaux : 492, dont
+363 ≤300 px et plus aucun au-delà de 3978 px (contre 119 segments >1200 px et un
+maximum de 17318 px en v79). Sauvegarde v79 : `/tmp/arbre-v79-backup.html`
+(= commit `79ceb4e`).
+
+Leçon v80 : le placement collatéral historique (`rowRight + SGAP`) était la cause
+dominante des lignes géantes — une relaxation par blocs rigides avec ancres
+pondérées la résorbe mieux que des déplacements ponctuels ; les `sideBus`
+mono-enfant restent l'outil de raccord le plus sûr en rangée serrée.
+
+---
+
+## §66 — v81 : toutes les lignes de liaison en traits pleins
+
+À la demande de l'utilisateur, l'ensemble des connecteurs pointillés de l'arbre
+deviennent des lignes pleines. Les pointillés ne provenaient que de deux règles
+CSS : `.inv .links path.side` (raccords descendants `sideBus`, tirets 5/5, gris
+`#a9a295`) et `.inv .links .ref-link-line` (liens de référence, tirets 3/5, vert
+`#3d5a45`). Le `stroke-dasharray` est retiré des deux règles ; couleurs et
+épaisseurs inchangées. Les bordures pointillées des cartes elles-mêmes (code de
+statut « trouvée en ligne / probable ») ne sont pas des lignes de liaison et sont
+conservées. Aucun `dasharray` ne subsiste dans le fichier.
+
+Contrôle Chromium : 479 nœuds, **0 chevauchement**, **0 extrémité flottante**,
+**0 carte jamais touchée**, `PAGEERRORS []`, SVG 948 chemins (géométrie inchangée,
+rendu CSS seul modifié). Sauvegarde v80 : `/tmp/arbre-v80-backup.html`
+(= commit `dfb590a`).
+
+---
+
+## §67 — v82 : Pierre de Beaulieu identifié — seigneur de Rêves et de Piétrebais (Brabant wallon)
+
+### Recherche (demande utilisateur : « noble ou autre ? »)
+
+L'arbre Geneanet « nobily » (Guy Bastin, généalogie historique belge) corrobore
+point par point l'arbre « junkerdominique » (publ. aschaaf) dont provenaient les
+cartes v78 : Pierre de Beaulieu épouse Catherine de Druys, leur fille Marie
+épouse Jehan du Four le 03/07/1573 à Jodoigne, décès de Pierre en octobre 1601,
+de Marie le 01/01/1619. Le Pierre de la génération 18 est donc bien :
+
+- **seigneur de Rêves** (relief du 19/11/1545) **et de Piétrebais** (15/05/1556),
+  tient aussi Cricourt à Lathuy (Jodoigne, Brabant wallon — alors Pays-Bas
+  espagnols) ; testament conservé à Lathuy (GSN 6363) ;
+- fils de **Jean de Beaulieu**, seigneur de Rêves (†1530), et de **Jeanne Moreel**
+  (fille de Pierre Moreel, seigneur de Rêves, et de Jeanne de Hénin-Liétard,
+  grande maison du Hainaut) ; arrière-grand-père Henry de Beaulieu (ca 1400) ;
+- marié avant 1560 à **Catherine de Druys** († avant 1573, fille d'Aert de Druys),
+  puis vers 1560 à **Marie Bernard de Fauconval** (un fils, Jean †1648) ;
+- la famille « de Beaulieu » (originaire de Beaulieu à Huppaye) figure dans
+  l'Armorial de Wavre de Frédéric Collon (1952) parmi les familles nobles de la
+  région wavrienne. **Réponse : oui, famille noble/seigneuriale** — le « de » et
+  les seigneuries sont réels, pas une particule tardive.
+
+### Écarts relevés (signalés sur les cartes, sans trancher)
+
+- Dates de la carte arrondies : « né après 1510 » (nobily) contre 1516 ; mariage
+  « avant 1560 » contre 1550 ; Catherine « 1520 – » contre † avant 1573.
+- Jehan Dufour : décès 1636 (junkerdominique) contre 1622 (nobily, qui ne lui
+  connaît que deux filles, Dieudonnée †1625 et Marie Anne †1641). La filiation
+  de Florentin Joseph Dufour (1570, Annoeullin selon junkerdominique) n'est
+  attestée que par junkerdominique : à confirmer.
+
+### Application
+
+Badge `.occ` « Seigneur de Rêves et de Piétrebais » ajouté à la carte de Pierre ;
+fiche enrichie (filiation, reliefs 1545/1556, double mariage, testament) ;
+Catherine : « 1520 – avant 1573 », fille d'Aert de Druys ; Marie : mariage précis
+03/07/1573 à Jodoigne ; Jehan : écart nobily signalé. Aucun lien PAR modifié,
+479 personnes inchangées. Contrôle Chromium : 0 chevauchement, 0 flottante,
+0 traversée, `PAGEERRORS []`. Sauvegarde v81 : `/tmp/arbre-v81-backup.html`
+(= commit `347ef74`).
+
+---
+
+## §68 — v83 : remontée noble — les Beaulieu jusqu'à ca 1400, les Hénin-Liétard et Dongelberg (gén. 19-21)
+
+Objectif utilisateur : « trouver le plus de nobles possibles, le plus ancien
+possible ». L'arbre « nobily » (Guy Bastin) documente trois générations
+supplémentaires au-dessus de Pierre de Beaulieu (gen. 18) ; dix cartes ajoutées
+(479 → 489 personnes, 18 → 21 générations) :
+
+- **Gén. 19** : Jean de Beaulieu (seigneur de Rêves, de Ruart et de Piétrebais,
+  †1530, inhumé à Lathuy ; profession à la cour Saint-Servais de Maastricht en
+  1519) × Jeanne Moreel (†ca 1556).
+- **Gén. 20** : Henry de Beaulieu (né ca 1400 — plus ancien Beaulieu documenté,
+  parents inconnus) × Hellevy (nom de famille inconnu) ; Pierre Moreel
+  (seigneur de Rêves, d'Arlu, de Ruart et de Piétrebais, cité dès 1491 AVLv.
+  7391 f°258, porteur d'armes, † avant 1525) × Jeanne de Hénin-Liétard
+  († après 1525).
+- **Gén. 21** : Baudoin de Hénin-Liétard (†1467, fils d'Henri de Hénin-Liétard,
+  seigneur de Mélin) × Jeanne de Dongelberg, dame de Dongelberg (fille de
+  Wautier de Dongelberg, **chevalier**, 1383–1473, et de Gudule de Glymes).
+- **Gén. 18 (gauche)** : parents de Jehan Dufour — Henri du Four × Jehenne de
+  Paix († avant 1573) — sans titre relevé : ajoutés pour compléter la filiation
+  documentée.
+
+Technique : 5 entrées PAR, BRANCH « untereiner », 10 pins CX (couples espacés de
+229 px, rangées 20 sans chevauchement : centre Henry/Hellevy 21899, Moreel/
+Hénin-Liétard 22419), 4 `sideBus` pour les enfants décentrés (Jehan Dufour,
+Jean de Beaulieu, Jeanne Moreel, Jeanne de Hénin-Liétard), 3 badges `.occ`
+(Jean de Beaulieu, Pierre Moreel, Jeanne de Dongelberg).
+
+Contrôle Chromium : 489 nœuds, rangées 1–21, **0 chevauchement**, **0 trait
+traversant**, **0 extrémité flottante**, **0 carte jamais touchée**,
+`PAGEERRORS []`, SVG 948 → 966 chemins. Sauvegarde v82 :
+`/tmp/arbre-v82-backup.html` (= commit `6bcaa3a`).
+
+Pistes restantes (non appliquées) : gén. 22 — Wautier de Dongelberg, chevalier
+(1383–1473) × Gudule de Glymes (parents de Jeanne de Dongelberg, déjà cités en
+fiche) ; côté maternel de Catherine de Druys — Aert de Druys (gén. 19) et
+Jaspar de Druys × Catherine Everaerts (gén. 20), noblesse à vérifier ; Henri de
+Hénin-Liétard, seigneur de Mélin (épouse inconnue, bloque le couple). Les autres
+branches du sommet (Simon, Schneider, Héraut, Mennel, Vautrin) sont des lignes
+bourgeoises/artisanales documentées (maires de village, vignerons, manchonniers
+de verre) : noblesse improbable.
+
+---
+
+## §69 — v84 : la grande remontée médiévale — Dongelberg, Glymes, Juppleu, Moreel de Rixensart (gén. 22-25) + branche Druys complète
+
+Objectif utilisateur : « le plus de nobles possibles, continues à fond ». Vingt-six
+cartes ajoutées (489 → 515 personnes, 21 → 25 générations), toutes sourcées sur
+l'arbre Geneanet « nobily » (Guy Bastin) :
+
+### Branche Dongelberg / Glymes (la veine médiévale)
+
+- **Gén. 22** : Wautier de Dongelberg, **chevalier** (avant 1383 – avant 1473,
+  Jodoigne) × Gudule de Glymes († après 1470) ; Henri de Hénin-Liétard,
+  seigneur de Mélin (épouse inconnue — carte « nom inconnu » signalée).
+- **Gén. 23** : Louis Ier de Dongelberg, seigneur de Dongelberg (†1383) × Ide de
+  Herbais (†ca 1393) ; Jacques IV de Glymes, seigneur de Jodoigne (ca 1371–1438)
+  × Jeanne Alyze de Juppleu, dame de La Wastinne (ca 1395–1446).
+- **Gén. 24** : **Jean-Baptiste « Meeuwe » de Dongelberg, seigneur de Dongelberg
+  (1275–1312)** × Marguerite de Pamele, dame de Pamele — **plus ancien ancêtre
+  documenté** ; Guillaume de Glymes, chevalier, seigneur de Jodoigne et de
+  Refayt (1345–1416) × Gudule de Moreel de Rixensart (ca 1345–1437) ; Baudouin
+  Buréal de Juppleu, seigneur de Boneffe († avant 1402) × Yolande de Bolland,
+  dame de Gesves (1360–1432).
+- **Gén. 25** : Jacques III de Glymes, seigneur de Jodoigne († avant 1386) ×
+  Raulet de Jodoigne (prénom non relevé) ; Jean de Rixensart, seigneur de
+  Rixensart († avant 1369) × Isabelle de Walhain (†1357).
+
+### Branche Druys (complétée, sans noblesse prouvée)
+
+Gén. 19 : Aert de Druys, **censier** du domaine de Wahanges (épouse inconnue) ;
+gén. 20 : Jaspar de Druys († avant 1536) × Catherine Everaerts (mariés en 1506) ;
+gén. 21 : Henri de Druys († avant 1504) × Marguerite Oliviers (1469) ; Willem II
+Everaerts († avant 1505) × Marguerite Goessens († après 1509). Aucun titre
+relevé : lignée de censiers/tenanciers, pas de noblesse documentée — ajoutée pour
+la complétude de la filiation de Catherine.
+
+Technique : 13 entrées PAR, 26 pins CX (centres calculés pour ≥42 px d'écart
+vallée entre couples dans les rangées denses 20-25), 13 `sideBus` mono-enfant,
+badges `.occ` pour les titres (chevalier ×2, seigneurs ×8, dames ×5).
+
+Contrôle Chromium : 515 nœuds, rangées 1–25, **0 chevauchement**, **0 trait
+traversant**, **0 extrémité flottante**, **0 carte jamais touchée**,
+`PAGEERRORS []`, SVG 966 → 1018 chemins. Décentrés >60 px : 247, dont 246 couverts
+par `sideBus` (+ `ernest-jessel` cas en dur). Sauvegarde v83 :
+`/tmp/arbre-v83-backup.html` (= commit `7b3a3ef`).
+
+Pistes restantes : gén. 26 Glymes/Raulet (Jacques II de Glymes, seigneur de
+Glimes †ca 1341 × Marie Moreau ; Walter II Raulet de Jodoigne, seigneur de
+Jodoigne †1371 × Alice N.) ; parents de Jean-Baptiste Meeuwe (gén. 25), de
+Baudouin Buréal de Juppleu et de Yolande de Bolland ; parents de Pierre Moreel
+(gén. 20) et d'Henry de Beaulieu (gén. 20, piste « Beaulieu à Huppaye » de
+l'Armorial de Wavre, Collon 1952) ; suite Druys au-delà de la gén. 21.
+
+---
+
+## §70 — v84 (suite) : résumé des nobles de la famille
+
+Document `NOBLES-FAMILLE-AHL.md` rédigé à la demande de l'utilisateur : synthèse
+des ancêtres nobles des générations 18-25 par famille (Beaulieu, Moreel,
+Hénin-Liétard, Dongelberg, Glymes, Juppleu/Bolland), avec titres, terres, lieux
+de naissance connus (Wautier de Dongelberg à Jodoigne avant 1383, Guillaume de
+Glymes à Glimes 1345-1350, Gudule de Moreel à Wavre ca 1345), faits marquants
+(reliefs féodaux 1545/1556, testament de Pierre de Beaulieu à Lathuy, citation de
+Pierre Moreel en 1491, surnom « Meeuwe » des Dongelberg, maison princière de
+Hénin) et limites (épouses inconnues, parents d'Henry de Beaulieu et de Pierre
+Moreel non relevés ; branches Druys — censiers — et du Four non nobles
+documentées).
+
+---
+
+## §71 — v85 : Jean-Baptiste « Meeuwe » identifié fils du duc Jean Iᵉʳ de Brabant (gén. 25-26 ajoutées) + blasons des familles
+
+### Découverte généalogique majeure
+
+La page « nobily » de Jean-Baptiste dit Meeuwe de Dongelberg (gén. 24) donne ses
+parents : **Jean Ier le Victorieux, duc de Brabant (1253-1294)** × **Jeanne
+Meeuwe** (1253-1294) — Jean-Baptiste est « frère du seigneur duc » (demi-frère du
+duc Jean II, fils légitime). Confirmé par Wikipédia (« Jean Meeuwe », fils naturel
+du duc Jean Iᵉʳ, seigneur de Wavre et de Dongelberg dès 1303). Jean Ier est fils
+d'**Henri III de Brabant** (1226-1261) × **Adélaïde de Bourgogne** (1232-1273,
+régente de Brabant). Quatre cartes ajoutées (gén. 25 : Jean Ier le Victorieux,
+né en 1253 à Bruxelles, †03/05/1294 à Bar-le-Duc, inhumé à Sainte-Gudule, duc de
+Brabant/de Limbourg/de Lothier, marquis d'Anvers, comte de Louvain et de Boulogne ;
+Jeanne Meeuwe — gén. 26 : Henri III le Débonnaire ; Adélaïde de Bourgogne).
+Fiche de Jean-Baptiste mise à jour (filiation ducale). 515 → 519 personnes,
+25 → 26 générations. Alerte cohérence notée : « nobily » fait aussi de Jean de
+Rixensart de Moreel (gén. 25 de l'arbre) un fils de Jean-Baptiste par une union
+non relevée — ce qui décalerait les générations ; non appliqué, à vérifier.
+
+### Blasons réunis (`BLASONS-FAMILLES-NOBLES.md` + dossier `blasons/`)
+
+Retrouvés et vérifiés par l'image : **Dongelberg** (« de sable au lion d'or armé
+et lampassé de gueules, à la cotice de gueules brochant » — armes ducales de
+Brabant brisées, Wikimedia/De Block 1898) ; **Hénin-Liétard** (« de gueules, à la
+bande d'or » — gouache Stiennon, Armorial de France) ; **Glymes** (« d'azur,
+billeté d'or, à la bande d'argent brochant » — man8rove/Armorial de Wavre) ;
+**Juppleu** (« d'argent à trois losanges d'azur », Rietstap ; variante d'or au
+lion de gueules de Baudouin Buréal) ; **Bolland** (« d'azur semé de croisettes
+recroisettées d'or à la croix du même brochant » — armes de Gesves, Loutsch) ;
+**Brabant ducal** (« de sable au lion d'or armé et lampassé de gueules »).
+**Pamele** : « facé de gueules et d'or de six pièces » (d'après l'écartelé Joigny
+de Pamele). **Non retrouvés** : Beaulieu de Huppaye (dans Collon 1952, non
+numérisé — ne pas confondre avec les Beaulieu de Normandie ni les anoblis de
+1851) ; Moreel de Rêves/Rixensart (plusieurs rameaux, source nominative absente) ;
+Herbais, Walhain, Raulet de Jodoigne.
+
+Contrôle Chromium : 519 nœuds, rangées 1–26, **0 chevauchement**, **0 trait
+traversant**, **0 extrémité flottante**, **0 carte jamais touchée**,
+`PAGEERRORS []`, SVG 1018 → 1026 chemins. Sauvegarde v84 :
+`/tmp/arbre-v84-backup.html` (= commit `fa50f4c`).
+
+---
+
+## §72 — v86 : 12 nouveaux nobles — Juppleu/Bolland (gén. 25), Glymes/Raulet (gén. 26), Brabant/Bourgogne (gén. 27)
+
+Recherche demandée : « de nouveaux nobles, peut-être dans d'autres branches ou plus
+loin dans le temps » (après livraison du lien de téléchargement de l'arbre v85).
+
+### Nouvelles cartes (12 nœuds, 515→531 après v85 ; 519→531)
+
+- **Gén. 25** (parents de Baudouin Buréal de Juppleu et Yolande de Bolland, gén. 24) :
+  **Godefroid de Juppleu** (ca 1330-1346, seigneur de Boneffe) × épouse de Seraing
+  (prénom inconnu) ; **Guillaume de Bolland** (1326-1386, seigneur et avoué de Gesves)
+  × **Marie de Lummen d'Audenaerde** (dame de Gesves). Source : `nobily` (Baudouin,
+  fils de Godefroid × Ne de Seraing ; Yolande, fille de Guillaume × Marie de Lummen).
+  Écart signalé sur la carte de Baudouin : d'autres arbres (Geni/fthibaut) donnent
+  Philippe Louis de Juppleu × Marie de Jamagne — non tranché, `nobily` suivi.
+- **Gén. 26** (parents de Jacques III de Glymes et Ne Raulet, gén. 25) :
+  **Jacques II de Glymes** († ca 1341, seigneur de Glimes) × **Marie Moreau** ;
+  **Walter II Raulet de Jodoigne** († 1371, seigneur de Jodoigne) × **Alice**
+  (nom inconnu, † après 1377). Source : `nobily`, page de Guillaume de Glymes
+  (grands-parents paternels et maternels). Fiches de Jacques III et Ne Raulet complétées.
+- **Gén. 27** (parents d'Henri III de Brabant et Adélaïde de Bourgogne, gén. 26) :
+  **Henri II de Brabant** (1207-1248, duc 1235-1248) × **Marie de Souabe**
+  (1201-1235, fille de Philippe de Souabe, roi des Romains, et d'Irène Ange) ;
+  **Hugues IV de Bourgogne** (1213-1272, duc 1218-1272) × **Yolande de Dreux**
+  (1212-1248). Sources : Wikipédia (« Henri II de Brabant », « Marie de Souabe »,
+  « Henri III de Brabant »), Rodovid (Adélaïde, fille d'Hugues IV et Yolande de Dreux
+  — et non de Robert II, son frère, comme on le croit parfois). Fiches d'Henri III
+  (fils d'Henri II × Marie de Souabe) et d'Adélaïde (fille d'Hugues IV × Yolande
+  de Dreux) complétées.
+
+Placement : pins CX ≥ 42 px des voisines (gén. 25 à droite d'Isabelle de Walhain,
+gén. 26 à droite d'Adélaïde, gén. 27 alignée sur la gén. 26), 6 `sideBus` nouveaux.
+Contrôle Chromium : 531 nœuds, rangées 1–27, **0 chevauchement**, **0 trait
+traversant**, **0 extrémité flottante**, **0 carte jamais touchée**,
+`PAGEERRORS []`, SVG 1026 → 1050 chemins. PAR 291 → 297.
+Sauvegarde v85 : `/tmp/arbre-v85-backup.html` (= commit `dc146d3`).
+
+### Pistes suivantes (§73+)
+
+- Gén. 28 Brabant/Bourgogne : Henri Iᵉʳ × Mathilde de Boulogne (parents d'Henri II) ;
+  Philippe de Souabe × Irène Ange (parents de Marie de Souabe — Irène, fille de
+  l'empereur byzantin Isaac II ; Philippe, fils de Frédéric Barberousse) ;
+  parents d'Hugues IV (Odon III × Alix de Vergy) et de Yolande de Dreux (Robert III).
+- Gén. 26 Bolland : Evrard de Bolland × Julienne d'Ossogne/de Gesves de Vyle ;
+  Arnould II d'Audenaerde (seigneur de Lummen) × Alix de Hermalle (grands-parents
+  de Yolande, vus dans `nobily`).
+- Gén. 26 Juppleu : Wauthier de Sorée de Juppleu (seigneur de Juppleu, 1260-) ×
+  épouse inconnue (grand-père paternel de Baudouin selon `nobily`).
+- Autres branches : parents de Jean de Rixensart de Moreel et d'Isabelle de Walhain
+  (gén. 26) ; suite Druys/Everaerts au-delà de la gén. 21 ; parents de Pierre Moreel
+  et d'Henry de Beaulieu toujours inconnus dans `nobily`.
+
+---
+
+## §73 — v87 : la branche de Bourgogne/Dreux poursuivie aux générations 28-29 (12 nouveaux nobles)
+
+À la demande de l'utilisateur (« continue sur de Bourgogne, ça peut être intéressant »),
+poursuite de la lignée d'Adélaïde de Bourgogne (gén. 26) vers le haut, via Hugues IV
+et Yolande de Dreux (gén. 27).
+
+### Nouvelles cartes (12 nœuds ; 531 → 543 personnes, 27 → 29 générations)
+
+- **Gén. 28** (parents d'Hugues IV et de Yolande de Dreux) :
+  **Eudes III de Bourgogne** (1166-1218, duc 1192-1218) × **Alix de Vergy**
+  (1182-1252, régente du jeune Hugues IV, bienfaitrice de Cîteaux) ;
+  **Robert III de Dreux « Gasteblé »** (1185-1234) × **Aénor de Saint-Valéry**
+  (1192-1251). Sources : Wikipédia (« Hugues IV de Bourgogne », « Yolande de Dreux »,
+  « Robert III de Dreux »).
+- **Gén. 29** : **Hugues III de Bourgogne** (1148-1192, mort à Acre) ×
+  **Alix de Lorraine** (1145-1200, fille de Mathieu Iᵉʳ de Lorraine × Judith-Berthe
+  de Hohenstaufen) — parents d'Eudes III. **Correction importante** : la mère
+  d'Eudes III est Alix de Lorraine (1ʳᵉ épouse d'Hugues III, répudiée en 1183),
+  et non Béatrice d'Albon (2ᵉ épouse, simple belle-mère) — Bibale (IRHT) +
+  Wikipédia « Hugues III de Bourgogne ».
+  **Hugues de Vergy** (1141-1217, seigneur de l'impregnable citadelle de Vergy) ×
+  **Gillette de Traînel** (1160-1224) — parents d'Alix de Vergy.
+  **Robert II de Dreux « le Jeune »** (ca 1154-1218, 3ᵉ croisade, fils de Robert Iᵉʳ
+  et d'Agnès de Baudement) × **Yolande de Coucy** (ca 1164-1222, fille de Raoul Iᵉʳ
+  de Coucy × Agnès de Hainaut) — parents de Robert III.
+  **Thomas de Saint-Valéry** (1170-1214, mort à Bouvines) × **Adèle de Ponthieu**
+  (1178-1241, fille de Jean Iᵉʳ de Ponthieu) — parents d'Aénor.
+  Sources : Wikipédia (« Alix de Vergy », « Robert II de Dreux »), pagedhistoire.com.
+
+Fiches d'Hugues IV (fils d'Eudes III × Alix de Vergy ; prisonnier avec Saint Louis à
+la Mansourah en 1250 ; roi titulaire de Thessalonique en 1266) et de Yolande de Dreux
+(fille de Robert III × Aénor, † 30/10/1248 à Cîteaux) complétées. Placement : pins CX
+(alignés sur la gén. 27 pour la gén. 28 ; gén. 29 en quatre couples dès CX 21205),
+6 `sideBus` nouveaux. Contrôle Chromium : 543 nœuds, rangées 1–29, **0 chevauchement**,
+**0 trait traversant**, **0 extrémité flottante**, **0 carte jamais touchée**,
+`PAGEERRORS []`, SVG 1050 → 1074 chemins. PAR 297 → 303.
+Sauvegarde v86 : `/tmp/arbre-v86-backup.html` (= commit `d153203`).
+
+### Pistes suivantes (§74+) — génération 30 de la même lignée
+
+- Eudes II de Bourgogne × Marie de Blois-Champagne (parents d'Hugues III) ;
+  Mathieu Iᵉʳ de Lorraine × Judith-Berthe de Hohenstaufen (parents d'Alix de Lorraine).
+- Robert Iᵉʳ de Dreux × Agnès de Baudement (parents de Robert II) → puis
+  Louis VI le Gros, roi de France (père de Robert Iᵉʳ) en génération 31 ;
+  Raoul Iᵉʳ de Coucy × Agnès de Hainaut (parents de Yolande de Coucy).
+- Bernard V de Saint-Valéry × Éléonore de Dammartin (parents de Thomas, selon
+  genealogie.quebec — variantes à recouper) ; parents d'Adèle de Ponthieu
+  (Jean Iᵉʳ de Ponthieu et son épouse, à vérifier).
+- Autres branches toujours en attente : Henri Iᵉʳ × Mathilde de Boulogne et
+  Philippe de Souabe × Irène Ange (gén. 28 Brabant) ; grands-parents Bolland (gén. 26) ;
+  parents de Jean de Rixensart de Moreel et d'Isabelle de Walhain.
+
+---
+
+## §74 — Résumé des 28 nouveaux nobles (v85–v87)
+
+À la demande de l'utilisateur (« résume les nouveaux nobles trouvés avec titres,
+terres, origines »), création de `NOUVEAUX-NOBLES-FAMILLE-AHL.md` : les 28 cartes
+ajoutées en v85 (Jean Iᵉʳ de Brabant × Jeanne Meeuwe ; Henri III × Adélaïde de
+Bourgogne), v86 (Juppleu/Bolland gén. 25 ; Glymes/Raulet gén. 26 ; Henri II × Marie
+de Souabe et Hugues IV × Yolande de Dreux gén. 27) et v87 (Bourgogne/Dreux gén. 28-29),
+organisées par maison (Brabant, Bourgogne capétienne, Dreux capétien, Glymes/Raulet,
+Juppleu/Bolland) avec titres, terres, lieux de naissance/mort connus, faits marquants
+(croisades, Bouvines, régences, prisonnier de Saint Louis), tableau récapitulatif et
+limites (prénoms inconnus, écart Baudouin, tradition Glymes/Cordeken, dates variables).
+Aucun changement à l'arbre dans ce §74.
+
+---
+
+## §75 — v88 : Philippe de Souabe, Irène Ange, Barberousse et Isaac II ajoutés + Louis VI le Gros (gén. 30-32)
+
+Questions de l'utilisateur : « t'as mis tout ça dans l'arbre ? » (la parenté Souabe/
+Byzance expliquée au tour précédent n'était que dans le texte de la carte de Marie
+de Souabe, sans les cartes elles-mêmes) et « tu peux mettre Louis VI le Gros ? ».
+
+### Nouvelles cartes (12 nœuds ; 543 → 555 personnes, 29 → 32 générations)
+
+- **Ligne Souabe/Byzance** : **Philippe de Souabe** (1177-1208, duc de Souabe,
+  élu roi des Romains en 1198 face à Othon IV, assassiné à Bamberg, jamais couronné
+  empereur) × **Irène Ange** (ca 1181-1208, née à Constantinople, fille d'Isaac II,
+  veuve de Roger III de Sicile, mariée en mai 1197) — parents de Marie de Souabe
+  (gén. 28). **Frédéric Iᵉʳ Barberousse** × **Béatrice Iʳᵉ de Bourgogne** (héritière
+  de Renaud III) et **Isaac II Ange**, empereur byzantin, × première épouse au nom
+  non établi (dite Comnène ou Paléologue selon les sources) — grands-parents (gén. 29).
+  Sources : Wikipédia « Philippe de Souabe », Wikimonde « Irène Ange ».
+- **Ligne capétienne de Dreux** : **Robert Iᵉʳ de Dreux « le Grand »** (ca 1123-1188,
+  apanage de Dreux en 1137, Braine par son mariage de 1152 avec **Agnès de Baudement**
+  1130-1204 ; 2ᵉ croisade, siège de Damas) — parents de Robert II (gén. 30) ;
+  **Louis VI le Gros** (1081-1137, roi des Francs 1108-1137, lutte contre les seigneurs
+  pillards d'Île-de-France, conseiller Suger) × **Adélaïde de Savoie** (ca 1100-1154,
+  fille d'Humbert II de Savoie × Gisèle de Bourgogne ; m. 1115) — parents de Robert Iᵉʳ
+  (gén. 31) ; **Philippe Iᵉʳ de France** (1052-1108) × **Berthe de Hollande**
+  (ca 1055-1094) — parents de Louis VI (gén. 32). Sources : Wikipédia (« Robert Iᵉʳ
+  de Dreux », « Agnès de Baudement », « Louis VI le Gros »), Universalis.
+
+Fiches de Marie de Souabe (parents précisés : Barberousse et Isaac II) et de Robert II
+de Dreux (Louis VI nommé comme grand-père) complétées. Placement : pins CX (Souabe
+gén. 28 alignée à gauche sur la gén. 27 ; Barberousse/Byzance gén. 29 à droite de la
+gén. 29 existante ; colonne Dreux/Capet alignée en CX 22177/22406 aux générations
+30-32), 6 `sideBus` nouveaux. Contrôle Chromium : 555 nœuds, rangées 1–32,
+**0 chevauchement**, **0 trait traversant**, **0 extrémité flottante**,
+**0 carte jamais touchée**, `PAGEERRORS []`, SVG 1074 → 1098 chemins. PAR 303 → 309.
+Sauvegarde v87 : `/tmp/arbre-v87-backup.html` (= commit `93b9afe`).
+
+### Pistes suivantes (§76+)
+
+- Gén. 33 capétienne : Henri Iᵉʳ de France × Anne de Kiev (parents de Philippe Iᵉʳ) ;
+  parents de Berthe de Hollande (Florent Iᵉʳ de Hollande × Gertrude de Saxe) ;
+  parents d'Adélaïde de Savoie déjà connus en époux (Humbert II × Gisèle de Bourgogne,
+  gén. 32 de la branche Dreux).
+- Branche Souabe : Frédéric II de Souabe × Judith de Bavière (parents de Barberousse,
+  gén. 30) ; parents de Béatrice de Bourgogne (Renaud III × Agathe de Lorraine) ;
+  parents d'Isaac II (Andronic Doukas Ange × Euphrosyne Kastamonitissa, à vérifier).
+- Racines capétiennes ultimes : Hugues Capet serait en génération 36 par cette ligne.
+
+---
+
+## §76 — v89 : lignes des générations 28-29 séparées et colorées par maison
+
+À la demande de l'utilisateur (« sépare bien les lignes entre les GEN 28 et 29,
+on ne comprend pas bien, et puis colore les lignes »).
+
+### Diagnostic
+
+En v88, les couples de parents Souabe/Byzance (Frédéric Barberousse × Béatrice de
+Bourgogne ; Isaac II Ange × épouse inconnue) étaient placés tout à droite de la
+génération 29 (CX 23149/23635) alors que leurs enfants Philippe de Souabe et Irène
+Ange sont tout à gauche de la génération 28 (CX 21205/21434) : leurs `sideBus`
+traversaient toute la zone en longues horizontales superposées aux autres branches.
+
+### Corrections
+
+- **Réalignement génération 29** : les deux couples Souabe/Byzance passent à gauche
+  du groupe (pères en CX 20233 et 20719, espacement de 486 conservé), les couples
+  Bourgogne/Dreux retrouvent leurs positions v87. Décalages enfants/parents ramenés
+  de ~2 300 px à 114–857 px. Un premier essai plus resserré (centres de couples à
+  257 px) a été écarté : l'audit Chromium y a détecté 5 chevauchements de cartes.
+- **Hauteurs de bus échelonnées** (`sideBus` étendu avec un paramètre `frac`) :
+  les six raccords génération 29 → 28 ont des hauteurs distinctes
+  (0,30 / 0,40 / 0,50 / 0,58 / 0,66 / 0,74 de gauche à droite), de même que les trois
+  raccords génération 28 → 27 (0,38 / 0,50 / 0,62) — les horizontales ne se
+  superposent plus.
+- **Couleurs par maison** (nouveau `NOBLECOL` dans `draw()`, appliqué aux barres de
+  mariage, aux verticales et aux `sideBus` des enfants nobles) : violet Brabant,
+  bronze Souabe/Byzance, bleu Bourgogne, rouge Dreux/Capet, doré Glymes,
+  vert-bleu Raulet, vert Juppleu/Bolland. Légende ajoutée sous le sous-titre.
+  Le reste de l'arbre garde ses couleurs de branches existantes.
+
+Contrôle Chromium : 555 nœuds, rangées 1–32, **0 chevauchement**, **0 trait
+traversant**, **0 extrémité flottante**, **0 carte jamais touchée**, `PAGEERRORS []`,
+SVG 1098 chemins. Capture de contrôle `/tmp/shot/v89_gen28_29b.png` (zoom 33 % sur
+Philippe de Souabe) : les six raccords 29 → 28 sont lisibles et distincts par couleur.
+Sauvegarde v88 : `/tmp/arbre-v88-backup.html` (= commit `4933d4a`).
+
+## §77 — v90 : les parents d'Ide de Herbais, Marguerite de Pamele et Isabelle de Walhain (565 pers., 32 gén.)
+
+Recherche d'« ancêtres rares » dans les branches déjà ouvertes : aucun saint ancêtre
+trouvé, mais trois butées levées grâce à l'arbre `nobily` (Geneanet), avec une
+découverte de pedigree-collapse signalée en fiche seulement (voir ci-dessous).
+
+### Ajouts (10 cartes, source `nobily`)
+
+- **Parents d'Ide de Herbais** (gen. 23 → gen. 24) : Pierre Ier de Herbais, seigneur
+  de Wysne × Ne de Montferrand. ⚠️ les dates `nobily` (ca1365–/1466, ~100 ans)
+  sont invraisemblables, signalées sur la carte.
+- **Grands-parents d'Ide** (gen. 25) : Simon II de Herbais (ca1300–1371) × Imaine
+  de Wavre (ca1345–1378, md 1362).
+- **Parents de Marguerite de Pamele** (gen. 24 → gen. 25) : Jean de Pamele,
+  seigneur de Pamele lez Ninove (†1296/) × Marguerite de Wedergraete.
+- **Parents d'Isabelle de Walhain** (gen. 25 → gen. 26) : Otton de Walhain,
+  seigneur-banneret (†1298/) × épouse inconnue.
+- **Grands-parents d'Isabelle** (gen. 27) : Arnould IV « Longue Avoine » de Walhain
+  (ca1200–/1261) × Helwide d'Eghezée.
+
+Couleurs de branches ajoutées au `NOBLECOL` : Herbais `#7d6608`, Pamele `#76448a`,
+Walhain `#707b7c` ; légende mise à jour. Total : **565 personnes, 32 générations**,
+33 cartes « notables » (+5). Audits Chromium : 0 chevauchement, 0 flottante,
+0 non touchée, `PAGEERRORS []` (seul non-couvert préexistant `ernest-jessel`).
+
+### ⚠️ Pedigree-collapse repéré (NON dessiné, à confirmer)
+
+Selon `nobily`, Jean de Rixensart de Moreel (gen. 25 dans l'arbre, père de Gudule
+gen. 24) serait un fils de **Jean-Baptiste Meeuwe** (gen. 24, père de Louis Ier
+gen. 23), d'une mère inconnue — donc demi-frère de Louis Ier. De même, Imaine de
+Wavre serait fille de Jean de Wavre de Dongelberg (fils de Jean-Baptiste ×
+Marguerite de Pamele) : Ide de Herbais, petite-fille d'Imaine, aurait épousé Louis
+Ier, **son propre grand-oncle**. Même ancêtre (Jean-Baptiste) à deux profondeurs :
+dessiner ces filiations fausserait les générations. Décision : alerte ⚠️ en fiches
+de Jean de Rixensart et Jean-Baptiste, aucun `PAR` ajouté.
+
+Sauvegarde v89 : `/tmp/arbre-v89-backup.html` (= commit `4cfa951`).
+
+## §78 — v91 : les « rares » des générations proches (565 pers., 32 gén.)
+
+Recherche d'ancêtres à vie documentée exceptionnelle dans les générations 1–17
+(registres et matricules riches : probabilité bien supérieure aux générations
+profondes). Aucun saint ancêtre trouvé ; en revanche plusieurs faits rares déjà
+présents dans des fiches, confirmés et précisés ici.
+
+### Confirmé et enrichi (Ass. du fort de Queuleu, fort-queuleu.com)
+
+- **Jacques Ahl (1913, gen. 4, Sosa 8)** — ★ nouvellement « notable » : boulanger à
+  Amnéville, résistant du groupe « Mario » (parti communiste mosellan, créé par
+  Jean Burger). Arrêté le 25/01/1944, fort de Queuleu (cellule 10, n° 464),
+  transféré le 21/04/1944 au Struthof (n° 11956, annexe d'Iffezheim), Dachau le
+  06/09/1944 (n° 103885 ; travaux pour la SS), libéré le 29/04/1945. Sources :
+  Burger (1965/1985), Neveu (2015), ITS, base Steegmann. Le filtre « notables »
+  est étendu à `officier|resistant|deporte` : **Mathias Collin (gen. 9, 1750)**
+  « ancien officier invalide » devient lui aussi notable (régiment et parents
+  toujours inconnus malgré une relance Geneanet infructueuse).
+
+### Corrigé
+
+- **Jacques Ahl (1877, gen. 5)** : la mention « mennonites exemptés du service
+  combattant en 1914-1918 » était un raccourci inexact. Rédaction corrigée :
+  communautés anabaptistes d'Alsace-Moselle héritières du compromis de 1793
+  (service sans port d'armes), exemption refusée par Napoléon en 1812, et en
+  1914-1918 la plupart des anabaptistes mobilisés comme les autres (étude Cairn
+  des patronymes mennonites). Parcours individuel toujours à lire sur la fiche
+  matricule AD57 (classe 1897).
+
+### Piste notée en fiche (lien non établi)
+
+- **Anna Maria Gerber (gen. 9)** : les Gerber figurent parmi les familles
+  anabaptistes/mennonites du Climont (Urbeis, val de Villé) au XIXe s. (C. Gerome,
+  Ann. Soc. hist. du val de Villé) — rattachement direct à établir avant toute
+  affirmation.
+
+Déjà documentés dans l'arbre (rappel) : Ernest Jessel tué en sept. 1914 (IR 117,
+monument de Dieffenbach-au-Val) ; Albert Mohrbach « Français par voie de
+réclamation » après 1918 ; maires anciens (Viox Metzger à Sarre-Union, Veit
+Bircker « maître des grandes œuvres » maire de Siewiller 1684-1690, Jean Vautrin
+meunier).
+
+Audits Chromium : 565 nœuds, 0 chevauchement, `PAGEERRORS []`, notables = 35.
+Sauvegarde v90 : `/tmp/arbre-v90-backup.html` (= commit `20499d4`).
+
+## §79 — v92 : ratissage des branches peu développées — Mathias Untereiner (gen. 13) et Paul Vautrin (gen. 15) (569 pers., 32 gén.)
+
+Consigne : ratisser large dans les branches peu développées et n'ajouter que des
+personnes **vraiment notables et sourcées**. Méthode : recherches NetBDA
+(site:alsace-histoire.org) et web sur une douzaine de patronymes (Untereiner,
+Gerber, Zimmermann, Wendling, Engelmann, Burr, Bleichner, Bleichner, Kurtz,
+Origas/Schaeffer, Collin, Dufour/Everaerts), plus les arbres Geneanet.
+
+### Homonymes célèbres écartés (aucune filiation prouvée avec nos lignes)
+
+- **Erasme Gerber**, capitaine général des paysans révoltés d'Alsace, pendu à
+  Saverne en 1525 (NetBDA) — filiation inconnue, tanneur de Molsheim : non rattaché.
+- **Jacob Kupferschmidt** (v.1723–1813), « ancien » mennonite qui obtint de
+  Robespierre l'exemption du service armé (18/08/1793) ; sa fille Anne épousa
+  Christian Gerber de Gensbourg — mais les parents d'Étienne Gerber de
+  Dieffenbach restent inconnus : lien non prouvé, non intégré.
+- Engelmann de Strasbourg (Antoine Augustin, préfet par intérim 1815), Wendling
+  magistrat de Saverne, Everaerts juriste de Louvain (1462–1532), André
+  Zimmermann cycliste (Maisonsgoutte) : familles distinctes de nos lignées.
+
+### Ajouts (4 cartes)
+
+- **Mathias Untereiner (v.1630–mars 1702) × Anne Marie Krum (†05/11/1700)**,
+  gen. 13, parents de Jean Untereiner (1654–1729). Verrier émigré du Münzthal
+  (pays de Bitche), installé à Veckersviller en 1687 avec ses neuf enfants dans un
+  village ruiné par la guerre de Trente Ans ; aïeul de toute la famille Untereiner
+  d'Alsace Bossue. Source : André Untereiner, *La famille Untereiner depuis le
+  XVIIe siècle* (Éd. de la Commanderie, 2006) — dates du fils concordantes au jour
+  près (Jean °1654 Münzthal, †14/11/1729 Siewiller, × Elisabeth Klein). Fiche de
+  Jean enrichie (catholique implantant le catholicisme à Siewiller, terre
+  protestante de Nassau-Sarrewerden). Occ « fondateur de la lignée » ; le filtre
+  « notables » gagne le mot-clé `fondateur`.
+- **Paul Vautrin (v.1570/75–05/03/1633) × épouse inconnue**, gen. 15, parents de
+  Jean Vautrin — badge « Probable » (recherches Woodring : rootsweb brinker2,
+  genealogy.com). Maire de Goerlingen, colonie huguenote de 1559 ; fuit vers
+  Barbelroth (Palatinat) après l'expulsion des pasteurs réformés en 1629.
+  Fiche de Jean Vautrin enrichie : juge de Kirrberg/Goerlingen/Rauwiller, maire
+  de Kirrberg 1635–1652, meunier (moulin acheté en 1639), émigration à
+  Bischweiler en 1649 ; ⚠️ première épouse inconnue rapportée (1631) — Judith
+  Dufour serait une seconde épouse.
+
+Audits Chromium : 569 nœuds, rangées 1–32, **0 chevauchement** (3 micro-
+chevauchements initiaux en gen. 15 corrigés par décalage des pins CX),
+**0 trait traversant**, **0 flottante**, `PAGEERRORS []`, notables = 37
+(+Mathias Untereiner, +Paul Vautrin). Sauvegarde v91 :
+`/tmp/arbre-v91-backup.html` (= commit `cca5f6b`).
+
+## §80 — v93 : ratissage (2e vague) — Jacob Medicus, médecin de Mayence (gen. 14), et Jean-Philippe Zupp (gen. 12) (573 pers., 32 gén.)
+
+Inventaire : 203 racines en gen. ≤17. Sondes infructueuses (notées pour ne pas
+les refaire) : Hénin-Liétard amont (Baudouin ×~6 homonymes publiés, aucun
+rattachement sûr à notre Baudouin †1467 — sa mère reste inconnue) ; Moreel
+(Tarlier & Wauters : Pierre Mouriaux/Moreel achète Crécourt en 1483, parents
+toujours inconnus) ; Engelmann et Stahl (l'arbre familial vero67220 ne donne
+aucun parent : mur dans la source) ; parents de Nicolas Collin de Dieffenbach
+(introuvables) ; amont Fruibeau huguenot de Schalbach (inconnu). Contrôle
+d'intégrité : la chaîne Origas (Nicolas → Louis → François-Joseph) était déjà
+correctement reliée en PAR.
+
+### Ajouts (4 cartes)
+
+- **Jacob Medicus (v.1585–v.1661) × Marie Sconoscuito**, gen. 14, parents
+  d'Anne Elisabeth Medicus. Médecin à Bouquenom (Sarre-Union), originaire de
+  Mayence ; selon Lieb (*L'Alsace bossue*, 1990), d'origine juive probablement.
+  Sources : arbres Geneanet dbu55 et he210749 (concordants), Lieb (1990) via
+  judaisme-alsalor.fr. Occ « Médecin à Sarre-Union, originaire de Mayence » ;
+  le filtre « notables » gagne le mot-clé `medecin` (→ 38). Profil rare pour
+  l'époque : praticien étranger installé dans une petite ville protestante.
+- **Jean-Philippe Zupp × épouse inconnue**, gen. 12, parents d'Ève Catherine
+  Zupp (1679–1755) — badge « Probable » : père lu dans l'arbre OTT-MASSON
+  (pag213), source unique, à confirmer.
+
+Audits Chromium : 573 nœuds, rangées 1–32, **0 chevauchement**, **0 trait
+traversant**, **0 flottante**, `PAGEERRORS []` (seul non-couvert préexistant
+`ernest-jessel`). Sauvegarde v92 : `/tmp/arbre-v92-backup.html`
+(= commit `380f737`).
+
+## §81 — v94 : ratissage (3e vague) — la famille Bieber de Hirschland aux gen. 12–13 (579 pers., 32 gén.)
+
+Cible : les racines gen. 11–12 (Grossmann, Wetzstein, Strauch, Baillot,
+Marchal) et les épouses gen. 8–10 (Kehrein, Finance, Sutter, Marcot).
+Résultat : la branche Bieber de Hirschland remonte de deux générations
+complètes, les deux épouses gen. 11 « Bieber » — cousines germaines — étant
+filles de deux frères.
+
+### Ajouts (6 cartes)
+
+- **Johann Jacob Bieber (1654–1728) × Anna Ottilia Schmidt (1663–1742)**,
+  gen. 12, parents d'Anna Maria Bieber-Grossmann. Né le 05/11/1654 à
+  Hirschland, † 12/09/1728 à Wolfskirchen ; mariés en 1681 à Hirschland.
+  Source : arbre Geneanet fmuller3 (d'après Filae) — corroboré par Ancestry
+  (Johannes Bieber 1711, fils de Johannes Jacob × Anna Schmidt).
+- **Dietrich Theobald Bieber (1653–1715) × Maria Eve Zenss (v.1660–ap.1750)**,
+  gen. 12, parents de Christina Bieber-Wetzstein (**1687–1761**, mariée en
+  1707 à Johann Martin Wetzstein — dates exactes concordantes dans deux
+  arbres). Laboureur à Hirschland, né le 25/09/1653 à Sarre-Union, † 1715 ;
+  mariés en 1685. ⚠️ Ce n'est **pas** la Christina Anna Bieber (1672–1731)
+  de fmuller3 (fille de Johann Jacob) — les deux Christinas sont cousines.
+  Sources : arbres Geneanet titimary (Marilyn Petermann) et romer (Robert
+  Mertz) ; « Hans Dietrich/Thierry Bieber » des autres arbres (Geni,
+  WikiTree Bieber-73) est le même homme.
+- **Ulrich Simon Bieber (1608–1672) × Anna Eva Weber (1620–1658)**, gen. 13,
+  parents des deux précédents. Mariés en 1648 (à Bockenheim selon WikiTree,
+  après un premier mariage avec Eva Frauel). Filiation de Johann Jacob
+  « incertaine » selon WikiTree (Bieber-762) mais affirmée par fmuller3
+  (Filae) et titimary ; celle de Dietrich Theobald « confiante » (WikiTree
+  Bieber-73). Dates d'Anna Eva selon titimary (WikiTree : v.1625–v.1654).
+  Amont (Johannes Bieber × Aurelia Haber/Willer) trop incertain et
+  contradictoire entre sources : **non intégré** (mur documenté).
+
+Sondes infructueuses de cette vague (notées pour ne pas les refaire) :
+Strauch de Thal-Drulingen (rien) ; Baillot de Talange / Magdeleine François
+(homonymes seulement) ; Rauscher d'Eywiller (cimetière seulement) ;
+**Michel Marchal × Marie Valentin** : la fiche lillou571 (oc=1, enfants
+1735/~1740, aucun parent) ne recoupe pas notre Michel (1702–1771, fille
+née en 1753 à Hagondange) et ne donne de toute façon aucun parent — impasse ;
+**Sophie Marcot** : pitza confirme le mariage de 1783 avec Louis Origas mais
+la fiche reste inaccessible (3 échecs) et l'index ne donne pas ses parents ;
+**Finance** : les « de Finance » vosgiens (genealogie-bisval.net) sont une
+autre famille que notre Marie Anne Finance de Dieffenbach — non intégrés.
+
+Audits Chromium : 579 nœuds, rangées 1–32, **0 chevauchement**, **0 trait
+traversant**, **0 flottante**, `PAGEERRORS []` (seul non-couvert préexistant
+`ernest-jessel`) ; PAR = 322. Capture de contrôle de la zone Bieber
+(gen. 11–13) propre : les deux verticales du couple gen. 13 montent vers
+les deux fils gen. 12 sans croisement. Sauvegarde v93 :
+`/tmp/arbre-v93-backup.html` (= commit `4140d75`).
+
+## §82 — v95 : traits adaptatifs au zoom (579 pers., 32 gén.)
+
+Demande utilisateur : à fort dézoomage (3–4 %, vue complète), les traits
+de liaison disparaissaient (épaisseur fixe en unités du monde, écrasée par
+le scale). Correctif : les `stroke-width` CSS des classes de traits
+(`anc`/`mar` 3.5, `side` 2.4, base 2, `ref-link-line` 1.6) deviennent
+`calc(base * var(--lw, 1))`, et `apply()` pose `--lw = clamp(1/scale,
+0.4, 10)` sur `#stage` à chaque changement de zoom. Résultat : épaisseur
+écran quasi constante (~3,5 px pour les traits principaux) quel que soit
+le zoom, plafonnée en dézoomage extrême (~1,4 px à 4 % — visibles sans
+former de pâté) et allégée en fort zoom-in. Aucune carte ajoutée ;
+audits inchangés (579 nœuds, 0 chevauchement, `PAGEERRORS []`). Captures
+de contrôle à 4 % (vue complète lisible) et 35 % (zone Bieber). Sauvegarde
+v94 : `/tmp/arbre-v94-backup.html` (= commit `229e919`).
+
+## §83 — v96 : ratissage large — amont noble gen. 30 et nouvelle gén. 33 (591 pers., 33 gén.)
+
+### Ajouts nobles (12 cartes)
+
+- **Gén. 30** (quatre couples insérés dans la rangée existante) :
+  - **Frédéric II de Souabe (1090–1147) × Judith de Bavière (1103–1131)**,
+    parents de Frédéric Barberousse. Duc de Souabe dès 1105, bâtisseur de
+    Haguenau. Sources : Wikipédia (FR).
+  - **Renaud III de Bourgogne (1090–1148) × Agathe de Lorraine (1119–1147)**,
+    parents de Béatrice Iʳᵉ. Sources : FMG MedLands, Généalogie.Québec,
+    Wikipédia.
+  - **Andronikos Doukas Angelos (v.1130–ap.1185) × Euphrosyne Kastamonitissa
+    (v.1125–ap.1195)**, parents d'Isaac II Ange. Sources : Wikipédia (EN).
+  - **Eudes II de Bourgogne (1118–1162) × Marie de Blois (1128–1190)**,
+    parents d'Hugues III. Sources : Wikipédia, Académie de Dijon.
+  - Mise en place : la rangée gen. 30 était saturée au centre (pas de
+    place pour 4 couples alignés sur leurs enfants). Solution : pin de
+    Barberousse déplacé à gauche (20233→19980, espace libre à gauche de la
+    rangée 29), couples Frédéric/Renaud alignés, couples Ange/Eudes II
+    décalés à droite et reliés par `sideBus` (même mécanisme que Philippe
+    de Souabe), couleurs Souabe/Bourgogne ajoutées à NOBLECOL.
+- **Gén. 33** (nouvelle rangée, l'arbre passe à 33 générations) :
+  - **Henri Iᵉʳ de France (1008–1060) × Anne de Kiev (v.1024–ap.1075)**,
+    parents de Philippe Iᵉʳ. Mariés le 19 mai 1051 à Reims ; Anne, fille de
+    Iaroslav le Sage, régente 1060–1063. Sources : Wikipédia, Britannica.
+  - **Floris Iᵉʳ de Hollande (v.1017–1061) × Gertrude de Saxe (v.1030–1113)**,
+    parents de Berthe de Hollande. Pins gen. 32 élargis (Philippe 22041,
+    Berthe 22504) pour loger les deux couples gen. 33 sans chevauchement.
+
+### Sondes infructueuses de cette vague (notées pour ne pas les refaire)
+
+Barbe Sutter (1782–1820) : homonymes seulement. Marie Anne Finance :
+l'arbre pf1969 (Dieffenbach-au-Val, d'actes) ne liste qu'une fille
+(Elisabeth, 1764) à Nicolas Finance × Anne Marchal — notre Marie Anne
+(†1816) n'y figure pas : parents toujours inconnus, **non rattachée**.
+Nicolas Kehrer (1769, Ottrott) : aucun résultat exploitable. Anstett Ahl :
+déjà couvert par la recherche Weyer/Aal (`RECHERCHE-WEYER-AHL.md`, aucune
+filiation sans acte). Marie Engelmmann : variante « Engelmann » sondée,
+rien pour notre branche (mur vero67220 confirmé).
+
+Audits Chromium : 591 nœuds, rangées 1–33, **0 chevauchement**, **0 trait
+traversant**, **0 flottante**, `PAGEERRORS []` (seul non-couvert
+préexistant `ernest-jessel`) ; PAR = 328. Captures gen. 29–30 et 32–33
+propres et colorées par maison. Sauvegarde v95 : `/tmp/arbre-v95-backup.html`
+(= commit `8a1acbf`).
+
+## §84 — v97 : ratissage jeunes générations — parents Schmidt de Hirschland en gen. 11 (595 pers., 33 gén.)
+
+Changement de cap (demande utilisateur) : on ne remonte plus au-delà de la
+gen. 15 ; on bouche les trous des générations basses (5–14) de la ligne
+directe. Inventaire : 132 racines en ligne directe gen. ≤15. Balayage
+systématique des plus jeunes d'abord (gen. 5–10) : Stahl, Mohrbach/Waldura,
+Buchholtzer, Wilhelm, Maenling, Mathieu, Dillenseger, Hulné, Bleichner
+(Magdalena), Valentin, Koenigsaecker, Wendling (Thérèse), Jung, Pierson,
+Untereiner (Anna Magdalena), Marco, Durst — **une seule filiation complète
+confirmée**, mais solide :
+
+### Ajouts (4 cartes, gen. 11)
+
+- **Hans Nickel Schmidt (1677–1733) × Maria Catharina Quirin (ca1691–1735)**,
+  parents de Johann Nicolaus Schmidt (1720–1793), maréchal ferrant.
+- **Johann Jacob der Alte Schmidt (1697–1775) × Anna Christina Martzloff
+  (1702–1766)**, parents d'Anna Christina Schmidt (1721–1751).
+  Source unique mais complète et cohérente : arbre Geneanet **titimary**
+  (fiches détaillées des deux enfants, Hirschland/Wolfskirchen) — le même
+  spécialiste qui avait sourcé les Bieber en v94. Mise en place : la rangée
+  gen. 11 était saturée à cet endroit (couple Wetzstein occupant l'espace
+  au-dessus des Schmidt) ; le couple Burr (Stephan × Eve Zupp) a été décalé
+  de +470 px à droite — espace libre confirmé jusqu'à >4600 — et les deux
+  couples Schmidt insérés dans l'espace libéré, reliés aux gén. 10 par
+  `sideBus` (dont celui d'Eve Zupp vers ses parents gen. 12). Les parents
+  des gen. 12 Schmidt (Johannes × Margret Schuh ; Hans Michael × Anna
+  Christina Weyl, dans titimary) **non intégrés** : rangée gen. 12 saturée
+  par la branche Bieber — piste notée.
+
+### Enrichissements de fiches (sans nouvelle carte)
+
+- Christine Maenling : née 24/12/1781 à Bettwiller, † 27/04/1854 à
+  Gungwiller (arbre yvesleyendecker ; parents toujours inconnus).
+- Anna Maria Buchholtzer : mariée le 12/02/1803 à Siewiller (pfeiffer27 ;
+  fiche inaccessible au fetch malgré 3 tentatives, parents inconnus).
+- Johann Nicolaus Schmidt : maréchal ferrant, dates/lieux précis ;
+  Anna Christina Schmidt : née 06/04/1721 Hirschland, † 10/01/1751.
+
+### Impasses documentées de ce balayage (ne pas refaire)
+
+Stahl (1888) : rien au-delà de vero67220. Jean Joseph Mohrbach × Dorothée
+Waldura : couple confirmé par le matricule d'Albert (AD57, Talange) mais
+aucun parent dans les index. Anna Maria Buchholtzer : fiche pfeiffer27
+inaccessible (3 échecs fetch). Catherine Wilhelm (1793, Berg) : la
+Catherine Wilhelm 1793–1870 des index est une homonyme (× Michel Wilhelm).
+Christine Maenling : l'arbre yvesleyendecker ne donne pas ses parents.
+Marie Anne Mathieu (Jessel) : homonymes. Marie Barbe Dillenseger (1802) :
+homonymes breitenbachiennes non recoupées. Anne Marie Hulné (1775
+Maisonsgoutte) : les Hulné de Breitenbach (bebe9) ne la listent pas —
+non rattachée. Magdalena Bleichner (1743) : deux familles Bleichner à
+Siewiller (Jean × Marie Odile Jung ; Grégoire × Jeanne Schmidt) —
+attribution impossible sans acte (et incohérence de générations si Jean
+1698, gén. 11 chez nous) : **non rattachée**. François Valentin (1747,
+Talange), Jean Koenigsaecker, Thérèse Wendling (pf1969 tronqué), Eve
+Catherine Jung, Christine Pierson (1802), Anna Magdalena Untereiner
+(1788), Marie Madeleine Marco, Dominique Durst × Catherine Müller
+(index dirmark sans parents) : aucun résultat exploitable.
+
+Audits Chromium : 595 nœuds, rangées 1–33, **0 chevauchement**, **0 trait
+traversant**, **0 flottante**, `PAGEERRORS []` ; PAR = 330. Sauvegarde v96 :
+`/tmp/arbre-v96-backup.html` (= commit `46e8918`).
+
+## §85 — v98 : branche gauche de René Ahl — cinq couples gen.10/11 retrouvés (605 pers., 33 gén.)
+
+Sur demande : ratissage concentré sur la branche gauche de René Jacques Ahl
+(sosa 4, fils de Jacques Ahl 1913 × Anne Collin) — 133 ancêtres directs,
+66 racines avant cette salve. Cinq filiations complètes confirmées par fetch
+(détails dans les fiches) :
+
+- **gen.10 : Joseph Collin (ca1745–1774) × Marie Anne Jacquemin (ca1736–1774)**,
+  parents de Marie Anne Collin (arbre jstm1944 ; mariage des parents
+  02/05/1768 Neubois, mariage de Marie Anne avec Mathieu Collin 25/03/1796).
+- **gen.11 : Jean Dominique Jacquemin (ca1690–1762) × Anne Biegel (1692–1755)**,
+  parents de Marie Anne Jacquemin (jstm1944).
+- **gen.11 : Johann Joseph Eulert (ca1694–1769) × Anna Catharina Dintinger
+  (ca1698–1768)**, parents d'Anne Marie Eulert (arbre romer ; Anna-Maria
+  °08/01/1733 †31/05/1809 Berg, m.1764 Mathias Freund).
+- **gen.11 : Mathias Kieffer (1696–) × Christine Kientz (1697–)**, parents
+  d'Odile Kieffer (arbre ddbus91 ; Odile °13/03/1731 Blienschwiller,
+  m.09/09/1755 François Mathias Lentz).
+- **gen.11 : Bartholomé Ulrich (1715–1783) × Marie Barbe Witz (1722–1766)**,
+  parents d'Anne Marie Ulrich (arbre pf1969, fiche de Marie Zimmermann).
+
+Mise en place par décalages en chaîne (+ `sideBus` pour les enfants
+décentrés, technique v96/v97) : gen.10 Nicolas Collin père −229, couples
+Lentz/Mey/Origas +458 ; gen.11 cluster Hirschland (Grossmann/Wetzstein/
+Hans Nickel Schmidt) −229, couples Schmidt Jacob/Burr +458, couple Origas
++229 ; nouveaux couples insérés dans les espaces libérés (gen.11 : grand
+trou 3845–6065 et trou 7597–10089).
+
+Impasse documentées de cette salve (ne pas refaire) : Marie Elisabeth
+Dormeyer (aucun résultat), Dominique Durst × Catherine Müller (couple
+confirmé chez dirmark via Joseph 1836, mais contradiction possible avec
+notre Adélaïde °1842 Dieffenbach — non rattaché sans acte), Marguerite
+Klein × Martin Ahl, Madeleine Weidmann, Anna Maria Gerber × Jean Michel
+May, Rosa Kieffer (parents de Wendelin déjà acquis, pas ceux de Rosa),
+Sébastien Wendling × Catherine Manger, François Antoine Schaeffer ×
+Anne Marie Marcot, Nicolas Kehrer × Catherine Meyer (couple confirmé
+chez jjma, parents absents), Anne Marie Rauscher, Eve Marguerite Scheurer
+(l'épouse reste « X » chez OTT-MASSON), Nicolas Collin de Dieffenbach
+(Vaudémont = homonyme écarté), Jean Jacques Mey × Catherine Rockenburger,
+Sophie Marcot, Jean Pierre Louis × Anna Egly (homonymes auvergnats).
+
+Audits Chromium : 605 nœuds, rangées 1–33, **0 chevauchement**, **0 trait
+traversant**, **0 flottante**, `PAGEERRORS []` ; PAR = 335. Captures des
+zones décalées visionnées (Collin/Lentz/Mey/Origas, Hirschland/Eulert,
+Ulrich). Sauvegarde v97 : `/tmp/arbre-v97-backup.html` (= commit `9a707f9`).
+
+
+## §86 — v99 : suite de la branche gauche de René Ahl (617 pers., 33 gén.)
+
+Directive : chercher des notables dans la branche gauche de René Ahl + ratissage des racines (gén. ≤ 15).
+
+### Notables — résultat des sondes v99
+
+- Le seul notable avéré de la branche reste **Mathias Collin (gen. 9, 1750)**, « journalier, ancien officier invalide » (badge via le filtre v74/v91). Son régiment demeure inconnu : sondes négatives (listes régimentaires génériques ; fiche pf1969 injoignable malgré plusieurs essais).
+- Sondes négatives : maires anciens de Dieffenbach-au-Val, Maisonsgoutte, Eywiller et Gungwiller pour nos Collin/Zimmermann/Ahl/Burr (seuls des édiles modernes/récents en ligne) ; parcours militaire de Joseph Collin (1890, gen. 6) — aucune trace sourcée (seul l'acte de mariage du 13/02/1914 est documenté) ; métiers des hommes gen. 5–9 relus un à un (maçons, tisserands, charron, tonnelier, maréchal-ferrant, laboureur-aubergiste) : aucun maire, médecin, fondateur ou officier supplémentaire.
+- Collatéral écarté :ohan Michael Grossmann (1714, Hirschland), frère de Johann Theobald (gen. 10), émigré en Pennsylvanie, †1756 à Lancaster — non ancêtre direct, non intégré.
+
+### Intégrations v99 (12 cartes, toutes sourcées)
+
+- **Gén. 11 — Nicolas Collin (ca1685–1736) × Marie Madeleine Beyer (1682–1736)** : grands-parents paternels de Nicolas Collin (gen. 10). Source : arbre Geneanet jstm1944, fiche de Mathieu Collin (25/01/1750–02/02/1804, mariage 1796 — concordant avec la fiche existante). Le couple Jacquemin/Biegel (gen. 11) est décalé de +229 pour faire la place.
+- **Gén. 12 — Claude Origas (ca1680–/1726) × Marie Pierrot (ca1680–1712)** et **Nicolas Martin (ca1685–1736) × Anne Mathieu (1693–1754)** : parents de Nicolas Origas et d'Anna Maria Martin (gen. 11). Source : arbre Geneanet pf1969 (fiches de Nicolas Origas, Marie Martin et Joseph Origas, recoupées).
+- **Gén. 13 — Claude Origas (ca1640–/1701) × Marie Claude (ca1640–1701/)**, **Nicolas Martin (ca1660–1707) × Marie Marchal (ca1662–1713/)**, **Joseph Mathieu (1668–1743) × Marguerite Jacquot (ca1670–1743)** : grands-parents des couples gen. 12. Source : pf1969 (mêmes fiches ; le nom « Claude » de l'épouse est tel que relevé dans cet arbre). Non intégré : Dominique Pierrot × Catherine (épouse sans nom de famille dans la source), parents de Marie Pierrot — mentionnés en fiche seulement.
+- Fiches enrichies : nicolas-origas, anna-maria-martin, nicolas-collin-pere et mathias-collin-1750 (ses parents et grands-parents paternels sont désormais connus — §78 les disait inconnus).
+- Technique : `sideBus` pour les six raccords décentrés ; audits Chromium finaux : OVERLAPS 0, traits traversants 0, barres flottantes 0, extrémités flottantes 0, PAGEERRORS [] (non-couverts diag79 = 9, pattern v98 inchangé).
+
+### Pistes restantes (branche gauche de René)
+
+Parents de Marguerite Klein (gen. 9, épouse de Martin Ahl), de Madeleine Weidmann (gen. 9), d'Anne Marie Rauscher (gen. 10) ; parents de Joseph Collin (gen. 10, ca1745) ; régiment de Mathias Collin, officier invalide ; nom de famille de Catherine, épouse de Dominique Pierrot (gen. 13).
+
+
+## §87 — v100 : couleurs des lignes pleines (617 pers., 33 gén.)
+
+Retour utilisateur : « la plupart des lignes pleines sont grises, mets la bonne couleur partout ».
+
+- Diagnostic (DOM rendu) : traits `side` 82/814 colorés seulement — les raccords `sideBus`/`downTo` ne recevaient une couleur que pour les maisons nobles (NOBLECOL), sinon le gris CSS par défaut (`#a9a295` de la classe `.side`). Barres `mar` : 342/348 colorées.
+- Correctif : nouvelle fonction `colDeep(id)` — remonte la parenté (PAR) jusqu'à une branche connue (BRANCH/BCOL) ou une maison noble (NOBLECOL) — utilisée en repli dans la boucle ancêtre (mar/anc), les barres v79, `sideBus`, `downTo` et le raccord sur mesure d'Ernest Jessel. Priorités inchangées (couleur explicite > NOBLECOL > branche du père > branche de l'enfant).
+- Fratries gen. 1–2 (Isolde, Jacques, Véronique, Elfriede, Gilbert, Marie-Thérèse, Nicole, leurs conjoints Jean-Paul et Christian Legrand, et les enfants Emeline/Lucile/Laure) : branche `ahl` assignée manuellement (précédent v41) — leurs raccords `sideBus`/`downTo` et barres de mariage étaient les derniers gris.
+- Résultat DOM final : mar 348/348, anc 46/46, side 814/814 colorés. Audits inchangés : OVERLAPS 0, extrémités flottantes 0, PAGEERRORS []. Aucune géométrie modifiée ; seuls les attributs `stroke` changent (plus la classe `br-ahl` sur les 12 cartes de la fratrie gen. 1–2).
+
+
+## §88 — v101 : fluidité des déplacements et rendu à faible zoom (617 pers., 33 gén.)
+
+Retour utilisateur : l'ordinateur ralentit pendant les déplacements dans l'arbre ; rendu médiocre à 3 % de zoom.
+
+- Cause principale : `apply()` était appelé à chaque `mousemove` et y refaisait tout — `setProperty('--lw')` (invalide le style des 1208 traits), texte du zoom, et surtout `syncViewportHeight()` dont la hauteur dépend de `ty` : reflow complet du viewport à chaque pixel déplacé, plus ombres et transition CSS sur les 617 cartes.
+- Correctif : pendant le pan, `apply()` ne touche plus que le `transform` ; `--lw`, le readout, la hauteur du viewport et les classes LOD ne se recalculent que si le zoom a changé (`lastScale`). La hauteur du viewport est resynchronisée en fin de geste (`mouseup`/`touchend`). Déplacements coalescés en un `requestAnimationFrame` (`scheduleApply`) pour souris, molette et tactile. `#stage` en `will-change: transform`, transition retirée des `.node`.
+- Rendu à faible zoom (LOD par `visibility` — géométrie inchangée) : < 20 % masque faits et badges ; < 8,5 % masque en plus détails, métiers et rôles (seul le nom subsiste) et coupe les ombres de cartes. Plafond `--lw` abaissé de 10 à 8 (traits un peu plus fins à très faible zoom).
+- Mesures (Chromium headless, déplacement simulé au zoom d'ajustement, mêmes conditions) : avant — 73 frames, p95 66,7 ms, 28 frames > 34 ms ; après — 153 frames, p95 16,8 ms, 0 saccade. Audits : OVERLAPS 0, extrémités flottantes 0, PAGEERRORS []. Captures à 5 % avant/après : intérieur des cartes débarrassé du micro-texte, structure lisible en carte.
+
+
+## §89 — v102 : encadrement des cartes grossissant au dézoom (617 pers., 33 gén.)
+
+Retour utilisateur : grossir aussi l'encadrement des cartes à grand dézoom, sans surcharger.
+
+- À 3–5 %, la bordure fixe de 1,5 px, rendue à ~0,07 px, disparaissait : les cartes n'étaient plus que des aplats flous.
+- Correctif : variable `--bw = clamp(1/zoom, 1, 16)` posée sur le stage dans `apply()` (seulement quand le zoom change), et anneau intérieur `inset 0 0 0 calc(1.5px * (var(--bw) - 1))` ajouté aux ombres des cartes — règle de base `.node` (couleur `--border`), règle faible zoom `.zl1/.zl2`, et les 8 règles de branche `.node.br-*` (couleur de la branche, liseré supérieur existant conservé). Le plafond 16 borne le rendu à ~1 px à l'écran au zoom d'ajustement (≈4 %) : encadrement visible mais léger. À zoom ≥ 100 %, `--bw` = 1, l'anneau est nul, rendu inchangé. Impact géométrie nul (`box-shadow` n'affecte pas les mesures).
+- Vérifié : calculé DOM au zoom d'ajustement (`--bw` = 16, trois ombres dont l'anneau de branche), captures avant/après à l'ajustement (cartes délimitées, non surchargées) et à 79 % (inchangé) ; audits OVERLAPS 0, PAGEERRORS [].
+
+
+## §90 — v103 : zoom fluide — UI différée en fin de geste (617 pers., 33 gén.)
+
+Retour utilisateur : « quand on zoom, ça reste lent, voire encore plus lent qu'avant ».
+
+- Diagnostic : au zoom, chaque cran de molette déclenchait `apply()` complet — `--lw` (invalidation des 1208 traits), `--bw` v102 (recalcul des ombres des 617 cartes), readout, `syncViewportHeight()` (layout) et bascules LOD. Le raster complet se refaisait à chaque cran.
+- Correctif : pendant un geste de zoom, `apply()` ne fait que le `transform`. Les variables `--lw`/`--bw` et le % affiché sont rafraîchis au fil du geste sans layout ni ombres (`applyZoomVars`, forcé toutes les 350 ms pendant un long geste) ; LOD, restauration des ombres et hauteur du viewport attendent la fin du geste (`finishZoomUI`, calme de 120 ms). Pendant le geste, la classe `.zooming` coupe les ombres des cartes et masque les textes des cartes (détails/faits/métier/badges/rôles — seul le nom reste), ce qui allège fortement le raster par frame ; tout est restauré en fin de geste. `--bw` est arrondi à l'entier.
+- Mesures (Chromium headless, zoom molette continu simulé, mêmes conditions) : v102 — p95 50 ms, max 117 ms, 7 frames > 34 ms ; v103 — p95 16,8 ms, 1 seule frame lourde (la restauration de fin de geste), pan inchangé à 0 saccade. Audits : OVERLAPS 0, PAGEERRORS []. Capture à 79 % après geste : cartes complètes restaurées, identiques à l'avant.
+
+
+## §91 — v104 : zoom net pendant le geste, cadres réduits au dézoom (617 pers., 33 gén.)
+
+Retour utilisateur : cadres trop gros à fort dézoom ; pendant le zoom, rafraîchissement insuffisant (flou), définition atteinte trop tard ; fluidité maximale exigée.
+
+- Cadres : plafond de `--bw` abaissé de 16 à 8 — à l'ajustement (≈4–5 %), l'anneau rendu passe d'environ 1 px à ~0,5 px : cartes toujours délimitées, bien plus légères.
+- Netteté pendant le geste : suppression du masquage des textes pendant le zoom (v103) — seules les ombres restent coupées pendant le geste. Les variables `--lw`/`--bw` et le % affiché sont rafraîchies dès que l'échelle a bougé de plus de 4 % depuis la dernière mise à jour (netteté quasi continue, sans layout ni retour d'ombres) ; LOD, ombres et hauteur du viewport attendent toujours la fin du geste.
+- Définition plus précoce : seuils LOD abaissés — faits/badges masqués seulement sous 12 % (au lieu de 20 %), détails/métiers/rôles seulement sous 5 % (au lieu de 8,5 %) : en zoomant, le contenu réapparaît bien plus tôt.
+- Mesures (Chromium headless, mêmes conditions) : zoom continu p95 33 ms, médiane 16,7 ms, 2 frames > 34 ms (v102 : p95 50 ms, 7 saccades) ; pan toujours 0 saccade. Le rendu headless est logiciel (majorant) ; sur GPU réel, le transform seul en rAF tient le rythme de l'écran (60/120 Hz). Audits OVERLAPS 0, PAGEERRORS [] ; captures fit (cadres affinés) et 79 % (inchangées) conformes.
+
+
+## §92 — v105 : cadres persistants pendant le zoom (plus de clignotement) (617 pers., 33 gén.)
+
+Retour utilisateur : pendant le zoom, les cadres des cartes clignotent.
+
+- Cause : la classe `.zooming` de la v103 coupait TOUTES les ombres pendant le geste (`box-shadow: none !important`) — le liseré de branche et l'anneau d'encadrement (v102) disparaissaient au premier cran puis réapparaissaient d'un coup en fin de geste.
+- Correctif : pendant le geste, seule l'ombre portée est coupée ; l'encadrement reste en place en permanence — règles `.zooming .node.br-*` reprenant le liseré supérieur et l'anneau dans la couleur de la branche (sans l'ombre portée), plus une règle générique `.zooming .node` (anneau `--border`) pour les cartes sans branche. `--bw` repassé entier : marches d'au plus 1,5 px non mis à l'échelle (invisibles), moins de recalculs d'ombres pendant le geste.
+- Vérifié par test DOM dédié : ombre calculée d'une carte `.br-ahl` avant / pendant (classe `.zooming` active) / après un geste de molette — liseré et anneau présents dans les trois états, seule l'ombre portée s'efface pendant le geste. Zoom continu (headless) : p95 33 ms, médiane 16,7 ms, niveau v104 ; audits OVERLAPS 0, PAGEERRORS [].
+
+
+## §93 — v106 : suggestions de recherche déroulantes + surbrillance en espace écran constant (617 pers., 33 gén.)
+
+Retours utilisateur : (1) taper un nom (ex. Gudule) doit proposer des suggestions sous la barre de recherche ; un clic sur une suggestion doit mener à une vue rapprochée de la carte ; (2) la surbrillance des recherche/filtres est quasiment invisible.
+
+- Suggestions : dès 2 caractères saisis, une liste déroulante sous la barre propose jusqu'à 8 personnes (pastille couleur de branche, nom, dates), classées par pertinence (nom commençant par la requête d'abord), avec mention « + N autre(s) résultat(s) » au-delà. Navigation clavier (↑/↓ + Entrée), Échap pour fermer, clic extérieur pour fermer. Clic ou Entrée sur une suggestion : la requête devient le nom complet, les autres filtres sont réinitialisés, la vue se centre sur la carte avec un zoom rapproché (≥ 90 %, sans dézoomer si l'utilisateur est déjà plus près) et la carte est mise en `match-focus`. La recherche porte sur le même texte que les filtres (nom, métier, mariage, détails) — un lieu ou un métier suggère donc aussi des personnes.
+- Surbrillance visible à tout zoom : cause — l'`outline` de 3 px était en unités locales, donc ×0,05 à l'écran entier ≈ 0,15 px (invisible). Correctif : nouvelle variable `--hl = clamp(1/échelle, 1, 24)` posée sur le stage dans `applyZoomVars()` (avec `--lw`/`--bw`) ; `.node.match` = outline orange `#e8590c` de 2,2 px écran, `.match-focus` = 4 px écran rose `#d6336c` pulsé (animation `matchPulse`). L'ancien `box-shadow ... !important` qui écrasait le liseré/anneau de branche est retiré. Le `filter: grayscale` des `.dimmed` est retiré (fluidité) : le contraste vient de la surbrillance + opacité 0,14.
+- Vérifié : « gudule » → suggestions [Gudule de Glymes, Gudule de Moreel] ; clic → échelle 0,9, carte centrée en `match-focus`, compteur « Résultat 1/1 » ; clavier (collin + ↓ + Entrée) → Joseph Collin focalisé ; fit 4,8 % + filtre branche Ahl → 77 cartes entourées de 2,2 px écran mesurés ; audits OVERLAPS 0, PAGEERRORS [] ; captures visionnées (liste déroulante, gros plan 90 %, fit filtré). E2E : `/tmp/shot/search106.mjs`, `/tmp/shot/fit106.mjs` ; perf inchangée (pan 0 jank, zoom p95 33 ms headless).
+
+
+## §94 — v107 : les Bieber (et 2 nobles) enfin reliés par des lignes (617 pers., 33 gén.)
+
+Retour utilisateur : « LES BIEBER ne sont pas reliés avec des lignes » — les couples Bieber des générations 12-13 flottaient sans aucun trait vers leurs filles de génération 11 ni vers leurs parents.
+
+- Cause : les entrées PAR existaient (`anna-maria-bieber-grossmann → v94-bieber-jacob12`, `christina-bieber-wetzstein → v94-bieber-dietrich12`, `johann-jacob-bieber-1654` et `dietrich-theobald-bieber-1653 → v94-bieber-ulrich13`), mais le code de dessin ne trace la verticale pleine parents→enfant que si l'enfant est centré sur la barre de mariage des parents (|écart| ≤ 60 px, règle v43). Or les pins CX des couples Bieber gen.12 (centrés à l'origine sur 1821/2339) ne suivent plus les épouses gen.11 décalées en v98 (1592/2110) : écarts de 230 px (filles), 374 et 144 px (fils vers Ulrich). Aucun `sideBus` ne raccordait ces enfants décentrés — oubli depuis v94, aggravé par les décalages v97/v98.
+- Correctif : 5 appels `sideBus(..., null, null, 0.50)` ajoutés en fin de liste des raccords (avant `svg.innerHTML`) : `anna-maria-bieber-grossmann`, `christina-bieber-wetzstein`, `[johann-jacob-bieber-1654, dietrich-theobald-bieber-1653]` (bus commun vers Ulrich Simon), plus `beatrice-de-bourgogne` et `berthe-de-hollande` — les 2 seuls autres enfants décentrés non raccordés de tout l'arbre, trouvés par analyse exhaustive (PAR parsé + géométrie DOM des 617 cartes : 6 flottants avant correctif, 0 après). Lignes vertes branche Ahl (héritage v100), bus à mi-bande entre les rangées.
+- Vérifié : captures centrées sur Anna Maria Bieber (gen.11→12 reliée), Ulrich Simon Bieber (les 2 fils → bus → barre du couple gen.13) et Berthe de Hollande (gen.32→33, elbow rouge maison de Hollande) ; audits OVERLAPS 0, PAGEERRORS [].
+
+
+## §95 — v108 : les grands-parents de génération 12 sourcés et intégrés (631 pers., 33 gén.)
+
+Retour utilisateur : à « que veux-tu faire ensuite ? », choix d'intégrer les grands-parents de génération 12 déjà trouvés en ligne, plutôt que les recherches restantes sur les générations 9-10.
+
+- 7 couples gen.12 intégrés (14 cartes, badge « Trouvé en ligne »), parents d'enfants gen.11 jusqu'ici sans parents dans l'arbre :
+  - **David Eulert †1729 × Anna-Maria Toussaint** ca1671–1736 (parents de Johann Joseph Eulert) — arbre Geneanet romer (Robert Mertz) ; David, instituteur à Berg, mort le 10/07/1729 dans une chute de cerisier.
+  - **Johannes Schmidt 1639–1725 × Margret Schuh 1643–1730** (parents d'Hans Nickel Schmidt) — arbre titimary, branche 24 des Schmidt de Hirschland ; mariés en 1662.
+  - **Hans Michael Schmidt 1655–1751 × Anna Christina Weyl 1662–1733/1747** (parents de Johann Jacob der Alte Schmidt) — fiche titimary directe. Ses propres parents (Hans Jacob « d'e strassburger Hans » × Euphemia Scholl, gen.13) sont connus mais non intégrés faute de place gen.13 pour l'instant.
+  - **Thomas Biegel ca1650–1726 × Barbe Littel ca1670–1735** (parents d'Anne Biegel) — arbre jstm1944.
+  - **Jean Kieffer 1662–1710 × Marie Meyer ca1663–1710** (parents du vigneron Mathias Kieffer) — arbre ddbus91.
+  - **Jean Michel Ulrich ca1685–1767 × Anne Barbe Klein 1690–1761** (parents de Bartholomé Ulrich) — arbres pf1969/langthal.
+  - **Jean Georges Witz ca1690–1726 × Marguerite Wendling 1687–1753** (parents de Marie Barbe Witz) — arbre pf1969.
+- Technique : cartes ajoutées en fin de rangée 12 (groupe `br-ahl`), 7 entrées PAR, pins CX calculés sur les gaps existants de la rangée 12 (écarts voisins mesurés 229–460 px), 4 `sideBus` pour les enfants décentrés (Hans Nickel 1504 px, Johann Jacob 804 px, Anne Biegel 378 px, Marie Barbe Witz 228 px ; Eulert 24 px, Kieffer et Ulrich 0 px en verticale directe). Fiches des 7 enfants enrichies d'une phrase renvoyant aux parents gen.12.
+- Non intégrés : Dintinger (Diebold × Anna Elisabetha Nonnenmacher, source romer oc=1 — leurs parents Simon × Frantz sont déjà gen.12 via Pierre Dintinger, placement à trancher) et Gall (Joseph × Marie Munsch, probable pf1969 à vérifier). Parents gen.12 toujours inconnus : Maria Catharina Quirin, Anna Christina Martzloff, Christine Kientz, Nicolas Collin × Marie Madeleine Beyer, Jean Dominique Jacquemin, Antoine Zimmermann.
+- Vérifié : audits OVERLAPS 0, PAGEERRORS [] ; 4 captures visionnées (Eulert/Schmidt, Schmidt côté gen.11, Kieffer/Biegel, Ulrich/Witz) — tous les nouveaux couples raccordés, aucun chevauchement. 617 → 631 personnes.
+
+
+## §96 — v109 : tout le reste en une fois — Dintinger, Martzloff, Kientz, Gall, Schmidt gen.13 + doublon Zimmermann corrigé (647 pers., 33 gén.)
+
+Retour utilisateur : « fais TOUT sans t'arrêter et me demander » — exécution des quatre pistes proposées (finir la gen.12, gen.13 Schmidt, pistes René gen.9-10, audit + fusion).
+
+- **Intégrations (18 cartes, sources directes)** : **Diebold Dintinger 1672–1748 × Anna Elisabetha Nonnenmacher †1720** en gen.12 (romer oc=1 ; fils de Simon × Frantz déjà gen.12, sans PAR vers eux pour éviter la même-rangée) ; **Hans Jacob Martzloff 1669–1732 × Anna Eva Brua 1670–1720** en gen.12 + **Hänsel Martzloff × Anna Margaretha Wagner** et **Johannes Brua × Ottilia Fischer** en gen.13 (dmw oc=2, fiche directe — deux homonymes Anna Christina Martzloff ca1740 et 1720 écartés avant) ; **Abraham Kientz × Marie Steinbach** en gen.12, sans dates relevées (reconstitution Wioland, ADBR Blienschwiller 3E 51/13, mariage Mathias Kieffer × Christine Kientz 22/11/1723) ; **Joseph Gall 1688–1720 × Marie Munsch 1686–1759** en gen.12 + **Jacques Gall × Marie Trau** et **Jean Georges Munsch × Madeleine Freppel** en gen.13 (ewitz, fiche directe + chart pf1969) ; **Hans Jacob Schmidt « d'e strassburger Hans » × Euphemia Scholl** en gen.13 (titimary).
+- **Doublon Zimmermann corrigé** : le couple gen.11 `antoine-zimmermann-1691b × catherine-meyer-zimm-b` était la copie exacte du couple gen.12 `p-zimm12` (Antoine Zimmermann 1691–1766 × Catherine Meyer, fils de Jacques × Christine Baur) — les deux frères André (1713) et Nicolas (1716) étaient rattachés chacun à une copie. Suppression du doublon gen.11 (−2 cartes), Nicolas rebranché sur p-zimm12.
+- **Géométrie** : cascades de pins en rangée 12 (+880/+1109/+1567 sur 3 blocs) pour insérer Dintinger, Martzloff, Kientz et Gall sans chevauchement ; 12 `sideBus` calculés prédictivement (écarts post-cascade mesurés au pixel près), dont 2 cassés par les cascades (andre-zimmermann-1713, antoine-zimmermann-1691) et la flottante préexistante **ernest-jessel** (écart 344) trouvée par l'audit. Fiches des enfants enrichies (dont création du fact d'Anne Marie Gall).
+- **Sondes négatives v109** : parents de Maria Catharina Quirin, Margret Schuh, Anna Christina Weyl, Jean Dominique Jacquemin, Nicolas Collin × Marie Madeleine Beyer — non trouvés (homonymes écartés : Quirin 1705×Muller, Schuh/Weyl sans fiche). Pistes René gen.9-10 re-sondées sans succès : Marguerite Klein (~1753–1803 × Martin Ahl), Madeleine Weidmann (1768–1836 × Matthias Freund), Anne Marie Rauscher (les Rauscher de Châtenois restent étrangers), Joseph Collin (jstm1944 muet sur ses parents).
+- **Vérifié** : 647 nœuds, audits OVERLAPS 0, FLOTTANTES AUCUNE (357 PAR, 338 ids sideBus), PAGEERRORS [] ; voisinages des 18 nouvelles cartes à 229–230 px de centre ; captures visionnées (Dintinger/Martzloff gen.12-13, Gall/Zimmermann gen.12-13). Net : 631 + 18 − 2 = 647 personnes.

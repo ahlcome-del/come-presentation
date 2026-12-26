@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Les blasons de nos familles nobles — Famille Ahl</title>
+<style>
+  :root{
+    --ink:#2b2118; --gold:#b8860b; --gold-light:#d4af37; --parchment:#f7f0dd;
+    --parchment2:#efe3c8; --red:#8a1f1f; --blue:#1e3a5f; --green:#2f5d3a;
+    --card:#fffaf0; --border:#c9a86a; --muted:#6b5d4f;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{
+    font-family:Georgia,'Times New Roman',serif; color:var(--ink);
+    background:
+      radial-gradient(ellipse at 20% -10%, rgba(184,134,11,.18), transparent 55%),
+      radial-gradient(ellipse at 90% 0%, rgba(138,31,31,.10), transparent 50%),
+      linear-gradient(180deg,#f3ead3 0%, #ede0c3 100%);
+    min-height:100vh; padding:0 16px 64px;
+  }
+  header.hero{
+    max-width:1100px;margin:0 auto;padding:44px 20px 8px;text-align:center;
+  }
+  .hero .crest-line{font-size:28px;letter-spacing:8px;color:var(--gold)}
+  h1{font-size:clamp(30px,5vw,48px);font-weight:700;margin:10px 0 6px;color:#3d2c14;letter-spacing:.5px}
+  .subtitle{font-style:italic;color:var(--muted);font-size:clamp(15px,2.4vw,19px)}
+  .hero p.lead{max-width:760px;margin:18px auto 0;font-size:16.5px;line-height:1.65;color:#4a3b28}
+  .ornament{display:flex;align-items:center;gap:14px;max-width:640px;margin:26px auto 0;color:var(--gold)}
+  .ornament::before,.ornament::after{content:"";flex:1;height:1px;background:linear-gradient(90deg,transparent,var(--gold),transparent)}
+  nav.toc{
+    max-width:1100px;margin:22px auto 0;display:flex;flex-wrap:wrap;gap:8px;justify-content:center;
+  }
+  nav.toc a{
+    text-decoration:none;color:#5b4620;background:rgba(255,250,240,.75);border:1px solid var(--border);
+    padding:7px 14px;border-radius:999px;font-size:14px;transition:.2s;
+  }
+  nav.toc a:hover{background:var(--gold-light);color:#2b1f08}
+  main{max-width:1100px;margin:0 auto}
+  section h2{
+    font-size:clamp(22px,3.4vw,30px);color:#3d2c14;margin:46px 0 6px;text-align:center;
+  }
+  section .section-note{text-align:center;color:var(--muted);font-style:italic;margin-bottom:22px;font-size:15px}
+  .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:26px}
+  article.card{
+    background:linear-gradient(180deg,var(--card),#fdf6e3);border:1.5px solid var(--border);border-radius:14px;
+    overflow:hidden;box-shadow:0 10px 26px rgba(84,60,20,.16);display:flex;flex-direction:column;
+    transition:transform .25s, box-shadow .25s;
+  }
+  article.card:hover{transform:translateY(-4px);box-shadow:0 16px 34px rgba(84,60,20,.24)}
+  .card .arms{
+    height:250px;display:flex;align-items:center;justify-content:center;padding:20px 12px 8px;
+    background:radial-gradient(circle at 50% 38%, #fffdf6 0%, var(--parchment) 70%, var(--parchment2) 100%);
+    border-bottom:1px solid #e3d3ab;
+  }
+  .card .arms img{max-height:100%;max-width:82%;object-fit:contain;filter:drop-shadow(0 6px 10px rgba(0,0,0,.18))}
+  .card .body{padding:20px 24px 24px;display:flex;flex-direction:column;gap:10px;flex:1}
+  .card h3{font-size:23px;color:#3d2c14;text-align:center}
+  .gens{text-align:center}
+  .gens span{
+    display:inline-block;font-size:12.5px;letter-spacing:.4px;background:var(--blue);color:#fff;
+    padding:4px 12px;border-radius:999px;font-family:Verdana,sans-serif;
+  }
+  .gens span.braun{background:#6d4c12}
+  .blasonnement{
+    font-style:italic;font-size:16.5px;line-height:1.55;color:#7a1a1a;text-align:center;
+    background:#fff;border-left:3px solid var(--gold);border-right:3px solid var(--gold);
+    padding:10px 14px;border-radius:6px;
+  }
+  .card p{font-size:15px;line-height:1.65;color:#453723}
+  .card p b{color:#33260f}
+  .ancetre{
+    background:rgba(184,134,11,.10);border:1px dashed var(--gold);border-radius:8px;padding:10px 14px;
+    font-size:14.5px;line-height:1.6;color:#4a3b28;
+  }
+  .ancetre b{color:#5b3f0e}
+  .meta{margin-top:auto;font-size:12.5px;color:#8a7a5f;font-family:Verdana,sans-serif;line-height:1.6;border-top:1px dotted #cbb98d;padding-top:10px}
+  /* Bouclier Pamele dessine en CSS : facé de gueules et d'or de six pièces */
+  .shield-pamele{
+    width:150px;height:180px;position:relative;
+    clip-path:path("M75 178 L18 128 Q8 120 8 104 L8 12 Q8 4 16 4 L134 4 Q142 4 142 12 L142 104 Q142 120 132 128 Z");
+    background:repeating-linear-gradient(180deg,#b3202c 0 29px,#e8b73a 29px 58px);
+    box-shadow:inset 0 0 0 4px rgba(60,40,10,.35);
+  }
+  .unknown-arms{
+    width:150px;height:180px;display:flex;align-items:center;justify-content:center;text-align:center;
+    padding:14px;color:#8a7a5f;font-style:italic;font-size:15px;line-height:1.5;
+    border:2px dashed #b8a276;border-radius:12px 12px 60px 60px/12px 12px 34px 34px;background:rgba(255,255,255,.45);
+  }
+  .tofind{opacity:.92}
+  .tofind .blasonnement{color:#6b5d4f;border-color:#b8a276}
+  footer{
+    max-width:1100px;margin:52px auto 0;text-align:center;color:#6b5d4f;font-size:14px;line-height:1.8;
+    border-top:1px solid var(--border);padding-top:22px;
+  }
+  footer a{color:#7a5a10}
+  @media (max-width:560px){ .grid{grid-template-columns:1fr} .card .arms{height:220px} }
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="crest-line">⚜ &#10070; ⚜</div>
+  <h1>Les blasons de nos familles nobles</h1>
+  <p class="subtitle">Armes des ancêtres des générations 18 à 26 de l'arbre généalogique Ahl</p>
+  <p class="lead">Voici les écussons des familles nobles dont descendent, par les lignes
+  <b>Beaulieu</b>, <b>Moreel</b>, <b>Hénin-Liétard</b>, <b>Dongelberg</b>, <b>Glymes</b>,
+  <b>Juppleu</b> et <b>Brabant</b>, les ancêtres de Côme Ahl. Six blasons ont été retrouvés
+  et vérifiés par l'image ; deux familles restent à déterminer, sans rien inventer.</p>
+  <div class="ornament">&#10070;</div>
+  <nav class="toc">
+    <a href="#brabant">Brabant</a><a href="#dongelberg">Dongelberg</a><a href="#henin">Hénin-Liétard</a>
+    <a href="#glymes">Glymes</a><a href="#juppleu">Juppleu</a><a href="#bolland">Bolland</a>
+    <a href="#pamele">Pamele</a><a href="#a-retrouver">À retrouver</a>
+  </nav>
+</header>
+
+<main>
+<section>
+  <h2>Nos ancêtres blasonnés</h2>
+  <p class="section-note">Blasonnement = la description héraldique de l'écu, dans le langage des hérauts.</p>
+  <div class="grid">
+
+    <article class="card" id="brabant">
+      <div class="arms"><img src="blasons/brabant.png" alt="Blason de Brabant : lion d'or sur champ de sable"></div>
+      <div class="body">
+        <h3>De Brabant — les ducs</h3>
+        <div class="gens"><span class="braun">Générations 25–26</span></div>
+        <div class="blasonnement">« De sable au lion d'or armé et lampassé de gueules »</div>
+        <div class="ancetre"><b>Nos ancêtres :</b> Jean Ier le Victorieux, duc de Brabant (1253–1294), et son père Henri III le Débonnaire (1226–1261), avec Adélaïde de Bourgogne, régente de Brabant.</div>
+        <p>Le lion d'or sur champ noir, emblème des ducs de Brabant. Notre <b>Jean-Baptiste
+        « Meeuwe » de Dongelberg</b> (gén. 24) est le fils naturel du duc Jean Ier — « frère du
+        seigneur duc » — et porte ces armes brisées d'une cotice (voir carte suivante).</p>
+        <div class="meta">Jean Ier : né en 1253 à Bruxelles, † 1294 à Bar-le-Duc, inhumé à Sainte-Gudule.<br>
+        Source image : Wikimedia Commons (lion de Brabant).</div>
+      </div>
+    </article>
+
+    <article class="card" id="dongelberg">
+      <div class="arms"><img src="blasons/dongelberg.png" alt="Blason de Dongelberg : lion de Brabant brisé d'une cotice de gueules"></div>
+      <div class="body">
+        <h3>De Dongelberg, dits de Wavre « Meeuwe »</h3>
+        <div class="gens"><span>Génération 24</span></div>
+        <div class="blasonnement">« De sable au lion d'or armé et lampassé de gueules, qui est de Brabant, à la cotice de gueules brochant sur le tout »</div>
+        <div class="ancetre"><b>Notre ancêtre :</b> Jean-Baptiste « Meeuwe » de Dongelberg (1275–1312), seigneur de Dongelberg et de Wavre, fils du duc Jean Ier de Brabant.</div>
+        <p>Ce sont les armes ducales brisées d'une bande rouge — la marque des fils naturels
+        des ducs. Jean Meeuwe reçoit Wavre et Dongelberg en 1303 de son demi-frère le duc Jean II.
+        Cimier : une tête de chèvre d'hermine (selon certaines sources).</p>
+        <div class="meta">Source : <i>Armorial des princes du sang royal de Hainaut et de Brabant</i> (De Block, 1898), via Wikimedia Commons.</div>
+      </div>
+    </article>
+
+    <article class="card" id="henin">
+      <div class="arms"><img src="blasons/henin-lietard.jpg" alt="Blason de Hénin-Liétard : de gueules à la bande d'or"></div>
+      <div class="body">
+        <h3>De Hénin-Liétard</h3>
+        <div class="gens"><span>Générations 20–22</span></div>
+        <div class="blasonnement">« De gueules, à la bande d'or »</div>
+        <div class="ancetre"><b>Nos ancêtres :</b> Jeanne de Hénin-Liétard, épouse de Pierre Moreel ; son père Baudoin (branche des seigneurs de Mélin) et son grand-père Henri.</div>
+        <p>Écu rouge à la bande dorée, d'une grande simplicité, hérité de la maison d'Alsace.
+        La branche aînée deviendra comtes de Bossu puis <b>princes de Chimay</b> ; notre branche,
+        celle des seigneurs de Mélin, porte les armes pleines. Supports des princes : deux griffons d'or.</p>
+        <div class="meta">Source image : gouache de Marcel Stiennon, <i>Armorial de France</i>.</div>
+      </div>
+    </article>
+
+    <article class="card" id="glymes">
+      <div class="arms"><img src="blasons/glymes.png" alt="Blason de Glymes : d'azur billeté d'or à la bande d'argent"></div>
+      <div class="body">
+        <h3>De Glymes (de Jodoigne-Souveraine)</h3>
+        <div class="gens"><span>Générations 22–25</span></div>
+        <div class="blasonnement">« D'azur, billeté d'or, à la bande d'argent brochant sur le tout »</div>
+        <div class="ancetre"><b>Nos ancêtres :</b> Guillaume de Glymes, chevalier, seigneur de Jodoigne (1345/50–1416) ; Jacques III et Jacques IV.</div>
+        <p>Champ bleu parsemé de petits billets d'or, à la bande d'argent. La maison de Glymes
+        est fondée par Jean Cordeken (1298–1340), fils légitimé du duc Jean II de Brabant en 1344 —
+        autre branche issue des ducs de Brabant !</p>
+        <div class="meta">Source image : man8rove, d'après l'<i>Armorial de Wavre</i> (Collon, 1952), branche de Hollebecque.</div>
+      </div>
+    </article>
+
+    <article class="card" id="juppleu">
+      <div class="arms"><img src="blasons/juppleu.png" alt="Blason de Juppleu : d'argent à trois losanges d'azur"></div>
+      <div class="body">
+        <h3>De Juppleu, dits Buréal</h3>
+        <div class="gens"><span>Génération 24</span></div>
+        <div class="blasonnement">« D'argent à trois losanges d'azur »</div>
+        <div class="ancetre"><b>Notre ancêtre :</b> Baudouin Buréal de Juppleu, seigneur de Boneffe († 1402), époux de Yolande de Bolland, dame de Gesves.</div>
+        <p>Baudouin portait une variante personnelle : <i>« d'or à l'écusson chargé d'un lion de
+        gueules, accompagné de trois losanges d'azur »</i>. Son mariage en 1375 avec l'héritière
+        de Gesves réunit les deux maisons Juppleu et Bolland.</p>
+        <div class="meta">Source : Rietstap, <i>Armorial général</i> ; image man8rove (<i>Armorial de Wavre</i>).</div>
+      </div>
+    </article>
+
+    <article class="card" id="bolland">
+      <div class="arms"><img src="blasons/bolland-gesves.png" alt="Blason de Bolland-Gesves : croix d'or cantonnée de croisettes sur azur"></div>
+      <div class="body">
+        <h3>De Bolland (seigneurs de Gesves)</h3>
+        <div class="gens"><span>Génération 24</span></div>
+        <div class="blasonnement">« D'azur semé de croisettes recroisettées d'or, à la croix du même brochant sur le tout »</div>
+        <div class="ancetre"><b>Notre ancêtre :</b> Yolande de Bolland, dame de Gesves (1360–1432), épouse de Baudouin Buréal de Juppleu.</div>
+        <p>Croix d'or cantonnée de quatre croisettes au pied fiché. Les armes actuelles de la
+        commune de Gesves conservent encore Bolland en 1<sup>er</sup> et 4<sup>e</sup> quartiers.
+        Guillaume de Gesves brisa ces armes d'un lambel à trois pendants.</p>
+        <div class="meta">Source : Loutsch, <i>Armorial du pays de Luxembourg</i> (1974), via Wikimedia Commons.</div>
+      </div>
+    </article>
+
+    <article class="card" id="pamele">
+      <div class="arms"><div class="shield-pamele" role="img" aria-label="Écu facé de gueules et d'or de six pièces"></div></div>
+      <div class="body">
+        <h3>De Pamele</h3>
+        <div class="gens"><span>Génération 24</span></div>
+        <div class="blasonnement">« Facé de gueules et d'or de six pièces »</div>
+        <div class="ancetre"><b>Notre ancêtre :</b> Marguerite dite de Wedergraete de Pamele, dame de Pamele († avant 1350), épouse de Jean-Baptiste Meeuwe de Dongelberg.</div>
+        <p>Six bandes horizontales alternées de rouge et d'or — l'écu ci-contre est redessiné
+        d'après ce blasonnement, relevé dans les 2<sup>e</sup> et 3<sup>e</sup> quartiers de
+        l'écartelé des Joigny de Pamele. Aucune image d'époque de cette branche n'a été retrouvée.</p>
+        <div class="meta">Source du blasonnement : écartelé Joigny de Pamele (Wikimedia Commons, R. van Elslande).</div>
+      </div>
+    </article>
+
+  </div>
+</section>
+
+<section id="a-retrouver">
+  <h2>Blasons restant à retrouver</h2>
+  <p class="section-note">Pour ces familles, nous n'avons pas encore de source sûre : mieux vaut un écu vide qu'un blason inventé.</p>
+  <div class="grid">
+
+    <article class="card tofind">
+      <div class="arms"><div class="unknown-arms">Blason à relever<br>dans l'Armorial de Wavre<br>de Collon (1952)</div></div>
+      <div class="body">
+        <h3>De Beaulieu (de Huppaye)</h3>
+        <div class="gens"><span>Générations 19–20</span></div>
+        <div class="blasonnement">Non déterminé faute de source accessible</div>
+        <div class="ancetre"><b>Nos ancêtres :</b> Jean de Beaulieu (seigneur de Rêves et de Piétrebais, † 1530) et son père Henry.</div>
+        <p>La famille, originaire de Beaulieu à Huppaye, figure dans l'<i>Armorial de Wavre</i> de
+        Frédéric Collon (1952) — ouvrage non numérisé. À ne pas confondre avec les Beaulieu de
+        Normandie, ni avec les de Beaulieu anoblis en Belgique en 1851 : autres familles.</p>
+        <div class="meta">Piste : relever le blasonnement dans Collon (bibliothèques / Librairia).</div>
+      </div>
+    </article>
+
+    <article class="card tofind">
+      <div class="arms"><div class="unknown-arms">Blason à déterminer<br>parmi les rameaux<br>Moreel du Brabant wallon</div></div>
+      <div class="body">
+        <h3>Moreel (de Rêves et de Rixensart)</h3>
+        <div class="gens"><span>Générations 20 et 24–25</span></div>
+        <div class="blasonnement">Non déterminé faute de source nominative sûre</div>
+        <div class="ancetre"><b>Nos ancêtres :</b> Pierre Moreel, seigneur de Rêves, d'Arlu, de Ruart et de Piétrebais (cité en 1491, « porteur d'armes ») ; Jean de Rixensart de Moreel et sa fille Gudule.</div>
+        <p>Les Moreel du Brabant wallon comptent plusieurs rameaux aux armes différentes : le
+        blason « Moreel » des armoriaux commerciaux n'est pas rattaché nominativement à notre
+        branche de Rêves/Rixensart. Pistes : l'Armorial de Wavre de Collon, ou les sceaux des Moreel à Rêves.</p>
+        <div class="meta">Source : arbre Geneanet « nobily » (Pierre Moreel « porteur d'armes »).</div>
+      </div>
+    </article>
+
+    <article class="card tofind">
+      <div class="arms"><div class="unknown-arms">Armes non retrouvées<br>en ligne<br>(25/12/2026)</div></div>
+      <div class="body">
+        <h3>Herbais · Walhain · Raulet de Jodoigne</h3>
+        <div class="gens"><span>Générations 23–25</span></div>
+        <div class="blasonnement">Non retrouvés</div>
+        <div class="ancetre"><b>Nos ancêtres :</b> Ide de Herbais († ca 1393) ; Isabelle de Walhain († 1357) ; Walter II Raulet, seigneur de Jodoigne († 1371).</div>
+        <p>Aucune arme publiée n'a été trouvée pour ces trois familles dans les sources consultées.
+        Les familles <b>Druys</b> et <b>du Four/de Paix</b>, elles, n'étaient pas nobles
+        (censiers, laboureurs) : pas de blason à chercher.</p>
+        <div class="meta">Recherche à poursuivre si de nouvelles sources apparaissent.</div>
+      </div>
+    </article>
+
+  </div>
+</section>
+</main>
+
+<footer>
+  <p>&#10070;<br>
+  Page issue de <a href="BLASONS-FAMILLES-NOBLES.md">BLASONS-FAMILLES-NOBLES.md</a> — voir aussi
+  <a href="arbre-genealogique-AHL.html">l'arbre généalogique Ahl</a> (v85) et
+  <a href="NOBLES-FAMILLE-AHL.md">le résumé des nobles</a>.<br>
+  Images : Wikimedia Commons · man8rove (<i>Armorial de Wavre</i>) · Armorial de France (M. Stiennon).<br>
+  © Famille Ahl — Hayange, décembre 2026.</p>
+</footer>
+
+</body>
+</html>
