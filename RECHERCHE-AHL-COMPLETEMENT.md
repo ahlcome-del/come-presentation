@@ -2362,3 +2362,46 @@ Pierre Moreel en 1491, surnom « Meeuwe » des Dongelberg, maison princière de
 Hénin) et limites (épouses inconnues, parents d'Henry de Beaulieu et de Pierre
 Moreel non relevés ; branches Druys — censiers — et du Four non nobles
 documentées).
+
+---
+
+## §71 — v85 : Jean-Baptiste « Meeuwe » identifié fils du duc Jean Iᵉʳ de Brabant (gén. 25-26 ajoutées) + blasons des familles
+
+### Découverte généalogique majeure
+
+La page « nobily » de Jean-Baptiste dit Meeuwe de Dongelberg (gén. 24) donne ses
+parents : **Jean Ier le Victorieux, duc de Brabant (1253-1294)** × **Jeanne
+Meeuwe** (1253-1294) — Jean-Baptiste est « frère du seigneur duc » (demi-frère du
+duc Jean II, fils légitime). Confirmé par Wikipédia (« Jean Meeuwe », fils naturel
+du duc Jean Iᵉʳ, seigneur de Wavre et de Dongelberg dès 1303). Jean Ier est fils
+d'**Henri III de Brabant** (1226-1261) × **Adélaïde de Bourgogne** (1232-1273,
+régente de Brabant). Quatre cartes ajoutées (gén. 25 : Jean Ier le Victorieux,
+né en 1253 à Bruxelles, †03/05/1294 à Bar-le-Duc, inhumé à Sainte-Gudule, duc de
+Brabant/de Limbourg/de Lothier, marquis d'Anvers, comte de Louvain et de Boulogne ;
+Jeanne Meeuwe — gén. 26 : Henri III le Débonnaire ; Adélaïde de Bourgogne).
+Fiche de Jean-Baptiste mise à jour (filiation ducale). 515 → 519 personnes,
+25 → 26 générations. Alerte cohérence notée : « nobily » fait aussi de Jean de
+Rixensart de Moreel (gén. 25 de l'arbre) un fils de Jean-Baptiste par une union
+non relevée — ce qui décalerait les générations ; non appliqué, à vérifier.
+
+### Blasons réunis (`BLASONS-FAMILLES-NOBLES.md` + dossier `blasons/`)
+
+Retrouvés et vérifiés par l'image : **Dongelberg** (« de sable au lion d'or armé
+et lampassé de gueules, à la cotice de gueules brochant » — armes ducales de
+Brabant brisées, Wikimedia/De Block 1898) ; **Hénin-Liétard** (« de gueules, à la
+bande d'or » — gouache Stiennon, Armorial de France) ; **Glymes** (« d'azur,
+billeté d'or, à la bande d'argent brochant » — man8rove/Armorial de Wavre) ;
+**Juppleu** (« d'argent à trois losanges d'azur », Rietstap ; variante d'or au
+lion de gueules de Baudouin Buréal) ; **Bolland** (« d'azur semé de croisettes
+recroisettées d'or à la croix du même brochant » — armes de Gesves, Loutsch) ;
+**Brabant ducal** (« de sable au lion d'or armé et lampassé de gueules »).
+**Pamele** : « facé de gueules et d'or de six pièces » (d'après l'écartelé Joigny
+de Pamele). **Non retrouvés** : Beaulieu de Huppaye (dans Collon 1952, non
+numérisé — ne pas confondre avec les Beaulieu de Normandie ni les anoblis de
+1851) ; Moreel de Rêves/Rixensart (plusieurs rameaux, source nominative absente) ;
+Herbais, Walhain, Raulet de Jodoigne.
+
+Contrôle Chromium : 519 nœuds, rangées 1–26, **0 chevauchement**, **0 trait
+traversant**, **0 extrémité flottante**, **0 carte jamais touchée**,
+`PAGEERRORS []`, SVG 1018 → 1026 chemins. Sauvegarde v84 :
+`/tmp/arbre-v84-backup.html` (= commit `fa50f4c`).
