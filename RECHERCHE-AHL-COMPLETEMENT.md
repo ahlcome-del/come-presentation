@@ -1491,3 +1491,69 @@ Captures relues : branche Scholler (rangées 6-7), Gerold 1650 ×
 Metzger et Kurtz (rangée 12), Heitz × Ott et Lutz × Muller
 (rangée 11), couple Georges Victor × Philippine. `node --check`
 ×3 OK, sous-titre « · v69 ».
+
+---
+
+## 55. Batch v70 : +24 personnes — une génération de plus partout (12 Heitz/Ott/Lutz, 13 Metzger/Lutz, 14 Metzger), grands-parents gen. 10 de la branche Scholler (26/12/2026, v70)
+
+Suite de la demande « le plus de personnes possibles » : **264 →
+288 personnes, 13 → 14 générations** (nouvelle rangée 14 créée).
+
+Directs nouveaux (via `PAR`/`placeTree`) :
+- gén. 12 : Jean Heitz (1655–1694) × Eve Lutz (1665–1720) ;
+  Rodolphe Ott (1642 Berne – vers 1712 Steinbourg) × Elisabeth
+  Brunner († 1680, seule date relevée) ; Christian Lutz
+  (1678–1753, Rimsdorf) × Christine Schirmann (vers 1680, seule
+  date relevée).
+- gén. 13 : Martin Pierre Metzger (1612–1673, marchand-boucher,
+  maire de Sarre-Union en 1645) × Anne Elisabeth Medicus (1616) ;
+  Mathias Lutz (1635–1697, Scherlenheim) × Christine Lutz
+  (1630–1680, même patronyme que l'époux).
+- gén. 14 (nouveau) : Viox Metzger (1585–1644, maire de
+  Sarre-Union) × Ottilia Mantz (1585–1617), mariés le 13/01/1610.
+
+Branche Scholler, gén. 10 (12 cartes, ancrage collatéral + bus) :
+Sébastien Pfeiffer × Elisabeth Wasserau, Jean Michel Oster ×
+Anne Élisabeth Dintinger, Jean Adam Martzloff (1715) × Anne Eve
+Balliet, Guillaume Engelmann × Catherine Lehmann, Balthazar
+Schmidt × Marie Madeleine Leyenberger, Jean Georges Bleichner
+(1735) × Anne Elisabeth Bircker. **Lien nouveau** : Guillaume
+Engelmann est le fils de Jean Michel Engelmann × Marie Eve Droll
+— `PAR['guillaume-engelmann']` pointe sur le groupe existant
+`p-eng11` (génération 11 déjà dans l'arbre). L'ancrage automatique
+l'avait posé à côté de son frère Mathias (bus de 4 392 px vers
+son fils Jean Martin) : **forcé en `CX`** dans le seul créneau
+libre de la rangée 10 (entre Jean Philippe Heitz et Anne Marie
+Lutz, dans l'intervalle SEP du couple Heitz × Lutz) — bus ramenés
+à ~1 300-1 400 px des deux côtés.
+
+Non intégrés (dates/lieux absents après lecture) : Georges Lutz ×
+Anne Marie Fricker, Jacques Medicus × Maria (sans nom), Jean
+Henri Ott × Anne Thomann (Anne sans dates), Jean Heitz ca 1630 ×
+Eve NN, Antoine Ramm × Anne Barbe Fuss ; et Georges Bleichner
+(vers 1666) — frère de Jean André — dont le père Georges Grégoire
+est déjà en génération 12 par l'autre ligne : les deux lignes
+divergent d'une génération à ce niveau, mention seule sur la
+carte de Jean Georges Bleichner (1735) pour éviter le conflit de
+rangée.
+
+Documents : +24 entrées `PERSON_DOCS` (les fiches des épouses
+connues seulement par le lien depuis la fiche du mari sont
+signalées « non lue directement »). Enrichissements : les cartes
+des enfants (Jean Heitz 1686, Anne Marie Ott, Jean Lutz,
+Marguerite Metzger, Jean Anton Pfeiffer, Anne Elisabeth Oster,
+Jean Adam Martzloff 1743, Jean Martin Engelmann, Suzanne
+Marguerite Schmidt, Anne Marguerite Bleichner, Marie Eve Droll)
+renvoient désormais aux parents intégrés.
+
+Vérification Chromium réel : 0 erreur console, 0 groupe imbriqué,
+0 chevauchement (contrôle par rangée), 288 nœuds, SVG complet
+(142 barres de mariage, 117 verticales, 69 pointillés), largeur
+22 003 px, hauteur 6 391 px. **Audit offsets exhaustif** (Python
+sur positions DOM + `PAR` parsé) : 0 enfant décentré > 60 px sans
+`sideBus`, 0 `sideBus` en double (Madeleine Martzloff toujours à
+16 px → verticale pleine). Régression Henri : intervalle du
+couple 2 383 px (sous-arbres grandis), Philippine à 0 px du milieu
+de ses parents, Henri à 0 px du milieu du couple. Captures relues :
+Guillaume Engelmann replacé, Viox Metzger (rangée 14), rangées
+11-13 Heitz/Ott/Lutz. `node --check` ×3 OK, sous-titre « · v70 ».
