@@ -2744,3 +2744,33 @@ chevauchements initiaux en gen. 15 corrigés par décalage des pins CX),
 **0 trait traversant**, **0 flottante**, `PAGEERRORS []`, notables = 37
 (+Mathias Untereiner, +Paul Vautrin). Sauvegarde v91 :
 `/tmp/arbre-v91-backup.html` (= commit `cca5f6b`).
+
+## §80 — v93 : ratissage (2e vague) — Jacob Medicus, médecin de Mayence (gen. 14), et Jean-Philippe Zupp (gen. 12) (573 pers., 32 gén.)
+
+Inventaire : 203 racines en gen. ≤17. Sondes infructueuses (notées pour ne pas
+les refaire) : Hénin-Liétard amont (Baudouin ×~6 homonymes publiés, aucun
+rattachement sûr à notre Baudouin †1467 — sa mère reste inconnue) ; Moreel
+(Tarlier & Wauters : Pierre Mouriaux/Moreel achète Crécourt en 1483, parents
+toujours inconnus) ; Engelmann et Stahl (l'arbre familial vero67220 ne donne
+aucun parent : mur dans la source) ; parents de Nicolas Collin de Dieffenbach
+(introuvables) ; amont Fruibeau huguenot de Schalbach (inconnu). Contrôle
+d'intégrité : la chaîne Origas (Nicolas → Louis → François-Joseph) était déjà
+correctement reliée en PAR.
+
+### Ajouts (4 cartes)
+
+- **Jacob Medicus (v.1585–v.1661) × Marie Sconoscuito**, gen. 14, parents
+  d'Anne Elisabeth Medicus. Médecin à Bouquenom (Sarre-Union), originaire de
+  Mayence ; selon Lieb (*L'Alsace bossue*, 1990), d'origine juive probablement.
+  Sources : arbres Geneanet dbu55 et he210749 (concordants), Lieb (1990) via
+  judaisme-alsalor.fr. Occ « Médecin à Sarre-Union, originaire de Mayence » ;
+  le filtre « notables » gagne le mot-clé `medecin` (→ 38). Profil rare pour
+  l'époque : praticien étranger installé dans une petite ville protestante.
+- **Jean-Philippe Zupp × épouse inconnue**, gen. 12, parents d'Ève Catherine
+  Zupp (1679–1755) — badge « Probable » : père lu dans l'arbre OTT-MASSON
+  (pag213), source unique, à confirmer.
+
+Audits Chromium : 573 nœuds, rangées 1–32, **0 chevauchement**, **0 trait
+traversant**, **0 flottante**, `PAGEERRORS []` (seul non-couvert préexistant
+`ernest-jessel`). Sauvegarde v92 : `/tmp/arbre-v92-backup.html`
+(= commit `380f737`).
