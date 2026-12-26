@@ -2994,3 +2994,26 @@ Audits Chromium : 605 nœuds, rangées 1–33, **0 chevauchement**, **0 trait
 traversant**, **0 flottante**, `PAGEERRORS []` ; PAR = 335. Captures des
 zones décalées visionnées (Collin/Lentz/Mey/Origas, Hirschland/Eulert,
 Ulrich). Sauvegarde v97 : `/tmp/arbre-v97-backup.html` (= commit `9a707f9`).
+
+
+## §86 — v99 : suite de la branche gauche de René Ahl (617 pers., 33 gén.)
+
+Directive : chercher des notables dans la branche gauche de René Ahl + ratissage des racines (gén. ≤ 15).
+
+### Notables — résultat des sondes v99
+
+- Le seul notable avéré de la branche reste **Mathias Collin (gen. 9, 1750)**, « journalier, ancien officier invalide » (badge via le filtre v74/v91). Son régiment demeure inconnu : sondes négatives (listes régimentaires génériques ; fiche pf1969 injoignable malgré plusieurs essais).
+- Sondes négatives : maires anciens de Dieffenbach-au-Val, Maisonsgoutte, Eywiller et Gungwiller pour nos Collin/Zimmermann/Ahl/Burr (seuls des édiles modernes/récents en ligne) ; parcours militaire de Joseph Collin (1890, gen. 6) — aucune trace sourcée (seul l'acte de mariage du 13/02/1914 est documenté) ; métiers des hommes gen. 5–9 relus un à un (maçons, tisserands, charron, tonnelier, maréchal-ferrant, laboureur-aubergiste) : aucun maire, médecin, fondateur ou officier supplémentaire.
+- Collatéral écarté :ohan Michael Grossmann (1714, Hirschland), frère de Johann Theobald (gen. 10), émigré en Pennsylvanie, †1756 à Lancaster — non ancêtre direct, non intégré.
+
+### Intégrations v99 (12 cartes, toutes sourcées)
+
+- **Gén. 11 — Nicolas Collin (ca1685–1736) × Marie Madeleine Beyer (1682–1736)** : grands-parents paternels de Nicolas Collin (gen. 10). Source : arbre Geneanet jstm1944, fiche de Mathieu Collin (25/01/1750–02/02/1804, mariage 1796 — concordant avec la fiche existante). Le couple Jacquemin/Biegel (gen. 11) est décalé de +229 pour faire la place.
+- **Gén. 12 — Claude Origas (ca1680–/1726) × Marie Pierrot (ca1680–1712)** et **Nicolas Martin (ca1685–1736) × Anne Mathieu (1693–1754)** : parents de Nicolas Origas et d'Anna Maria Martin (gen. 11). Source : arbre Geneanet pf1969 (fiches de Nicolas Origas, Marie Martin et Joseph Origas, recoupées).
+- **Gén. 13 — Claude Origas (ca1640–/1701) × Marie Claude (ca1640–1701/)**, **Nicolas Martin (ca1660–1707) × Marie Marchal (ca1662–1713/)**, **Joseph Mathieu (1668–1743) × Marguerite Jacquot (ca1670–1743)** : grands-parents des couples gen. 12. Source : pf1969 (mêmes fiches ; le nom « Claude » de l'épouse est tel que relevé dans cet arbre). Non intégré : Dominique Pierrot × Catherine (épouse sans nom de famille dans la source), parents de Marie Pierrot — mentionnés en fiche seulement.
+- Fiches enrichies : nicolas-origas, anna-maria-martin, nicolas-collin-pere et mathias-collin-1750 (ses parents et grands-parents paternels sont désormais connus — §78 les disait inconnus).
+- Technique : `sideBus` pour les six raccords décentrés ; audits Chromium finaux : OVERLAPS 0, traits traversants 0, barres flottantes 0, extrémités flottantes 0, PAGEERRORS [] (non-couverts diag79 = 9, pattern v98 inchangé).
+
+### Pistes restantes (branche gauche de René)
+
+Parents de Marguerite Klein (gen. 9, épouse de Martin Ahl), de Madeleine Weidmann (gen. 9), d'Anne Marie Rauscher (gen. 10) ; parents de Joseph Collin (gen. 10, ca1745) ; régiment de Mathias Collin, officier invalide ; nom de famille de Catherine, épouse de Dominique Pierrot (gen. 13).
