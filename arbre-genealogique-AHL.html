@@ -610,7 +610,7 @@
 <body>
 <header id="siteHeader">
 <h1>Arbre généalogique — Branche paternelle AHL</h1>
-<p class="subtitle">348 personnes · 14 générations · v72</p>
+<p class="subtitle">348 personnes · 14 générations · v73</p>
 <div class="legend legend-light" id="legend">
 <span class="legend-item"><span class="swatch swatch-root"></span> ★ Moi</span>
 <span class="legend-item"><span class="swatch swatch-found"></span> Trouvée en ligne</span>
@@ -1269,6 +1269,25 @@
       ps.forEach(p => path('M' + f1(p.cx) + ',' + f1(p.b) + ' V' + f1(busY), 'side', col));
       const xs = ps.map(p => p.cx).concat([stemX]);
       path('M' + f1(Math.min(...xs)) + ',' + f1(busY) + ' H' + f1(Math.max(...xs)), 'side', col);
+      // v73 : si aucun enfant du couple n'est centré (pas de verticale pleine
+      // à stemX pour raccorder le bus), prolonger le bus jusqu'à la barre de
+      // mariage des parents — sinon l'horizontale se termine dans le vide
+      // au-dessus du couple (cas des enfants uniques décentrés, fréquent
+      // dans la branche Untereiner et sur les cartes récentes).
+      const ref = ids.find(i => PAR[i]);
+      if (ref) {
+        const f = PAR[ref][1], m = PAR[ref][2];
+        const F = P(f), M = P(m);
+        const mxRef = (F.x + F.w + M.x) / 2;
+        let hasCentered = false;
+        Object.keys(PAR).forEach(c => {
+          if (PAR[c][1] === f && PAR[c][2] === m && Math.abs(P(c).cx - mxRef) <= 60) hasCentered = true;
+        });
+        if (!hasCentered) {
+          const barY = (F.cy + M.cy) / 2;
+          if (Math.abs(barY - busY) > 0.5) path('M' + f1(stemX) + ',' + f1(busY) + ' V' + f1(barY), 'side', col);
+        }
+      }
     }
     function stemX(child) {
       const f = PAR[child][1], m = PAR[child][2];

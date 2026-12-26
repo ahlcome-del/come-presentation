@@ -1724,3 +1724,37 @@ Henri inchangée (intervalle du couple 2 383 px, Philippine 0 px,
 Henri 0 px). Captures relues : buses Pfeiffer/Bleichner entre
 gén. 11 et 12, file gén. 13 Guth/Balliet/Fruibeau/Vautrin, couple
 Vautrin gén. 14. `node --check` ×3 OK, sous-titre « · v72 ».
+
+---
+
+## 58. Correctif visuel v73 : les bus pointillés se terminaient dans le vide au-dessus des couples (26/12/2026, v73)
+
+Signalement utilisateur après v72 : « il manque pleins de lignes
+et de liaisons dans la branche untereiner et toutes les nouvelles
+cartes ». Diagnostic en captures rapprochées (zoom à la molette
+simulant l'utilisateur, Chromium) : les liaisons **existaient**
+(comptages SVG corrects, audit offsets à 0), mais pour tout
+enfant décentré sans frère/sœur centré — cas quasi général de la
+branche Untereiner/collatérale, rangée par packing et non centrée
+sur ses parents — le bus pointillé s'arrêtait à 62 % de la bande
+entre rangées, sans la verticale de raccord à la barre de mariage
+des parents : la ligne se terminait dans le vide au-dessus du
+couple. Seuls les cas avec un frère/sœur centré (verticale pleine
+`anc` traversant la bande à `stemX`) paraissaient complets.
+
+Correctif dans `sideBus()` : lorsque le couple de référence n'a
+aucun enfant centré (|offset| ≤ 60 px, donc aucune verticale
+pleine à `stemX`), un segment vertical pointillé est ajouté de
+(`stemX`, `busY`) à (`stemX`, barre de mariage des parents).
+**+41 segments `side`** (127 → 168). Aucun changement de
+géométrie des cartes ni des barres de mariage (173) et verticales
+pleines (119).
+
+Vérification Chromium réel : 0 erreur console, 0 groupe imbriqué,
+0 chevauchement, 348 nœuds, dimensions inchangées (24 443 ×
+6 639 px), régression Henri inchangée. Captures avant/après
+relues : Anne Marie Marguerite Bleichner → Georges Bleichner ×
+Anne Marie Braun ; Jean Georges Lehmann → Jonas × Odile ;
+Sébastien Pfeiffer et Jean Pierre Vautrin (longues buses) — les
+pointillés descendent désormais jusqu'aux barres de mariage.
+`node --check` ×3 OK, sous-titre « · v73 ».
