@@ -59,3 +59,23 @@ Geneanet arbres : nastja83, pilif57, dmw, romer, myseal, palaval (+ bombill en s
 Pages de **baptêmes 1680-1688** lues (curé Fridericus Kauper) : familles Weber, Schmidt/Schmitt, Sins, Klein, Bicker/Birker, Wagner, Quiring, Müller, Hirt, Finck, Bachman, etc. Lieux : Weyer, Drulingen, Hirschland, Weckersweiler, Ottwiller, Asswiller, Rexingen, Eywiller, Lohr, Schalbach (un parrain « Paulus … de Schelbach », un témoin « Nicolaus Reul de Schalbach », une marraine « Anna Catharina Martzlochin », août 1683).
 **Aucun Aal/Aals/Ahl, aucun Anstett, aucune Eva Maria Aal dans ces pages** (les « Eva uxor … de Weyer » relevées sont des femmes d'autres familles : Weber, Isaac, etc.).
 Suite à demander : baptêmes 1689-1695 (fin de la section baptêmes) et surtout la **section mariages** (mariage Anstett × Eva Maria vers 1691) — repérer l'en-tête de section dans la visionneuse.
+
+## 8. Pages Weyer reçues — lot 2 (section mariages, 26/12/2026)
+
+Images `FRAD067_0098NUM52800020_50` (reçue en double) = **folios 53-54** du registre 3 E 528/1, **section Mariages** (fol. 54 visible en haut à droite). Le prêtre écrit latin mêlé d'allemand ; formule récurrente : mariés « modo Romano / modo Catholico », « coram facie Ecclesiae », trois proclamations.
+
+Transcription (noms tels que lus, lectures incertaines marquées [?]) :
+
+**Fol. 53 :**
+- 22 avril [1687] : Adolescens Joannes Philippus Grumpach, filius légitime de Sebastian Grumpach, meunier de Betschweiler [Bettweiler ?] × Virgine Anna Magdalena [Hos]gerin [?], de Drulingen ; témoins Joannes Nicolaus Grumpach in Betschweiler, Paulus Klein de Weijer.
+- 18 novembre [1687] : honestus adolescens Jacobus Schmid, ex [Bind?] de Wald, × honesta Virgine Anna Maria Vuderreinerin de Weckersweiler ; témoins Joannes Vuderreiner (« alias Veit » [?]), Susanna [?]phia [?] de Hirschland Virgo [?].
+- **Anno 1688** — 8 janvier : coram facie Ecclesiae (sub Sarreguemines [?]), solemniter copulatus Franciscus Luppoldus de Angels[heim ?], honesti parentibus natus × Anna Ascharin de Drulingen, legitima filia ; témoins Mathaeus Groll (in ?c Weiler), Gregorius pfl[?]ner, faber lignarius in ?c Weiler, Joannes Th[?] filius de Hirsch[land ?].
+
+**Fol. 54 :** (saut 1688 → 1690 : aucun mariage 1689 sur les pages en regard)
+- **Anno 1690** — 7 septembre : modo Catholico copulatus Vidus [viduus = veuf] Zacharias Schwartz de Weckersweiler × Virgine Anna Ursula Schirin de Wi[wers?]weiler ; témoins Matthaeus Vuderreiner de Weiler, Joannes Theobaldus Schur[?] in Templo WeckersWeiler.
+- 17 octobre [1690] : Joannes Conradus Zimmer[mann] [de Georg Zimmer… de Widersmargle ?] × Anna Margaretha [Tochter des Martens ?] de BusWeiler ; témoins Joannes Schmidt [ädigem ? Gastrow ?], Christianus [?] de Hirschland, Paulus Weber der Britz [?] zu Hirschland.
+- **Anno 1691** — 10 janvier : Nuptiis celebr[avit] Laurentius Lehman de WeckersWeiler × Anna Magdalena Vuderreinerin [?] ; témoins [?] Mauricius Bism[?], Joannis [?] pastoris, Paulus Schmidt [?] de WeckersWeiler.
+
+**Résultat du lot 2 : aucun Aal/Aals/Ahl, aucun Anstett, aucune Eva Maria.** Noté en marge : mariage d'un **Joannes Conradus Zimmermann** le 17/10/1690 (lien possible, non prouvé, avec Antoine Zimmermann b. 1691 de notre arbre — parenté inconnue).
+
+**À suivre (demandé à l'utilisateur)** : images suivantes de la section mariages (folios 55+, suite 1691-1694 environ). Le mariage Anstett × Eva Maria est daté « ca. 1691 » par les sources tertiaires — il peut donc être fin 1691, 1692-1694, ou dans le registre luthérien de Berg (paroisse de Lorentzen) plutôt que dans ce registre catholique de Weyer. Si rien d'ici ~1694, basculer sur Berg/Lorentzen.
