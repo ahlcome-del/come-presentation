@@ -270,3 +270,24 @@ Images `page_039.jpg` → `page_057.jpg`. Contenu lu (mariages lus en détail, m
 **Résultat : aucun Aal/Aals/Ahl, aucun Anstett, aucun Heckel, aucune Eva Maria Aal sur tout le lot 039-057.** Le volume composite 0098NUM27400020 contient donc : baptêmes 1683-~1735 (§20-21) + mariages 1691-01/1692, 1725, 1727-1744 + sépultures 1731-1743 + registre mixte 1758-1760. **Il manque les mariages 1692-1725** (quire absent de cette copie) et les sépultures avant 1731 / entre 1744 et 1758.
 
 **Suite demandée :** repérer sur Archives67 l'**autre item/register de Lorentzen contenant les mariages 1692-1726** (la page isolée de 1803, p. 040 gauche, prouve qu'un registre de mariages couvrant au moins jusqu'en 1803 existe — probablement le même item : « Mariages 1692-1803 » ou similaire). Le télécharger par script et l'envoyer (au minimum les pages couvrant 1692-1725). Cibles inchangées : **27/11/1708 Anna Elisabetha Aal × Nickel Heckel**, et le mariage Anstett × Eva Maria (la date tertiaire « ~1691 » est à revérifier : s'il est postérieur au 15/01/1692, il sera dans le volume manquant).
+
+## 23. Lorentzen — pas d'autre volume catholique (confirmation utilisateur) ; le volume dépouillé est le registre CATHOLIQUE — les Aal relèvent du registre PROTESTANT (26/12/2026)
+
+L'utilisateur confirme : sur Archives67, il n'y a **pas d'autre volume de mariages catholique** pour Lorentzen couvrant 1692-1725. Vérification dans l'inventaire Adeloch/AD67 : le volume téléchargé est **3 E 274/6** (paroisse catholique, BMS 1680-1803) dont le contenu est décrit exactement comme lu : B (1680-1743…) ; **M (1803 : 1 acte, 1691-1692, 1725-1743)** ; S (1728-1743) ; BMS (1758-1785). Le « trou » 1692-1725 est donc dans le registre lui-même — côté catholique, le dossier Lorentzen est **clos**.
+
+**Point clé :** la famille Anstett Aal, charpentier à **Berg**, relève des sources du « reg luth Berg » (§5, §12) : elle est **luthérienne**. Le registre catholique dépouillé aux §14-22 (Saint-Laurent de Lorentzen, curés Bernardus, Scheffer, Hüblinger…) n'était donc pas le bon registre pour cette famille — d'où le négatif intégral.
+
+**Registres protestants de Lorentzen (3 E 274, 1671-1795 ; annexes : Berg, Thal-Drulingen, Domfessel, Drulingen, Weyer, Ottwiller, Rexingen, Siewiller, Voellerdingen, Butten, Mackwiller…) :**
+- **3 E 274/1** — BMS **1671-1685** (« avec annexes ; registre transparent ») ;
+- **3 E 274/2** — **Baptêmes 1698-1715** (« avec annexes (Berg et Thal jusqu'à 1704 seulement) ») ;
+- **3 E 274/3** — BMS **1715-1759** (B, S 1715-1759 ; **M 1715-1757** ; avec annexes ; registre détérioré) ;
+- **3 E 274/4** — BMS 1758-1779 (B 1760-1779, M 1758-1779, S 1759-1779) ;
+- **3 E 274/5** — BMS 1780-1795.
+
+**Suite demandée (registre protestant, à repérer sur Archives67 sous « Lorentzen > Paroisse protestante » — pas « catholique ») :**
+1. **3 E 274/2 (baptêmes 1698-1715)** en entier : baptêmes des enfants Aal (Berg annexe jusqu'en 1704) ; vérifier si des mariages y sont intercalés.
+2. **Commune de Berg, paroisse protestante** : repérer le registre de mariages couvrant **1704-1715** (Berg/Thal séparés de Lorentzen après 1704) — cible : **mariage du 27/11/1708 Anna Elisabetha Aal × Nickel Heckel « à Berg »**.
+3. **3 E 274/3 (BMS 1715-1759)** : section mariages (1715-1757) puis sépultures — mariages d'enfants Aal (relevé Geneanet n°330819), décès tertiaires Anstett †1740 / Eva Maria †1753.
+4. **3 E 274/1 (1671-1685)** en dernier : baptême possible d'Eva Maria si sa date tertiaire « ~1670 » est en fait 1671+, et origines de la famille Aal à Berg.
+
+**Replis bibliographiques si les registres protestants en ligne s'avèrent lacunaires sur la période (1686-1714, entre 274/1 et 274/2) :** tables de mariages protestants Berg‑Thal de J.-P. Kaminske (CGA IDF 1037 J) ; reconstitutions de familles de Lorentzen (1671-1943) et de Berg‑Thal (1698-1942) ; relevés Geneanet Premium CG Alsace n°330753 et n°330819 (§5).
