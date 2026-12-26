@@ -122,3 +122,19 @@ Réponse courte : **non, pas dans l'arbre actuel.** Cette lignée est précisém
 - Reconfirmation globale : descendants PAR de Louis VI le Gros (20 pers.) ∩ ancêtres de Côme = **0** ; idem Adélaïde de Savoie et Philippe Iᵉʳ.
 
 **Nuance théorique (à ne pas confondre avec une preuve) :** le père inconnu d'Eva Maria pourrait en réalité être un descendant collatéral de Marie de Beaulieu (autre enfant de Florentin Joseph Dufour, de Joseph Dufour, ou fratrie Vautrin…) **absent de l'arbre actuel** — mais aucun acte ne le montre. Seuls les registres (Berg luthérien, Weyer) peuvent trancher. En l'état : un seul chemin possible en théorie, zéro chemin prouvé.
+
+## 12. Mode d'emploi — registre protestant de Lorentzen/Berg : pages à viser (26/12/2026)
+
+**Registre à ouvrir sur Archives67 :** paroisse **protestante de Lorentzen** (annexes : **Berg**, Drulingen, Thal-Drulingen, Domfessel) — section Baptêmes/Mariages/Sépultures, volume **commençant au plus tard vers 1690** (idéalement 1680-1720). Source romer : « reg luth Berg - AD Strasbourg ». Cote exacte inconnue à ce stade (repérage à faire dans le portail : recherche « Lorentzen », filtre Protestants).
+
+**Repérage rapide :** si le portail a une recherche nominative, taper **Aal** (variantes : Aals, Ahl, All, Anstett) — les résultats donnent les pages directement. Sinon : sections séparées comme à Weyer (baptêmes, puis mariages, puis sépultures), avec années en tête (« Anno 1691 »…). Envoyer d'abord la page de titre/sommaire pour caler la pagination.
+
+**Actes cibles, par priorité décroissante :**
+1. **Mariage Anstett Aal × Eva Maria, ~1690-1692** (section Mariages) — **acte décisif** : le père de la mariée y est en principe nommé (« fille légitime de… »). C'est le chaînon gen.11 cherché depuis le début.
+2. **Mariage 27/11/1708 Anna Elisabetha Aal × Johann Nickel Heckel** (registre luthérien de Berg, sources dmw/romer) — les parents de la mariée y sont souvent nommés : deuxième chance sur le même chaînon.
+3. **Baptême de Johann Peter Aal, 1692 à Drulingen** (annexe de Lorentzen — même registre) et **baptême de Johann Martin Aal, 05/02/1710 à Berg** — parents déjà connus, mais parrains/marraines = indices de parenté.
+4. **Sépultures : Anstett Aal †25/09/1740, Eva Maria †04/04/1753** (dates des sources tertiaires) — corroboration (âge, veuvage, lieu).
+
+**Orthographes à guetter :** Aal / Aals / Ahl / All (le nom s'écrit « Aal/Aals » dans les registres de Berg) ; Anstett (Anstätt/Annstett possibles) ; Eva Maria peut apparaître sans nom de famille ou avec suffixe féminin allemand en **-in**. Penser aussi aux villages annexes (Drulingen, Thal-Drulingen, Domfessel) dans les mentions de lieu.
+
+**Relais Weyer (secondaire) :** restent les baptêmes 1689-1695 et les mariages dès le fol. 57 (1703+) — priorité basse tant que Lorentzen/Berg n'est pas dépouillé sur les cibles ci-dessus.
