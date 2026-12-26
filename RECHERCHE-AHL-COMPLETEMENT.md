@@ -3055,3 +3055,13 @@ Retour utilisateur : « quand on zoom, ça reste lent, voire encore plus lent qu
 - Diagnostic : au zoom, chaque cran de molette déclenchait `apply()` complet — `--lw` (invalidation des 1208 traits), `--bw` v102 (recalcul des ombres des 617 cartes), readout, `syncViewportHeight()` (layout) et bascules LOD. Le raster complet se refaisait à chaque cran.
 - Correctif : pendant un geste de zoom, `apply()` ne fait que le `transform`. Les variables `--lw`/`--bw` et le % affiché sont rafraîchis au fil du geste sans layout ni ombres (`applyZoomVars`, forcé toutes les 350 ms pendant un long geste) ; LOD, restauration des ombres et hauteur du viewport attendent la fin du geste (`finishZoomUI`, calme de 120 ms). Pendant le geste, la classe `.zooming` coupe les ombres des cartes et masque les textes des cartes (détails/faits/métier/badges/rôles — seul le nom reste), ce qui allège fortement le raster par frame ; tout est restauré en fin de geste. `--bw` est arrondi à l'entier.
 - Mesures (Chromium headless, zoom molette continu simulé, mêmes conditions) : v102 — p95 50 ms, max 117 ms, 7 frames > 34 ms ; v103 — p95 16,8 ms, 1 seule frame lourde (la restauration de fin de geste), pan inchangé à 0 saccade. Audits : OVERLAPS 0, PAGEERRORS []. Capture à 79 % après geste : cartes complètes restaurées, identiques à l'avant.
+
+
+## §91 — v104 : zoom net pendant le geste, cadres réduits au dézoom (617 pers., 33 gén.)
+
+Retour utilisateur : cadres trop gros à fort dézoom ; pendant le zoom, rafraîchissement insuffisant (flou), définition atteinte trop tard ; fluidité maximale exigée.
+
+- Cadres : plafond de `--bw` abaissé de 16 à 8 — à l'ajustement (≈4–5 %), l'anneau rendu passe d'environ 1 px à ~0,5 px : cartes toujours délimitées, bien plus légères.
+- Netteté pendant le geste : suppression du masquage des textes pendant le zoom (v103) — seules les ombres restent coupées pendant le geste. Les variables `--lw`/`--bw` et le % affiché sont rafraîchies dès que l'échelle a bougé de plus de 4 % depuis la dernière mise à jour (netteté quasi continue, sans layout ni retour d'ombres) ; LOD, ombres et hauteur du viewport attendent toujours la fin du geste.
+- Définition plus précoce : seuils LOD abaissés — faits/badges masqués seulement sous 12 % (au lieu de 20 %), détails/métiers/rôles seulement sous 5 % (au lieu de 8,5 %) : en zoomant, le contenu réapparaît bien plus tôt.
+- Mesures (Chromium headless, mêmes conditions) : zoom continu p95 33 ms, médiane 16,7 ms, 2 frames > 34 ms (v102 : p95 50 ms, 7 saccades) ; pan toujours 0 saccade. Le rendu headless est logiciel (majorant) ; sur GPU réel, le transform seul en rAF tient le rythme de l'écran (60/120 Hz). Audits OVERLAPS 0, PAGEERRORS [] ; captures fit (cadres affinés) et 79 % (inchangées) conformes.
