@@ -1144,3 +1144,50 @@ Bleichner génération 11 (sous réserve de l'incohérence), fratrie Gerold
 restante (Jeannette 1846–1914, Jacques 1852–, Auguste 1855–, Marguerite 1858–),
 parents Scholler (Chrétien 1821–1861 × Dorothée Engelmann 1822–1891),
 génération 12 Kurtz/Gerold/Metzger.
+
+---
+
+## 46. Suite Gerold/Heitz/Strauch/Bleichner : +10 personnes (26/12/2026, v61)
+
+Fiches pfeiffer27 lues cette session (badge « Trouvé en ligne », actes cités non lus) :
+- Gén. 10 : **Jean Philippe Heitz** (Sosa 358, °02/08/1722 Steinbourg,
+  †avant 1792, **cordonnier bottier**, résidant à Berg) × **Anne Marie Lutz**
+  (Sosa 359, °après 1728 Thal-Drulingen, †avant 1792 ; dates complétées le
+  27/11/2015 depuis la publication jfhartmann), parents de Catherine Heitz
+  (génération 9).
+- Gén. 11 : **Jean Jacques Strauch** (Sosa 706, °1697 Thal-Drulingen,
+  †02/03/1754) × **Anne Marie Walherr** (Sosa 707, †après 1767 ; naissance
+  et lieux non relevés), parents d'Anne Marguerite Strauch (génération 10) ;
+  **Jean André Bleichner** (Sosa 710, °10/07/1678 Soucht, **tailleur de
+  pierres**, †22/01/1737 Siewiller, baptême cité AD67 3 E 434/1, remarié
+  vers 1715 à Anne Elisabeth Rozenkrantz) × **Anne Marguerite Wagner**
+  (Sosa 711, ca 1650–ca 1728), parents de Marguerite Bleichner (génération
+  10). **Vigilance maintenue** : l'âge attribué à Wagner serait incompatible
+  avec la naissance de Marguerite en 1710 — couple intégré avec réserve
+  explicite sur les cartes (la mère pourrait être Rozenkrantz, 2e épouse ;
+  à trancher par les actes de Siewiller).
+- Fratrie Gerold restante (génération 6, collatéraux, `sideBus` vers la
+  barre Georges Jacques × Barbara, entrées PAR collatérales nécessaires à
+  `stemX`) : **Jeannette « Nanette » Gerold** (1846–1914), **Jacques Gerold**
+  (1852– , décès non daté), **Auguste Gerold** (1855–) et **Marguerite
+  Gerold** (1858–) × Joseph Furstenberg — **non cartographié** : sa fiche ne
+  donne ni dates ni lieux (conjoint mentionné sur la carte de Marguerite
+  seulement). Chaîne forcée à droite de Catherine Scholler (patron v60
+  prolongé) ; simulation : Jeannette est le dernier élément de la rangée 6,
+  aucun direct à droite — 0 chevauchement.
+
+Simulation des contours après ajout : directs 211, largeur ≈ 18 418 px,
+0 chevauchement (rangées 10-11 comprises). **230 → 240 personnes.**
+Vérifications : 240 nœuds uniques, `node --check` ×3 OK, aucun parent PAR
+absent des cartes.
+
+Parents de Catherine Scholler (Chrétien Scholler 1821–1861 × Dorothée
+Engelmann 1822–1891, fiches lues) non intégrés : collatéraux génération 7
+sans ancrage sûr simulé — à étudier (leurs propres parents Abraham Scholler
+× Madeleine Martzloff et Joseph Engelmann × Anne Dorothée Pfeiffer sont
+aussi connus dans les fiches).
+Pistes restantes : Heitz génération 11 (Jean Heitz 1686 × Anne Marie Ott),
+Lutz génération 11 (Jean Lutz × Anne Marie Muller), Strauch génération 12
+(Jean Strauch × Anne Christine), Bleichner génération 12 (Georges Grégoire
+ca 1635 × Barbara Freyman), Koenigsaecker génération 11 (Jacques × Marie
+Schon, sans dates), Kurtz/Gerold/Metzger génération 12.
