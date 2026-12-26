@@ -1227,3 +1227,34 @@ Untereiner. **Aucun lien direct vers une visionneuse d'archives (AD67/AD57)**.
   sections Events/Sources) et aux anciennes fiches re-vérifiées.
 
 240 personnes (inchangé), `node --check` ×3 OK, sous-titre « · v62 ».
+
+---
+
+## 48. Ligne Untereiner « perdue » et Gerold éloignés : diagnostic + traits renforcés (26/12/2026, v63)
+
+Signalements de l'utilisateur : « les Untereiner ont perdu leur ligne entre
+la génération 5 et 6 » et « les Gerold sont super éloignés tout à droite ».
+Diagnostic (code de `draw()` relu + simulation placeTree fidèle) :
+- La verticale ancêtre est **dessinée** si l'enfant est centré à ≤60 px de la
+  barre de mariage de ses parents (règle v43, `draw()`) — écart = 0 px pour
+  Georges Victor (barre Jean Georges × Madeleine), Philippine (barre Georges
+  Jacques × Barbara) et Henri (barre Georges Victor × Philippine). Aucun
+  enfant direct de l'arbre ne dépasse 60 px en placeTree pur.
+- En revanche le couple **Georges Victor × Philippine est étalé sur 2 007 px**
+  (`SEP[henri]`) : leurs ancêtres sont très écartés (Jean Georges × Madeleine
+  centrés ~5 800 px, Georges Jacques × Barbara ~7 800 px) — la liaison de
+  Henri part du milieu de cette longue barre, loin des deux cartes. À
+  l'échelle « tout voir » (~9 %), les traits de 2,2 px (`anc`/`mar`) et 1,6 px
+  (`side`, pointillés) sont quasi invisibles : d'où l'impression de ligne
+  « perdue ».
+- Gerold gén. 6 : `stemX` (barre Georges Jacques × Barbara) = 7 804 px =
+  Philippine ; la file part vers la droite jusqu'à Jeannette à +1 783 px
+  (modèle 215 px). La rangée 6 est pleine de directs — seul espace libre
+  sans chevauchement au-delà de Philippine, dernière directe de la rangée.
+
+Correctif v63 : traits `anc`/`mar` 2,2 → **3,5 px**, `side` 1,6 → **2,4 px** ;
+chaîne Gerold resserrée au standard des couples (écart SGAP 44 → **14 px**
+entre collatéraux) : Jeannette à +1 603 px de Philippine (avant 1 783),
+0 chevauchement. L'étalement du couple Georges Victor × Philippine est
+structurel (leurs ascendants gén. 7+) et non compressible sans casser les
+générations supérieures. 240 personnes inchangées, `node --check` ×3 OK.

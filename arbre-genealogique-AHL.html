@@ -526,9 +526,9 @@
 <style>@media print { body { padding: 30px 0 0 22px !important; } }</style><style>
     /* v24 : pedigree layout — branch colours, marriage bars, side (sibling) links */
     .grp.couple::before { display: none; }
-    .inv .links path.anc { stroke-width: 2.2; }
-    .inv .links path.mar { stroke-width: 2.2; }
-    .inv .links path.side { stroke: #a9a295; stroke-width: 1.6; stroke-dasharray: 5 5; }
+    .inv .links path.anc { stroke-width: 3.5; }
+    .inv .links path.mar { stroke-width: 3.5; }
+    .inv .links path.side { stroke: #a9a295; stroke-width: 2.4; stroke-dasharray: 5 5; }
     .node.br-ahl { box-shadow: inset 0 5px 0 #6b8f3c, 0 2px 6px rgba(0,0,0,0.06); }
     .node.br-engelmann { box-shadow: inset 0 5px 0 #b5651d, 0 2px 6px rgba(0,0,0,0.06); }
     .node.br-collin { box-shadow: inset 0 5px 0 #2f6fb0, 0 2px 6px rgba(0,0,0,0.06); }
@@ -610,7 +610,7 @@
 <body>
 <header id="siteHeader">
 <h1>Arbre généalogique — Branche paternelle AHL</h1>
-<p class="subtitle">240 personnes · 13 générations · v62</p>
+<p class="subtitle">240 personnes · 13 générations · v63</p>
 <div class="legend legend-light" id="legend">
 <span class="legend-item"><span class="swatch swatch-root"></span> ★ Moi</span>
 <span class="legend-item"><span class="swatch swatch-found"></span> Trouvée en ligne</span>
@@ -1040,13 +1040,13 @@
     // v60 : Henri puis Georges/Catherine Gerold, juste à droite de Philippine
     // (rangée 6 : Philippine est la carte la plus à droite des directs, l'espace est libre ;
     //  évite le bus de ~2 000 px que l'ancrage collatéral leur réservait à gauche)
-    CX['henri-gerold-1865'] = CX['philippine-gerold'] + nw('philippine-gerold') / 2 + SGAP + nw('henri-gerold-1865') / 2;
-    CX['georges-gerold-1849'] = CX['henri-gerold-1865'] + nw('henri-gerold-1865') / 2 + SGAP + nw('georges-gerold-1849') / 2;
+    CX['henri-gerold-1865'] = CX['philippine-gerold'] + nw('philippine-gerold') / 2 + 14 + nw('henri-gerold-1865') / 2;
+    CX['georges-gerold-1849'] = CX['henri-gerold-1865'] + nw('henri-gerold-1865') / 2 + 14 + nw('georges-gerold-1849') / 2;
     CX['catherine-scholler'] = CX['georges-gerold-1849'] + nw('georges-gerold-1849') / 2 + 14 + nw('catherine-scholler') / 2;
-    CX['marguerite-gerold-1858'] = CX['catherine-scholler'] + nw('catherine-scholler') / 2 + SGAP + nw('marguerite-gerold-1858') / 2;
-    CX['jacques-gerold-1852'] = CX['marguerite-gerold-1858'] + nw('marguerite-gerold-1858') / 2 + SGAP + nw('jacques-gerold-1852') / 2;
-    CX['auguste-gerold'] = CX['jacques-gerold-1852'] + nw('jacques-gerold-1852') / 2 + SGAP + nw('auguste-gerold') / 2;
-    CX['jeannette-nanette-gerold'] = CX['auguste-gerold'] + nw('auguste-gerold') / 2 + SGAP + nw('jeannette-nanette-gerold') / 2;
+    CX['marguerite-gerold-1858'] = CX['catherine-scholler'] + nw('catherine-scholler') / 2 + 14 + nw('marguerite-gerold-1858') / 2;
+    CX['jacques-gerold-1852'] = CX['marguerite-gerold-1858'] + nw('marguerite-gerold-1858') / 2 + 14 + nw('jacques-gerold-1852') / 2;
+    CX['auguste-gerold'] = CX['jacques-gerold-1852'] + nw('jacques-gerold-1852') / 2 + 14 + nw('auguste-gerold') / 2;
+    CX['jeannette-nanette-gerold'] = CX['auguste-gerold'] + nw('auguste-gerold') / 2 + 14 + nw('jeannette-nanette-gerold') / 2;
     // apply: position groups (and couple gaps) from node centres
     inv.querySelectorAll('.grp').forEach(g => {
       const ns = [...g.querySelectorAll('.node')];
