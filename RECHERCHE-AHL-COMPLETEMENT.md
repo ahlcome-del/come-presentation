@@ -2652,3 +2652,48 @@ dessiner ces filiations fausserait les générations. Décision : alerte ⚠️ 
 de Jean de Rixensart et Jean-Baptiste, aucun `PAR` ajouté.
 
 Sauvegarde v89 : `/tmp/arbre-v89-backup.html` (= commit `4cfa951`).
+
+## §78 — v91 : les « rares » des générations proches (565 pers., 32 gén.)
+
+Recherche d'ancêtres à vie documentée exceptionnelle dans les générations 1–17
+(registres et matricules riches : probabilité bien supérieure aux générations
+profondes). Aucun saint ancêtre trouvé ; en revanche plusieurs faits rares déjà
+présents dans des fiches, confirmés et précisés ici.
+
+### Confirmé et enrichi (Ass. du fort de Queuleu, fort-queuleu.com)
+
+- **Jacques Ahl (1913, gen. 4, Sosa 8)** — ★ nouvellement « notable » : boulanger à
+  Amnéville, résistant du groupe « Mario » (parti communiste mosellan, créé par
+  Jean Burger). Arrêté le 25/01/1944, fort de Queuleu (cellule 10, n° 464),
+  transféré le 21/04/1944 au Struthof (n° 11956, annexe d'Iffezheim), Dachau le
+  06/09/1944 (n° 103885 ; travaux pour la SS), libéré le 29/04/1945. Sources :
+  Burger (1965/1985), Neveu (2015), ITS, base Steegmann. Le filtre « notables »
+  est étendu à `officier|resistant|deporte` : **Mathias Collin (gen. 9, 1750)**
+  « ancien officier invalide » devient lui aussi notable (régiment et parents
+  toujours inconnus malgré une relance Geneanet infructueuse).
+
+### Corrigé
+
+- **Jacques Ahl (1877, gen. 5)** : la mention « mennonites exemptés du service
+  combattant en 1914-1918 » était un raccourci inexact. Rédaction corrigée :
+  communautés anabaptistes d'Alsace-Moselle héritières du compromis de 1793
+  (service sans port d'armes), exemption refusée par Napoléon en 1812, et en
+  1914-1918 la plupart des anabaptistes mobilisés comme les autres (étude Cairn
+  des patronymes mennonites). Parcours individuel toujours à lire sur la fiche
+  matricule AD57 (classe 1897).
+
+### Piste notée en fiche (lien non établi)
+
+- **Anna Maria Gerber (gen. 9)** : les Gerber figurent parmi les familles
+  anabaptistes/mennonites du Climont (Urbeis, val de Villé) au XIXe s. (C. Gerome,
+  Ann. Soc. hist. du val de Villé) — rattachement direct à établir avant toute
+  affirmation.
+
+Déjà documentés dans l'arbre (rappel) : Ernest Jessel tué en sept. 1914 (IR 117,
+monument de Dieffenbach-au-Val) ; Albert Mohrbach « Français par voie de
+réclamation » après 1918 ; maires anciens (Viox Metzger à Sarre-Union, Veit
+Bircker « maître des grandes œuvres » maire de Siewiller 1684-1690, Jean Vautrin
+meunier).
+
+Audits Chromium : 565 nœuds, 0 chevauchement, `PAGEERRORS []`, notables = 35.
+Sauvegarde v90 : `/tmp/arbre-v90-backup.html` (= commit `20499d4`).
