@@ -291,3 +291,25 @@ L'utilisateur confirme : sur Archives67, il n'y a **pas d'autre volume de mariag
 4. **3 E 274/1 (1671-1685)** en dernier : baptême possible d'Eva Maria si sa date tertiaire « ~1670 » est en fait 1671+, et origines de la famille Aal à Berg.
 
 **Replis bibliographiques si les registres protestants en ligne s'avèrent lacunaires sur la période (1686-1714, entre 274/1 et 274/2) :** tables de mariages protestants Berg‑Thal de J.-P. Kaminske (CGA IDF 1037 J) ; reconstitutions de familles de Lorentzen (1671-1943) et de Berg‑Thal (1698-1942) ; relevés Geneanet Premium CG Alsace n°330753 et n°330819 (§5).
+
+## 24. Berg protestant — Hochzeitsbuch (0098NUM02900020) : page de titre lue, annotation décisive en haut (26/12/2026)
+
+L'utilisateur a ouvert le **registre de mariages protestant de Berg** (FRAD067_0098NUM02900020_001) et signale l'annotation au début, en haut de la page de titre. Lecture (zoom) :
+
+**Titre (encre, main de 1713) :** « *Hochzeits Buch zur Pfarre Berg und Thal und derselben eingepfarrten Orten als Mackweiler Rexingen und Eßweiler gehörig, Angefangen d 15 Jan: 1713. Von Johanne Josia Meßerero p.t. P.L.* » — tampon « Ev. luth. Landeskirche des Elsass, Pfarrei BERG, UNT.-ELS ». Le livre de mariages de Berg‑Thal ne commence donc que le **15/01/1713**.
+
+**Annotation au crayon, en haut de la page (2 colonnes, écriture du XXe s. [partiellement masquée par le titre]) :**
+- à gauche : « **1698-1704 … von Lorentzen bedient** » puis « … wurde[n] cathol[isch] bedient [?] » ;
+- à droite : « **Nota: Die Hochzeiten Berg, Thal, Rexingen in den Jahren 1704-1712, sind im älteren Drulinger Kirchenprotokoll pag. 107 verzeichnet** » (les mariages de Berg, Thal et Rexingen des années 1704-1712 sont inscrits dans l'ancien livre d'église de Drulingen, page 107).
+
+**En bas de page** (crayon) : « Mackweiler: 1713-1716 Filial von Berg ; 1715-1764 [?] Bütten [?] ; 1765-1881 Berg ; 1881 ff. Diemeringen ; ab 1845 [?]… » (rattachements successifs de Mackweiler).
+
+**Conséquences directes pour nos cibles :**
+- **Mariage du 27/11/1708 (Anna Elisabetha Aal × Nickel Heckel, « à Berg »)** : il tombe dans la fenêtre **1704-1712 → ancien Kirchenprotokoll de Drulingen, p. 107** (registre protestant de Drulingen ; la pagination écrite « pag. 107 » peut différer du numéro de scan — télécharger large autour de la p. 107, ou le registre entier s'il est petit).
+- **1698-1704 « von Lorentzen bedient »** : les mariages de Berg de ces années relèvent du registre protestant de Lorentzen (3 E 274/2, baptêmes 1698-1715 — à vérifier si des mariages y sont intercalés) ; c'est aussi la fenêtre possible d'un mariage Anstett × Eva Maria si sa date tertiaire « ~1691 » est erronée.
+- Le Hochzeitsbuch de Berg (dès le 15/01/1713) reste utile : mariages des enfants Aal dès 1713 (relevé n°330819 ?), mentions de parents.
+
+**Suite demandée, par priorité :**
+1. **Drulingen protestant** : ouvrir l'ancien livre d'église sur Archives67 (commune Drulingen > paroisse protestante) et télécharger les pages autour de la **p. 107 écrite** (marge large, ex. scans ~90-130, à ajuster selon la pagination) — cible 27/11/1708.
+2. **Berg Hochzeitsbuch 0098NUM02900020** : continuer dès la page 2 (mariages dès 1713).
+3. **Lorentzen protestant 3 E 274/2** (baptêmes 1698-1715) : baptêmes Aal à Berg/Thal jusqu'en 1704.
