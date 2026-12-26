@@ -2189,3 +2189,21 @@ Leçon v80 : le placement collatéral historique (`rowRight + SGAP`) était la c
 dominante des lignes géantes — une relaxation par blocs rigides avec ancres
 pondérées la résorbe mieux que des déplacements ponctuels ; les `sideBus`
 mono-enfant restent l'outil de raccord le plus sûr en rangée serrée.
+
+---
+
+## §66 — v81 : toutes les lignes de liaison en traits pleins
+
+À la demande de l'utilisateur, l'ensemble des connecteurs pointillés de l'arbre
+deviennent des lignes pleines. Les pointillés ne provenaient que de deux règles
+CSS : `.inv .links path.side` (raccords descendants `sideBus`, tirets 5/5, gris
+`#a9a295`) et `.inv .links .ref-link-line` (liens de référence, tirets 3/5, vert
+`#3d5a45`). Le `stroke-dasharray` est retiré des deux règles ; couleurs et
+épaisseurs inchangées. Les bordures pointillées des cartes elles-mêmes (code de
+statut « trouvée en ligne / probable ») ne sont pas des lignes de liaison et sont
+conservées. Aucun `dasharray` ne subsiste dans le fichier.
+
+Contrôle Chromium : 479 nœuds, **0 chevauchement**, **0 extrémité flottante**,
+**0 carte jamais touchée**, `PAGEERRORS []`, SVG 948 chemins (géométrie inchangée,
+rendu CSS seul modifié). Sauvegarde v80 : `/tmp/arbre-v80-backup.html`
+(= commit `dfb590a`).
