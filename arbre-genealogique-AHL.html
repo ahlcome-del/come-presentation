@@ -610,7 +610,7 @@
 <body>
 <header id="siteHeader">
 <h1>Arbre généalogique — Branche paternelle AHL</h1>
-<p class="subtitle">348 personnes · 14 générations · v73</p>
+<p class="subtitle">348 personnes · 14 générations · v74</p>
 <div class="legend legend-light" id="legend">
 <span class="legend-item"><span class="swatch swatch-root"></span> ★ Moi</span>
 <span class="legend-item"><span class="swatch swatch-found"></span> Trouvée en ligne</span>
@@ -652,6 +652,7 @@
 <option value="probable">Probable</option>
 <option value="mention">Citée (fratrie)</option>
 <option value="fall">Mort pour la France 1914-1918</option>
+<option value="notable">Notables (maire, bourgeois, noble…)</option>
 </select></label>
 <button type="button" id="filterReset">Réinitialiser</button>
 <button type="button" id="goMatch" title="Centrer l'arbre sur le résultat suivant (ou touche Entrée dans la recherche)">Résultat suivant</button>
@@ -2257,6 +2258,17 @@
       if (crit === 'probable') return !!node.querySelector('.badge-probable');
       if (crit === 'mention') return node.classList.contains('mention');
       if (crit === 'fall') return !!node.querySelector('.badge-fall');
+      /* v74 : « notables » = fonction ou dignité civique/seigneuriale portée
+         par la personne elle-même, lue dans son badge profession (.occ) :
+         maire, bourgmestre, bourgeois, noble, seigneur, bailli, échevin,
+         notable. Le texte libre est volontairement exclu : plusieurs cartes
+         mentionnent un parent ou un témoin maire (ex. le père de la carte)
+         sans que la personne elle-même le soit. */
+      if (crit === 'notable') {
+        var o = node.querySelector('.occ');
+        if (!o) return false;
+        return /\b(maire|bourgmestre|bourgeois|noble|seigneur|bailli|echevin|notable)\b/.test(norm(o.textContent));
+      }
       return true;
     }
     /* v64 : la recherche ne porte que sur le nom/prénom de la carte (.name),

@@ -1758,3 +1758,46 @@ Anne Marie Braun ; Jean Georges Lehmann → Jonas × Odile ;
 Sébastien Pfeiffer et Jean Pierre Vautrin (longues buses) — les
 pointillés descendent désormais jusqu'aux barres de mariage.
 `node --check` ×3 OK, sous-titre « · v73 ».
+
+---
+
+## 59. Filtre « Notables » v74 : maire, bourgeois, noble… en un clic (26/12/2026, v74)
+
+Demande utilisateur : « rajoute un filtre personnes importantes
+type maire, bourgeois ou noble ». Ajout d'une option au menu
+**Critère** existant (`#filterCrit`) : « Notables (maire,
+bourgeois, noble…) », valeur `notable`, combinable comme les
+autres critères avec Famille/branche, Profession et la recherche
+textuelle (logique AND existante, compteur « N carte(s) sur 348 »
+et boutons Résultat suivant/réinitialiser inchangés).
+
+Critère `critOk(n, 'notable')` : la personne elle-même doit porter
+la fonction dans son badge profession (`.occ`), pour l'un des
+mots-clés (texte normalisé sans accents, bornes de mots) : maire,
+bourgmestre, bourgeois, noble, seigneur, bailli, échevin, notable.
+Le texte libre (`.details`/`.fact`) est volontairement exclu :
+recensement préalable — 4 cartes mentionnent un maire parent ou
+témoin sans l'être elles-mêmes (Chrétien Scholler : témoin Jean
+Untereiner, maire de Siewiller, à son mariage ; Anne Marguerite
+Bleichner et Jean Georges Bleichner (1735) : leur fils/frère Jean
+Georges (1769–1855), maire de Siewiller ; Anne Odile Kurtz : son
+père Jean Pierre Kurtz, maire de Butten) — elles sont correctement
+exclues du filtre.
+
+Résultat testé en Chromium réel (sélection du critère puis
+lecture des cartes `match`) : **8 cartes** — Viox Metzger (maire
+de Sarre-Union), Martin Pierre Metzger (maire de Sarre-Union en
+1645), Nicolas Dintinger (maire de Mackwiller, Berg et Thal),
+Simon Dintinger (maire de Berg 1667–1681, puis de Thal),
+Durst Ursinus Leyenberger (bourgeois de Kirrberg et Rauwiller),
+Jacques Balliet (échevin de justice), Jean Pierre Kurtz (maire
+de Butten), Georges Jacques Pfeiffer (maire de Veckersviller).
+Aucun « noble » dans l'arbre à ce jour (mot-clé conservé pour les
+cartes futures). Réinitialiser efface le critère (0 grisée).
+0 erreur console. `node --check` ×3 OK, sous-titre « · v74 ».
+
+Piste notée au passage (non intégrée, identité à prouver par une
+fiche) : **Jean Georges Bleichner (1769–1855), maire de
+Siewiller**, cité sur les cartes de son père Jean Georges
+Bleichner (1735) et de sa sœur Anne Marguerite — candidat à une
+carte propre s'il est retrouvé en ligne.
