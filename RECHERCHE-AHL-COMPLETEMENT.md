@@ -2527,3 +2527,51 @@ Juppleu/Bolland) avec titres, terres, lieux de naissance/mort connus, faits marq
 (croisades, Bouvines, régences, prisonnier de Saint Louis), tableau récapitulatif et
 limites (prénoms inconnus, écart Baudouin, tradition Glymes/Cordeken, dates variables).
 Aucun changement à l'arbre dans ce §74.
+
+---
+
+## §75 — v88 : Philippe de Souabe, Irène Ange, Barberousse et Isaac II ajoutés + Louis VI le Gros (gén. 30-32)
+
+Questions de l'utilisateur : « t'as mis tout ça dans l'arbre ? » (la parenté Souabe/
+Byzance expliquée au tour précédent n'était que dans le texte de la carte de Marie
+de Souabe, sans les cartes elles-mêmes) et « tu peux mettre Louis VI le Gros ? ».
+
+### Nouvelles cartes (12 nœuds ; 543 → 555 personnes, 29 → 32 générations)
+
+- **Ligne Souabe/Byzance** : **Philippe de Souabe** (1177-1208, duc de Souabe,
+  élu roi des Romains en 1198 face à Othon IV, assassiné à Bamberg, jamais couronné
+  empereur) × **Irène Ange** (ca 1181-1208, née à Constantinople, fille d'Isaac II,
+  veuve de Roger III de Sicile, mariée en mai 1197) — parents de Marie de Souabe
+  (gén. 28). **Frédéric Iᵉʳ Barberousse** × **Béatrice Iʳᵉ de Bourgogne** (héritière
+  de Renaud III) et **Isaac II Ange**, empereur byzantin, × première épouse au nom
+  non établi (dite Comnène ou Paléologue selon les sources) — grands-parents (gén. 29).
+  Sources : Wikipédia « Philippe de Souabe », Wikimonde « Irène Ange ».
+- **Ligne capétienne de Dreux** : **Robert Iᵉʳ de Dreux « le Grand »** (ca 1123-1188,
+  apanage de Dreux en 1137, Braine par son mariage de 1152 avec **Agnès de Baudement**
+  1130-1204 ; 2ᵉ croisade, siège de Damas) — parents de Robert II (gén. 30) ;
+  **Louis VI le Gros** (1081-1137, roi des Francs 1108-1137, lutte contre les seigneurs
+  pillards d'Île-de-France, conseiller Suger) × **Adélaïde de Savoie** (ca 1100-1154,
+  fille d'Humbert II de Savoie × Gisèle de Bourgogne ; m. 1115) — parents de Robert Iᵉʳ
+  (gén. 31) ; **Philippe Iᵉʳ de France** (1052-1108) × **Berthe de Hollande**
+  (ca 1055-1094) — parents de Louis VI (gén. 32). Sources : Wikipédia (« Robert Iᵉʳ
+  de Dreux », « Agnès de Baudement », « Louis VI le Gros »), Universalis.
+
+Fiches de Marie de Souabe (parents précisés : Barberousse et Isaac II) et de Robert II
+de Dreux (Louis VI nommé comme grand-père) complétées. Placement : pins CX (Souabe
+gén. 28 alignée à gauche sur la gén. 27 ; Barberousse/Byzance gén. 29 à droite de la
+gén. 29 existante ; colonne Dreux/Capet alignée en CX 22177/22406 aux générations
+30-32), 6 `sideBus` nouveaux. Contrôle Chromium : 555 nœuds, rangées 1–32,
+**0 chevauchement**, **0 trait traversant**, **0 extrémité flottante**,
+**0 carte jamais touchée**, `PAGEERRORS []`, SVG 1074 → 1098 chemins. PAR 303 → 309.
+Sauvegarde v87 : `/tmp/arbre-v87-backup.html` (= commit `93b9afe`).
+
+### Pistes suivantes (§76+)
+
+- Gén. 33 capétienne : Henri Iᵉʳ de France × Anne de Kiev (parents de Philippe Iᵉʳ) ;
+  parents de Berthe de Hollande (Florent Iᵉʳ de Hollande × Gertrude de Saxe) ;
+  parents d'Adélaïde de Savoie déjà connus en époux (Humbert II × Gisèle de Bourgogne,
+  gén. 32 de la branche Dreux).
+- Branche Souabe : Frédéric II de Souabe × Judith de Bavière (parents de Barberousse,
+  gén. 30) ; parents de Béatrice de Bourgogne (Renaud III × Agathe de Lorraine) ;
+  parents d'Isaac II (Andronic Doukas Ange × Euphrosyne Kastamonitissa, à vérifier).
+- Racines capétiennes ultimes : Hugues Capet serait en génération 36 par cette ligne.
