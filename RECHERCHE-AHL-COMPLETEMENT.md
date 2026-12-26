@@ -637,3 +637,72 @@ Total estimé : **≈8 h** de travail effectif, découpé en phases committables
 - **Phase 5.1 MdH** : nouvelle piste Archives nationales (SLV) — listes communales
   « Morts pour la France » par commune (Moselle), avec nom/prénoms/naissance/unité/décès :
   la liste de **Talange** trancherait Louis Mohrbach. À consigner en phase 8 (navigateur).
+
+---
+
+## 31. Journal du programme §29 — bloc 2 (25/12/2026, v48)
+
+### Phase 1.5 — Robert et Lucie recoupés INSEE (liens panneaux v48)
+
+- **Robert Mohrbach** : MOHRBACH Robert Emile Louis, né 07/03/1914 à Talange,
+  †07/02/1977 à Marange-Silvange, **acte n°11** (matchID, permalien
+  `deces.matchid.io/id/tPJnsXYYwam9`) — identique à la carte.
+- **Lucie Untereiner** : UNTEREINER Lucie Antoinette, née 12/02/1916 à Siewiller,
+  †16/12/2014 à Maizières-lès-Metz, **acte n°69** (permalien `.../id/VO65h6nqOeLq`).
+  Homonyme écartée : une autre Lucie Untereiner (Veckersviller 1925-1980), résultat n°1.
+
+### Phase 4 — Saga : l'entrée 1379 lue, ce n'est pas Philippine
+
+**Entrée 1379 (Yumpu p.387)** : « GEROLD Josephine, fe de G. Georges, Laboureur, et
+SCHOLLER Catherine, °17.03.1894 Siewiller, +/inh 14/17.02.1981 Phalsbourg/Siewiller,
+Décédée à l'Hôpital de Phalsbourg. X 13.11.1931 Siewiller UNTEREINER Alphonse Anthon,
+Cultivateur, fs de U. Georges, Epicier, et DIVINE Catherine. Ce couple a eu une fille
+Irène-Marie-Louise. »
+Donc : 1379 = **Josephine Gerold (1894-1981)**, cousine de Philippine, pas Philippine
+elle-même. Entrée 1056 (p.341) : ce même Alphonse ×1 NICOLA Lucie (1919, †1930),
+×2 GEROLD Josephine (1931) — concordant.
+
+**Fratrie d'Henri élargie par les entrées 1053-1056 (p.341)** : Laurent Georges
+(°1866), Albert (°1874), Maria Anna (°1883), Alphonse (°1886) — tous « fs/fe de
+U. Georges, Epicier, et DIVINE Catherine » ; puis Henri (1057) et Marie Anne (1058)
+de « Georges Victor, Maçon, et GEROLD Philippina », Victorine (1059) de JUNKER Marie.
+**Question ouverte** : « Georges Epicier » (époux Divine) = « Georges Victor » (époux
+Philippina puis Junker) ? Professions et épouses diffèrent ; enchaînement chronologique
+compatible avec un même homme remarié, non prouvé — **ne pas fusionner** sans acte.
+La fin de l'entrée 1056 / début p.342 (« Quatre Enfants du 1er mariage et une fille du
+second mariage ») plaiderait pour un Georges unique à mariages successifs — à vérifier.
+
+**Filiation de Philippine Gérold : toujours inconnue.** Entrées GEROLD candidates
+(index p.393) : 250, 423, 505, 506, 536, 746, 1004, 1148, 1150, 1228 (+ GUEROLDE
+281, 534-536). Méthode phase 4 (suite) : localiser leurs pages via les listes de
+prévisualisations Yumpu (morceaux 6-8), lire les entrées — un « fe de G. … » de
+génération ~1860 désignerait ses parents.
+
+### Phase 3 — Cimetières : tombes Ahl candidates à Amnéville
+
+Collection Amnéville-les-Thermes (15444, 909 tombes), recherche intra-collection :
+- **AHL Anne, période indexée 1881-1966** (vue 14053843) et **AHL Jacques, 1877-1958**
+  (vue 14061995) : candidats très probables pour Anne Engelmann (née 1881) et
+  Jacques Ahl (1877), mais **écarts** avec les cartes (†02/01/1953 et « † vers 1960 »).
+  Liens au zoom navigateur ajoutés aux panneaux avec mention d'écart (v48) ; les dates
+  des cartes **ne sont pas modifiées** tant que la pierre n'est pas lue. Photos non
+  récupérées par recherche d'images (2 requêtes : résultats génériques ; scratch supprimé, §21).
+- COLLIN à Amnéville : un seul relevé « THIRY-COLLIN » (vue 14062071), non rattaché ;
+  Joseph Collin / Sophie Jessel : **0 résultat** dans la collection (non indexés).
+  Recherches globales : JESSEL Sophie = 1 résultat (Rorschwihr, autre personne) ;
+  COLLIN Sophie = 5 résultats (aucun des nôtres).
+- Marange-Silvange (collection 30166) : Anne Collin, Jacques Ahl, Robert Mohrbach =
+  **0 résultat** (non indexés dans la collection).
+
+### Phase 5.1 — Correction SLV
+
+Les listes communales « Morts pour la France » des Archives nationales pour la
+Moselle (et Bas-Rhin/Haut-Rhin, départements annexés) sont, selon l'aide AN,
+« **extrêmement réduites, voire inexistantes** ». La piste SLV pour Talange est donc
+secondaire (un essai « Morts pour la France Moselle » reste possible) ; **MdH reste
+la voie principale** pour Louis/Louise Mohrbach.
+
+### Phase 2 — Fonds Geneanet
+
+Toujours en échec le 25/12 (en. COLLIN Anne, BAILLOT Marie Louise). À retenter à
+un autre créneau + navigation gw.geneanet.org (arbre jeannellep) — phase 2 suite.
