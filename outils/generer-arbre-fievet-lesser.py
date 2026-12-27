@@ -3269,6 +3269,92 @@ add("mere-inconnue-genty", 11, "desoudin", "Mère inconnue de Jeanne Genty",
     cls="mention",
     pdoc=doc("genty","jeanne"))
 
+# ---------- §129 : bandeaux amont §121 (Jolicor, Guyon, Raulet, Boni) — génération 12 ----------
+add("jean-jolicor-ancien-pere", 12, "etienne", "Jean Jolicor",
+    "Décaïeul (père de Jean Jolicor (†avant 1705))",
+    "Avant 1665 · Époux de Jeanne Vyard",
+    facts=["Fiche propre de Jean Jolicor (mort avant 1705, épouse Jeanne Louvent le 03/11/1665 à Neuville-en-Verdunois) : section Parents lue §129. Jean Jolicor (mort avant 1705) épouse Jeanne Louvent le 03/11/1665 à Neuville-en-Verdunois ; père de François Jolicor (possiblement 1690 – avant 1733 Saint-Mihiel). Père et fils homonymes distingués par leurs dates de décès. Source : arbre jacquesmarly (vérifié fiche par fiche §129)."],
+    pdoc=doc("jolicor","jean"))
+add("jeanne-vyard", 12, "etienne", "Jeanne Vyard",
+    "Décaïeule (mère de Jean Jolicor (†avant 1705))",
+    "Épouse de Jean Jolicor · Dates inconnues (souche)",
+    facts=["Jean Jolicor (mort avant 1705) épouse Jeanne Louvent le 03/11/1665 à Neuville-en-Verdunois ; père de François Jolicor (possiblement 1690 – avant 1733 Saint-Mihiel). Père et fils homonymes distingués par leurs dates de décès. Source : arbre jacquesmarly (vérifié fiche par fiche §129)."],
+    pdoc=doc("jolicor","jean"))
+add("francois-louvent", 12, "etienne", "François Louvent",
+    "Décaïeul (père de Jeanne Louvent)",
+    "Avant 1665 · Époux de Marie Hacquin",
+    facts=["Fiche propre de Jeanne Louvent (épouse Jean Jolicor le 03/11/1665) : section Parents lue §129. Jeanne Louvent épouse Jean Jolicor le 03/11/1665 à Neuville-en-Verdunois ; mère de François Jolicor (possiblement 1690). Source : arbre jacquesmarly (vérifié fiche par fiche §129)."],
+    pdoc=doc("louvent","jeanne"))
+add("marie-hacquin", 12, "etienne", "Marie Hacquin",
+    "Décaïeule (mère de Jeanne Louvent)",
+    "Épouse de François Louvent · Dates inconnues (souche)",
+    facts=["Jeanne Louvent épouse Jean Jolicor le 03/11/1665 à Neuville-en-Verdunois ; mère de François Jolicor (possiblement 1690). Source : arbre jacquesmarly (vérifié fiche par fiche §129)."],
+    pdoc=doc("louvent","jeanne"))
+add("claude-guyon-achain", 12, "hutin", "Claude Guyon",
+    "Décaïeul (père de Edmond Guyon)",
+    "Achain (Moselle) · Époux de Laurence Mage · Dates inconnues (souche)",
+    facts=["Fiche propre d'Edmond Guyon (de Racrange, mort à Achain ; épouse Anne Bonnerose le 24/11/1701 à Morhange) : section Parents lue §129. Edmond Guyon épouse Anne Bonnerose le 24/11/1701 à Morhange ; père de Jean Denis Guyon (12/09/1702 Racrange – 04/07/1756). Source : arbre jacquesmarly (vérifié fiche par fiche §129)."],
+    pdoc=doc("guyon","edmond"))
+add("laurence-mage", 12, "hutin", "Laurence Mage",
+    "Décaïeule (mère de Edmond Guyon)",
+    "Épouse de Claude Guyon · Dates inconnues (souche)",
+    facts=["Edmond Guyon épouse Anne Bonnerose le 24/11/1701 à Morhange ; père de Jean Denis Guyon (12/09/1702 Racrange – 04/07/1756). Source : arbre jacquesmarly (vérifié fiche par fiche §129)."],
+    pdoc=doc("guyon","edmond"))
+add("lambert-bonnerose", 12, "hutin", "Lambert Bonnerose",
+    "Décaïeul (père de Anne Bonnerose)",
+    "Rode-Morhange (Moselle) – 02/02/1705 Rode-Morhange · Époux de Julienne Suisse",
+    facts=["Fiche propre d'Anne Bonnerose (01/04/1679 Morhange) : section Parents lue §129. Anne Bonnerose (01/04/1679 Morhange) épouse Edmond Guyon le 24/11/1701 à Morhange ; mère de Jean Denis Guyon (1702). Source : arbre jacquesmarly (vérifié fiche par fiche §129)."],
+    pdoc=doc("bonnerose","anne"))
+add("julienne-suisse-schweizer", 12, "hutin", "Julienne Suisse (Schweizer)",
+    "Décaïeule (mère de Anne Bonnerose)",
+    "Rode-Morhange – 13/12/1707 Rode-Morhange · Épouse de Lambert Bonnerose",
+    facts=["Nom porté « Suisse, Schweizer » sur la fiche : double graphie conservée. Homonymie écartée : Julienne Suisse de Morhange ≠ les occurrences AHL du mot « Suisse » (pays), aucun lien posé. Anne Bonnerose (01/04/1679 Morhange) épouse Edmond Guyon le 24/11/1701 à Morhange ; mère de Jean Denis Guyon (1702). Source : arbre jacquesmarly (vérifié fiche par fiche §129)."],
+    pdoc=doc("bonnerose","anne"))
+add("francois-raulet-pere-1665", 12, "raulet", "François Raulet",
+    "Décaïeul (père de François Raulet (vers 1665))",
+    "Mort en 1705 Courouvre (Meuse) · Époux de Claudine Colot",
+    facts=["Fiche propre de François Raulet (vers 1665 Courouvre – 06/09/1728 Courouvre), occurrence 3 (celle de l'arbre, épouse Marguerite Bisart) : section Parents lue §129 — les occurrences 0 (≠1734), 1 (≠1770) et 2 (≠1768) sont des homonymes postérieurs écartés. ANOMALIE mineure : la fiche ne porte qu'une date pour le père (20/10/1705 à Courouvre), lue comme décès — à confirmer sur l'acte. François Raulet (vers 1665 – 06/09/1728 Courouvre) épouse Marguerite Bisart ; père de Jean Raulet « le buraud » (19/04/1707 Courouvre – 23/08/1780 Longchamps-sur-Aire). Père et fils homonymes distingués par leurs dates. Source : arbre jacquesmarly (vérifié fiche par fiche §129)."],
+    pdoc=doc("raulet","francois",3))
+add("claudine-colot", 12, "raulet", "Claudine Colot",
+    "Décaïeule (mère de François Raulet (vers 1665))",
+    "Avant 1700 · Épouse de François Raulet",
+    facts=["François Raulet (vers 1665 – 06/09/1728 Courouvre) épouse Marguerite Bisart ; père de Jean Raulet « le buraud » (19/04/1707 Courouvre – 23/08/1780 Longchamps-sur-Aire). Père et fils homonymes distingués par leurs dates. Source : arbre jacquesmarly (vérifié fiche par fiche §129)."],
+    pdoc=doc("raulet","francois",3))
+add("pere-inconnu-bisart", 12, "raulet", "Père inconnu de Marguerite Bisart",
+    "Décaïeul (père de Marguerite Bisart)",
+    "Père de Marguerite Bisart · Identité inconnue (souche)",
+    facts=["Marguerite Bisart (sans dates affichées) épouse François Raulet (vers 1665 – 1728) ; mère de Jean Raulet (1707) — sa fiche propre n'affiche ni dates ni parents : souches des deux côtés, cartes « mention » insérées (aucune section Parents). Source : arbre jacquesmarly (vérifié fiche par fiche §129)."],
+    cls="mention",
+    pdoc=doc("bisart","marguerite"))
+add("mere-inconnue-bisart", 12, "raulet", "Mère inconnue de Marguerite Bisart",
+    "Décaïeule (mère de Marguerite Bisart)",
+    "Mère de Marguerite Bisart · Dates inconnues (souche)",
+    facts=["Marguerite Bisart (sans dates affichées) épouse François Raulet (vers 1665 – 1728) ; mère de Jean Raulet (1707) — sa fiche propre n'affiche ni dates ni parents : souches des deux côtés, cartes « mention » insérées (aucune section Parents). Source : arbre jacquesmarly (vérifié fiche par fiche §129)."],
+    cls="mention",
+    pdoc=doc("bisart","marguerite"))
+add("etienne-bony-1680", 12, "jeandrot", "Étienne Bony",
+    "Décaïeul (père de Gilbert Boni)",
+    "vers 1680 – 17/04/1747 Saint-Julien-Près-Herment (Puy-de-Dôme) · Époux de Catherine Ramade",
+    facts=["Fiche propre de Gilbert Boni (vers 1710 Saint-Julien-Puy-Lavèze, laboureur) : section Parents lue §129. Graphies Boni (père de Françoise Bonys) / Bony (grand-père) conservées telles que portées. Gilbert Boni (vers 1710) épouse Marie Gendraud (vers 1708 – 24/03/1784) ; père de Françoise Bonys (11/04/1747 Saint-Julien-Près-Herment). Source : arbre jacquesmarly (vérifié fiche par fiche §129)."],
+    pdoc=doc("boni","gilbert"))
+add("catherine-ramade", 12, "jeandrot", "Catherine Ramade",
+    "Décaïeule (mère de Gilbert Boni)",
+    "vers 1668 – 21/03/1743 Saint-Julien-Près-Herment · Épouse d'Étienne Bony",
+    facts=["Gilbert Boni (vers 1710) épouse Marie Gendraud (vers 1708 – 24/03/1784) ; père de Françoise Bonys (11/04/1747 Saint-Julien-Près-Herment). Source : arbre jacquesmarly (vérifié fiche par fiche §129)."],
+    pdoc=doc("boni","gilbert"))
+add("pere-inconnu-gendraud", 12, "jeandrot", "Père inconnu de Marie Gendraud",
+    "Décaïeul (père de Marie Gendraud)",
+    "Père de Marie Gendraud (vers 1708) · Identité inconnue (souche)",
+    facts=["Marie Gendraud (vers 1708 Saint-Julien-Puy-Lavèze – 24/03/1784) épouse Gilbert Boni ; mère de Françoise Bonys (1747) — sa fiche propre n'a pas été isolée (occurrences Marie Gendraud 0 à 4 = homonymes descendantes écartées : marraine sans dates, °1849, °1740 × Bellot, v.1740 × Descourt, °1770) : parents non lus, souches des deux côtés, cartes « mention » insérées. Attention : le Gilbert Gendraud « Hotec » (v.1710 – 1785) des bandeaux voisins est un homonyme, aucune parenté posée. Source : arbre jacquesmarly (vérifié fiche par fiche §129)."],
+    cls="mention",
+    pdoc=doc("boni","gilbert"))
+add("mere-inconnue-gendraud", 12, "jeandrot", "Mère inconnue de Marie Gendraud",
+    "Décaïeule (mère de Marie Gendraud)",
+    "Mère de Marie Gendraud (vers 1708) · Dates inconnues (souche)",
+    facts=["Marie Gendraud (vers 1708 Saint-Julien-Puy-Lavèze – 24/03/1784) épouse Gilbert Boni ; mère de Françoise Bonys (1747) — sa fiche propre n'a pas été isolée (occurrences Marie Gendraud 0 à 4 = homonymes descendantes écartées : marraine sans dates, °1849, °1740 × Bellot, v.1740 × Descourt, °1770) : parents non lus, souches des deux côtés, cartes « mention » insérées. Attention : le Gilbert Gendraud « Hotec » (v.1710 – 1785) des bandeaux voisins est un homonyme, aucune parenté posée. Source : arbre jacquesmarly (vérifié fiche par fiche §129)."],
+    cls="mention",
+    pdoc=doc("boni","gilbert"))
+
 # ---------- Groupes (ordre d'affichage dans chaque rangée) ----------
 # (id groupe, génération, [membres]) ; couple = [père, mère]
 GROUPS = [
@@ -3579,6 +3665,14 @@ GROUPS = [
     ("g11-s128-8", 11, ["pere-inconnu-chassagne", "mere-inconnue-chassagne"]),
     ("g11-s128-9", 11, ["pere-inconnu-ruet", "mere-inconnue-ruet"]),
     ("g11-s128-10", 11, ["pere-inconnu-genty", "mere-inconnue-genty"]),
+    ("g12-s129-1", 12, ["jean-jolicor-ancien-pere", "jeanne-vyard"]),
+    ("g12-s129-2", 12, ["francois-louvent", "marie-hacquin"]),
+    ("g12-s129-3", 12, ["claude-guyon-achain", "laurence-mage"]),
+    ("g12-s129-4", 12, ["lambert-bonnerose", "julienne-suisse-schweizer"]),
+    ("g12-s129-5", 12, ["francois-raulet-pere-1665", "claudine-colot"]),
+    ("g12-s129-6", 12, ["pere-inconnu-bisart", "mere-inconnue-bisart"]),
+    ("g12-s129-7", 12, ["etienne-bony-1680", "catherine-ramade"]),
+    ("g12-s129-8", 12, ["pere-inconnu-gendraud", "mere-inconnue-gendraud"]),
 ]
 
 # Parenté : enfant -> [groupe des parents, père, mère]
@@ -3889,6 +3983,14 @@ PAR = {
     "marie-chassagne": ["g11-s128-8", "pere-inconnu-chassagne", "mere-inconnue-chassagne"],
     "jacques-ruet": ["g11-s128-9", "pere-inconnu-ruet", "mere-inconnue-ruet"],
     "jeanne-genty": ["g11-s128-10", "pere-inconnu-genty", "mere-inconnue-genty"],
+    "jean-jolicor-ancien": ["g12-s129-1", "jean-jolicor-ancien-pere", "jeanne-vyard"],
+    "jeanne-louvent": ["g12-s129-2", "francois-louvent", "marie-hacquin"],
+    "edmond-guyon": ["g12-s129-3", "claude-guyon-achain", "laurence-mage"],
+    "anne-bonnerose": ["g12-s129-4", "lambert-bonnerose", "julienne-suisse-schweizer"],
+    "francois-raulet-1665": ["g12-s129-5", "francois-raulet-pere-1665", "claudine-colot"],
+    "marguerite-bisart": ["g12-s129-6", "pere-inconnu-bisart", "mere-inconnue-bisart"],
+    "gilbert-boni": ["g12-s129-7", "etienne-bony-1680", "catherine-ramade"],
+    "marie-gendraud-1708": ["g12-s129-8", "pere-inconnu-gendraud", "mere-inconnue-gendraud"],
 }
 
 byid = {p["id"]: p for p in P}
