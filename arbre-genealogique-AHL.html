@@ -634,7 +634,7 @@
 <body>
 <header id="siteHeader">
 <h1>Arbre généalogique — Branche paternelle AHL</h1>
-<p class="subtitle">729 personnes · 33 générations · v124</p><p style="font-size:.82rem;margin-top:4px">Lignes des nobles (gén. 25-32) : <span style="color:#7d3c98;font-weight:bold">━ Brabant</span> · <span style="color:#935116;font-weight:bold">━ Souabe/Byzance</span> · <span style="color:#2471a3;font-weight:bold">━ Bourgogne</span> · <span style="color:#b03a2e;font-weight:bold">━ Dreux/Capet</span> · <span style="color:#b9770e;font-weight:bold">━ Glymes</span> · <span style="color:#117a65;font-weight:bold">━ Raulet</span> · <span style="color:#229954;font-weight:bold">━ Juppleu/Bolland</span> · <span style="color:#7d6608;font-weight:bold">━ Herbais</span> · <span style="color:#76448a;font-weight:bold">━ Pamele</span> · <span style="color:#707b7c;font-weight:bold">━ Walhain</span></p>
+<p class="subtitle">729 personnes · 33 générations · v125</p><p style="font-size:.82rem;margin-top:4px">Lignes des nobles (gén. 25-32) : <span style="color:#7d3c98;font-weight:bold">━ Brabant</span> · <span style="color:#935116;font-weight:bold">━ Souabe/Byzance</span> · <span style="color:#2471a3;font-weight:bold">━ Bourgogne</span> · <span style="color:#b03a2e;font-weight:bold">━ Dreux/Capet</span> · <span style="color:#b9770e;font-weight:bold">━ Glymes</span> · <span style="color:#117a65;font-weight:bold">━ Raulet</span> · <span style="color:#229954;font-weight:bold">━ Juppleu/Bolland</span> · <span style="color:#7d6608;font-weight:bold">━ Herbais</span> · <span style="color:#76448a;font-weight:bold">━ Pamele</span> · <span style="color:#707b7c;font-weight:bold">━ Walhain</span></p>
 <div class="legend legend-light" id="legend">
 <span class="legend-item"><span class="swatch swatch-root"></span> ★ Moi</span>
 <span class="legend-item"><span class="swatch swatch-found"></span> Trouvée en ligne</span>
@@ -1584,8 +1584,8 @@
     CX['christina-bieber-wetzstein'] = 2110; // v98 : decale
     CX['stephan-burr-1678'] = 4074; // v98 : decale // v97 : decale a droite pour les couples Schmidt gen.11
     CX['eve-catherine-zupp'] = 4303; // v98 : decale // v97 : decale a droite pour les couples Schmidt gen.11
-    CX['nicolas-origas'] = 6294; // v98 : decale
-    CX['anna-maria-martin'] = 6523; // v98 : decale
+    CX['nicolas-origas'] = 6694; // v125 recentrage // v98 : decale
+    CX['anna-maria-martin'] = 6923; // v125 recentrage // v98 : decale
     CX['andre-zimmermann-1713'] = 7368;
     CX['anne-marie-gall'] = 7597;
     
@@ -1900,8 +1900,8 @@
         // v98 : branche gauche de Rene Ahl — parents gen.10/11 (Collin, Jacquemin, Eulert, Kieffer, Ulrich)
     CX['joseph-collin-1745'] = 4959; CX['marie-anne-jacquemin'] = 5188;
     CX['johann-joseph-eulert'] = 2905; CX['anna-catharina-dintinger'] = 3134;
-    CX['jean-dominique-jacquemin'] = 5100; CX['anne-biegel'] = 5329; // v99 : decale +229 (place pour Collin/Beyer gen.11)
-    CX['mathias-kieffer-1696'] = 5640; CX['christine-kientz'] = 5869;
+    CX['jean-dominique-jacquemin'] = 5100; CX['anne-biegel'] = 5629; // v125 recentrage // v99 : decale +229 (place pour Collin/Beyer gen.11)
+    CX['mathias-kieffer-1696'] = 5940; // v125 recentrage CX['christine-kientz'] = 6169; // v125 recentrage
     CX['barthelemy-ulrich-1715'] = 7920; CX['marie-barbe-witz'] = 8149;
         // v99 : branche gauche de Rene Ahl — Collin/Beyer gen.11, Origas/Martin gen.12-13 (pf1969, jstm1944)
     CX['nicolas-collin-ca1685'] = 4540; CX['marie-madeleine-beyer'] = 4769;
@@ -2248,36 +2248,61 @@
       path('M' + f1(L.x + L.w) + ',' + f1((L.cy + R.cy) / 2) + ' H' + f1(R.x), 'mar', colOf(pr[0]) || colOf(pr[1]) || colDeep(pr[0]) || colDeep(pr[1])); // v100
     });
     // side links (siblings / cousins), lighter dashed
-    function sideBus(ids, stemX, parentRow, col, frac) {
-      if (!col && NOBLECOL[ids[0]]) col = NOBLECOL[ids[0]]; // v89
-      if (!col) { const r0 = ids.find(i => PAR[i]); col = (r0 ? colDeep(PAR[r0][1]) : null) || colDeep(ids[0]) || (r0 ? colDeep(r0) : null); } // v100
-      // ids: side cards in row parentRow-? ; bus in the band below the side cards' row
-      const ps = ids.map(P);
-      const r = rowOf(ids[0]);
-      const bd = band(r);
-      const busY = bd.top + (bd.bot - bd.top) * (frac || 0.62); // v89b
-      ps.forEach(p => path('M' + f1(p.cx) + ',' + f1(p.b) + ' V' + f1(busY), 'side', col));
-      const xs = ps.map(p => p.cx).concat([stemX]);
-      path('M' + f1(Math.min(...xs)) + ',' + f1(busY) + ' H' + f1(Math.max(...xs)), 'side', col);
+    // v125 : les sideBus sont differes puis etages par bande (coloration
+    // d'intervalles) : deux raccords dont les horizontales se chevauchent en x
+    // ne partagent plus le meme busY, sinon leurs rails coincident sur la meme
+    // ligne et les lignees semblent fusionner (plainte lisibilite zone
+    // Origas/Martin/Zimmermann). Les frac explicites (!= 0.50) sont conserves.
+    const busJobs = [];
+    function sideBus(ids, stemX, parentRow, col, frac) { busJobs.push({ ids: ids, stemX: stemX, col: col, frac: frac }); }
+    function flushBus() {
+      const jobs = busJobs.map(j => {
+        let col = j.col;
+        if (!col && NOBLECOL[j.ids[0]]) col = NOBLECOL[j.ids[0]]; // v89
+        if (!col) { const r0 = j.ids.find(i => PAR[i]); col = (r0 ? colDeep(PAR[r0][1]) : null) || colDeep(j.ids[0]) || (r0 ? colDeep(r0) : null); } // v100
+        const ps = j.ids.map(P);
+        const r = rowOf(j.ids[0]);
+        const bd = band(r);
+        const xs = ps.map(p => p.cx).concat([j.stemX]);
+        return { ids: j.ids, stemX: j.stemX, frac: j.frac, col: col, ps: ps, r: r, bd: bd, x1: Math.min(...xs), x2: Math.max(...xs), autoFrac: undefined };
+      });
+      const byBand = {};
+      jobs.forEach(jb => { if (jb.frac && jb.frac !== 0.5) return; (byBand[jb.r] = byBand[jb.r] || []).push(jb); });
+      Object.keys(byBand).forEach(rk => {
+        const list = byBand[rk].sort((a, b) => a.x1 - b.x1);
+        const lastX2 = [];
+        list.forEach(jb => {
+          let l = lastX2.findIndex(x => jb.x1 > x + 2);
+          if (l < 0) { l = lastX2.length; lastX2.push(-Infinity); }
+          jb.lvl = l; lastX2[l] = jb.x2;
+        });
+        const D = lastX2.length;
+        list.forEach(jb => { jb.autoFrac = D <= 1 ? 0.5 : 0.15 + 0.70 * jb.lvl / (D - 1); });
+      });
+      jobs.forEach(jb => {
+        const busY = jb.bd.top + (jb.bd.bot - jb.bd.top) * (jb.autoFrac !== undefined ? jb.autoFrac : (jb.frac || 0.62)); // v89b
+        jb.ps.forEach(p => path('M' + f1(p.cx) + ',' + f1(p.b) + ' V' + f1(busY), 'side', jb.col));
+        path('M' + f1(jb.x1) + ',' + f1(busY) + ' H' + f1(jb.x2), 'side', jb.col);
       // v73 : si aucun enfant du couple n'est centré (pas de verticale pleine
       // à stemX pour raccorder le bus), prolonger le bus jusqu'à la barre de
       // mariage des parents — sinon l'horizontale se termine dans le vide
       // au-dessus du couple (cas des enfants uniques décentrés, fréquent
       // dans la branche Untereiner et sur les cartes récentes).
-      const ref = ids.find(i => PAR[i]);
-      if (ref) {
-        const f = PAR[ref][1], m = PAR[ref][2];
-        const F = P(f), M = P(m);
-        const mxRef = (F.x + F.w + M.x) / 2;
-        let hasCentered = false;
-        Object.keys(PAR).forEach(c => {
-          if (PAR[c][1] === f && PAR[c][2] === m && Math.abs(P(c).cx - mxRef) <= 60) hasCentered = true;
-        });
-        if (!hasCentered) {
-          const barY = (F.cy + M.cy) / 2;
-          if (Math.abs(barY - busY) > 0.5) path('M' + f1(stemX) + ',' + f1(busY) + ' V' + f1(barY), 'side', col);
+      const ref = jb.ids.find(i => PAR[i]);
+        if (ref) {
+          const f = PAR[ref][1], m = PAR[ref][2];
+          const F = P(f), M = P(m);
+          const mxRef = (F.x + F.w + M.x) / 2;
+          let hasCentered = false;
+          Object.keys(PAR).forEach(c => {
+            if (PAR[c][1] === f && PAR[c][2] === m && Math.abs(P(c).cx - mxRef) <= 60) hasCentered = true;
+          });
+          if (!hasCentered) {
+            const barY = (F.cy + M.cy) / 2;
+            if (Math.abs(barY - busY) > 0.5) path('M' + f1(jb.stemX) + ',' + f1(busY) + ' V' + f1(barY), 'side', jb.col);
+          }
         }
-      }
+      });
     }
     function stemX(child) {
       const f = PAR[child][1], m = PAR[child][2];
@@ -2666,6 +2691,7 @@
     sideBus(['barthelemy-ulrich-1715'], stemX('barthelemy-ulrich-1715'), null, null, 0.50);
     sideBus(['anna-catharina-dintinger'], stemX('anna-catharina-dintinger'), null, null, 0.50);
     sideBus(['anne-marie-gall'], stemX('anne-marie-gall'), null, null, 0.50);
+    sideBus(['joseph-gall-1688'], stemX('joseph-gall-1688'), null, null, 0.50); // v125 : raccord manquant (enfant flottant)
     sideBus(['marie-munsch-1686'], stemX('marie-munsch-1686'), null, null, 0.50);
     sideBus(['anna-christina-martzloff'], stemX('anna-christina-martzloff'), null, null, 0.50);
     sideBus(['christine-kientz'], stemX('christine-kientz'), null, null, 0.50);
@@ -2679,6 +2705,7 @@
     sideBus(['marie-trau-1650'], stemX('marie-trau-1650'), null, null, 0.50);
     sideBus(['madeleine-freppel-1648'], stemX('madeleine-freppel-1648'), null, null, 0.50);
     sideBus(['meyel-margareth-toussaint-1618'], stemX('meyel-margareth-toussaint-1618'), null, null, 0.50);
+    flushBus(); // v125
     svg.innerHTML = out.join('');
     svg.setAttribute("width", inv.offsetWidth); svg.setAttribute('height', inv.offsetHeight);
   }

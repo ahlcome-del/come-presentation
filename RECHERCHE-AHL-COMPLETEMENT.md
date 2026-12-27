@@ -4236,3 +4236,20 @@ Retour utilisateur : à certains endroits deux lignées se confondent, les ligne
 **Incident méthode.** Première passe (v124a) : pins ajoutés après le bloc v123 mais **écrasés** par le bloc antérieur lignes 1912–1938 qui redéfinit ces nœuds → couples déchirés, chevauchements. Restauration du backup v117… v123, puis remplacement systématique des anciennes affectations (32 retirées) avant insertion des nouveaux pins. Leçon : toujours vérifier qu'aucune affectation CX ultérieure ne redéfinit les nœuds déplacés. Audits finaux : 0 chevauchement, 410 groupes, 1446 paths ; captures rangées 11/12/13 visionnées (tiges verticales, colonnes par lignée).
 
 **Dettes de lisibilité restantes (même type, gros décalages) :** Schmidt gen.12 (+2384/+1685, enfants loin à gauche), Wetzstein (+8522), Collin (+6327), Jessel-Nicolas (+5485) — leur correction exige un reflow du segment gauche de la rangée 12 (saturé) ; à traiter en lot dédié si souhaité.
+
+## §172 — AHL v125 : vraie correction de lisibilité des raccords décentrés (aucune personne ajoutée)
+
+Retour utilisateur après v124 (« toujours le problème, regarde l'image ») : sur la capture gen.11 André Zimmermann / Anne Marie Gall au-dessus de gen.12 Origas-Pierrot, Martin-Mathieu, Antoine Zimmermann, un rail horizontal unique relie toutes les descentes — impossible de savoir qui est l'enfant de qui.
+
+**Relecture honnête de v124 :** l'analyse était fausse. Les pins v124 des rangées 12–13 étaient **identiques** aux anciennes valeurs v108 (simple déplacement de bloc dans le fichier) : aucun géométrique n'a changé, d'où la plainte inchangée. Mesures réelles (layout rel. `.inv`) : les enfants gen.11 sont décalés à gauche de leurs parents de +312 (Anne Biegel) à +1172 (Marie-Barbe Witz).
+
+**Cause racine (moteur `draw`) :** pour un enfant décentré (> 60 px du milieu des parents), `sideBus` trace descente → horizontale au niveau `frac` de la bande → descente vers la barre de mariage. Tous les appels de la zone utilisaient `frac = 0.50` : **même busY pour toutes les lignées**. Quand les intervalles horizontaux se chevauchent (cas général ici), les rails coincident pixel pour pixel et les couleurs des autres lignées qui traversent ce niveau semblent « se rejoindre ».
+
+**Correction v125 (trois volets).**
+1. **Bus étagés globalement** : `sideBus` enregistre les raccords (`busJobs`), `flushBus()` les dessine après coup avec **coloration d'intervalles par bande** : deux horizontales qui se chevauchent en x reçoivent des niveaux différents (frac échelonnés 0,15 → 0,85 selon la profondeur max). Les `frac` explicites ≠ 0,50 (nobles v89b/v90) sont conservés. Chaque lignée garde donc son rail parallèle distinct sur toute la bande (84 px), quelle que soit la taille du décalage.
+2. **Enfant flottant rattrapé** : audit complet des 399 PAR — un seul enfant sans aucun lien dessiné : **Joseph Gall gen.12** (+441, aucun `sideBus`). Appel ajouté ; audit `floats` final : [] (344 enfants décentrés, tous raccordés).
+3. **Recentrages CX rangée 11** dans les creux existants (sans collision, vérifié DOM) : Anne Biegel +300 (décalage +312 → **+12**, verticale directe), Mathias Kieffer +300 (+462 → +162), Christine Kientz +300 (+692 → +392), Nicolas Origas +400 (+728 → +328), Anna Maria Martin +400 (+958 → +558). Effets induits rangée 10 mesurés et acceptables (Odile +172, Louis Origas +118, Marie-Anne Jacquemin +176).
+
+**Non corrigé (structurel, bande distincte par lignée grâce au volet 1) :** André Zimmermann +574, Anne Marie Gall +804, Bartholomé Ulrich +942, Marie-Barbe Witz +1172 — les couples parents gen.12 sont jointifs (460 px entre milieux) alors que les enfants gen.11 sont des couples de conjoints (229 px) : centrage parfait impossible des deux côtés à la fois. Les rails étagés rendent chaque filiation suivable malgré le décalage.
+
+Audits : 729 nœuds, 410 groupes, **0 chevauchement**, 1449 paths, 0 erreur JS. Captures `cap125-zimm2.png` (bande gen.11→12 zone Zimmermann/Martin : rails bleu/violet séparés à des niveaux distincts) et `cap125-origas2.png` (bande gen.12→13) visionnées.
