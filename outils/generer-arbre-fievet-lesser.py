@@ -5084,6 +5084,138 @@ add("mere-inconnue-nicolas-jean-boitel", 11, "malet", "Mère inconnue",
     cls="mention",
     pdoc=doc("boitel","nicolas+jean"))
 
+# ---------- §147 : génération 10 (2e moitié §145) génération 11 — 13 couples nommés ----------
+add("firmin-patte", 11, "malet", "Firmin Patte",
+    "Endécaïeul (père de Jean Philippe Patte)",
+    "<1713 (Talmas)",
+    facts=["Fiche propre lue §147 : section Parents. Jean Philippe Patte (v.1680 Talmas) × Marie Andrieux 21/01/1713 Talmas ; « du marié, son père » témoin au mariage de Jean Baptiste Patte en 1740 (fiche §145). Source : arbre jacquesmarly (vérifié fiche par fiche §147)."],
+    pdoc=doc("patte","jean+philippe"))
+add("jeanne-rameaux", 11, "malet", "Jeanne Rameaux",
+    "Endécaïeule (mère de Jean Philippe Patte)",
+    "v.1650 – <1713",
+    facts=["Fiche propre lue §147 : section Parents. Jean Philippe Patte (v.1680 Talmas) × Marie Andrieux 21/01/1713 Talmas ; « du marié, son père » témoin au mariage de Jean Baptiste Patte en 1740 (fiche §145). Source : arbre jacquesmarly (vérifié fiche par fiche §147)."],
+    pdoc=doc("patte","jean+philippe"))
+add("nicolas-andrieux", 11, "malet", "Nicolas Andrieux",
+    "Endécaïeul (père de Marie Andrieux)",
+    "v.1650",
+    facts=["Fiche propre lue §147 : section Parents. Marie Andrieux (v.1686, « 27 ans » au mariage) × Jean Philippe Patte 21/01/1713 Talmas (AD80 film 1957789). Source : arbre jacquesmarly (vérifié fiche par fiche §147)."],
+    pdoc=doc("andrieux","marie"))
+add("marie-boucher", 11, "malet", "Marie Boucher",
+    "Endécaïeule (mère de Marie Andrieux)",
+    "v.1650 – <1740",
+    facts=["Fiche propre lue §147 : section Parents. Marie Andrieux (v.1686, « 27 ans » au mariage) × Jean Philippe Patte 21/01/1713 Talmas (AD80 film 1957789). Source : arbre jacquesmarly (vérifié fiche par fiche §147)."],
+    pdoc=doc("andrieux","marie"))
+add("adrien-rohaut", 11, "malet", "Adrien Rohaut",
+    "Endécaïeul (père de Alexandre Robaut)",
+    "<1705 Courcelles-sous-Moyencourt",
+    facts=["Fiche propre lue §147 : section Parents (AD80 film 1740920). Alexandre Robaut (bapt. 22/03/1673 Courcelles – 25/01/1738) × Marie Vesier 28/07/1705 ; père ROHAUT, fils ROBAUT (graphies conservées). Source : arbre jacquesmarly (vérifié fiche par fiche §147)."],
+    pdoc=doc("robaut","alexandre"))
+add("benoite-marie-corrier", 11, "malet", "Benoite Marie Corrier",
+    "Endécaïeule (mère de Alexandre Robaut)",
+    "?1630 – 04/05/1710 Courcelles-sous-Moyencourt",
+    facts=["Fiche propre lue §147 : section Parents (AD80 film 1740920). Alexandre Robaut (bapt. 22/03/1673 Courcelles – 25/01/1738) × Marie Vesier 28/07/1705 ; père ROHAUT, fils ROBAUT (graphies conservées). Source : arbre jacquesmarly (vérifié fiche par fiche §147)."],
+    pdoc=doc("robaut","alexandre"))
+add("lucien-adrien-vesier", 11, "malet", "Lucien Adrien Vesier",
+    "Endécaïeul (père de Marie Vesier)",
+    "v.1650 – <1705",
+    facts=["Fiche propre lue §147 : section Parents (AD80 film 1740920). Marie Vesier (bapt. 14/11/1674 Courcelles) × Alexandre Robaut 28/07/1705. Source : arbre jacquesmarly (vérifié fiche par fiche §147)."],
+    pdoc=doc("vesier","marie"))
+add("marguerite-roussel", 11, "malet", "Marguerite Roussel",
+    "Endécaïeule (mère de Marie Vesier)",
+    "v.1650 – <1705",
+    facts=["Fiche propre lue §147 : section Parents (AD80 film 1740920). Marie Vesier (bapt. 14/11/1674 Courcelles) × Alexandre Robaut 28/07/1705. Source : arbre jacquesmarly (vérifié fiche par fiche §147)."],
+    pdoc=doc("vesier","marie"))
+add("anthoine-petit", 11, "malet", "Anthoine Petit",
+    "Endécaïeul (père de Charles Petit)",
+    "v.1630 – <1701 Courcelles-sous-Moyencourt",
+    facts=["Fiche propre lue §147 : section Parents (AD80 film 1740920) ; graphies Anthoine/Anthoinette conservées. Charles Petit (bapt. 20/05/1672 — naissance portée « vers 1674 », inversion relevée par la source — †19/01/1768) × Catherine Gosset 10/12/1703 (dispense 4e degré). Source : arbre jacquesmarly (vérifié fiche par fiche §147)."],
+    pdoc=doc("petit","charles"))
+add("anthoinette-caron", 11, "malet", "Anthoinette Caron",
+    "Endécaïeule (mère de Charles Petit)",
+    "?1633 – 24/11/1709 Courcelles-sous-Moyencourt",
+    facts=["Fiche propre lue §147 : section Parents (AD80 film 1740920) ; graphies Anthoine/Anthoinette conservées. Charles Petit (bapt. 20/05/1672 — naissance portée « vers 1674 », inversion relevée par la source — †19/01/1768) × Catherine Gosset 10/12/1703 (dispense 4e degré). Source : arbre jacquesmarly (vérifié fiche par fiche §147)."],
+    pdoc=doc("petit","charles"))
+add("geoffroy-gosset", 11, "malet", "Geoffroy Gosset",
+    "Endécaïeul (père de Catherine Gosset)",
+    "?1642 – 03/12/1714 Courcelles-sous-Moyencourt",
+    facts=["Fiche propre lue §147 : section Parents (AD80 film 1740920) ; Geoffroy Gosset « de la mariée, son père » témoin au mariage avec Charles Petit le 10/12/1703. Catherine Gosset (bapt. 17/03/1677 – 19/02/1714). Source : arbre jacquesmarly (vérifié fiche par fiche §147)."],
+    pdoc=doc("gosset","catherine"))
+add("francoise-delboulle", 11, "malet", "Françoise Delboulle",
+    "Endécaïeule (mère de Catherine Gosset)",
+    "?1647 – 17/01/1707 Courcelles-sous-Moyencourt",
+    facts=["Fiche propre lue §147 : section Parents (AD80 film 1740920) ; Geoffroy Gosset « de la mariée, son père » témoin au mariage avec Charles Petit le 10/12/1703. Catherine Gosset (bapt. 17/03/1677 – 19/02/1714). Source : arbre jacquesmarly (vérifié fiche par fiche §147)."],
+    pdoc=doc("gosset","catherine"))
+add("jean-crimont-1671", 11, "malet", "Jean Crimont",
+    "Endécaïeul (père de Pierre Crimont)",
+    "08/05/1671 – 31/12/1735 Courcelles-sous-Moyencourt",
+    facts=["Fiche propre de Pierre Crimont quasi vide lue §147 (aucune section Parents affichée) : parents établis par la fiche de son épouse Charlotte Bachimont — Jean Crimont « du marié, son père » et Jeanne Petit « du marié, sa mère » témoins au mariage Crimont × Bachimont du 12/01/1735 Courcelles (dispense 4e degré), corroborés par le bandeau de la fiche Pierre. Source : arbre jacquesmarly (vérifié fiche par fiche §147)."],
+    pdoc=doc("crimont","pierre"))
+add("jeanne-petit-crimont", 11, "malet", "Jeanne Petit",
+    "Endécaïeule (mère de Pierre Crimont)",
+    "<1675",
+    facts=["Fiche propre de Pierre Crimont quasi vide lue §147 (aucune section Parents affichée) : parents établis par la fiche de son épouse Charlotte Bachimont — Jean Crimont « du marié, son père » et Jeanne Petit « du marié, sa mère » témoins au mariage Crimont × Bachimont du 12/01/1735 Courcelles (dispense 4e degré), corroborés par le bandeau de la fiche Pierre. Source : arbre jacquesmarly (vérifié fiche par fiche §147)."],
+    pdoc=doc("crimont","pierre"))
+add("louis-bachimont", 11, "malet", "Louis Bachimont",
+    "Endécaïeul (père de Charlotte Bachimont)",
+    "sans dates portées",
+    facts=["Fiche propre lue §147 : section Parents (AD80 film 1740920). Charlotte Bachimont (v.1696, bapt. 21/04/1696 Courcelles) × Pierre Crimont 12/01/1735 (dispense 4e degré) ; son père Louis est « de la mariée, son père » à son mariage de 1717 (§145). MÊME COUPLE parents de Louise Catherine Bachimont (sa sœur) : 1 groupe = 1 enfant — PAR posé pour Charlotte, lien de Louise Catherine non posé (§147). Source : arbre jacquesmarly (vérifié fiche par fiche §147)."],
+    pdoc=doc("bachimont","charlotte"))
+add("catherine-boulanger", 11, "malet", "Catherine Boulanger",
+    "Endécaïeule (mère de Charlotte Bachimont)",
+    "†17/05/1711 Courcelles-sous-Moyencourt (date unique portée)",
+    facts=["Fiche propre lue §147 : section Parents (AD80 film 1740920). Charlotte Bachimont (v.1696, bapt. 21/04/1696 Courcelles) × Pierre Crimont 12/01/1735 (dispense 4e degré) ; son père Louis est « de la mariée, son père » à son mariage de 1717 (§145). MÊME COUPLE parents de Louise Catherine Bachimont (sa sœur) : 1 groupe = 1 enfant — PAR posé pour Charlotte, lien de Louise Catherine non posé (§147). Source : arbre jacquesmarly (vérifié fiche par fiche §147)."],
+    pdoc=doc("bachimont","charlotte"))
+add("francois-dubois-1669", 11, "malet", "François Dubois",
+    "Endécaïeul (père de François Dubois)",
+    "v.1669 Courcelles-sous-Moyencourt – 06/03/1733 Courcelles",
+    facts=["Fiche propre oc=2 lue §147 (oc=0 Belloy <1700 §146, oc=1 = le père ca1669) : section Parents (AD80 film 1740920). François Dubois (v.1695 – 04/03/1733 Courcelles) × Marie Jeanne Rohaut 22/02/1724 (dispense de parenté 4e degré) ; père et fils décèdent à deux jours d'intervalle en mars 1733. Source : arbre jacquesmarly (vérifié fiche par fiche §147)."],
+    pdoc=doc("dubois","francois",2))
+add("helene-boulanger", 11, "malet", "Hélène Boulanger",
+    "Endécaïeule (mère de François Dubois)",
+    "v.1669 Courcelles-sous-Moyencourt",
+    facts=["Fiche propre oc=2 lue §147 (oc=0 Belloy <1700 §146, oc=1 = le père ca1669) : section Parents (AD80 film 1740920). François Dubois (v.1695 – 04/03/1733 Courcelles) × Marie Jeanne Rohaut 22/02/1724 (dispense de parenté 4e degré) ; père et fils décèdent à deux jours d'intervalle en mars 1733. Source : arbre jacquesmarly (vérifié fiche par fiche §147)."],
+    pdoc=doc("dubois","francois",2))
+add("louis-robaut-1650", 11, "malet", "Louis Robaut",
+    "Endécaïeul (père de Marie Jeanne Rohaut)",
+    "v.1650",
+    facts=["Fiche propre lue §147 : section Parents (AD80 film 1740920) — père ROBAUT, fille ROHAUT (graphies conservées ; ≠ Robaut du §147 Alexandre). Marie Jeanne Rohaut (01/05/1703 Courcelles) × François Dubois 22/02/1724. Source : arbre jacquesmarly (vérifié fiche par fiche §147)."],
+    pdoc=doc("rohaut","marie+jeanne"))
+add("louise-damade", 11, "malet", "Louise d'Amade",
+    "Endécaïeule (mère de Marie Jeanne Rohaut)",
+    "23/12/1667 Courcelles-sous-Moyencourt",
+    facts=["Fiche propre lue §147 : section Parents (AD80 film 1740920) — père ROBAUT, fille ROHAUT (graphies conservées ; ≠ Robaut du §147 Alexandre). Marie Jeanne Rohaut (01/05/1703 Courcelles) × François Dubois 22/02/1724. Source : arbre jacquesmarly (vérifié fiche par fiche §147)."],
+    pdoc=doc("rohaut","marie+jeanne"))
+add("firmin-bachimont-1643", 11, "malet", "Firmin Bachimont",
+    "Endécaïeul (père de Joseph Bachimont)",
+    "?1643 – 15/03/1716 Courcelles-sous-Moyencourt",
+    facts=["Fiche propre lue §147 : section Parents (AD80 film 1740920) ; Firmin Bachimont « du marié, son père » témoin au mariage de Joseph avec Marie Morel le 30/04/1714. Joseph Bachimont (v.1688 – 10/01/1728) — naissance portée après le baptême du 17/11/1687, inversion relevée par la source. Source : arbre jacquesmarly (vérifié fiche par fiche §147)."],
+    pdoc=doc("bachimont","joseph"))
+add("jacqueline-petit-bachimont", 11, "malet", "Jacqueline Petit",
+    "Endécaïeule (mère de Joseph Bachimont)",
+    "?1645 – 08/02/1703 Courcelles-sous-Moyencourt",
+    facts=["Fiche propre lue §147 : section Parents (AD80 film 1740920) ; Firmin Bachimont « du marié, son père » témoin au mariage de Joseph avec Marie Morel le 30/04/1714. Joseph Bachimont (v.1688 – 10/01/1728) — naissance portée après le baptême du 17/11/1687, inversion relevée par la source. Source : arbre jacquesmarly (vérifié fiche par fiche §147)."],
+    pdoc=doc("bachimont","joseph"))
+add("francois-morel-1665", 11, "malet", "François Morel",
+    "Endécaïeul (père de Marie Morel)",
+    "v.1665",
+    facts=["Fiche propre oc=1 lue §147 (défaut = Marie Morel v.1650 × Jean Thuillier, homonyme écartée) : section Parents. Marie Morel (v.1688, × Joseph Bachimont 30/04/1714, dispenses 3e et 4e degrés) ; le père François Morel (v.1665) ≠ son fils homonyme François (bapt. 1695), frère de la mariée. Source : arbre jacquesmarly (vérifié fiche par fiche §147)."],
+    pdoc=doc("morel","marie",1))
+add("francoise-decamps", 11, "malet", "Françoise Decamps",
+    "Endécaïeule (mère de Marie Morel)",
+    "v.1665",
+    facts=["Fiche propre oc=1 lue §147 (défaut = Marie Morel v.1650 × Jean Thuillier, homonyme écartée) : section Parents. Marie Morel (v.1688, × Joseph Bachimont 30/04/1714, dispenses 3e et 4e degrés) ; le père François Morel (v.1665) ≠ son fils homonyme François (bapt. 1695), frère de la mariée. Source : arbre jacquesmarly (vérifié fiche par fiche §147)."],
+    pdoc=doc("morel","marie",1))
+add("firmin-gosset", 11, "malet", "Firmin Gosset",
+    "Endécaïeul (père de François Gosset)",
+    "<1660",
+    facts=["Fiche propre oc=2 lue §147 (oc=0 François †1724 × Charlotte Bachimont, oc=1 le fils bapt. 1720 : homonymes écartés) : section Parents (AD80 film 1740920). François Gosset (v.1679, bapt. 20/06/1679 – 03/10/1760 Courcelles) × Louise Catherine Bachimont 01/02/1717. Source : arbre jacquesmarly (vérifié fiche par fiche §147)."],
+    pdoc=doc("gosset","francois",2))
+add("jeanne-lecointe", 11, "malet", "Jeanne Lecointe",
+    "Endécaïeule (mère de François Gosset)",
+    "v.1660",
+    facts=["Fiche propre oc=2 lue §147 (oc=0 François †1724 × Charlotte Bachimont, oc=1 le fils bapt. 1720 : homonymes écartés) : section Parents (AD80 film 1740920). François Gosset (v.1679, bapt. 20/06/1679 – 03/10/1760 Courcelles) × Louise Catherine Bachimont 01/02/1717. Source : arbre jacquesmarly (vérifié fiche par fiche §147)."],
+    pdoc=doc("gosset","francois",2))
+
 # ---------- Groupes (ordre d'affichage dans chaque rangée) ----------
 # (id groupe, génération, [membres]) ; couple = [père, mère]
 GROUPS = [
@@ -5554,6 +5686,19 @@ GROUPS = [
     ("g11-s146-7", 11, ["pere-inconnu-jeanne-quin", "mere-inconnue-jeanne-quin"]),
     ("g11-s146-8", 11, ["pere-inconnu-francois-dubois-belloy", "mere-inconnue-francois-dubois-belloy"]),
     ("g11-s146-9", 11, ["pere-inconnu-nicolas-jean-boitel", "mere-inconnue-nicolas-jean-boitel"]),
+    ("g11-s147-1", 11, ["firmin-patte", "jeanne-rameaux"]),
+    ("g11-s147-2", 11, ["nicolas-andrieux", "marie-boucher"]),
+    ("g11-s147-3", 11, ["adrien-rohaut", "benoite-marie-corrier"]),
+    ("g11-s147-4", 11, ["lucien-adrien-vesier", "marguerite-roussel"]),
+    ("g11-s147-5", 11, ["anthoine-petit", "anthoinette-caron"]),
+    ("g11-s147-6", 11, ["geoffroy-gosset", "francoise-delboulle"]),
+    ("g11-s147-7", 11, ["jean-crimont-1671", "jeanne-petit-crimont"]),
+    ("g11-s147-8", 11, ["louis-bachimont", "catherine-boulanger"]),
+    ("g11-s147-9", 11, ["francois-dubois-1669", "helene-boulanger"]),
+    ("g11-s147-10", 11, ["louis-robaut-1650", "louise-damade"]),
+    ("g11-s147-11", 11, ["firmin-bachimont-1643", "jacqueline-petit-bachimont"]),
+    ("g11-s147-12", 11, ["francois-morel-1665", "francoise-decamps"]),
+    ("g11-s147-13", 11, ["firmin-gosset", "jeanne-lecointe"]),
 ]
 
 # Parenté : enfant -> [groupe des parents, père, mère]
@@ -6024,6 +6169,19 @@ PAR = {
     "jeanne-quin": ["g11-s146-7", "pere-inconnu-jeanne-quin", "mere-inconnue-jeanne-quin"],
     "francois-dubois-belloy": ["g11-s146-8", "pere-inconnu-francois-dubois-belloy", "mere-inconnue-francois-dubois-belloy"],
     "nicolas-jean-boitel": ["g11-s146-9", "pere-inconnu-nicolas-jean-boitel", "mere-inconnue-nicolas-jean-boitel"],
+    "jean-philippe-patte": ["g11-s147-1", "firmin-patte", "jeanne-rameaux"],
+    "marie-andrieux": ["g11-s147-2", "nicolas-andrieux", "marie-boucher"],
+    "alexandre-robaut": ["g11-s147-3", "adrien-rohaut", "benoite-marie-corrier"],
+    "marie-vesier": ["g11-s147-4", "lucien-adrien-vesier", "marguerite-roussel"],
+    "charles-petit-1674": ["g11-s147-5", "anthoine-petit", "anthoinette-caron"],
+    "catherine-gosset-1677": ["g11-s147-6", "geoffroy-gosset", "francoise-delboulle"],
+    "pierre-crimont-1696": ["g11-s147-7", "jean-crimont-1671", "jeanne-petit-crimont"],
+    "charlotte-bachimont": ["g11-s147-8", "louis-bachimont", "catherine-boulanger"],
+    "francois-dubois-1695-courcelles": ["g11-s147-9", "francois-dubois-1669", "helene-boulanger"],
+    "marie-jeanne-rohaut": ["g11-s147-10", "louis-robaut-1650", "louise-damade"],
+    "joseph-bachimont-1688": ["g11-s147-11", "firmin-bachimont-1643", "jacqueline-petit-bachimont"],
+    "marie-morel": ["g11-s147-12", "francois-morel-1665", "francoise-decamps"],
+    "francois-gosset-1679": ["g11-s147-13", "firmin-gosset", "jeanne-lecointe"],
 }
 
 byid = {p["id"]: p for p in P}
