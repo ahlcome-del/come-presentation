@@ -3877,6 +3877,100 @@ add("marguerite-rinard", 12, "raulet", "Marguerite Rinard",
     facts=["Date portée « 31/08/1708 » lue comme décès 1708 (même prudence que pour Didier). François Anthoine (vers 1656 – 1716 Seigneulles) épouse Lucie Maginot le 21/07/1705 à Seigneulles ; père de Marie Anthoine (29/05/1706 Seigneulles). Source : arbre jacquesmarly (vérifié fiche par fiche §135)."],
     pdoc=doc("anthoine","francois"))
 
+# ---------- §136 : amonts §126 génération 12 (Garaudel/Maillot, Maupas/Jacquot, Maginot, Pichancourt/Briel) ----------
+add("pere-inconnu-didier-garaudel", 12, "petit", "Père inconnu",
+    "Décaïeul (père de Didier Garaudel)",
+    "Père de Didier Garaudel · Identité inconnue (souche)",
+    facts=["Didier Garaudel (mort avant 1732) épouse Anne Maillot (morte avant 1732) ; père de Rémi Garaudel (vers 1700) — sa fiche propre n'affiche pas de parents : souches des deux côtés, cartes « mention » insérées (aucune section Parents). Attention : le Jean Garaudel par défaut (frère de Claude, 1761) est un homonyme descendant écarté (§126). Source : arbre jacquesmarly (vérifié fiche par fiche §136)."],
+    cls="mention",
+    pdoc=doc("garaudel","didier"))
+add("mere-inconnue-didier-garaudel", 12, "petit", "Mère inconnue",
+    "Décaïeule (mère de Didier Garaudel)",
+    "Mère de Didier Garaudel · Dates inconnues (souche)",
+    facts=["Didier Garaudel (mort avant 1732) épouse Anne Maillot (morte avant 1732) ; père de Rémi Garaudel (vers 1700) — sa fiche propre n'affiche pas de parents : souches des deux côtés, cartes « mention » insérées (aucune section Parents). Attention : le Jean Garaudel par défaut (frère de Claude, 1761) est un homonyme descendant écarté (§126). Source : arbre jacquesmarly (vérifié fiche par fiche §136)."],
+    cls="mention",
+    pdoc=doc("garaudel","didier"))
+add("pere-inconnu-anne-maillot", 12, "petit", "Père inconnu",
+    "Décaïeul (père de Anne Maillot)",
+    "Père de Anne Maillot · Identité inconnue (souche)",
+    facts=["Anne Maillot (morte avant 1732) épouse Didier Garaudel ; mère de Rémi Garaudel (vers 1700) — sa fiche propre n'affiche pas de parents : souches des deux côtés, cartes « mention » insérées (aucune section Parents). Source : arbre jacquesmarly (vérifié fiche par fiche §136)."],
+    cls="mention",
+    pdoc=doc("maillot","anne"))
+add("mere-inconnue-anne-maillot", 12, "petit", "Mère inconnue",
+    "Décaïeule (mère de Anne Maillot)",
+    "Mère de Anne Maillot · Dates inconnues (souche)",
+    facts=["Anne Maillot (morte avant 1732) épouse Didier Garaudel ; mère de Rémi Garaudel (vers 1700) — sa fiche propre n'affiche pas de parents : souches des deux côtés, cartes « mention » insérées (aucune section Parents). Source : arbre jacquesmarly (vérifié fiche par fiche §136)."],
+    cls="mention",
+    pdoc=doc("maillot","anne"))
+add("pere-inconnu-hyacinthe-maupas", 12, "petit", "Père inconnu",
+    "Décaïeul (père de Hyacinthe Maupas)",
+    "Père de Hyacinthe Maupas · Identité inconnue (souche)",
+    facts=["Hyacinthe Maupas épouse Marie Jacquot (morte avant 1732) ; père de Jeanne Maupas (vers 1700) — sa fiche propre n'affiche pas de parents : souches des deux côtés, cartes « mention » insérées (aucune section Parents). Source : arbre jacquesmarly (vérifié fiche par fiche §136)."],
+    cls="mention",
+    pdoc=doc("maupas","hyacinthe"))
+add("mere-inconnue-hyacinthe-maupas", 12, "petit", "Mère inconnue",
+    "Décaïeule (mère de Hyacinthe Maupas)",
+    "Mère de Hyacinthe Maupas · Dates inconnues (souche)",
+    facts=["Hyacinthe Maupas épouse Marie Jacquot (morte avant 1732) ; père de Jeanne Maupas (vers 1700) — sa fiche propre n'affiche pas de parents : souches des deux côtés, cartes « mention » insérées (aucune section Parents). Source : arbre jacquesmarly (vérifié fiche par fiche §136)."],
+    cls="mention",
+    pdoc=doc("maupas","hyacinthe"))
+add("jean-jacquot-1648", 12, "petit", "Jean Jacquot",
+    "Décaïeul (père de Marie Jacquot)",
+    "vers 1648 – 18/03/1732 Bar-le-Duc (Meuse) · Époux d'Anne Mitouart",
+    facts=["Fiche propre de Marie Jacquot (morte avant 1732) : section Parents lue §136. Piège documenté : Marie Jacquot de Bar-le-Duc ≠ les Jacquot de l'arbre AHL — aucun ancêtre commun prouvé. Marie Jacquot (morte avant 1732) épouse Hyacinthe Maupas ; mère de Jeanne Maupas (vers 1700). Source : arbre jacquesmarly (vérifié fiche par fiche §136)."],
+    pdoc=doc("jacquot","marie"))
+add("anne-mitouart", 12, "petit", "Anne Mitouart",
+    "Décaïeule (mère de Marie Jacquot)",
+    "Épouse de Jean Jacquot · Dates inconnues (souche)",
+    facts=["Marie Jacquot (morte avant 1732) épouse Hyacinthe Maupas ; mère de Jeanne Maupas (vers 1700). Source : arbre jacquesmarly (vérifié fiche par fiche §136)."],
+    pdoc=doc("jacquot","marie"))
+add("pere-inconnu-jean-maginot-1665", 12, "petit", "Père inconnu",
+    "Décaïeul (père de Jean Maginot)",
+    "Père de Jean Maginot · Identité inconnue (souche)",
+    facts=["Jean Maginot (20/05/1665 – 01/02/1714 Bar-le-Duc, occurrence 2 ; fils Jean 1693 et homonymes écartés) épouse Jeanne Legendre le 10/01/1690 à Bar-le-Duc ; père de Jean Maginot (06/11/1693 – 1757) — sa fiche propre n'affiche pas de parents : souches des deux côtés, cartes « mention » insérées (aucune section Parents). Source : arbre jacquesmarly (vérifié fiche par fiche §136)."],
+    cls="mention",
+    pdoc=doc("maginot","jean",2))
+add("mere-inconnue-jean-maginot-1665", 12, "petit", "Mère inconnue",
+    "Décaïeule (mère de Jean Maginot)",
+    "Mère de Jean Maginot · Dates inconnues (souche)",
+    facts=["Jean Maginot (20/05/1665 – 01/02/1714 Bar-le-Duc, occurrence 2 ; fils Jean 1693 et homonymes écartés) épouse Jeanne Legendre le 10/01/1690 à Bar-le-Duc ; père de Jean Maginot (06/11/1693 – 1757) — sa fiche propre n'affiche pas de parents : souches des deux côtés, cartes « mention » insérées (aucune section Parents). Source : arbre jacquesmarly (vérifié fiche par fiche §136)."],
+    cls="mention",
+    pdoc=doc("maginot","jean",2))
+add("pere-inconnu-jeanne-legendre", 12, "petit", "Père inconnu",
+    "Décaïeul (père de Jeanne Legendre)",
+    "Père de Jeanne Legendre · Identité inconnue (souche)",
+    facts=["Jeanne Legendre (vers 1659 Bar-le-Duc – 04/07/1737 Bar-le-Duc) épouse Jean Maginot le 10/01/1690 ; mère de Jean Maginot (1693) — sa fiche propre n'affiche pas de parents : souches des deux côtés, cartes « mention » insérées (aucune section Parents). Source : arbre jacquesmarly (vérifié fiche par fiche §136)."],
+    cls="mention",
+    pdoc=doc("legendre","jeanne"))
+add("mere-inconnue-jeanne-legendre", 12, "petit", "Mère inconnue",
+    "Décaïeule (mère de Jeanne Legendre)",
+    "Mère de Jeanne Legendre · Dates inconnues (souche)",
+    facts=["Jeanne Legendre (vers 1659 Bar-le-Duc – 04/07/1737 Bar-le-Duc) épouse Jean Maginot le 10/01/1690 ; mère de Jean Maginot (1693) — sa fiche propre n'affiche pas de parents : souches des deux côtés, cartes « mention » insérées (aucune section Parents). Source : arbre jacquesmarly (vérifié fiche par fiche §136)."],
+    cls="mention",
+    pdoc=doc("legendre","jeanne"))
+add("pere-inconnu-jean-pichancourt-1660", 12, "petit", "Père inconnu",
+    "Décaïeul (père de Jean Pichancourt)",
+    "Père de Jean Pichancourt · Identité inconnue (souche)",
+    facts=["Jean Pichancourt (10/01/1660 Bar-le-Duc – 23/02/1706 Bar-le-Duc) épouse Anne Briel le 20/02/1691 à Bar-le-Duc Notre-Dame ; père de Marguerite Pichancourt (10/10/1700 Bar-le-Duc) — sa fiche propre n'affiche pas de parents : souches des deux côtés, cartes « mention » insérées (aucune section Parents). Source : arbre jacquesmarly (vérifié fiche par fiche §136)."],
+    cls="mention",
+    pdoc=doc("pichancourt","jean"))
+add("mere-inconnue-jean-pichancourt-1660", 12, "petit", "Mère inconnue",
+    "Décaïeule (mère de Jean Pichancourt)",
+    "Mère de Jean Pichancourt · Dates inconnues (souche)",
+    facts=["Jean Pichancourt (10/01/1660 Bar-le-Duc – 23/02/1706 Bar-le-Duc) épouse Anne Briel le 20/02/1691 à Bar-le-Duc Notre-Dame ; père de Marguerite Pichancourt (10/10/1700 Bar-le-Duc) — sa fiche propre n'affiche pas de parents : souches des deux côtés, cartes « mention » insérées (aucune section Parents). Source : arbre jacquesmarly (vérifié fiche par fiche §136)."],
+    cls="mention",
+    pdoc=doc("pichancourt","jean"))
+add("jean-briel-1665", 12, "petit", "Jean Briel",
+    "Décaïeul (père de Anne Briel)",
+    "14/09/1737 · Époux d'Élisabeth Maginot",
+    facts=["Fiche propre d'Anne Briel (21/03/1671 – 27/10/1742 Bar-le-Duc) : section Parents lue §136. ANOMALIE MAJEURE conservée : la fiche porte pour les parents des naissances vers 1665/1664, soit 6-7 ans avant la naissance d'Anne (1671) — dates paternelles/maternelles visiblement erronées (signalées par Geneanet), non reprises ; filiation nominale conservée, à confirmer sur l'acte. Anne Briel (1671 – 1742 Bar-le-Duc) épouse Jean Pichancourt le 20/02/1691 ; mère de Marguerite Pichancourt (1700). Source : arbre jacquesmarly (vérifié fiche par fiche §136)."],
+    pdoc=doc("briel","anne"))
+add("elisabeth-maginot-briel", 12, "petit", "Élisabeth Maginot",
+    "Décaïeule (mère de Anne Briel)",
+    "05/06/1714 Bar-le-Duc · Épouse de Jean Briel",
+    facts=["Même anomalie de dates que ci-dessus. L'Élisabeth Maginot de Bar-le-Duc n'est pas rattachée à la lignée Maginot de Malancourt (§118) ni à celle de Seigneulles (Mengin Maginot §134) : homonymie de patronyme, aucun lien posé. Anne Briel (1671 – 1742 Bar-le-Duc) épouse Jean Pichancourt le 20/02/1691 ; mère de Marguerite Pichancourt (1700). Source : arbre jacquesmarly (vérifié fiche par fiche §136)."],
+    pdoc=doc("briel","anne"))
+
 # ---------- Groupes (ordre d'affichage dans chaque rangée) ----------
 # (id groupe, génération, [membres]) ; couple = [père, mère]
 GROUPS = [
@@ -4239,6 +4333,14 @@ GROUPS = [
     ("g12-s135-5", 12, ["pere-inconnu-nicolas-bigeard-1645", "mere-inconnue-nicolas-bigeard-1645"]),
     ("g12-s135-6", 12, ["christophe-brichard-1620", "catherine-bazin"]),
     ("g12-s135-7", 12, ["didier-anthoine", "marguerite-rinard"]),
+    ("g12-s136-1", 12, ["pere-inconnu-didier-garaudel", "mere-inconnue-didier-garaudel"]),
+    ("g12-s136-2", 12, ["pere-inconnu-anne-maillot", "mere-inconnue-anne-maillot"]),
+    ("g12-s136-3", 12, ["pere-inconnu-hyacinthe-maupas", "mere-inconnue-hyacinthe-maupas"]),
+    ("g12-s136-4", 12, ["jean-jacquot-1648", "anne-mitouart"]),
+    ("g12-s136-5", 12, ["pere-inconnu-jean-maginot-1665", "mere-inconnue-jean-maginot-1665"]),
+    ("g12-s136-6", 12, ["pere-inconnu-jeanne-legendre", "mere-inconnue-jeanne-legendre"]),
+    ("g12-s136-7", 12, ["pere-inconnu-jean-pichancourt-1660", "mere-inconnue-jean-pichancourt-1660"]),
+    ("g12-s136-8", 12, ["jean-briel-1665", "elisabeth-maginot-briel"]),
 ]
 
 # Parenté : enfant -> [groupe des parents, père, mère]
@@ -4601,6 +4703,14 @@ PAR = {
     "nicolas-bigeard-1645": ["g12-s135-5", "pere-inconnu-nicolas-bigeard-1645", "mere-inconnue-nicolas-bigeard-1645"],
     "jacques-brichard-1652": ["g12-s135-6", "christophe-brichard-1620", "catherine-bazin"],
     "francois-anthoine-1656": ["g12-s135-7", "didier-anthoine", "marguerite-rinard"],
+    "didier-garaudel": ["g12-s136-1", "pere-inconnu-didier-garaudel", "mere-inconnue-didier-garaudel"],
+    "anne-maillot": ["g12-s136-2", "pere-inconnu-anne-maillot", "mere-inconnue-anne-maillot"],
+    "hyacinthe-maupas": ["g12-s136-3", "pere-inconnu-hyacinthe-maupas", "mere-inconnue-hyacinthe-maupas"],
+    "marie-jacquot": ["g12-s136-4", "jean-jacquot-1648", "anne-mitouart"],
+    "jean-maginot-1665": ["g12-s136-5", "pere-inconnu-jean-maginot-1665", "mere-inconnue-jean-maginot-1665"],
+    "jeanne-legendre": ["g12-s136-6", "pere-inconnu-jeanne-legendre", "mere-inconnue-jeanne-legendre"],
+    "jean-pichancourt-1660": ["g12-s136-7", "pere-inconnu-jean-pichancourt-1660", "mere-inconnue-jean-pichancourt-1660"],
+    "anne-briel": ["g12-s136-8", "jean-briel-1665", "elisabeth-maginot-briel"],
 }
 
 byid = {p["id"]: p for p in P}

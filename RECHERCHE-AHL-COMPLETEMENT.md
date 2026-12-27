@@ -3838,3 +3838,15 @@ Les parents des maris génération 11 §124 sont lus fiche par fiche : quatre co
 **Souches mentionnées.** André Revigny (v.1670 – <1723 ×Marie Delafaim), Nicolas Doxin (Rambluzin 1726 ×Nicolle Galhorgne), Nicolas Bigeard (1645 Issoncourt – <1727 ×Marie Legrosdidier 1680) — aucune section Parents sur ces 3 fiches propres.
 
 **État.** Arbre Fievet-Lesser : 718 personnes, 359 groupes, 358 liens PAR, 13 générations — assertions vertes, audit Chromium 0 chevauchement / 0 erreur console / 0 exception. Restent ouverts : les amonts §§125-127 restants (épouses §125 : Collignon mère Roussel, épouse Grosdidier mention déjà souche ; §126 Didier Garaudel/Maillot, Maginot/Pichancourt amonts père ; §127 Jussy/Huvat amonts ; Tronche amont gen12 au-delà de François Gilbert) ; la génération 8 §115 sans PAR et les seniors génération 7 §116 ; la génération 9 lesser ; les liens bloqués (1 groupe = 1 enfant) ; les actes primaires.
+
+## §136 — Amonts §126 : génération 12 Garaudel/Maillot, Maupas/Jacquot, Maginot, Pichancourt/Briel (27/12/2026)
+
+Les parents des couples génération 11 §126 sont lus fiche par fiche : deux couples nommés, six souches mentionnées. Cross AHL : Garaudel/Maillot/Maupas/Mitouart/Maginot/Legendre/Pichancourt/Briel = 0 ; Jacquot (7 occ.) = piège déjà documenté (Marie Jacquot de Bar-le-Duc ≠ Jacquot AHL). Aucun ancêtre commun prouvé.
+
+**Nommés (§136).**
+1) **Jacquot ← Jean Jacquot** (v.1648 – 18/03/1732 Bar-le-Duc) × **Anne Mitouart** (sans dates) — parents de **Marie Jacquot** (†<1732), épouse Hyacinthe Maupas ; mère de Jeanne Maupas (v.1700).
+2) **Briel ← Jean Briel** (†14/09/1737) × **Élisabeth Maginot** (†05/06/1714 Bar-le-Duc) — parents d'**Anne Briel** (21/03/1671 – 27/10/1742 Bar-le-Duc), épouse Jean Pichancourt le 20/02/1691 ; mère de Marguerite Pichancourt (1700). **ANOMALIE MAJEURE conservée** : naissances parentales portées v.1665/1664, 6-7 ans avant Anne (1671) — dates non reprises, filiation nominale conservée. Élisabeth Maginot non rattachée aux Maginot de Malancourt (§118) ni de Seigneulles (§134).
+
+**Souches mentionnées.** Didier Garaudel (†<1732 ×Anne Maillot †<1732 — parents de Rémi v.1700) ; Anne Maillot ; Hyacinthe Maupas (×Marie Jacquot — père de Jeanne v.1700) ; Jean Maginot 1665 (20/05/1665 – 14/02/1714 Bar-le-Duc, occ. 2 ×Jeanne Legendre 1690) ; Jeanne Legendre (v.1659 – 04/07/1737 Bar-le-Duc) ; Jean Pichancourt (10/01/1660 – 23/02/1706 Bar-le-Duc ×Anne Briel 1691). Aucune section Parents sur ces 6 fiches propres.
+
+**État.** Arbre Fievet-Lesser : 734 personnes, 367 groupes, 366 liens PAR, 13 générations — assertions vertes, audit Chromium 0 chevauchement / 0 erreur console / 0 exception. Restent ouverts : les amonts §§125-127 restants (épouses §125 : Roussel/Collignon 1719, Grosdidier femme de Roussel, Dufour ; §127 Jussy/Huvat amonts gen12, Derosne/Cousin, Hodot/Claude, Arnould/Porson, Michaux/Barnabé, Guéry/Arnould, Thirion/Marson, Thirion/Demange amonts gen12) ; la génération 8 §115 sans PAR et les seniors génération 7 §116 ; la génération 9 lesser ; les liens bloqués (1 groupe = 1 enfant) ; les actes primaires.
