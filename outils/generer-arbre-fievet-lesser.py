@@ -2536,6 +2536,88 @@ add("anne-antoine-1708", 10, "raulet", "Anne Antoine",
     facts=["Anne Richard (28/11/1733 Seigneulles – 14/05/1814 Rosnes) épouse Christophe Bardot le 21/06/1757 à Seigneulles ; mère de Marguerite Bardot (1777). Source : arbre jacquesmarly (vérifié fiche par fiche §119)."],
     pdoc=doc("richard","anne"))
 
+# ---------- §120 : génération 9 etienne/desoudin/gandy/jeandrot — Debuisson, Jolicorps, Breton, Charrière, Vazeilles, Poty, Pelissier, Ruet ----------
+add("pierre-debuisson-1680", 10, "etienne", "Pierre Debuisson",
+    "Octaïeul (père de Christienne Debuisson)",
+    "possiblement 1680 – avant 1729 · Époux de Jeanne Vignolle",
+    facts=["Fiche propre de Christienne Debuisson (possiblement 1710 Saint-Mihiel – avant 1762) : section Parents lue §120. Christienne Debuisson (possiblement 1710 Saint-Mihiel – avant 1762) épouse Nicolas Étienne le 18/01/1729 à Saint-Mihiel ; mère d'Antoine Étienne (possiblement 1740). Source : arbre jacquesmarly (vérifié fiche par fiche §120)."],
+    pdoc=doc("debuisson","christienne"))
+add("jeanne-vignolle", 10, "etienne", "Jeanne Vignolle",
+    "Octaïeule (mère de Christienne Debuisson)",
+    "possiblement 1690 – avant 1729 · Épouse de Pierre Debuisson",
+    facts=["Christienne Debuisson (possiblement 1710 Saint-Mihiel – avant 1762) épouse Nicolas Étienne le 18/01/1729 à Saint-Mihiel ; mère d'Antoine Étienne (possiblement 1740). Source : arbre jacquesmarly (vérifié fiche par fiche §120)."],
+    pdoc=doc("debuisson","christienne"))
+add("francois-jolicor", 10, "etienne", "François Jolicor",
+    "Octaïeul (père de Lucie Jolicorps)",
+    "possiblement 1690 Saint-Mihiel – avant 1733 Saint-Mihiel · Époux de Jeanne Boulanger",
+    facts=["Fiche propre de Lucie Jolicorps (vers 1710 Saint-Mihiel – vers 1762) : section Parents lue §120. Orthographe Jolicor (le père) / Jolicorps (la fille) conservée. Lucie Jolicorps (vers 1710 Saint-Mihiel – vers 1762) épouse Jean Jonvot le 18/05/1733 à Saint-Mihiel ; mère de Marie Françoise Jonveaux (vers 1740). Source : arbre jacquesmarly (vérifié fiche par fiche §120)."],
+    pdoc=doc("jolicorps","lucie"))
+add("jeanne-boulanger", 10, "etienne", "Jeanne Boulanger",
+    "Octaïeule (mère de Lucie Jolicorps)",
+    "possiblement 1690 – vers 1733 · Épouse de François Jolicor",
+    facts=["Lucie Jolicorps (vers 1710 Saint-Mihiel – vers 1762) épouse Jean Jonvot le 18/05/1733 à Saint-Mihiel ; mère de Marie Françoise Jonveaux (vers 1740). Source : arbre jacquesmarly (vérifié fiche par fiche §120)."],
+    pdoc=doc("jolicorps","lucie"))
+add("etienne-breton-1718", 10, "gandy", "Étienne Breton",
+    "Octaïeul (père de Louise Breton)",
+    "vers 1718 – 07/09/1790 Saint-Pardoux-le-Neuf (Creuse) · Époux de Marie Barberolle",
+    facts=["Fiche propre de Louise Breton : section Parents lue §120. Elle épouse Thomas Bourbon le 01/12/1781 à Aubusson (Creuse) ; mère de François Bourbon (20/02/1790). Louise Breton épouse Thomas Bourbon le 01/12/1781 à Aubusson ; mère de François Bourbon (20/02/1790). Source : arbre jacquesmarly (vérifié fiche par fiche §120)."],
+    pdoc=doc("breton","louise"))
+add("marie-barberolle", 10, "gandy", "Marie Barberolle",
+    "Octaïeule (mère de Louise Breton)",
+    "vers 1724 – 12/12/1769 Saint-Pardoux-le-Neuf (Creuse) · Épouse d'Étienne Breton",
+    facts=["Louise Breton épouse Thomas Bourbon le 01/12/1781 à Aubusson ; mère de François Bourbon (20/02/1790). Source : arbre jacquesmarly (vérifié fiche par fiche §120)."],
+    pdoc=doc("breton","louise"))
+add("pierre-charriere", 10, "gandy", "Pierre Charrière",
+    "Octaïeul (père de Catherine Charrière)",
+    "Époux de Marie Nadalon · Dates inconnues (souche)",
+    facts=["Fiche propre de Catherine Charrière : section Parents lue §120. Aucune date portée pour les deux parents. Catherine Charrière épouse Gabriel Liron (vers 1760) ; mère de Marie Liron (12/04/1788 Aubusson). Source : arbre jacquesmarly (vérifié fiche par fiche §120)."],
+    pdoc=doc("charriere","catherine"))
+add("marie-nadalon", 10, "gandy", "Marie Nadalon",
+    "Octaïeule (mère de Catherine Charrière)",
+    "Épouse de Pierre Charrière · Dates inconnues (souche)",
+    facts=["Catherine Charrière épouse Gabriel Liron (vers 1760) ; mère de Marie Liron (12/04/1788 Aubusson). Source : arbre jacquesmarly (vérifié fiche par fiche §120)."],
+    pdoc=doc("charriere","catherine"))
+add("ligier-vazeilles", 10, "jeandrot", "Ligier Vazeilles",
+    "Octaïeul (père de Jeanne Vazeilles)",
+    "vers 1710 – 01/06/1745 Saint-Julien-Près-Herment (Puy-de-Dôme) · Époux de Marie Chassaigne",
+    facts=["Fiche propre de Jeanne Vazeilles (03/03/1740 Saint-Julien-Près-Herment – avant 1813) : section Parents lue §120 (registre AD63). Orthographe Chassaigne conservée (distincte de Chassagne, mère de Jean Poty). Jeanne Vazeilles (03/03/1740 Saint-Julien-Près-Herment – avant 1813) épouse Mathieu Gendreau ; mère de François Gendreau (15/08/1772). Source : arbre jacquesmarly (vérifié fiche par fiche §120)."],
+    pdoc=doc("vazeilles","jeanne"))
+add("marie-chassaigne", 10, "jeandrot", "Marie Chassaigne",
+    "Octaïeule (mère de Jeanne Vazeilles)",
+    "vers 1710 – 19/03/1751 Saint-Julien-Puy-Lavèze (Puy-de-Dôme) · Épouse de Ligier Vazeilles",
+    facts=["Jeanne Vazeilles (03/03/1740 Saint-Julien-Près-Herment – avant 1813) épouse Mathieu Gendreau ; mère de François Gendreau (15/08/1772). Source : arbre jacquesmarly (vérifié fiche par fiche §120)."],
+    pdoc=doc("vazeilles","jeanne"))
+add("pierre-poty", 10, "jeandrot", "Pierre Poty",
+    "Octaïeul (père de Jean Poty)",
+    "avant 1787 · Époux de Marie Chassagne · Dates incomplètes (souche)",
+    facts=["Fiche propre de Jean Poty (vers 1759 – avant 1813, laboureur sur son acte de mariage de 1787) : section Parents lue §120. Orthographe Chassagne conservée. Jean Poty (vers 1759 – avant 1813) épouse Anne Pelissier le 02/05/1787 à Saint-Julien-Puy-Lavèze ; père de Françoise Pautry (10/08/1787), orthographe Pautry de la fiche de l'enfant (= Poty). Source : arbre jacquesmarly (vérifié fiche par fiche §120)."],
+    pdoc=doc("poty","jean"))
+add("marie-chassagne", 10, "jeandrot", "Marie Chassagne",
+    "Octaïeule (mère de Jean Poty)",
+    "avant 1787 · Épouse de Pierre Poty · Dates incomplètes (souche)",
+    facts=["Jean Poty (vers 1759 – avant 1813) épouse Anne Pelissier le 02/05/1787 à Saint-Julien-Puy-Lavèze ; père de Françoise Pautry (10/08/1787), orthographe Pautry de la fiche de l'enfant (= Poty). Source : arbre jacquesmarly (vérifié fiche par fiche §120)."],
+    pdoc=doc("poty","jean"))
+add("jacques-pelissier-1735", 10, "jeandrot", "Jacques Pelissier",
+    "Octaïeul (père de Anne Pelissier)",
+    "vers 1735 · Époux de Françoise Bonys",
+    facts=["Fiche propre d'Anne Pelissier (21/04/1770 Saint-Julien-Puy-Lavèze) : section Parents lue §120 (registre AD63). Le bandeau donne Jacques fils de Michel Pelissier × Halise Viser, non vérifié fiche par fiche, non intégré. Anne Pelissier (21/04/1770 Saint-Julien-Puy-Lavèze) épouse Jean Poty le 02/05/1787 ; mère de Françoise Pautry (10/08/1787). Source : arbre jacquesmarly (vérifié fiche par fiche §120)."],
+    pdoc=doc("pelissier","anne"))
+add("francoise-bonys", 10, "jeandrot", "Françoise Bonys",
+    "Octaïeule (mère de Anne Pelissier)",
+    "04/11/1747 Saint-Julien-Près-Herment (Puy-de-Dôme) · Épouse de Jacques Pelissier",
+    facts=["Anne Pelissier (21/04/1770 Saint-Julien-Puy-Lavèze) épouse Jean Poty le 02/05/1787 ; mère de Françoise Pautry (10/08/1787). Source : arbre jacquesmarly (vérifié fiche par fiche §120)."],
+    pdoc=doc("pelissier","anne"))
+add("jacques-ruet", 10, "desoudin", "Jacques Ruet",
+    "Octaïeul (père de Anne Ruet)",
+    "Malancourt (Meuse) · Époux de Jeanne Genty · Dates inconnues (souche)",
+    facts=["Fiche propre d'Anne Ruet (possiblement 1690 Malancourt – avant 1754) : section Parents lue §120. Aucune date portée pour les deux parents. Anne Ruet (possiblement 1690 Malancourt – avant 1754) épouse Nicolas Viard le 09/02/1719 à Malancourt ; mère de François Viard (possiblement 1730). Source : arbre jacquesmarly (vérifié fiche par fiche §120)."],
+    pdoc=doc("ruet","anne"))
+add("jeanne-genty", 10, "desoudin", "Jeanne Genty",
+    "Octaïeule (mère de Anne Ruet)",
+    "Malancourt (Meuse) · Épouse de Jacques Ruet · Dates inconnues (souche)",
+    facts=["Anne Ruet (possiblement 1690 Malancourt – avant 1754) épouse Nicolas Viard le 09/02/1719 à Malancourt ; mère de François Viard (possiblement 1730). Source : arbre jacquesmarly (vérifié fiche par fiche §120)."],
+    pdoc=doc("ruet","anne"))
+
 # ---------- Groupes (ordre d'affichage dans chaque rangée) ----------
 # (id groupe, génération, [membres]) ; couple = [père, mère]
 GROUPS = [
@@ -2778,6 +2860,14 @@ GROUPS = [
     ("g10-s119-4", 10, ["nicolas-janvier-1704", "barbe-bigeard"]),
     ("g10-s119-5", 10, ["nicolas-bardot-1689", "lucie-brichard"]),
     ("g10-s119-6", 10, ["claude-richard-seigneulles", "anne-antoine-1708"]),
+    ("g10-s120-1", 10, ["pierre-debuisson-1680", "jeanne-vignolle"]),
+    ("g10-s120-2", 10, ["francois-jolicor", "jeanne-boulanger"]),
+    ("g10-s120-3", 10, ["etienne-breton-1718", "marie-barberolle"]),
+    ("g10-s120-4", 10, ["pierre-charriere", "marie-nadalon"]),
+    ("g10-s120-5", 10, ["ligier-vazeilles", "marie-chassaigne"]),
+    ("g10-s120-6", 10, ["pierre-poty", "marie-chassagne"]),
+    ("g10-s120-7", 10, ["jacques-pelissier-1735", "francoise-bonys"]),
+    ("g10-s120-8", 10, ["jacques-ruet", "jeanne-genty"]),
 ]
 
 # Parenté : enfant -> [groupe des parents, père, mère]
@@ -3020,6 +3110,14 @@ PAR = {
     "lucie-janvier": ["g10-s119-4", "nicolas-janvier-1704", "barbe-bigeard"],
     "christophe-bardot": ["g10-s119-5", "nicolas-bardot-1689", "lucie-brichard"],
     "anne-richard": ["g10-s119-6", "claude-richard-seigneulles", "anne-antoine-1708"],
+    "christienne-debuisson": ["g10-s120-1", "pierre-debuisson-1680", "jeanne-vignolle"],
+    "lucie-jolicorps": ["g10-s120-2", "francois-jolicor", "jeanne-boulanger"],
+    "louise-breton": ["g10-s120-3", "etienne-breton-1718", "marie-barberolle"],
+    "catherine-charriere": ["g10-s120-4", "pierre-charriere", "marie-nadalon"],
+    "jeanne-vazeilles-1740": ["g10-s120-5", "ligier-vazeilles", "marie-chassaigne"],
+    "jean-poty-1759": ["g10-s120-6", "pierre-poty", "marie-chassagne"],
+    "anne-pelissier-1770": ["g10-s120-7", "jacques-pelissier-1735", "francoise-bonys"],
+    "anne-ruet-1690": ["g10-s120-8", "jacques-ruet", "jeanne-genty"],
 }
 
 byid = {p["id"]: p for p in P}
