@@ -3065,6 +3065,88 @@ add("anne-briel", 11, "petit", "Anne Briel",
     facts=["Marguerite Pichancourt (1700 – 1762) épouse Jean Maginot le 26/01/1723 à Bar-le-Duc ; mère de Catherine Maginot (1732). Source : arbre jacquesmarly (vérifié fiche par fiche §126)."],
     pdoc=doc("pichancourt","marguerite"))
 
+# ---------- §127 : parents des couples génération 10 guery (§118) ----------
+add("jean-guery-1698", 11, "guery", "Jean Guéry",
+    "Endécaïeul (père de Pierre Guéry (1726))",
+    "12/09/1698 Combles-en-Barrois – 26/05/1775 Combles-en-Barrois · Époux d'Anne Arnould",
+    facts=["Fiche propre de Pierre Guéry « l'aîné » (30/08/1726 Combles-en-Barrois – 04/02/1803, bûcheron puis manouvrier), occurrence 1 (celle de l'arbre, épouse Barbe Élisabeth Thirion en 1752) : section Parents lue §127 — le défaut sans occurrence (≠1753 « le jeune », fils du couple, épouse Catherine Hodot en 1780) est un homonyme postérieur écarté. Père et fils homonymes distingués par leurs dates. Pierre Guéry (1726 – 04/02/1803) épouse Barbe Élisabeth Thirion le 17/01/1752 à Combles-en-Barrois ; père de Pierre Guéry « le jeune » (06/06/1753 – 30/12/1809). Source : arbre jacquesmarly (vérifié fiche par fiche §127)."],
+    pdoc=doc("guery","pierre",1))
+add("anne-arnould-1699", 11, "guery", "Anne Arnould",
+    "Endécaïeule (mère de Pierre Guéry (1726))",
+    "15/01/1699 Combles-en-Barrois – 23/09/1767 Combles-en-Barrois · Épouse de Jean Guéry",
+    facts=["Homonymie signalée : Anne Arnould de Combles ≠ Marie Anne Arnould de Combles (épouse Michaux, ci-dessous §127) ni les Arnould AHL (Malancourt/Audenaerde) — aucun lien posé entre les deux Anne/Marie Anne tant que les actes ne parlent pas. Pierre Guéry (1726 – 04/02/1803) épouse Barbe Élisabeth Thirion le 17/01/1752 à Combles-en-Barrois ; père de Pierre Guéry « le jeune » (06/06/1753 – 30/12/1809). Source : arbre jacquesmarly (vérifié fiche par fiche §127)."],
+    pdoc=doc("guery","pierre",1))
+add("jacques-thirion-1692", 11, "guery", "Jacques Thirion",
+    "Endécaïeul (père de Barbe Élisabeth Thirion)",
+    "02/10/1692 Ville-sur-Saulx (Meuse) – 25/04/1769 Combles-en-Barrois · Époux de Madeleine Marson",
+    facts=["Fiche propre de Barbe Élisabeth Thirion (07/02/1726 Combles-en-Barrois – 06/01/1796) : section Parents lue §127. Barbe Élisabeth Thirion (1726 – 1796) épouse Pierre Guéry le 17/01/1752 à Combles-en-Barrois ; mère de Pierre Guéry « le jeune » (1753). Source : arbre jacquesmarly (vérifié fiche par fiche §127)."],
+    pdoc=doc("thirion","barbe+elisabeth"))
+add("madeleine-marson", 11, "guery", "Madeleine Marson",
+    "Endécaïeule (mère de Barbe Élisabeth Thirion)",
+    "16/04/1693 Sommelonne (Meuse) – 14/01/1773 Combles-en-Barrois · Épouse de Jacques Thirion",
+    facts=["Barbe Élisabeth Thirion (1726 – 1796) épouse Pierre Guéry le 17/01/1752 à Combles-en-Barrois ; mère de Pierre Guéry « le jeune » (1753). Source : arbre jacquesmarly (vérifié fiche par fiche §127)."],
+    pdoc=doc("thirion","barbe+elisabeth"))
+add("claude-hodot-1703", 11, "guery", "Claude Hodot",
+    "Endécaïeul (père de Claude Hodot (1730))",
+    "vers 1703 Combles-en-Barrois – 21/01/1768 Combles-en-Barrois · Époux de Lucie Claude",
+    facts=["Fiche propre de Claude Hodot (28/12/1730 Combles-en-Barrois – 29/10/1801, tisserand puis tissier en toile) : section Parents lue §127. Père et fils homonymes distingués par leurs dates. Claude Hodot (1730 – 1801) épouse Marie Anne Thirion le 30/01/1753 à Combles-en-Barrois ; père de Catherine Hodot (25/11/1753 – 26/12/1813). Source : arbre jacquesmarly (vérifié fiche par fiche §127)."],
+    pdoc=doc("hodot","claude"))
+add("lucie-claude", 11, "guery", "Lucie Claude",
+    "Endécaïeule (mère de Claude Hodot (1730))",
+    "18/04/1704 Combles-en-Barrois – 08/02/1748 Combles-en-Barrois · Épouse de Claude Hodot",
+    facts=["Claude Hodot (1730 – 1801) épouse Marie Anne Thirion le 30/01/1753 à Combles-en-Barrois ; père de Catherine Hodot (25/11/1753 – 26/12/1813). Source : arbre jacquesmarly (vérifié fiche par fiche §127)."],
+    pdoc=doc("hodot","claude"))
+add("sebastien-thirion", 11, "guery", "Sébastien Thirion",
+    "Endécaïeul (père de Marie Anne Thirion)",
+    "29/03/1699 Brillon-en-Barrois (Meuse) – 06/07/1777 Combles-en-Barrois · Époux de Jeanne Demange",
+    facts=["Fiche propre de Marie Anne Thirion (14/03/1734 Combles-en-Barrois – 15/12/1800) : section Parents lue §127 — son père est Sébastien, et non Jacques (père de Barbe Élisabeth ci-dessus) : les deux Thirion de Combles ne sont donc pas sœurs sur cette lecture, contrairement à l'hypothèse notée §118 — correction conservée telle quelle. Marie Anne Thirion (1734 – 1800) épouse Claude Hodot le 30/01/1753 à Combles-en-Barrois ; mère de Catherine Hodot (1753). Source : arbre jacquesmarly (vérifié fiche par fiche §127)."],
+    pdoc=doc("thirion","marie+anne"))
+add("jeanne-demange-1708", 11, "guery", "Jeanne Demange",
+    "Endécaïeule (mère de Marie Anne Thirion)",
+    "22/03/1708 Combles-en-Barrois – 06/12/1742 Combles-en-Barrois · Épouse de Sébastien Thirion",
+    facts=["Marie Anne Thirion (1734 – 1800) épouse Claude Hodot le 30/01/1753 à Combles-en-Barrois ; mère de Catherine Hodot (1753). Source : arbre jacquesmarly (vérifié fiche par fiche §127)."],
+    pdoc=doc("thirion","marie+anne"))
+add("jean-michaux-1667", 11, "guery", "Jean Michaux",
+    "Endécaïeul (père de Joseph Michaux)",
+    "03/03/1667 Laimont (Meuse) – 14/12/1722 Laimont · Époux de Marie Barnabé",
+    facts=["Fiche propre de Joseph Michaux (vers 1699 Laimont – 20/02/1755 Combles-en-Barrois) : section Parents lue §127. Joseph Michaux (v.1699 – 1755) épouse Marie Anne Arnould le 24/11/1722 à Combles-en-Barrois ; père de François Michaux (07/05/1737 – 10/08/1819). Même jour de décès des deux époux (20/02/1755) relevé §118 et conservé. Source : arbre jacquesmarly (vérifié fiche par fiche §127)."],
+    pdoc=doc("michaux","joseph"))
+add("marie-barnabe", 11, "guery", "Marie Barnabé",
+    "Endécaïeule (mère de Joseph Michaux)",
+    "30/04/1664 Laimont – 21/01/1748 Combles-en-Barrois · Épouse de Jean Michaux",
+    facts=["Joseph Michaux (v.1699 – 1755) épouse Marie Anne Arnould le 24/11/1722 à Combles-en-Barrois ; père de François Michaux (07/05/1737 – 10/08/1819). Même jour de décès des deux époux (20/02/1755) relevé §118 et conservé. Source : arbre jacquesmarly (vérifié fiche par fiche §127)."],
+    pdoc=doc("michaux","joseph"))
+add("nicolas-arnould-1654", 11, "guery", "Nicolas Arnould",
+    "Endécaïeul (père de Marie Anne Arnould)",
+    "1654 – 1723 · Époux d'Anne Porson",
+    facts=["Fiche propre de Marie Anne Arnould (vers 1700 Combles-en-Barrois – 20/02/1755) : panneau famille lu §127 — les parents affichés sont Nicolas Arnould (1654-1723) × Anne Porson (vers 1650-1730). Marie Anne Arnould (v.1700 – 1755) épouse Joseph Michaux le 24/11/1722 à Combles-en-Barrois ; mère de François Michaux (1737). Source : arbre jacquesmarly (vérifié fiche par fiche §127)."],
+    pdoc=doc("arnould","marie+anne"))
+add("anne-porson", 11, "guery", "Anne Porson",
+    "Endécaïeule (mère de Marie Anne Arnould)",
+    "vers 1650 – 1730 · Épouse de Nicolas Arnould",
+    facts=["Marie Anne Arnould (v.1700 – 1755) épouse Joseph Michaux le 24/11/1722 à Combles-en-Barrois ; mère de François Michaux (1737). Source : arbre jacquesmarly (vérifié fiche par fiche §127)."],
+    pdoc=doc("arnould","marie+anne"))
+add("claude-derosne-1665", 11, "guery", "Claude Derosne",
+    "Endécaïeul (père de François Derosne)",
+    "08/09/1665 Combles-en-Barrois – 19/01/1703 Combles-en-Barrois · Époux de Barbe Cousin",
+    facts=["Fiche propre de François Derosne (22/05/1702 Combles-en-Barrois – 28/12/1755), occurrence 1 (celle de l'arbre, épouse Anne Jussy en 1723) : section Parents lue §127 — le défaut sans occurrence (≠1805, commis greffier à Bar-sur-Ornain, témoin « ami de l'époux » sans lien) est un homonyme postérieur écarté. ANOMALIE DE SOURCE signalée par Geneanet : témoin présumé du décès de sa femme en 1792, après le sien — date de décès ou rôle à confirmer sur l'acte. François Derosne (1702 – 1755) épouse Anne Jussy le 22/11/1723 à Combles-en-Barrois ; père de Thérèse Derosne (18/04/1742 – 09/09/1818). Source : arbre jacquesmarly (vérifié fiche par fiche §127)."],
+    pdoc=doc("derosne","francois",1))
+add("barbe-cousin-1669", 11, "guery", "Barbe Cousin",
+    "Endécaïeule (mère de François Derosne)",
+    "21/12/1669 Combles-en-Barrois – 09/08/1722 Combles-en-Barrois · Épouse de Claude Derosne",
+    facts=["François Derosne (1702 – 1755) épouse Anne Jussy le 22/11/1723 à Combles-en-Barrois ; père de Thérèse Derosne (18/04/1742 – 09/09/1818). Source : arbre jacquesmarly (vérifié fiche par fiche §127)."],
+    pdoc=doc("derosne","francois",1))
+add("claude-jussy", 11, "guery", "Claude Jussy",
+    "Endécaïeul (père de Anne Jussy)",
+    "vers 1654 – 29/02/1728 Combles-en-Barrois · Époux de Marguerite Marie Huvat",
+    facts=["Fiche propre d'Anne Jussy (02/02/1705 Combles-en-Barrois – 05/10/1792), occurrence 1 (celle de l'arbre, épouse François Derosne en 1723) : parents lus §127 via le panneau famille et la fiche de son père Claude — le défaut sans occurrence (≠vers 1680, marraine à Trémont en 1704) est une homonyme écartée. ANOMALIE signalée : sa mère est née le 30/12/1680 alors que ses parents se marient le 05/07/1689 (elle aurait 8 ans) — dates approximatives conservées telles quelles, rattachement à confirmer sur l'acte de mariage de Combles. Anne Jussy (1705 – 1792) épouse François Derosne le 22/11/1723 à Combles-en-Barrois ; mère de Thérèse Derosne (1742). Source : arbre jacquesmarly (vérifié fiche par fiche §127)."],
+    pdoc=doc("jussy","anne",1))
+add("marguerite-marie-huvat", 11, "guery", "Marguerite Marie Huvat",
+    "Endécaïeule (mère de Anne Jussy)",
+    "30/12/1680 Combles-en-Barrois · Épouse de Claude Jussy le 05/07/1689 (voir anomalie d'âge ci-contre)",
+    facts=["Anne Jussy (1705 – 1792) épouse François Derosne le 22/11/1723 à Combles-en-Barrois ; mère de Thérèse Derosne (1742). Source : arbre jacquesmarly (vérifié fiche par fiche §127)."],
+    pdoc=doc("jussy","anne",1))
+
 # ---------- Groupes (ordre d'affichage dans chaque rangée) ----------
 # (id groupe, génération, [membres]) ; couple = [père, mère]
 GROUPS = [
@@ -3357,6 +3439,14 @@ GROUPS = [
     ("g11-s126-4", 11, ["hyacinthe-maupas", "marie-jacquot"]),
     ("g11-s126-5", 11, ["jean-maginot-1665", "jeanne-legendre"]),
     ("g11-s126-6", 11, ["jean-pichancourt-1660", "anne-briel"]),
+    ("g11-s127-1", 11, ["jean-guery-1698", "anne-arnould-1699"]),
+    ("g11-s127-2", 11, ["jacques-thirion-1692", "madeleine-marson"]),
+    ("g11-s127-3", 11, ["claude-hodot-1703", "lucie-claude"]),
+    ("g11-s127-4", 11, ["sebastien-thirion", "jeanne-demange-1708"]),
+    ("g11-s127-5", 11, ["jean-michaux-1667", "marie-barnabe"]),
+    ("g11-s127-6", 11, ["nicolas-arnould-1654", "anne-porson"]),
+    ("g11-s127-7", 11, ["claude-derosne-1665", "barbe-cousin-1669"]),
+    ("g11-s127-8", 11, ["claude-jussy", "marguerite-marie-huvat"]),
 ]
 
 # Parenté : enfant -> [groupe des parents, père, mère]
@@ -3649,6 +3739,14 @@ PAR = {
     "jeanne-maupas": ["g11-s126-4", "hyacinthe-maupas", "marie-jacquot"],
     "jean-maginot-1693": ["g11-s126-5", "jean-maginot-1665", "jeanne-legendre"],
     "marguerite-pichancourt": ["g11-s126-6", "jean-pichancourt-1660", "anne-briel"],
+    "pierre-guery-1726": ["g11-s127-1", "jean-guery-1698", "anne-arnould-1699"],
+    "barbe-elisabeth-thirion": ["g11-s127-2", "jacques-thirion-1692", "madeleine-marson"],
+    "claude-hodot-1730": ["g11-s127-3", "claude-hodot-1703", "lucie-claude"],
+    "marie-anne-thirion": ["g11-s127-4", "sebastien-thirion", "jeanne-demange-1708"],
+    "joseph-michaux": ["g11-s127-5", "jean-michaux-1667", "marie-barnabe"],
+    "marie-anne-arnould": ["g11-s127-6", "nicolas-arnould-1654", "anne-porson"],
+    "francois-derosne-1702": ["g11-s127-7", "claude-derosne-1665", "barbe-cousin-1669"],
+    "anne-jussy": ["g11-s127-8", "claude-jussy", "marguerite-marie-huvat"],
 }
 
 byid = {p["id"]: p for p in P}
