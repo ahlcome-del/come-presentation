@@ -2951,6 +2951,54 @@ add("lucie-maginot-1682", 11, "raulet", "Lucie Maginot",
     facts=["Anne Antoine (05/03/1708 Seigneulles) épouse Claude Richard le 04/02/1733 à Seigneulles ; mère d'Anne Richard (1733). Source : arbre jacquesmarly (vérifié fiche par fiche §124)."],
     pdoc=doc("antoine","anne"))
 
+# ---------- §125 : parents des couples génération 10 hutin (§118) ----------
+add("pere-inconnu-huttin-1712", 11, "hutin", "Père inconnu de François Huttin",
+    "Endécaïeul (père de François Huttin (1712))",
+    "Père de François Huttin (1712) · Identité inconnue (souche)",
+    facts=["François Huttin (21/03/1712 Beauvée) épouse Marie Roussel le 01/06/1739 à Broussey-en-Blois ; père d'Antoine Huttin (25/04/1740 – 14/12/1791) — le couple inséré §118 est celui-ci ; sa fiche propre n'affiche aucun parent : souches des deux côtés, cartes « mention » insérées pour rappeler l'absence (aucune section Parents). Source : arbre jacquesmarly (vérifié fiche par fiche §125)."],
+    cls="mention",
+    pdoc=doc("huttin","francois"))
+add("mere-inconnue-huttin-1712", 11, "hutin", "Mère inconnue de François Huttin",
+    "Endécaïeule (mère de François Huttin (1712))",
+    "Mère de François Huttin (1712) · Dates inconnues (souche)",
+    facts=["François Huttin (21/03/1712 Beauvée) épouse Marie Roussel le 01/06/1739 à Broussey-en-Blois ; père d'Antoine Huttin (25/04/1740 – 14/12/1791) — le couple inséré §118 est celui-ci ; sa fiche propre n'affiche aucun parent : souches des deux côtés, cartes « mention » insérées pour rappeler l'absence (aucune section Parents). Source : arbre jacquesmarly (vérifié fiche par fiche §125)."],
+    cls="mention",
+    pdoc=doc("huttin","francois"))
+add("germain-roussel", 11, "hutin", "Germain Roussel",
+    "Endécaïeul (père de Marie Roussel)",
+    "Époux de Marie Collignon · Dates inconnues (souche)",
+    facts=["Fiche propre de Marie Roussel (14/12/1719 Broussey-en-Blois) : section Parents lue §125. Marie Roussel (14/12/1719 Broussey-en-Blois) épouse François Huttin le 01/06/1739 à Broussey-en-Blois ; mère d'Antoine Huttin (1740). Source : arbre jacquesmarly (vérifié fiche par fiche §125)."],
+    pdoc=doc("roussel","marie"))
+add("marie-collignon-1719", 11, "hutin", "Marie Collignon",
+    "Endécaïeule (mère de Marie Roussel)",
+    "Épouse de Germain Roussel · Dates inconnues (souche)",
+    facts=["Ne pas confondre avec Barbe Collignon (§124) ni avec Marie Collignon de Savonnières (homonyme sans lien écartée) : aucune parenté posée. Marie Roussel (14/12/1719 Broussey-en-Blois) épouse François Huttin le 01/06/1739 à Broussey-en-Blois ; mère d'Antoine Huttin (1740). Source : arbre jacquesmarly (vérifié fiche par fiche §125)."],
+    pdoc=doc("roussel","marie"))
+add("pere-inconnu-grosdidier-1697", 11, "hutin", "Père inconnu de Joseph Grosdidier",
+    "Endécaïeul (père de Joseph Grosdidier)",
+    "Père de Joseph Grosdidier (1697) · Identité inconnue (souche)",
+    facts=["Joseph Grosdidier (16/03/1697 – 27/11/1755 Naives-en-Blois) épouse Marguerite Dufour ; père de Marguerite Grosdidier (1738 – 07/10/1777) — sa fiche propre n'affiche aucun parent : souches des deux côtés, cartes « mention » insérées (aucune section Parents). Source : arbre jacquesmarly (vérifié fiche par fiche §125)."],
+    cls="mention",
+    pdoc=doc("grosdidier","joseph"))
+add("mere-inconnue-grosdidier-1697", 11, "hutin", "Mère inconnue de Joseph Grosdidier",
+    "Endécaïeule (mère de Joseph Grosdidier)",
+    "Mère de Joseph Grosdidier (1697) · Dates inconnues (souche)",
+    facts=["Joseph Grosdidier (16/03/1697 – 27/11/1755 Naives-en-Blois) épouse Marguerite Dufour ; père de Marguerite Grosdidier (1738 – 07/10/1777) — sa fiche propre n'affiche aucun parent : souches des deux côtés, cartes « mention » insérées (aucune section Parents). Source : arbre jacquesmarly (vérifié fiche par fiche §125)."],
+    cls="mention",
+    pdoc=doc("grosdidier","joseph"))
+add("pere-inconnu-dufour-1700", 11, "hutin", "Père inconnu de Marguerite Dufour",
+    "Endécaïeul (père de Marguerite Dufour)",
+    "Père de Marguerite Dufour (1700) · Identité inconnue (souche)",
+    facts=["Marguerite Dufour (11/09/1700 Naives-en-Blois – 19/07/1763) épouse Joseph Grosdidier ; mère de Marguerite Grosdidier (1738) — sa fiche propre n'affiche aucun parent : souches des deux côtés, cartes « mention » insérées (aucune section Parents). ATTENTION homonymie : Marguerite Dufour de Naives ≠ les Dufour AHL du Bas-Rhin (cross AHL du patronyme = 45 occurrences, aucune de Naives, aucun ancêtre commun prouvé — aucun lien posé). Source : arbre jacquesmarly (vérifié fiche par fiche §125)."],
+    cls="mention",
+    pdoc=doc("dufour","marguerite"))
+add("mere-inconnue-dufour-1700", 11, "hutin", "Mère inconnue de Marguerite Dufour",
+    "Endécaïeule (mère de Marguerite Dufour)",
+    "Mère de Marguerite Dufour (1700) · Dates inconnues (souche)",
+    facts=["Marguerite Dufour (11/09/1700 Naives-en-Blois – 19/07/1763) épouse Joseph Grosdidier ; mère de Marguerite Grosdidier (1738) — sa fiche propre n'affiche aucun parent : souches des deux côtés, cartes « mention » insérées (aucune section Parents). ATTENTION homonymie : Marguerite Dufour de Naives ≠ les Dufour AHL du Bas-Rhin (cross AHL du patronyme = 45 occurrences, aucune de Naives, aucun ancêtre commun prouvé — aucun lien posé). Source : arbre jacquesmarly (vérifié fiche par fiche §125)."],
+    cls="mention",
+    pdoc=doc("dufour","marguerite"))
+
 # ---------- Groupes (ordre d'affichage dans chaque rangée) ----------
 # (id groupe, génération, [membres]) ; couple = [père, mère]
 GROUPS = [
@@ -3233,6 +3281,10 @@ GROUPS = [
     ("g11-s124-9", 11, ["jacques-brichard-1652", "jeanne-herbillon"]),
     ("g11-s124-10", 11, ["dominique-richard", "anne-brulefer"]),
     ("g11-s124-11", 11, ["francois-anthoine-1656", "lucie-maginot-1682"]),
+    ("g11-s125-1", 11, ["pere-inconnu-huttin-1712", "mere-inconnue-huttin-1712"]),
+    ("g11-s125-2", 11, ["germain-roussel", "marie-collignon-1719"]),
+    ("g11-s125-3", 11, ["pere-inconnu-grosdidier-1697", "mere-inconnue-grosdidier-1697"]),
+    ("g11-s125-4", 11, ["pere-inconnu-dufour-1700", "mere-inconnue-dufour-1700"]),
 ]
 
 # Parenté : enfant -> [groupe des parents, père, mère]
@@ -3515,6 +3567,10 @@ PAR = {
     "lucie-brichard": ["g11-s124-9", "jacques-brichard-1652", "jeanne-herbillon"],
     "claude-richard-seigneulles": ["g11-s124-10", "dominique-richard", "anne-brulefer"],
     "anne-antoine-1708": ["g11-s124-11", "francois-anthoine-1656", "lucie-maginot-1682"],
+    "francois-huttin-1712": ["g11-s125-1", "pere-inconnu-huttin-1712", "mere-inconnue-huttin-1712"],
+    "marie-roussel-1719": ["g11-s125-2", "germain-roussel", "marie-collignon-1719"],
+    "joseph-grosdidier-1697": ["g11-s125-3", "pere-inconnu-grosdidier-1697", "mere-inconnue-grosdidier-1697"],
+    "marguerite-dufour-1700": ["g11-s125-4", "pere-inconnu-dufour-1700", "mere-inconnue-dufour-1700"],
 }
 
 byid = {p["id"]: p for p in P}
