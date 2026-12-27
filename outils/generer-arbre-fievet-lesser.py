@@ -3995,6 +3995,88 @@ add("nicole-cousin", 12, "hutin", "Nicole Cousin",
     facts=["Les 9 occurrences « cousin » de l'arbre AHL sont le mot de parenté (cousin germain, mariage entre cousins), non le patronyme Cousin — aucun ancêtre commun prouvé. Marie Collignon épouse Germain Roussel le 09/04/1709 à Void ; mère de Marie Roussel (1719). Source : arbre jacquesmarly (vérifié fiche par fiche §137)."],
     pdoc=doc("collignon","marie"))
 
+# ---------- §138 : amonts §127 — Guéry/Arnould, Thirion/Marson, Hodot/Claude, Thirion/Demange, génération 12 ----------
+add("louis-guery-1663", 12, "guery", "Louis Guéry",
+    "Décaïeul (père de Jean Guéry)",
+    "07/10/1663 Robert-Espagne (Meuse) – 23/04/1722 Combles-en-Barrois · Époux de Françoise Martel",
+    facts=["Fiche propre de Jean Guéry (12/09/1698 Combles – 26/05/1775 Combles, × Anne Arnould 25/01/1723) : section Parents lue §138. Jean Guéry (1698 – 1775 Combles) épouse Anne Arnould le 25/01/1723 ; père de Pierre Guéry (1726). Source : arbre jacquesmarly (vérifié fiche par fiche §138)."],
+    pdoc=doc("guery","jean"))
+add("francoise-martel", 12, "guery", "Françoise Martel",
+    "Décaïeule (mère de Jean Guéry)",
+    "06/05/1667 Combles-en-Barrois – 17/09/1719 Combles · Épouse de Louis Guéry",
+    facts=["Jean Guéry (1698 – 1775 Combles) épouse Anne Arnould le 25/01/1723 ; père de Pierre Guéry (1726). Source : arbre jacquesmarly (vérifié fiche par fiche §138)."],
+    pdoc=doc("guery","jean"))
+add("jean-arnould-combles-1658", 12, "guery", "Jean Arnould de Combles",
+    "Décaïeul (père de Anne Arnould)",
+    "08/04/1658 Combles – avant 1723 · Époux de Janne Lancelot",
+    facts=["Fiche propre d'Anne Arnould (15/01/1699 Combles – 23/09/1767 Combles, × Jean Guéry 1723) : section Parents lue §138. Jean Arnould de Combles (1658) est un homonyme distinct des Arnould de Malancourt (§117-118) et de Saint-Mihiel (Nicolas/Anne Porson §127) : aucun lien posé entre ces lignées Arnould. Anne Arnould (1699 – 1767 Combles) épouse Jean Guéry le 25/01/1723 ; mère de Pierre Guéry (1726). Source : arbre jacquesmarly (vérifié fiche par fiche §138)."],
+    pdoc=doc("arnould","anne"))
+add("janne-lancelot", 12, "guery", "Janne Lancelot",
+    "Décaïeule (mère de Anne Arnould)",
+    "avant 1723 · Épouse de Jean Arnould",
+    facts=["Graphie « Janne » portée par la fiche-source, conservée telle quelle. Anne Arnould (1699 – 1767 Combles) épouse Jean Guéry le 25/01/1723 ; mère de Pierre Guéry (1726). Source : arbre jacquesmarly (vérifié fiche par fiche §138)."],
+    pdoc=doc("arnould","anne"))
+add("henry-thirion-1660", 12, "guery", "Henry Thirion",
+    "Décaïeul (père de Jacques Thirion 1692)",
+    "vers 1660 Trémont-sur-Saulx – 14/02/1710 Ville-sur-Saulx · Époux d'Anne Granpierre",
+    facts=["Fiche propre de Jacques Thirion (02/10/1692 Ville-sur-Saulx – 25/04/1769 Combles, × Madeleine Marson 1717) : section Parents lue §138. Les frères Jacques (1692) et Sébastien (1699) Thirion relèvent de deux couples paternels distincts (Henry ×Granpierre / Claude ×Martel) : aucun lien fraternel posé sans acte. Jacques Thirion (1692 – 1769 Combles) épouse Madeleine Marson le 25/01/1717 ; père de Barbe Élisabeth Thirion (1726). Source : arbre jacquesmarly (vérifié fiche par fiche §138)."],
+    pdoc=doc("thirion","jacques"))
+add("anne-granpierre", 12, "guery", "Anne Granpierre",
+    "Décaïeule (mère de Jacques Thirion 1692)",
+    "06/11/1657 Ville-sur-Saulx – 07/09/1727 Ville-sur-Saulx · Épouse d'Henry Thirion",
+    facts=["Le parrain Jacques Grandpierre et la marraine Lucie Arnould du baptême de Jacques (1692) confirment le réseau familial, sans lien Arnould posé avec les lignées de Malancourt/Saint-Mihiel. Jacques Thirion (1692 – 1769 Combles) épouse Madeleine Marson le 25/01/1717 ; père de Barbe Élisabeth Thirion (1726). Source : arbre jacquesmarly (vérifié fiche par fiche §138)."],
+    pdoc=doc("thirion","jacques"))
+add("ignace-marson", 12, "guery", "Ignace Marson",
+    "Décaïeul (père de Madeleine Marson)",
+    "vers 1660 – 02/03/1724 Sommelonne · Époux d'Anne Martin",
+    facts=["Fiche propre de Madeleine Marson (16/04/1693 Sommelonne – 14/01/1773 Combles, × Jacques Thirion 1717) : section Parents lue §138. Madeleine Marson (1693 – 1773 Combles) épouse Jacques Thirion le 25/01/1717 ; mère de Barbe Élisabeth Thirion (1726). Source : arbre jacquesmarly (vérifié fiche par fiche §138)."],
+    pdoc=doc("marson","madeleine"))
+add("anne-martin-sommelonne", 12, "guery", "Anne Martin de Sommelonne",
+    "Décaïeule (mère de Madeleine Marson)",
+    "vers 1660 – 06/12/1727 Sommelonne · Épouse d'Ignace Marson",
+    facts=["Les 119 occurrences « martin » de l'arbre AHL relèvent de patronymes alsaciens sans rapport prouvé avec cette Anne Martin de Sommelonne : aucun lien posé. Madeleine Marson (1693 – 1773 Combles) épouse Jacques Thirion le 25/01/1717 ; mère de Barbe Élisabeth Thirion (1726). Source : arbre jacquesmarly (vérifié fiche par fiche §138)."],
+    pdoc=doc("marson","madeleine"))
+add("claude-haudot-1660", 12, "guery", "Claude Haudot",
+    "Décaïeul (père de Claude Hodot 1703)",
+    "vers 1660 – avant 1730 · Époux de Marguerite Collinet",
+    facts=["Fiche propre de Claude Hodot (vers 1703 – 21/01/1768 Combles, occurrence 1 ; × Lucie Claude 1730 puis Françoise Aubry 1752) : section Parents lue §138. Le père y est porté « Claude Haudot » (graphie Haudot) — homonyme père/fils distingués. L'anomalie Geneanet « témoin après sa mort » du père ne change pas la filiation nominale. Claude Hodot (v.1703 – 1768 Combles) épouse Lucie Claude le 16/01/1730 ; père de Claude Hodot (1730). Source : arbre jacquesmarly (vérifié fiche par fiche §138)."],
+    pdoc=doc("hodot","claude",1))
+add("marguerite-collinet", 12, "guery", "Marguerite Collinet",
+    "Décaïeule (mère de Claude Hodot 1703)",
+    "vers 1660 – avant 1730 · Épouse de Claude Haudot",
+    facts=["Distincte de Marie Jeanne Collin (§116), souche définitive : aucune fusion. Claude Hodot (v.1703 – 1768 Combles) épouse Lucie Claude le 16/01/1730 ; père de Claude Hodot (1730). Source : arbre jacquesmarly (vérifié fiche par fiche §138)."],
+    pdoc=doc("hodot","claude",1))
+add("laurent-claude-1643", 12, "guery", "Laurent Claude",
+    "Décaïeul (père de Lucie Claude)",
+    "vers 1643 – 05/05/1719 Combles · Époux de Marguerite Martel",
+    facts=["Fiche propre de Lucie Claude (18/04/1704 Combles – 08/02/1748 Combles, × Claude Hodot 1730) : section Parents lue §138. Lucie Claude (1704 – 1748 Combles) épouse Claude Hodot le 16/01/1730 ; mère de Claude Hodot (1730). Source : arbre jacquesmarly (vérifié fiche par fiche §138)."],
+    pdoc=doc("claude","lucie"))
+add("marguerite-martel", 12, "guery", "Marguerite Martel",
+    "Décaïeule (mère de Lucie Claude)",
+    "vers 1660 · Épouse de Laurent Claude",
+    facts=["La mère de Lucie Claude porte le patronyme Martel, comme celle de Jean Guéry (Françoise Martel, §138) : parenté entre ces deux femmes non établie, aucun lien posé. Lucie Claude (1704 – 1748 Combles) épouse Claude Hodot le 16/01/1730 ; mère de Claude Hodot (1730). Source : arbre jacquesmarly (vérifié fiche par fiche §138)."],
+    pdoc=doc("claude","lucie"))
+add("claude-thirion-1663", 12, "guery", "Claude Thirion",
+    "Décaïeul (père de Sébastien Thirion)",
+    "10/09/1663 Brillon-en-Barrois – 28/03/1737 Combles · Époux de Jeanne Martel",
+    facts=["Fiche propre de Sébastien Thirion (29/03/1699 Brillon – 06/07/1777 Combles, × Jeanne Demange 1733) : section Parents lue §138. Ce Claude Thirion est l'oncle (?) témoin du mariage de Jacques Thirion en 1717 ; lien formel entre les deux lignées Thirion non posé (voir la fiche d'Henry Thirion). Sébastien Thirion (1699 – 1777 Combles) épouse Jeanne Demange le 26/05/1733 ; père de Marie Anne Thirion (1734). Source : arbre jacquesmarly (vérifié fiche par fiche §138)."],
+    pdoc=doc("thirion","sebastien"))
+add("jeanne-martel", 12, "guery", "Jeanne Martel",
+    "Décaïeule (mère de Sébastien Thirion)",
+    "10/04/1656 Combles – 24/12/1731 Combles · Épouse de Claude Thirion",
+    facts=["Troisième Martel de Combles lue en §138 (avec Françoise et Marguerite) : parentés éventuelles entre elles non établies, aucun lien posé. Sébastien Thirion (1699 – 1777 Combles) épouse Jeanne Demange le 26/05/1733 ; père de Marie Anne Thirion (1734). Source : arbre jacquesmarly (vérifié fiche par fiche §138)."],
+    pdoc=doc("thirion","sebastien"))
+add("francois-demange-1673", 12, "guery", "François Demange",
+    "Décaïeul (père de Jeanne Demange)",
+    "19/05/1673 Trémont-sur-Saulx – 05/05/1711 Combles · Époux de Marguerite Arnould",
+    facts=["Fiche propre de Jeanne Demange (22/03/1708 Combles – 06/12/1742 Combles, × Sébastien Thirion 1733) : section Parents lue §138. Marguerite Arnould de Combles (1678) n'est pas rattachée aux lignées Arnould de Malancourt/Saint-Mihiel : aucun lien posé. Jeanne Demange (1708 – 1742 Combles) épouse Sébastien Thirion le 26/05/1733 ; mère de Marie Anne Thirion (1734). Source : arbre jacquesmarly (vérifié fiche par fiche §138)."],
+    pdoc=doc("demange","jeanne"))
+add("marguerite-arnould-1678", 12, "guery", "Marguerite Arnould de Combles",
+    "Décaïeule (mère de Jeanne Demange)",
+    "13/09/1678 Combles · Épouse de François Demange",
+    facts=["Jeanne Demange (1708 – 1742 Combles) épouse Sébastien Thirion le 26/05/1733 ; mère de Marie Anne Thirion (1734). Source : arbre jacquesmarly (vérifié fiche par fiche §138)."],
+    pdoc=doc("demange","jeanne"))
+
 # ---------- Groupes (ordre d'affichage dans chaque rangée) ----------
 # (id groupe, génération, [membres]) ; couple = [père, mère]
 GROUPS = [
@@ -4367,6 +4449,14 @@ GROUPS = [
     ("g12-s136-8", 12, ["jean-briel-1665", "elisabeth-maginot-briel"]),
     ("g12-s137-1", 12, ["pere-inconnu-roussel", "mere-inconnue-roussel"]),
     ("g12-s137-2", 12, ["francois-collignon-void", "nicole-cousin"]),
+    ("g12-s138-1", 12, ["louis-guery-1663", "francoise-martel"]),
+    ("g12-s138-2", 12, ["jean-arnould-combles-1658", "janne-lancelot"]),
+    ("g12-s138-3", 12, ["henry-thirion-1660", "anne-granpierre"]),
+    ("g12-s138-4", 12, ["ignace-marson", "anne-martin-sommelonne"]),
+    ("g12-s138-5", 12, ["claude-haudot-1660", "marguerite-collinet"]),
+    ("g12-s138-6", 12, ["laurent-claude-1643", "marguerite-martel"]),
+    ("g12-s138-7", 12, ["claude-thirion-1663", "jeanne-martel"]),
+    ("g12-s138-8", 12, ["francois-demange-1673", "marguerite-arnould-1678"]),
 ]
 
 # Parenté : enfant -> [groupe des parents, père, mère]
@@ -4739,6 +4829,14 @@ PAR = {
     "anne-briel": ["g12-s136-8", "jean-briel-1665", "elisabeth-maginot-briel"],
     "germain-roussel": ["g12-s137-1", "pere-inconnu-roussel", "mere-inconnue-roussel"],
     "marie-collignon-1719": ["g12-s137-2", "francois-collignon-void", "nicole-cousin"],
+    "jean-guery-1698": ["g12-s138-1", "louis-guery-1663", "francoise-martel"],
+    "anne-arnould-1699": ["g12-s138-2", "jean-arnould-combles-1658", "janne-lancelot"],
+    "jacques-thirion-1692": ["g12-s138-3", "henry-thirion-1660", "anne-granpierre"],
+    "madeleine-marson": ["g12-s138-4", "ignace-marson", "anne-martin-sommelonne"],
+    "claude-hodot-1703": ["g12-s138-5", "claude-haudot-1660", "marguerite-collinet"],
+    "lucie-claude": ["g12-s138-6", "laurent-claude-1643", "marguerite-martel"],
+    "sebastien-thirion": ["g12-s138-7", "claude-thirion-1663", "jeanne-martel"],
+    "jeanne-demange-1708": ["g12-s138-8", "francois-demange-1673", "marguerite-arnould-1678"],
 }
 
 byid = {p["id"]: p for p in P}
