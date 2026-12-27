@@ -3595,6 +3595,56 @@ add("martiale-baniard", 11, "gandy", "Martiale Baniard",
     facts=["Anne Fradet épouse Pierre Gandy père ; mère de Pierre Gandy (1760). Source : arbre jacquesmarly (vérifié fiche par fiche §131)."],
     pdoc=doc("fradet","anne"))
 
+# ---------- §132 : amont §123 — génération 11 Tronche/Debail/Crépiat/Bourbon ----------
+add("francois-gilbert-tronche", 11, "jeandrot", "François Gilbert Tronche",
+    "Endécaïeul (père de Antoine Tronche)",
+    "20/04/1708 Bourg-Lastic (Puy-de-Dôme) – après 1754 Bourg-Lastic · Époux d'Antoinette Géraud Giraud",
+    facts=["Fiche propre d'Antoine Tronche (vers 1734 – avant le 06/02/1769 Bourg-Lastic) : section Parents lue §132. Nom porté « François, Gilbert Tronche », virgule supprimée. Antoine Tronche (vers 1734, résidant à Préchonnet) épouse Marguerite Debail le 04/07/1754 à Bourg-Lastic (contrat 23/01/1754) ; père de Marie Tronche (vers 1757). Source : arbre jacquesmarly (vérifié fiche par fiche §132)."],
+    pdoc=doc("tronche","antoine"),
+    )
+add("antoinette-gerauld-giraud", 11, "jeandrot", "Antoinette Géraud Giraud",
+    "Endécaïeule (mère de Antoine Tronche)",
+    "14/05/1708 Bourg-Lastic – avant 1752 · Épouse de François Gilbert Tronche",
+    facts=["Nom porté « Antoinette, Géraud Giraud », virgule supprimée. Antoine Tronche (vers 1734, résidant à Préchonnet) épouse Marguerite Debail le 04/07/1754 à Bourg-Lastic (contrat 23/01/1754) ; père de Marie Tronche (vers 1757). Source : arbre jacquesmarly (vérifié fiche par fiche §132)."],
+    pdoc=doc("tronche","antoine"),
+    )
+add("pere-inconnu-debail", 11, "jeandrot", "Père inconnu de Marguerite Debail",
+    "Endécaïeul (père de Marguerite Debail)",
+    "Père de Marguerite Debail · Identité inconnue (souche)",
+    facts=["Marguerite Debail (dite Debal) — vers 1735 Bourg-Lastic – 21/06/1777 Bourg-Lastic — épouse Antoine Tronche le 04/07/1754 ; mère de Marie Tronche (vers 1757) — sa fiche propre est inaccessible aux relevés (3 échecs sous Debail/Debal) : parents non lus, cartes « mention » insérées sans rien affirmer au-delà. Graphie double Debail/Debal conservée. Parents non lus sur la fiche inaccessible."],
+    cls="mention",
+    )
+add("mere-inconnue-debail", 11, "jeandrot", "Mère inconnue de Marguerite Debail",
+    "Endécaïeule (mère de Marguerite Debail)",
+    "Mère de Marguerite Debail · Dates inconnues (souche)",
+    facts=["Marguerite Debail (dite Debal) — vers 1735 Bourg-Lastic – 21/06/1777 Bourg-Lastic — épouse Antoine Tronche le 04/07/1754 ; mère de Marie Tronche (vers 1757) — sa fiche propre est inaccessible aux relevés (3 échecs sous Debail/Debal) : parents non lus, cartes « mention » insérées sans rien affirmer au-delà. Graphie double Debail/Debal conservée. Parents non lus sur la fiche inaccessible."],
+    cls="mention",
+    )
+add("jean-crepiat-pere", 11, "gandy", "Jean Crépiat",
+    "Endécaïeul (père de René Crépiat)",
+    "Époux de Marie Tournisson · Dates inconnues (souche)",
+    facts=["Fiche propre de René Crépiat (vers 1739 – 27/06/1793 Felletin, journalier) : section Parents lue §132. René Crépiat (vers 1739 – 1793 Felletin) épouse Jeanne Bourbon ; père de Marie Anne Crépiat (vers 1761). Source : arbre jacquesmarly (vérifié fiche par fiche §132)."],
+    pdoc=doc("crepiat","rene"),
+    )
+add("marie-tournisson", 11, "gandy", "Marie Tournisson",
+    "Endécaïeule (mère de René Crépiat)",
+    "Épouse de Jean Crépiat · Dates inconnues (souche)",
+    facts=["René Crépiat (vers 1739 – 1793 Felletin) épouse Jeanne Bourbon ; père de Marie Anne Crépiat (vers 1761). Source : arbre jacquesmarly (vérifié fiche par fiche §132)."],
+    pdoc=doc("crepiat","rene"),
+    )
+add("leonard-bourbon", 11, "gandy", "Léonard Bourbon",
+    "Endécaïeul (père de Jeanne Bourbon)",
+    "Avant 1730 · Époux de ???? Lachaud",
+    facts=["Fiche propre de Jeanne Bourbon (vers 1752 – 27/04/1802 Le Mas-d'Artige) : section Parents lue §132. Jeanne Bourbon (vers 1752 – 1802, journalière) épouse René Crépiat ; mère de Marie Anne Crépiat (vers 1761) — ANOMALIE conservée : Jeanne aurait eu 9 ans à la naissance de Marie Anne (dates approximatives des fiches, filiation conservée telle quelle, déjà signalée §123). Source : arbre jacquesmarly (vérifié fiche par fiche §132)."],
+    pdoc=doc("bourbon","jeanne"),
+    )
+add("inconnue-lachaud", 11, "gandy", "???? Lachaud",
+    "Endécaïeule (mère de Jeanne Bourbon)",
+    "Prénom inconnu · Épouse de Léonard Bourbon",
+    facts=["Mère portée « ???? Lachaud » sur la fiche : prénom inconnu, patronyme Lachaud conservé tel que porté. Jeanne Bourbon (vers 1752 – 1802, journalière) épouse René Crépiat ; mère de Marie Anne Crépiat (vers 1761) — ANOMALIE conservée : Jeanne aurait eu 9 ans à la naissance de Marie Anne (dates approximatives des fiches, filiation conservée telle quelle, déjà signalée §123). Source : arbre jacquesmarly (vérifié fiche par fiche §132)."],
+    pdoc=doc("bourbon","jeanne"),
+    )
+
 # ---------- Groupes (ordre d'affichage dans chaque rangée) ----------
 # (id groupe, génération, [membres]) ; couple = [père, mère]
 GROUPS = [
@@ -3932,6 +3982,10 @@ GROUPS = [
     ("g11-s131-10", 11, ["pere-inconnu-elisabeth-chorier", "mere-inconnue-elisabeth-chorier"]),
     ("g11-s131-11", 11, ["leonard-gandy-1679", "gabrielle-deshuillard"]),
     ("g11-s131-12", 11, ["annet-fradet", "martiale-baniard"]),
+    ("g11-s132-1", 11, ["francois-gilbert-tronche", "antoinette-gerauld-giraud"]),
+    ("g11-s132-2", 11, ["pere-inconnu-debail", "mere-inconnue-debail"]),
+    ("g11-s132-3", 11, ["jean-crepiat-pere", "marie-tournisson"]),
+    ("g11-s132-4", 11, ["leonard-bourbon", "inconnue-lachaud"]),
 ]
 
 # Parenté : enfant -> [groupe des parents, père, mère]
@@ -4269,6 +4323,10 @@ PAR = {
     "elisabeth-chorier": ["g11-s131-10", "pere-inconnu-elisabeth-chorier", "mere-inconnue-elisabeth-chorier"],
     "pierre-gandy-pere": ["g11-s131-11", "leonard-gandy-1679", "gabrielle-deshuillard"],
     "anne-fradet": ["g11-s131-12", "annet-fradet", "martiale-baniard"],
+    "antoine-tronche": ["g11-s132-1", "francois-gilbert-tronche", "antoinette-gerauld-giraud"],
+    "marguerite-debail": ["g11-s132-2", "pere-inconnu-debail", "mere-inconnue-debail"],
+    "rene-crepiat": ["g11-s132-3", "jean-crepiat-pere", "marie-tournisson"],
+    "jeanne-bourbon-1752": ["g11-s132-4", "leonard-bourbon", "inconnue-lachaud"],
 }
 
 byid = {p["id"]: p for p in P}
