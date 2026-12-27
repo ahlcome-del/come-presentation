@@ -4176,3 +4176,16 @@ Consigne : pousser **toutes les branches** au moins jusqu'à la génération 25,
 **Limite documentaire à garder en tête.** Les branches paysannes d'Alsace Bossue / Val de Villé butent sur le début des registres paroissiaux (~1670–1690, soit nos gen.12–13) : la gen.25 n'est atteignable que là où une lignée remonte aux archives médiévales/nobles (ligne directe déjà à gen.33). Objectif opérationnel : chaque branche poussée **jusqu'à sa souche documentée**, génération par génération.
 
 **Suite.** Reprendre Laurent Jessel 1739 (`oc≥4`) puis Joseph Jessel × Guilmet, Nicolas Jösel Jessel × Lebinger (chaîne titi6748) ; Mathias Laurain (jeff25260 ?) ; parents des épouses Burr gen.8 ; puis les racines gen.9-11 restantes de la zone gauche.
+
+## §167 — AHL v120 : chaîne Jessel prolongée jusqu'à Nicolas (721 pers.)
+
+Poursuite de la consigne « toutes les branches vers la gen.25 » : la branche Jessel (gen.9 Maximilien) est remontée de deux générations supplémentaires, chacune sur fiche lue :
+
+- Laurent Jessel (gen.10) ← **Joseph Jessel 01/12/1704 Hohwarth – 20/09/1774 Saint-Pierre-Bois × Anna Maria Guilmet 1709 – 28/02/1770** (titi6748 : fiche de Laurent `oc=4` — les `oc=0..3`, °1778/1774/1721/1807, sont des homonymes écartés — et fiche de Joseph `oc=1`) — creux rangée 11 (7525–10718, enfant à 7309).
+- Joseph Jessel (gen.11, nouvelle carte) ← **Nicolas Jessel « Jösel Jesel » 1679 Hohwarth – 01/04/1731 × Maria Lebinger 1680 – 11/12/1719 Hohwarth** (titi6748, fiche de Joseph `oc=1`) — creux rangée 12 (12895–15063, décalage ~5500 assumé, seul creux ≥472 côté gauche).
+
+**Contrôles.** Audit structurel : 0 groupe malformé, 0 erreur console (406 groupes) ; géométrie offset : **0 chevauchement** sur 721 noeuds ; SVG : 1423 → 1431 paths (+8 pour 2 enfants) ; capture visionnée (Joseph/Guilmet rangée 11 après les Ulrich). PAR : 393 → 395.
+
+**Échecs/espacements.** Mathias Laurain chez jeff25260 : fetch en échec cette session — à retenter (ou via pmalau, arbre de Talange citant le mariage Laurain/Baillot de 1780).
+
+**Suite branche Jessel.** Fiche de Nicolas Jessel 1679 (parents en gen.13 ?), puis Maria Lebinger ; en parallèle Claude Collin (gen.12, parents en gen.13 via jstm1944), Jean Chéry/Pierre Hurquienne (gen.12-13, jeff25260), Mathias Laurain. Rappel §166 : plafond documentaire des registres (~1670-1690) pour les branches paysannes.
