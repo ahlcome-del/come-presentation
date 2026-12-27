@@ -3147,6 +3147,128 @@ add("marguerite-marie-huvat", 11, "guery", "Marguerite Marie Huvat",
     facts=["Anne Jussy (1705 – 1792) épouse François Derosne le 22/11/1723 à Combles-en-Barrois ; mère de Thérèse Derosne (1742). Source : arbre jacquesmarly (vérifié fiche par fiche §127)."],
     pdoc=doc("jussy","anne",1))
 
+# ---------- §128 : parents des couples génération 10 restants (§120) — souches mentionnées ----------
+add("pere-inconnu-debuisson", 11, "etienne", "Père inconnu de Pierre Debuisson",
+    "Endécaïeul (père de Pierre Debuisson)",
+    "Père de Pierre Debuisson · Identité inconnue (souche)",
+    facts=["Pierre Debuisson (possiblement 1680 – avant 1729, sources familiales Jean Marie Péridon) épouse Jeanne Vignolle ; père de Christienne Debuisson (possiblement 1710 Saint-Mihiel) — sa fiche propre n'affiche aucun parent : souches des deux côtés, cartes « mention » insérées (aucune section Parents). Source : arbre jacquesmarly (vérifié fiche par fiche §128)."],
+    cls="mention",
+    pdoc=doc("debuisson","pierre"))
+add("mere-inconnue-debuisson", 11, "etienne", "Mère inconnue de Pierre Debuisson",
+    "Endécaïeule (mère de Pierre Debuisson)",
+    "Mère de Pierre Debuisson · Dates inconnues (souche)",
+    facts=["Pierre Debuisson (possiblement 1680 – avant 1729, sources familiales Jean Marie Péridon) épouse Jeanne Vignolle ; père de Christienne Debuisson (possiblement 1710 Saint-Mihiel) — sa fiche propre n'affiche aucun parent : souches des deux côtés, cartes « mention » insérées (aucune section Parents). Source : arbre jacquesmarly (vérifié fiche par fiche §128)."],
+    cls="mention",
+    pdoc=doc("debuisson","pierre"))
+add("pere-inconnu-vignolle", 11, "etienne", "Père inconnu de Jeanne Vignolle",
+    "Endécaïeul (père de Jeanne Vignolle)",
+    "Père de Jeanne Vignolle · Identité inconnue (souche)",
+    facts=["Jeanne Vignolle (possiblement 1690 – avant 1729) épouse Pierre Debuisson ; mère de Christienne Debuisson (1710 Saint-Mihiel) — sa fiche propre n'affiche aucun parent : souches des deux côtés, cartes « mention » insérées (aucune section Parents). Source : arbre jacquesmarly (vérifié fiche par fiche §128)."],
+    cls="mention",
+    pdoc=doc("vignolle","jeanne"))
+add("mere-inconnue-vignolle", 11, "etienne", "Mère inconnue de Jeanne Vignolle",
+    "Endécaïeule (mère de Jeanne Vignolle)",
+    "Mère de Jeanne Vignolle · Dates inconnues (souche)",
+    facts=["Jeanne Vignolle (possiblement 1690 – avant 1729) épouse Pierre Debuisson ; mère de Christienne Debuisson (1710 Saint-Mihiel) — sa fiche propre n'affiche aucun parent : souches des deux côtés, cartes « mention » insérées (aucune section Parents). Source : arbre jacquesmarly (vérifié fiche par fiche §128)."],
+    cls="mention",
+    pdoc=doc("vignolle","jeanne"))
+add("pere-inconnu-breton", 11, "gandy", "Père inconnu de Étienne Breton",
+    "Endécaïeul (père de Étienne Breton)",
+    "Père de Étienne Breton · Identité inconnue (souche)",
+    facts=["Étienne Breton (vers 1718 – 07/09/1790 Saint-Pardoux-le-Neuf) épouse Marie Barberolle en 1749 ; père de Louise Breton — sa fiche propre (occurrence 1 ; le défaut sans occurrence est un Étienne Breton témoin en 1810 et 1817 sans dates, homonyme écarté) n'affiche aucun parent : souches des deux côtés, cartes « mention » insérées (aucune section Parents). Source : arbre jacquesmarly (vérifié fiche par fiche §128)."],
+    cls="mention",
+    pdoc=doc("breton","etienne",1))
+add("mere-inconnue-breton", 11, "gandy", "Mère inconnue de Étienne Breton",
+    "Endécaïeule (mère de Étienne Breton)",
+    "Mère de Étienne Breton · Dates inconnues (souche)",
+    facts=["Étienne Breton (vers 1718 – 07/09/1790 Saint-Pardoux-le-Neuf) épouse Marie Barberolle en 1749 ; père de Louise Breton — sa fiche propre (occurrence 1 ; le défaut sans occurrence est un Étienne Breton témoin en 1810 et 1817 sans dates, homonyme écarté) n'affiche aucun parent : souches des deux côtés, cartes « mention » insérées (aucune section Parents). Source : arbre jacquesmarly (vérifié fiche par fiche §128)."],
+    cls="mention",
+    pdoc=doc("breton","etienne",1))
+add("pere-inconnu-barberolle", 11, "gandy", "Père inconnu de Marie Barberolle",
+    "Endécaïeul (père de Marie Barberolle)",
+    "Père de Marie Barberolle · Identité inconnue (souche)",
+    facts=["Marie Barberolle (vers 1724 – 12/12/1769 Saint-Pardoux-le-Neuf) épouse Étienne Breton en 1749 ; mère de Louise Breton — sa fiche propre n'affiche aucun parent : souches des deux côtés, cartes « mention » insérées (aucune section Parents). Source : arbre jacquesmarly (vérifié fiche par fiche §128)."],
+    cls="mention",
+    pdoc=doc("barberolle","marie"))
+add("mere-inconnue-barberolle", 11, "gandy", "Mère inconnue de Marie Barberolle",
+    "Endécaïeule (mère de Marie Barberolle)",
+    "Mère de Marie Barberolle · Dates inconnues (souche)",
+    facts=["Marie Barberolle (vers 1724 – 12/12/1769 Saint-Pardoux-le-Neuf) épouse Étienne Breton en 1749 ; mère de Louise Breton — sa fiche propre n'affiche aucun parent : souches des deux côtés, cartes « mention » insérées (aucune section Parents). Source : arbre jacquesmarly (vérifié fiche par fiche §128)."],
+    cls="mention",
+    pdoc=doc("barberolle","marie"))
+add("pere-inconnu-charriere", 11, "gandy", "Père inconnu de Pierre Charrière",
+    "Endécaïeul (père de Pierre Charrière)",
+    "Père de Pierre Charrière · Identité inconnue (souche)",
+    facts=["Pierre Charrière (sans dates affichées) épouse Marie Nadalon ; père de Catherine Charrière — sa fiche propre n'affiche ni dates ni parents : souches des deux côtés, cartes « mention » insérées (aucune section Parents). Source : arbre jacquesmarly (vérifié fiche par fiche §128)."],
+    cls="mention",
+    pdoc=doc("charriere","pierre"))
+add("mere-inconnue-charriere", 11, "gandy", "Mère inconnue de Pierre Charrière",
+    "Endécaïeule (mère de Pierre Charrière)",
+    "Mère de Pierre Charrière · Dates inconnues (souche)",
+    facts=["Pierre Charrière (sans dates affichées) épouse Marie Nadalon ; père de Catherine Charrière — sa fiche propre n'affiche ni dates ni parents : souches des deux côtés, cartes « mention » insérées (aucune section Parents). Source : arbre jacquesmarly (vérifié fiche par fiche §128)."],
+    cls="mention",
+    pdoc=doc("charriere","pierre"))
+add("pere-inconnu-nadalon", 11, "gandy", "Père inconnu de Marie Nadalon",
+    "Endécaïeul (père de Marie Nadalon)",
+    "Père de Marie Nadalon · Identité inconnue (souche)",
+    facts=["Marie Nadalon (sans dates affichées) épouse Pierre Charrière ; mère de Catherine Charrière — sa fiche propre n'affiche ni dates ni parents : souches des deux côtés, cartes « mention » insérées (aucune section Parents). Marie Nadalon (épouse Charrière) ≠ Antoinette Nadalon (épouse Tabard, §123) : aucune parenté entre les deux relevées. Source : arbre jacquesmarly (vérifié fiche par fiche §128)."],
+    cls="mention",
+    pdoc=doc("nadalon","marie"))
+add("mere-inconnue-nadalon", 11, "gandy", "Mère inconnue de Marie Nadalon",
+    "Endécaïeule (mère de Marie Nadalon)",
+    "Mère de Marie Nadalon · Dates inconnues (souche)",
+    facts=["Marie Nadalon (sans dates affichées) épouse Pierre Charrière ; mère de Catherine Charrière — sa fiche propre n'affiche ni dates ni parents : souches des deux côtés, cartes « mention » insérées (aucune section Parents). Marie Nadalon (épouse Charrière) ≠ Antoinette Nadalon (épouse Tabard, §123) : aucune parenté entre les deux relevées. Source : arbre jacquesmarly (vérifié fiche par fiche §128)."],
+    cls="mention",
+    pdoc=doc("nadalon","marie"))
+add("pere-inconnu-poty", 11, "jeandrot", "Père inconnu de Pierre Poty",
+    "Endécaïeul (père de Pierre Poty)",
+    "Père de Pierre Poty · Identité inconnue (souche)",
+    facts=["Pierre Poty (mort avant 1787) épouse Marie Chassagne (morte avant 1787) ; père de Jean Poty (vers 1759 – avant 1813) — sa fiche propre n'affiche aucun parent : souches des deux côtés, cartes « mention » insérées (aucune section Parents). Source : arbre jacquesmarly (vérifié fiche par fiche §128)."],
+    cls="mention",
+    pdoc=doc("poty","pierre"))
+add("mere-inconnue-poty", 11, "jeandrot", "Mère inconnue de Pierre Poty",
+    "Endécaïeule (mère de Pierre Poty)",
+    "Mère de Pierre Poty · Dates inconnues (souche)",
+    facts=["Pierre Poty (mort avant 1787) épouse Marie Chassagne (morte avant 1787) ; père de Jean Poty (vers 1759 – avant 1813) — sa fiche propre n'affiche aucun parent : souches des deux côtés, cartes « mention » insérées (aucune section Parents). Source : arbre jacquesmarly (vérifié fiche par fiche §128)."],
+    cls="mention",
+    pdoc=doc("poty","pierre"))
+add("pere-inconnu-chassagne", 11, "jeandrot", "Père inconnu de Marie Chassagne",
+    "Endécaïeul (père de Marie Chassagne)",
+    "Père de Marie Chassagne · Identité inconnue (souche)",
+    facts=["Marie Chassagne (morte avant 1787) épouse Pierre Poty ; mère de Jean Poty (vers 1759) — sa fiche propre n'affiche aucun parent : souches des deux côtés, cartes « mention » insérées (aucune section Parents). Graphie Chassagne conservée : ≠ Chassaigne (épouse Vazeilles, §120/§121), aucune fusion. Source : arbre jacquesmarly (vérifié fiche par fiche §128)."],
+    cls="mention",
+    pdoc=doc("chassagne","marie"))
+add("mere-inconnue-chassagne", 11, "jeandrot", "Mère inconnue de Marie Chassagne",
+    "Endécaïeule (mère de Marie Chassagne)",
+    "Mère de Marie Chassagne · Dates inconnues (souche)",
+    facts=["Marie Chassagne (morte avant 1787) épouse Pierre Poty ; mère de Jean Poty (vers 1759) — sa fiche propre n'affiche aucun parent : souches des deux côtés, cartes « mention » insérées (aucune section Parents). Graphie Chassagne conservée : ≠ Chassaigne (épouse Vazeilles, §120/§121), aucune fusion. Source : arbre jacquesmarly (vérifié fiche par fiche §128)."],
+    cls="mention",
+    pdoc=doc("chassagne","marie"))
+add("pere-inconnu-ruet", 11, "desoudin", "Père inconnu de Jacques Ruet",
+    "Endécaïeul (père de Jacques Ruet)",
+    "Père de Jacques Ruet · Identité inconnue (souche)",
+    facts=["Jacques Ruet (de Malancourt, sans dates affichées) épouse Jeanne Genty ; père d'Anne Ruet (possiblement 1690 Malancourt – avant 1754) — sa fiche propre n'affiche aucun parent : souches des deux côtés, cartes « mention » insérées (aucune section Parents). Source : arbre jacquesmarly (vérifié fiche par fiche §128)."],
+    cls="mention",
+    pdoc=doc("ruet","jacques"))
+add("mere-inconnue-ruet", 11, "desoudin", "Mère inconnue de Jacques Ruet",
+    "Endécaïeule (mère de Jacques Ruet)",
+    "Mère de Jacques Ruet · Dates inconnues (souche)",
+    facts=["Jacques Ruet (de Malancourt, sans dates affichées) épouse Jeanne Genty ; père d'Anne Ruet (possiblement 1690 Malancourt – avant 1754) — sa fiche propre n'affiche aucun parent : souches des deux côtés, cartes « mention » insérées (aucune section Parents). Source : arbre jacquesmarly (vérifié fiche par fiche §128)."],
+    cls="mention",
+    pdoc=doc("ruet","jacques"))
+add("pere-inconnu-genty", 11, "desoudin", "Père inconnu de Jeanne Genty",
+    "Endécaïeul (père de Jeanne Genty)",
+    "Père de Jeanne Genty · Identité inconnue (souche)",
+    facts=["Jeanne Genty (de Malancourt, sans dates affichées) épouse Jacques Ruet ; mère d'Anne Ruet (possiblement 1690 Malancourt) — sa fiche propre n'affiche aucun parent : souches des deux côtés, cartes « mention » insérées (aucune section Parents). Source : arbre jacquesmarly (vérifié fiche par fiche §128)."],
+    cls="mention",
+    pdoc=doc("genty","jeanne"))
+add("mere-inconnue-genty", 11, "desoudin", "Mère inconnue de Jeanne Genty",
+    "Endécaïeule (mère de Jeanne Genty)",
+    "Mère de Jeanne Genty · Dates inconnues (souche)",
+    facts=["Jeanne Genty (de Malancourt, sans dates affichées) épouse Jacques Ruet ; mère d'Anne Ruet (possiblement 1690 Malancourt) — sa fiche propre n'affiche aucun parent : souches des deux côtés, cartes « mention » insérées (aucune section Parents). Source : arbre jacquesmarly (vérifié fiche par fiche §128)."],
+    cls="mention",
+    pdoc=doc("genty","jeanne"))
+
 # ---------- Groupes (ordre d'affichage dans chaque rangée) ----------
 # (id groupe, génération, [membres]) ; couple = [père, mère]
 GROUPS = [
@@ -3447,6 +3569,16 @@ GROUPS = [
     ("g11-s127-6", 11, ["nicolas-arnould-1654", "anne-porson"]),
     ("g11-s127-7", 11, ["claude-derosne-1665", "barbe-cousin-1669"]),
     ("g11-s127-8", 11, ["claude-jussy", "marguerite-marie-huvat"]),
+    ("g11-s128-1", 11, ["pere-inconnu-debuisson", "mere-inconnue-debuisson"]),
+    ("g11-s128-2", 11, ["pere-inconnu-vignolle", "mere-inconnue-vignolle"]),
+    ("g11-s128-3", 11, ["pere-inconnu-breton", "mere-inconnue-breton"]),
+    ("g11-s128-4", 11, ["pere-inconnu-barberolle", "mere-inconnue-barberolle"]),
+    ("g11-s128-5", 11, ["pere-inconnu-charriere", "mere-inconnue-charriere"]),
+    ("g11-s128-6", 11, ["pere-inconnu-nadalon", "mere-inconnue-nadalon"]),
+    ("g11-s128-7", 11, ["pere-inconnu-poty", "mere-inconnue-poty"]),
+    ("g11-s128-8", 11, ["pere-inconnu-chassagne", "mere-inconnue-chassagne"]),
+    ("g11-s128-9", 11, ["pere-inconnu-ruet", "mere-inconnue-ruet"]),
+    ("g11-s128-10", 11, ["pere-inconnu-genty", "mere-inconnue-genty"]),
 ]
 
 # Parenté : enfant -> [groupe des parents, père, mère]
@@ -3747,6 +3879,16 @@ PAR = {
     "marie-anne-arnould": ["g11-s127-6", "nicolas-arnould-1654", "anne-porson"],
     "francois-derosne-1702": ["g11-s127-7", "claude-derosne-1665", "barbe-cousin-1669"],
     "anne-jussy": ["g11-s127-8", "claude-jussy", "marguerite-marie-huvat"],
+    "pierre-debuisson-1680": ["g11-s128-1", "pere-inconnu-debuisson", "mere-inconnue-debuisson"],
+    "jeanne-vignolle": ["g11-s128-2", "pere-inconnu-vignolle", "mere-inconnue-vignolle"],
+    "etienne-breton-1718": ["g11-s128-3", "pere-inconnu-breton", "mere-inconnue-breton"],
+    "marie-barberolle": ["g11-s128-4", "pere-inconnu-barberolle", "mere-inconnue-barberolle"],
+    "pierre-charriere": ["g11-s128-5", "pere-inconnu-charriere", "mere-inconnue-charriere"],
+    "marie-nadalon": ["g11-s128-6", "pere-inconnu-nadalon", "mere-inconnue-nadalon"],
+    "pierre-poty": ["g11-s128-7", "pere-inconnu-poty", "mere-inconnue-poty"],
+    "marie-chassagne": ["g11-s128-8", "pere-inconnu-chassagne", "mere-inconnue-chassagne"],
+    "jacques-ruet": ["g11-s128-9", "pere-inconnu-ruet", "mere-inconnue-ruet"],
+    "jeanne-genty": ["g11-s128-10", "pere-inconnu-genty", "mere-inconnue-genty"],
 }
 
 byid = {p["id"]: p for p in P}
