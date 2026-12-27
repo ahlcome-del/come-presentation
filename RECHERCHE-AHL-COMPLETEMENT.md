@@ -3901,3 +3901,21 @@ Les parents des 5 époux génération 9 lesser sans PAR sont traités : 5 souche
 5) **Schmitt ← père inconnu** × **mère inconnue** (mention) — Élisabeth Schmitt (v.1730 – <1818) ; fiche minimale lue §104 sans Parents.
 
 **État.** Arbre Fievet-Lesser : 780 personnes, 390 groupes, 389 liens PAR, 13 générations — assertions vertes, audit Chromium 0 chevauchement / 0 erreur console / 0 exception. La branche lesser est désormais complète en PAR jusqu'aux souches génération 10. Restent ouverts : la génération 8 §115 sans PAR et les seniors génération 7 §116 ; les liens bloqués (1 groupe = 1 enfant) ; les actes primaires (dont baptême Nicolas Leser 1766 pour lever le « N. »).
+
+## §141 — Amonts génération 8 §115 : génération 9 (27/12/2026)
+
+Les parents des 21 époux génération 8 sans PAR sont lus fiche par fiche : 7 couples nommés, 1 mixte (père nommé sans dates, mère inconnue), 8 souches des deux côtés (dont 5 souches définitives §§117-120 non réinterrogées). Cross AHL : noms nouveaux = 0, sauf « mathias » (137 occ., surtout prénom usuel) et « toussaint » (47 occ. alsaciennes) = homonymies documentées, aucun lien posé. « Grand » haut-viennois déjà distingué §115.
+
+**Nommés (§141).**
+1) **Paleaudeau ← Antoine Palleaudeau** (v.1739 – 29/09/1771 Empeau) × **Marie Le Grand** (sans dates) — parents d'**Étienne Paleaudeau** (29/11/1769 Empeau – 06/03/1864, × Anthoinette Maumy 1796) ; graphies père/fils conservées, anomalies de témoins Geneanet conservées (§115).
+2) **Maumy ← Jean Maumy** (v.1719, 77 ans témoin en 1796) × **Marie Martinot** (sans dates) — parents d'**Anthoinette Maumy** (02/11/1771 Empeau – 23/08/1811) ; mère de Jean Pallaudeau (1808).
+3) **Roufanche ← Jean Roufanche** (v.1698 – 22/10/1743 Les Grattes) × **Catherine Dupuy** (v.1697 – 20/06/1747) — parents d'**Anthoine Roufanche** (journalier, × Marguerite Grand 1763, †<1798) ; père de Léonard Rouffanche (1770).
+4) **Grand ← Pierre Grand** (v.1692 – 06/10/1762 Oradour) × **Marguerite Gautier** (v.1709 – 26/09/1788 Oradour) — parents de **Marguerite Grand** (× Anthoine Roufanche 1763) ; mère de Léonard Rouffanche (1770).
+5) **Boyer ← Léonard Boyer La Rose** (date portée 26/03/1755 **non reprise**) × **Jeanne Pacaille** (v.1702 – 05/06/1752 Veyrac) — parents de **Marie Boyer** (15/11/1743 Veyrac – 24/01/1794 Lascaux ; ×1 Pierre Hyvernaud 1759 †1763, ×2 Pierre Nougier) ; mère de Pierre Nougier (1786). **ANOMALIE MAJEURE** : père « né » en 1755, 12 ans après sa fille — date manifestement erronée, filiation nominale conservée.
+6) **Jouron ← Jean Médard Jouron** (Malancourt, sans dates) × **Barbe Perottin** (v.1718 Malancourt – <1772) — parents de **Marie Jeanne Jouron** (× Pierre Arnould 1779 Malancourt). **CONFLIT DE FICHES** : une homonyme Barbe Perottin (mêmes dates, épouse de Jacques Jouron, mère de Jean Jouron v.1749) existe déjà §109 — fusion non posée, cartes distinctes conservées, à trancher sur actes.
+7) **Mathias ← Alexandre Mathias** (v.1700 Malancourt) × **Lucie Toussaint** (v.1700 Malancourt) — parents d'**Élisabeth Mathias** (v.1730, × François Viard 1754) ; mère d'Hélène Viard (v.1765). Dates « possibly » portées en prudence.
+8) **Robit ← François Robit père** (sans dates, homonyme du fils v.1772 écarté) × **mère inconnue** (mention, « ?? » sur la fiche) — parents de **François Robit père**, père de Marguerite Roby (v.1779, « père de la mariée » en 1798).
+
+**Souches mentionnées.** Marguerite Marlieu (†<1798, fiche sans Parents) ; François Terlaud (parents « X Terlaud » × « ? ? » inutilisables) ; Marie Barathaud (sans Parents) ; Pierre Nougier père (†<1807, occ. 2 isolée après écart 1786/v.1797, sans Parents) ; Henri Bliard/Jeanne Cohault, Charles Messner/Catherine Mertz, Jean Georges Schaefer l'Aîné/Barbe Graf 1775, Jean Vieille, Claude Poulain, Marie Jeanne Pingard — souches définitives §§117-120, non réinterrogées, seules les cartes « mention » sont ajoutées.
+
+**État.** Arbre Fievet-Lesser : 822 personnes, 411 groupes, 410 liens PAR, 13 générations — assertions vertes, audit Chromium 0 chevauchement / 0 erreur console / 0 exception. Restent ouverts : les seniors génération 7 §116 sans PAR (§142) ; les liens bloqués (1 groupe = 1 enfant : Élisabeth Désoudin, Antoine Jouron) ; les actes primaires.
