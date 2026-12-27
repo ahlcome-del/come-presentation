@@ -4090,3 +4090,16 @@ Trois couples de génération 13 en queue de rangée 13 (après le couple Specht
 **Contrôles.** Audit structurel Chromium : 0 groupe malformé, 0 erreur console ; géométrie offset : **0 chevauchement** sur 685 noeuds ; SVG : 1347 → 1359 paths (+12 pour 3 enfants) ; capture queue de rangée 13 visionnée (Specht → Heitz → Lutz → Schirmann lisibles). Largeur d'arbre : +~340 px (queue de rangée), zoom d'ajustement quasi inchangé.
 
 **Reste côté AHL.** 302 racines sur 685 cartes. Cibles nommées restantes : Susanne Marguerite Kurtz ← Mickael Kurtz × Anne Marguerite Hoffmann (xam57 et dmw en échec à ce jour) ; André Sins ← Nicolas Sins × Catherine (dahlem en échec) ; Nicolas Dintinger ← Mathias (romer en échec) ; Viox Metzger ← Peter Metzger × Barbara ; Ottilia Mantz ← Carl Mantz ; Anne Marie Muller ← Jean Muller × Gertrude Strauch (gen.11, parents gen.12) ; puis les racines gen.10-11 des arbres connus. Fournées courtes, audit + captures à chaque fois.
+
+## §160 — AHL v113 : Kurtz, Muller, Metzger, Mantz intégrés (693 pers., 33 gén.)
+
+Quatre couples en queues de rangées (13, 12, 15, 15), fiches pfeiffer27 lues directement :
+
+- Susanne Marguerite Kurtz (gen.12) ← **Mickael Kurtz †27/04/1670 Vibersviller × Anne Marguerite Hoffmann (sans dates)** — les deux arbres xam57/dmw tentés avant pfeiffer27 étaient en échec ; la fiche pfeiffer27 confirme au mot près le fait déjà porté par la carte (mariage des parents 05/05/1657 à Fénétrange conservé dans le `fact` existant de Susanne).
+- Anne Marie Muller (gen.11, oc=1 — le défaut est l'homonyme 1761–1838 × Jean Bircker) ← **Jean Muller × Gertrude Strauch** (nommés, sans dates).
+- Viox Metzger (gen.14) ← **Peter Metzger 1560–1606 Sarre-Union × Barbara X** (mixte).
+- Ottilia Mantz (gen.14) ← **Carl Mantz (Sarre-Union) × « ? ? »** (mixte, père seul).
+
+**Contrôles.** Audit structurel : 0 groupe malformé, 0 erreur console ; géométrie offset : **0 chevauchement** sur 693 noeuds ; SVG : 1359 → 1375 paths (+16 pour 4 enfants) ; captures rangées 12 et 15 visionnées (Muller après Jean Nicolas Jung ; Metzger/Mantz après Paul Vautrin). Correction au §159 : le nombre de racines après v112 était **308** (et non 302) ; après v113 : 312 racines sur 693 cartes (377+4 = 381 entrées PAR).
+
+**Reste côté AHL.** Cibles nommées restantes : André Sins ← Nicolas Sins × Catherine (dahlem en échec ×2) ; Nicolas Dintinger ← Mathias × mère non identifiée (romer en échec ×2) ; puis les racines gen.10-11 de parents non nommés dans les cartes (à sonder fiche par fiche dans romer/titimary/pf1969/jstm1944/dmw/ewitz/pfeiffer27/xam57). Fournées courtes, audit + captures à chaque fois.
