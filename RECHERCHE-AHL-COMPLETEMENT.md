@@ -4266,3 +4266,23 @@ Retour utilisateur sur capture du segment Baillot/Chéry/Valentin/gen.11–12 : 
 Audits : 729 nœuds, 410 groupes, 0 chevauchement, 1449 paths, `floats []`. Captures `cap126-baillot.png` (rail unique restauré) et `cap126-zimm.png` (rails bleu/violet étagés dans la zone) visionnées.
 
 **Reste du même type (décalages longs, non traités faute de place locale sans cascade rangées 9–10) :** segment Baillot gen.11 (Valentin +1848, Hurquienne +1154, Forfert −1354), Joseph Jessel +5484, Wetzstein/Collin (gén.11, +8500/+6300 hors zone). Leur traitement propre demande un reflow rangées 9–12 du segment gauche — à faire en lot dédié, pas en rustine.
+
+## §174 — AHL v127 : grosse vague de sondages gen.7–11, 5 couples vérifiés insérés (+10 pers. = 739)
+
+Demande utilisateur : « ajoute plein de personnes dans les branches qui n'ont pas atteint la 25e génération, grosse mise à jour, en recherchant des informations sur les notables ». Inventaire des racines (DOM, `/tmp/roots126.json`) puis sondages fiche par fiche sur les arbres sources habituels. **5 couples insérés en creux** (pins authored = layout rel. `.inv` + 527), chacun vérifié sur le bloc Parents de la fiche de l'enfant :
+
+1. **Burr gen.10** (rhochstrasser, fiche Jean Nicolas Burr oc=1) : **Jean Philippe Burr 1726–1778 × Anne Marguerite Maennlin 1728–** (mariés 1756) → parents de Jean Nicolas Burr 1758 (gen.9). Creux rangée 10 Scheurer/Collin, décalage −270. Ses parents gen.11 (Jean Philippe Burr 1701 × Anne Catherine Quirin, mariés 1723) connus mais non intégrés : rangée 11 occupée par le couple Burr-Stephan.
+2. **Bleichner gen.8** (pfeiffer27, fiche Georges « le jeune » oc=1 — le défaut est l'homonyme 1876, écarté) : **Jean Georges Bleichner 1753–1832 × Anne Elisabeth Pfeiffer 1767–1822** → parents de Georges Bleichner 1802 (gen.7), cultivateur à Siewiller, marié le 21/01/1825 à Marie Jeannette Untereiner. Centré (décalage 0). Fiche de Georges enrichie (dates/lieux/occupation vérifiés).
+3. **Bleichner gen.9** (même fiche, grands-parents paternels) : **Jean Bleichner 1727–1790 × Marie Marguerite Bircker 1726–1787** (mariés 1748) → parents du n°2. Fin du creux rangée 9, décalage −698.
+4. **Masseran gen.11** (pfeiffer27, fiche Christophe Masseran) : **Jean Theobald Masseran ca1660 × Christine Fiegel ca1665–1728** → parents de Christophe Masseran 1698 Hirschland (gen.10), cultivateur, × Jeanne Jung 08/06/1726 Brouviller. Centré (0). Grands-parents identifiés non intégrés (rangée 12 pleine) : Jean Eberhard Masseran ca1613 × Anne Brua (mariés 1650) ; Jean Michel Fiegel 1640–1703 × Catherine Simon 1645–1709.
+5. **Ohl gen.10** (pfeiffer27, fiche Marie Agnès Ohl) : **Georges Ohl ca1703–1758 × Claudine Charpentier** (mariés 1739) → parents de Marie Agnès Ohl (gen.9), épouse de Christophe Schneider (père). Décalage +228.
+
+**Souches vérifiées sur fiche dans cette vague (aucune insertion) :** Jean Pierre Louis 1715 Neubois–1786 Dieffenbach, tailleur (ewitz : fiche propre sans Parents) ; Christophe Schneider « père » (pfeiffer27 oc=1 : sans Parents, résidence Lixheim avant 1802 — son fils Christophe 1779 journalier à Schalbach est déjà en arbre).
+
+**Homonyme écarté explicitement :** Anne Elisabeth Sins de pfeiffer27 (née 22/08/1696 Weyer, × Laurent Untereiner) ≠ notre Anne Elisabeth Sins 1715–1786 (× Jean Nicolas Untereiner, mariés 1734). Parents Jean Emmerich Sins × Agnès Lehmann **non** rattachés à notre fiche.
+
+**Sondages en échec à retenter espacés/autrement :** Nicolas Kehrer (pfeiffer27 : fetch en échec ×2), Thérèse Wendling (titi6748 : échec ×2 ; piste PAR seul vers Sébastien Wendling × Catherine Manger déjà en arbre), Jean Pierre Louis sur arbre dmw (échec ×1, mais ewitz couvre déjà : souche). Toujours en attente : Anna Maria Buchholtzer (dracos60), Madeleine Weidmann (papychristian), Maria Barbara Ott (parents gen.10, creux rangée 10 pris par Burr §174.1), Barbe Hocquart / Anne Lambert / Jean Charf / Marguerite Veler (jeff25260, creux gen.12 rares).
+
+**Notables (recherches fiche par fiche de cette vague) :** Georges Bleichner le jeune, cultivateur à Siewiller (témoins de son mariage : Joseph Engelmann, Jean Georges Bleichner maire de Siewiller 1769–1855) ; Christophe Masseran, cultivateur à Hirschland ; Christophe Schneider (1779), journalier à Schalbach ; Jean Pierre Louis, tailleur à Dieffenbach-au-Val. Le reflow des longs raccords (Collin/Wetzstein/Baillot) reste un lot dédié séparé, comme demandé après l'expansion.
+
+Audits v127 : **739 nœuds, 415 groupes, 0 chevauchement, 1469 paths, floats []**. Captures cap127-bleichner/burr/masseran/ohl.png visionnées (centrages 0/+228/−270).
