@@ -4103,3 +4103,14 @@ Quatre couples en queues de rangées (13, 12, 15, 15), fiches pfeiffer27 lues di
 **Contrôles.** Audit structurel : 0 groupe malformé, 0 erreur console ; géométrie offset : **0 chevauchement** sur 693 noeuds ; SVG : 1359 → 1375 paths (+16 pour 4 enfants) ; captures rangées 12 et 15 visionnées (Muller après Jean Nicolas Jung ; Metzger/Mantz après Paul Vautrin). Correction au §159 : le nombre de racines après v112 était **308** (et non 302) ; après v113 : 312 racines sur 693 cartes (377+4 = 381 entrées PAR).
 
 **Reste côté AHL.** Cibles nommées restantes : André Sins ← Nicolas Sins × Catherine (dahlem en échec ×2) ; Nicolas Dintinger ← Mathias × mère non identifiée (romer en échec ×2) ; puis les racines gen.10-11 de parents non nommés dans les cartes (à sonder fiche par fiche dans romer/titimary/pf1969/jstm1944/dmw/ewitz/pfeiffer27/xam57). Fournées courtes, audit + captures à chaque fois.
+
+## §161 — AHL v114 : Schneider et Koenigsaecker intégrés (697 pers., 33 gén.)
+
+Deux couples en queues de rangées 9 et 10 (fiches pfeiffer27 lues directement) :
+
+- Christophe Schneider (gen.8, v.1779 Schalbach) ← **Christophe Schneider (père, sans dates) × Marie Agnès Ohl (sans dates)** — homonymes père/fils signalés sur les cartes.
+- Jean Koenigsaecker (gen.9, v.1751 Woustviller – 09/05/1813 Berg, maçon) ← **Jacques Koenigsaecker × Marie Schon** (nommés, sans dates). Le couple était resté « mention seule » au v69 faute de dates/lieux (règle d'alors) ; intégré selon la pratique actuelle (fiche directe complète sur le fils).
+
+**Contrôles.** Audit structurel : 0 groupe malformé, 0 erreur console ; géométrie offset : **0 chevauchement** sur 697 noeuds ; SVG : 1375 → 1383 paths (+8 pour 2 enfants) ; capture rangées 9-10 visionnée. Racines après v114 : 310 sur 697 cartes (383 entrées PAR).
+
+**Reste côté AHL.** André Sins ← Nicolas Sins × Catherine (dahlem en échec ×2) ; Nicolas Dintinger ← Mathias (romer en échec ×3, à re-sonder autrement) ; Anna Maria Buchholtzer (pfeiffer27 en échec ×2) ; François Baillot (jeff25260) ; racines gen.10-11 jstm1944 (Jacquemin, Beyer, Collin — parents déjà sondés muets pour Joseph Collin). Fournées courtes, audit + captures à chaque fois.
