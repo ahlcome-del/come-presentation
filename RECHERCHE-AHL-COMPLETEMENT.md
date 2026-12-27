@@ -4161,3 +4161,18 @@ Deuxième lot de la zone gauche (§164), trois couples vérifiés fiche par fich
 **Contrôles.** Audit structurel : 0 groupe malformé, 0 erreur console (402 groupes) ; géométrie offset : **0 chevauchement** sur 713 noeuds ; SVG : 1403 → 1415 paths (+12 pour 3 enfants) ; captures visionnées (couple Chéry rangée 11 après Magdeleine François ; couple Hurquienne rangée 12 après les Forfer ; couple Linhardt rangée 11). PAR : 388 → 391.
 
 **Reste zone gauche.** À placer quand un creux/reflow le permettra : Claude Collin × Anne Dontenwill (gen.12). À sonder : Jean Michel Engelmann / Anne Baumgart (pfeiffer27, espacé), Maximilien Jessel (rama67/titi6748), Mathias Laurain (jeff25260 ?), Jean Jacques Mey (sources §95 sans parents relevés), épouses Burr gen.8, puis gen.9-10 restantes (Gerber, Schaeffer, Wendling, Jessel, Kehrer, Lentz…).
+
+## §166 — AHL v119 : Jessel et Collin prolongés (717 pers.)
+
+Consigne : pousser **toutes les branches** au moins jusqu'à la génération 25, génération par génération, aussi loin que les actes le permettent. Deux couples intégrés en creux internes :
+
+- Maximilien Jessel (gen.9) ← **Laurent Jessel 16/07/1739 Hohwarth × Barbara Marco** (titi6748, fiche de Maximilien `oc=1` ; l'homonyme par défaut °1830 Hohwarth × Dégen écarté) — creux rangée 10 (7182–9388, enfant à 6604).
+- Nicolas Collin ca1685 (gen.11) ← **Claude Collin v.1650 – 21/12/1737 Neuve-Église × Anne Dontenwill v.1660 – 16/09/1727 Neuve-Église** (jstm1944, fiche de Nicolas Collin ; couple vérifié au §165, différé faute de creux) — seul creux rangée 12 disponible (9893–10724), décalage ~6300 px assumé : creux interne mi-rangée, pas une queue de rangée.
+
+**Souches et homonymes (cette session).** Jean Michel Engelmann : aucun parent sur sa fiche pfeiffer27 (**souche**). Marie Madeleine Marco : aucun parent sur sa fiche titi6748 (**souche**). Laurent Jessel né en 1739 : fiche non localisée en `oc=0..3` chez titi6748 (homonymes °1778, °1774, °1721, °1807 écartés) — ses parents **Joseph Jessel 1704–1774 × Anna Maria Guilmet 1709–1770** n'apparaissent qu'en arbre-flash de la fiche Maximilien : **non intégrés** avant lecture de la fiche propre (à reprendre en `oc≥4` ou via la fiche de Joseph).
+
+**Contrôles.** Audit structurel : 0 groupe malformé, 0 erreur console (404 groupes) ; géométrie offset : **0 chevauchement** sur 717 noeuds ; SVG : 1415 → 1423 paths (+8 pour 2 enfants) ; captures visionnées (Laurent/Barbara rangée 10 après les Zimmermann ; Claude/Anne rangée 12 entre les Wetzstein et les Baillot). PAR : 391 → 393.
+
+**Limite documentaire à garder en tête.** Les branches paysannes d'Alsace Bossue / Val de Villé butent sur le début des registres paroissiaux (~1670–1690, soit nos gen.12–13) : la gen.25 n'est atteignable que là où une lignée remonte aux archives médiévales/nobles (ligne directe déjà à gen.33). Objectif opérationnel : chaque branche poussée **jusqu'à sa souche documentée**, génération par génération.
+
+**Suite.** Reprendre Laurent Jessel 1739 (`oc≥4`) puis Joseph Jessel × Guilmet, Nicolas Jösel Jessel × Lebinger (chaîne titi6748) ; Mathias Laurain (jeff25260 ?) ; parents des épouses Burr gen.8 ; puis les racines gen.9-11 restantes de la zone gauche.
