@@ -4147,3 +4147,17 @@ Nouvelle consigne : développer la partie gauche de l'arbre entourée sur la cap
 **Contrôles.** Audit structurel : 0 groupe malformé, 0 erreur console ; géométrie offset : **0 chevauchement** sur 707 noeuds ; SVG : 1391 → 1403 paths (+12 pour 3 enfants) ; capture bord gauche rangée 12 visionnée (couple Grossmann en tête de rangée, avant Johann Jacob Bieber). Racines après v117 : 305 sur 707 cartes (388 PAR).
 
 **Reste zone gauche.** Marie Valentin (lillou571), Joanna Muller, Jean Charf, Anne Baumgart, Jean Michel Engelmann, Anne Madeleine Sisson, Anne Marguerite Wagner, Marguerite Veler, les épouses Burr gen.8 (Freund, Dormeyer, Maenling), puis gen.9-10 (Gerber, Laniau, Schaeffer, Wendling, Valentin, Jessel, Kehrer, Lentz…) — même méthode : fiche par fiche, creux près de l'enfant.
+
+## §165 — AHL v118 : suite zone gauche — Chéry/Hurquienne, Linhardt (713 pers.)
+
+Deuxième lot de la zone gauche (§164), trois couples vérifiés fiche par fiche, tous en **creux internes** près de l'enfant :
+
+- Marguerite Chéry (gen.10) ← **Jean Chéry 30/06/1686 Maizières – 05/02/1759 × Marguerite Hurquienne 1680 – 02/11/1728 Talange** (jeff25260, fiche de Marguerite Chéry `oc=1` ; l'homonyme par défaut × Valentin 1772 écarté) — creux rangée 11 (11162–12191, sous l'enfant à 11211).
+- Marguerite Hurquienne (gen.11, nouvelle carte) ← **Pierre Hurquienne †12/02/1712 Hauconcourt × Anne Devezon †20/07/1724 Hauconcourt** (jeff25260, fiche de Marguerite Hurquienne `oc=1` ; l'homonyme par défaut × Fidrique écarté) — creux rangée 12 (12431–15063).
+- Paul Linhardt 1704 (gen.10) ← **Caspar Linhardt × Marguerite Reeb** (sans dates ; pfeiffer27, fiche `oc=1`, Paul né le 21/09/1704 à Schalbach) — creux rangée 11 (24636–26534, sous l'enfant à 25118).
+
+**Vérifiés mais non insérés.** **Claude Collin × Anne Dontenwill** (parents de Nicolas Collin ca1685–1736, gen.11 ; jstm1944, dates Neuve-Église 21/12/1737 / 16/09/1727) : aucun creux ≥472 près de l'enfant en rangée 12 — le segment gauche de la rangée est saturé (plus proche creux 9893–10724, à ~6300 px) ; **différé** à un lot de reclassement/reflow de la rangée 12 plutôt qu'un long raccord. Marie Madeleine Beyer : aucun parent sur sa fiche jstm1944 (**souche**). Le Joseph Collin ca1710–1758 fils de Nicolas (jstm1944) est un **homonyme distinct** de notre Joseph Collin ca1745–1774. Maximilien Jessel : fetch rama67 en échec cette session — à retenter espacé via titi6748.
+
+**Contrôles.** Audit structurel : 0 groupe malformé, 0 erreur console (402 groupes) ; géométrie offset : **0 chevauchement** sur 713 noeuds ; SVG : 1403 → 1415 paths (+12 pour 3 enfants) ; captures visionnées (couple Chéry rangée 11 après Magdeleine François ; couple Hurquienne rangée 12 après les Forfer ; couple Linhardt rangée 11). PAR : 388 → 391.
+
+**Reste zone gauche.** À placer quand un creux/reflow le permettra : Claude Collin × Anne Dontenwill (gen.12). À sonder : Jean Michel Engelmann / Anne Baumgart (pfeiffer27, espacé), Maximilien Jessel (rama67/titi6748), Mathias Laurain (jeff25260 ?), Jean Jacques Mey (sources §95 sans parents relevés), épouses Burr gen.8, puis gen.9-10 restantes (Gerber, Schaeffer, Wendling, Jessel, Kehrer, Lentz…).
