@@ -4744,6 +4744,88 @@ add("mere-inconnue-anna-margaretha-gerber", 12, "ettel", "Mère inconnue",
     cls="mention",
     pdoc=doc("menninger","johann+georg"))
 
+# ---------- §144 : seniors génération 8 (§142) génération 9 — 8 couples nommés ----------
+add("jean-baptiste-dupontrone-1700", 9, "malet", "Jean Baptiste Dupontroné",
+    "Heptaïeul (père de Jean Baptiste Dupontroné)",
+    "02/12/1700 Belloy-sur-Somme – 06/01/1772 Belloy-sur-Somme ; masson",
+    facts=["Fiche propre oc=1 lue §144 (défaut = le fils homonyme v.1772, frère de Nicolas, non inséré) : section Parents. Jean Baptiste Dupontroné masson (09/03/1740 Belloy – 18/04/1783 Belloy) × Marie Agnès Holleville <1771 ; son père est « présent » à son décès de 1772. Source : arbre jacquesmarly (vérifié fiche par fiche §144)."],
+    pdoc=doc("dupontrone","jean+baptiste",1))
+add("antoinette-quint", 9, "malet", "Antoinette Quint",
+    "Heptaïeule (mère de Jean Baptiste Dupontroné)",
+    "v.1712 – 06/03/1760 Belloy-sur-Somme",
+    facts=["Fiche propre oc=1 lue §144 (défaut = le fils homonyme v.1772, frère de Nicolas, non inséré) : section Parents. Jean Baptiste Dupontroné masson (09/03/1740 Belloy – 18/04/1783 Belloy) × Marie Agnès Holleville <1771 ; son père est « présent » à son décès de 1772. Source : arbre jacquesmarly (vérifié fiche par fiche §144)."],
+    pdoc=doc("dupontrone","jean+baptiste",1))
+add("germain-holleville", 9, "malet", "Germain Holleville",
+    "Heptaïeul (père de Marie Agnès Holleville)",
+    "<1715",
+    facts=["Fiche propre lue §144 : section Parents. Marie Agnès Holleville (18/06/1740 Belloy – 20/01/1804 Belloy) × Jean Baptiste Dupontroné <1771 ; Nicolas « informant, son fils » en 1804. Source : arbre jacquesmarly (vérifié fiche par fiche §144)."],
+    pdoc=doc("holleville","marie+agnes"))
+add("marie-jeanne-therese-foure", 9, "malet", "Marie Jeanne Thérèse Fouré",
+    "Heptaïeule (mère de Marie Agnès Holleville)",
+    "<1720",
+    facts=["Fiche propre lue §144 : section Parents. Marie Agnès Holleville (18/06/1740 Belloy – 20/01/1804 Belloy) × Jean Baptiste Dupontroné <1771 ; Nicolas « informant, son fils » en 1804. Source : arbre jacquesmarly (vérifié fiche par fiche §144)."],
+    pdoc=doc("holleville","marie+agnes"))
+add("honore-dubois", 9, "malet", "Honoré Dubois",
+    "Heptaïeul (père de Jean Baptiste Dubois)",
+    "v.1723",
+    facts=["Fiche propre lue §144 : section Parents. Jean Baptiste Dubois masson (04/01/1761 Belloy – 13/10/1835 Belloy) × Geneviève Boistel <1789 ; Nicolas Dupontroné « son gendre » informant en 1835. Source : arbre jacquesmarly (vérifié fiche par fiche §144)."],
+    pdoc=doc("dubois","jean+baptiste"))
+add("veronique-trencart", 9, "malet", "Véronique Trencart",
+    "Heptaïeule (mère de Jean Baptiste Dubois)",
+    "<1740",
+    facts=["Fiche propre lue §144 : section Parents. Jean Baptiste Dubois masson (04/01/1761 Belloy – 13/10/1835 Belloy) × Geneviève Boistel <1789 ; Nicolas Dupontroné « son gendre » informant en 1835. Source : arbre jacquesmarly (vérifié fiche par fiche §144)."],
+    pdoc=doc("dubois","jean+baptiste"))
+add("jacques-boitel", 9, "malet", "Jacques Boitel",
+    "Heptaïeul (père de Geneviève Boistel)",
+    "v.1733",
+    facts=["Fiche propre lue §144 : section Parents — le père est porté BOITEL, la fille BOISTEL (graphies conservées). Geneviève Boistel (14/04/1761 Belloy – 25/01/1841 Belloy) × Jean Baptiste Dubois <1789. Source : arbre jacquesmarly (vérifié fiche par fiche §144)."],
+    pdoc=doc("boistel","genevieve"))
+add("marie-boisbergue", 9, "malet", "Marie Boisbergue",
+    "Heptaïeule (mère de Geneviève Boistel)",
+    "v.1735",
+    facts=["Fiche propre lue §144 : section Parents — le père est porté BOITEL, la fille BOISTEL (graphies conservées). Geneviève Boistel (14/04/1761 Belloy – 25/01/1841 Belloy) × Jean Baptiste Dubois <1789. Source : arbre jacquesmarly (vérifié fiche par fiche §144)."],
+    pdoc=doc("boistel","genevieve"))
+add("jean-baptiste-patte-1714", 9, "malet", "Jean Baptiste Patte",
+    "Heptaïeul (père de Victor Patrice Patte)",
+    "v.1714 Talmas – 24/06/1800 Courcelles-sous-Moyencourt",
+    facts=["Fiche propre lue §144 : section Parents (registres AD80 film 1740920). Victor Patrice Patte (21/01/1751 Courcelles – 04/03/1805 Courcelles) × Marie Françoise Pétronille Petit 15/02/1779 ; son père Jean Baptiste est « présent » au décès d'un fils en 1800. Source : arbre jacquesmarly (vérifié fiche par fiche §144)."],
+    pdoc=doc("patte","victor+patrice"))
+add("genevieve-robaut", 9, "malet", "Geneviève Robaut",
+    "Heptaïeule (mère de Victor Patrice Patte)",
+    "10/09/1713 Courcelles-sous-Moyencourt – <1779",
+    facts=["Fiche propre lue §144 : section Parents (registres AD80 film 1740920). Victor Patrice Patte (21/01/1751 Courcelles – 04/03/1805 Courcelles) × Marie Françoise Pétronille Petit 15/02/1779 ; son père Jean Baptiste est « présent » au décès d'un fils en 1800. Source : arbre jacquesmarly (vérifié fiche par fiche §144)."],
+    pdoc=doc("patte","victor+patrice"))
+add("firmin-petit", 9, "malet", "Firmin Petit",
+    "Heptaïeul (père de Marie Françoise Pétronille Petit)",
+    "17/01/1711 Courcelles-sous-Moyencourt",
+    facts=["Fiche propre lue §144 : section Parents (AD80 film 1740920). Marie Françoise Pétronille Petit (22/05/1758 Courcelles) × Victor Patrice Patte 15/02/1779. Bachimont de Courcelles aussi côté Crimont (§144) : familles distinctes documentées, aucune fusion posée. Source : arbre jacquesmarly (vérifié fiche par fiche §144)."],
+    pdoc=doc("petit","marie+francoise+petronille"))
+add("marie-jeanne-bachimont", 9, "malet", "Marie Jeanne Bachimont",
+    "Heptaïeule (mère de Marie Françoise Pétronille Petit)",
+    "30/09/1718 Courcelles-sous-Moyencourt",
+    facts=["Fiche propre lue §144 : section Parents (AD80 film 1740920). Marie Françoise Pétronille Petit (22/05/1758 Courcelles) × Victor Patrice Patte 15/02/1779. Bachimont de Courcelles aussi côté Crimont (§144) : familles distinctes documentées, aucune fusion posée. Source : arbre jacquesmarly (vérifié fiche par fiche §144)."],
+    pdoc=doc("petit","marie+francoise+petronille"))
+add("maurice-crimont-1738", 9, "malet", "Maurice Crimont",
+    "Heptaïeul (père de Antoine Michel Crimont)",
+    "27/03/1738 Courcelles-sous-Moyencourt",
+    facts=["Fiche propre lue §144 : section Parents (AD80 film 1740920) — Maurice Crimont, grand-père témoin au mariage de 1819 (§142), inséré ici à sa génération. Antoine Michel Crimont ménager (29/09/1762 Courcelles) × Geneviève Bachimont 16/02/1790, avec dispense de consanguinité au 3e degré (lettre épiscopale 15/02/1790). Source : arbre jacquesmarly (vérifié fiche par fiche §144)."],
+    pdoc=doc("crimont","antoine+michel"))
+add("marie-louise-dubois-crimont", 9, "malet", "Marie Louise Dubois",
+    "Heptaïeule (mère de Antoine Michel Crimont)",
+    "27/05/1731 – 10/10/1791 Courcelles-sous-Moyencourt",
+    facts=["Fiche propre lue §144 : section Parents (AD80 film 1740920) — Maurice Crimont, grand-père témoin au mariage de 1819 (§142), inséré ici à sa génération. Antoine Michel Crimont ménager (29/09/1762 Courcelles) × Geneviève Bachimont 16/02/1790, avec dispense de consanguinité au 3e degré (lettre épiscopale 15/02/1790). Source : arbre jacquesmarly (vérifié fiche par fiche §144)."],
+    pdoc=doc("crimont","antoine+michel"))
+add("bruno-bachimont", 9, "malet", "Bruno Bachimont",
+    "Heptaïeul (père de Geneviève Bachimont)",
+    "14/11/1716 Courcelles-sous-Moyencourt",
+    facts=["Fiche propre lue §144 : section Parents (AD80 film 1740920). Geneviève Bachimont (<1760) × Antoine Michel Crimont 16/02/1790 (dispense de consanguinité au 3e degré) ; marraine dès 1769 à Courcelles. Source : arbre jacquesmarly (vérifié fiche par fiche §144)."],
+    pdoc=doc("bachimont","genevieve"))
+add("marianne-gosset", 9, "malet", "Marianne Gosset",
+    "Heptaïeule (mère de Geneviève Bachimont)",
+    "30/03/1718 – 03/07/1788 Courcelles-sous-Moyencourt",
+    facts=["Fiche propre lue §144 : section Parents (AD80 film 1740920). Geneviève Bachimont (<1760) × Antoine Michel Crimont 16/02/1790 (dispense de consanguinité au 3e degré) ; marraine dès 1769 à Courcelles. Source : arbre jacquesmarly (vérifié fiche par fiche §144)."],
+    pdoc=doc("bachimont","genevieve"))
+
 # ---------- Groupes (ordre d'affichage dans chaque rangée) ----------
 # (id groupe, génération, [membres]) ; couple = [père, mère]
 GROUPS = [
@@ -5182,6 +5264,14 @@ GROUPS = [
     ("g11-s143-11", 11, ["pere-inconnu-maria-salome-arnold", "mere-inconnue-maria-salome-arnold"]),
     ("g12-s143-12", 12, ["pere-inconnu-johann-georg-menninger", "mere-inconnue-johann-georg-menninger"]),
     ("g12-s143-13", 12, ["pere-inconnu-anna-margaretha-gerber", "mere-inconnue-anna-margaretha-gerber"]),
+    ("g9-s144-1", 9, ["jean-baptiste-dupontrone-1700", "antoinette-quint"]),
+    ("g9-s144-2", 9, ["germain-holleville", "marie-jeanne-therese-foure"]),
+    ("g9-s144-3", 9, ["honore-dubois", "veronique-trencart"]),
+    ("g9-s144-4", 9, ["jacques-boitel", "marie-boisbergue"]),
+    ("g9-s144-5", 9, ["jean-baptiste-patte-1714", "genevieve-robaut"]),
+    ("g9-s144-6", 9, ["firmin-petit", "marie-jeanne-bachimont"]),
+    ("g9-s144-7", 9, ["maurice-crimont-1738", "marie-louise-dubois-crimont"]),
+    ("g9-s144-8", 9, ["bruno-bachimont", "marianne-gosset"]),
 ]
 
 # Parenté : enfant -> [groupe des parents, père, mère]
@@ -5620,6 +5710,14 @@ PAR = {
     "maria-salome-arnold": ["g11-s143-11", "pere-inconnu-maria-salome-arnold", "mere-inconnue-maria-salome-arnold"],
     "johann-georg-menninger": ["g12-s143-12", "pere-inconnu-johann-georg-menninger", "mere-inconnue-johann-georg-menninger"],
     "anna-margaretha-gerber": ["g12-s143-13", "pere-inconnu-anna-margaretha-gerber", "mere-inconnue-anna-margaretha-gerber"],
+    "jean-baptiste-dupontrone-1740": ["g9-s144-1", "jean-baptiste-dupontrone-1700", "antoinette-quint"],
+    "marie-agnes-holleville": ["g9-s144-2", "germain-holleville", "marie-jeanne-therese-foure"],
+    "jean-baptiste-dubois-1761": ["g9-s144-3", "honore-dubois", "veronique-trencart"],
+    "genevieve-boistel": ["g9-s144-4", "jacques-boitel", "marie-boisbergue"],
+    "victor-patrice-patte": ["g9-s144-5", "jean-baptiste-patte-1714", "genevieve-robaut"],
+    "marie-francoise-petronille-petit": ["g9-s144-6", "firmin-petit", "marie-jeanne-bachimont"],
+    "antoine-michel-crimont": ["g9-s144-7", "maurice-crimont-1738", "marie-louise-dubois-crimont"],
+    "genevieve-bachimont": ["g9-s144-8", "bruno-bachimont", "marianne-gosset"],
 }
 
 byid = {p["id"]: p for p in P}
