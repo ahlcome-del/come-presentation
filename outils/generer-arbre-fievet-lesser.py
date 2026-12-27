@@ -1354,7 +1354,7 @@ add("jeanne-cohault", 8, "etienne", "Jeanne Cohault",
 add("antoine-jouron-1777", 7, "desoudin", "Antoine Jouron",
     "Pentisaïeul paternel (paternel de Jean Baptiste)",
     "vers 1777 Malancourt – 1847 Malancourt · Époux de Catherine Deforge",
-    facts=["Le bandeau de la fiche d'Anne Marie Rose Jouron la montre aux côtés d'Antoine Jouron, probable frère (Jean Jouron v.1749 × Barbe Renouard) : parenté probable mais non confirmée fiche par fiche (§106). Antoine est témoin au mariage Désoudin × Arnould de 1830, dit « oncle maternel du marié à cause de son épouse » : formulation du lien ambiguë, non tranchée. Jean Baptiste Jouron (v.1807 Malancourt, manoeuvre), épouse Lucie Poulain le 19/06/1836 à Malancourt ; père de Louise Sophie Jouron (1841). Source : arbre jacquesmarly (fiche de l'enfant, section Parents, vérifiée §106)."],
+    facts=["Le bandeau de la fiche d'Anne Marie Rose Jouron la montre aux côtés d'Antoine Jouron, probable frère (Jean Jouron v.1749 × Barbe Renouard) : confirmée §109 par la fiche de Jean Jouron (section Children : Antoine et Anne Marie Antoinette Rose), mais le lien PAR n'est pas posé — le générateur impose un groupe-couple par enfant unique (décision §109). Antoine est témoin au mariage Désoudin × Arnould de 1830, dit « oncle maternel du marié à cause de son épouse » : formulation du lien ambiguë, non tranchée. Jean Baptiste Jouron (v.1807 Malancourt, manoeuvre), épouse Lucie Poulain le 19/06/1836 à Malancourt ; père de Louise Sophie Jouron (1841). Source : arbre jacquesmarly (fiche de l'enfant, section Parents, vérifiée §106)."],
     pdoc=doc("jouron","jean+baptiste"))
 add("catherine-deforge", 7, "desoudin", "Catherine Deforge",
     "Pentisaïeule paternelle (maternelle de Jean Baptiste)",
@@ -1536,6 +1536,78 @@ add("anne-jeanne-claude", 13, "petit", "Anne Jeanne Claude",
     facts=["Pierre Martel (04/12/1641 Combles-en-Barrois – 19/02/1725), épouse Françoise Claude avant 1665 ; père d'Anne Martel (1679). Source : arbre jacquesmarly (fiche de l'enfant, section Parents, vérifiée §108)."],
     pdoc=doc("martel","pierre",2))
 
+# ---------- §109 : bandeaux vérifiés fiche par fiche (Bardin, Baumann×2, Étienne, Jonveaux, Jouron, Renouard) ----------
+add("claude-bardin", 13, "petit", "Claude Bardin",
+    "Undécaïeul maternel (paternel de Claudine)",
+    "Époux de Marie Raulin · Dates inconnues (souche)",
+    facts=["Import Heredis benoitrapenne (22/10/2021) : fiche de Claudine Bardin sans dates pour les parents ; mariage Claudine × Gérard Leconte le 19/03/1697 à Bar-le-Duc. Claudine Bardin épouse Gérard Leconte (ou Deconte) le 19/03/1697 à Bar-le-Duc ; mère de Jean Jacques Lecompte. La fiche de Gérard Leconte n'a pas pu être lue (§109, échecs leconte/deconte) : ses propres parents restent à vérifier. Source : arbre jacquesmarly (fiche de l'enfant, section Parents, vérifiée §109)."],
+    pdoc=doc("bardin","claudine"))
+add("marie-raulin", 13, "petit", "Marie Raulin",
+    "Undécaïeule maternelle (maternelle de Claudine)",
+    "Épouse de Claude Bardin · Dates inconnues (souche)",
+    facts=["Claudine Bardin épouse Gérard Leconte (ou Deconte) le 19/03/1697 à Bar-le-Duc ; mère de Jean Jacques Lecompte. La fiche de Gérard Leconte n'a pas pu être lue (§109, échecs leconte/deconte) : ses propres parents restent à vérifier. Source : arbre jacquesmarly (fiche de l'enfant, section Parents, vérifiée §109)."],
+    pdoc=doc("bardin","claudine"))
+add("jean-adam-baumann", 12, "lesser", "Jean Adam Baumann",
+    "Décaïeul maternel (paternel de Marguerite)",
+    "vers 1624 – 20/03/1706 Keskastel · Époux de Catherine Freytag",
+    facts=["Import Heredis bannock/dumontzech (2021) : la fiche de Jean Adam Baumann donne son père Jean Baumann (v.1590) et une mère non nommée (§109). Marguerite Baumann (oct. 1668 Keskastel – 23/12/1738), épouse Charles Boppert le 04/11/1687 à Keskastel ; mère d'Odile Boppert. Source : arbre jacquesmarly (fiche de l'enfant, section Parents, vérifiée §109)."],
+    pdoc=doc("baumann","marguerite"))
+add("catherine-freytag", 12, "lesser", "Catherine Freytag",
+    "Décaïeule maternelle (maternelle de Marguerite)",
+    "vers 1634 – vers 1685 · Épouse de Jean Adam Baumann",
+    facts=["Fiche sans section Parents dans la souche : négatif souche (§109). Marguerite Baumann (oct. 1668 Keskastel – 23/12/1738), épouse Charles Boppert le 04/11/1687 à Keskastel ; mère d'Odile Boppert. Source : arbre jacquesmarly (fiche de l'enfant, section Parents, vérifiée §109)."],
+    pdoc=doc("baumann","marguerite"))
+add("jean-baumann-1590", 13, "lesser", "Jean Baumann",
+    "Undécaïeul paternel (paternel de Jean Adam)",
+    "vers 1590 · Époux d'une inconnue · Dates incomplètes (souche)",
+    facts=["La fiche de Jean Adam Baumann donne « Jean BAUMANN, about 1590 » pour père et « ? ? » pour mère : à confirmer sur les actes de Keskastel (§109). Jean Adam Baumann (v.1624 – 20/03/1706 Keskastel), épouse Catherine Freytag ; père de Marguerite Baumann (1668). Source : arbre jacquesmarly (fiche de l'enfant, section Parents, vérifiée §109)."],
+    pdoc=doc("baumann","jean+adam"))
+add("mere-inconnue-jean-adam-baumann", 13, "lesser", "Mère inconnue de Jean Adam Baumann",
+    "Undécaïeule paternelle (maternelle de Jean Adam)",
+    "Épouse de Jean Baumann (v.1590) · Nom inconnu dans la souche",
+    facts=["Père nommé sur la fiche de Jean Adam Baumann, mère affichée « ? ? » : carte d'attente (motif « mention »). Jean Adam Baumann (v.1624 – 20/03/1706 Keskastel), épouse Catherine Freytag ; père de Marguerite Baumann (1668). Source : arbre jacquesmarly (fiche de l'enfant, section Parents, vérifiée §109)."],
+    pdoc=doc("baumann","jean+adam"))
+add("nicolas-etienne-1710", 9, "etienne", "Nicolas Étienne",
+    "Ennéaïeul paternel (paternel de Antoine)",
+    "vers 1710 Saint-Mihiel · Époux de Christienne Debuisson",
+    facts=["Sources familiales (Jean Marie Péridon) et généalogie.com (UCGL) sur les fiches d'Antoine Étienne et Marie Françoise Jonveaux : dates « possibly/about », à confirmer sur les actes de Saint-Mihiel (§109). Antoine Étienne (poss. 1740 Saint-Mihiel – avant 1803), épouse Marie Françoise Jonveaux le 01/12/1762 à Saint-Mihiel ; père de Nicolas Étienne (1780). Source : arbre jacquesmarly (fiche de l'enfant, section Parents, vérifiée §109)."],
+    pdoc=doc("etienne","antoine"))
+add("christienne-debuisson", 9, "etienne", "Christienne Debuisson",
+    "Ennéaïeule paternelle (maternelle de Antoine)",
+    "possiblement 1710 Saint-Mihiel – avant 1762 · Épouse de Nicolas Étienne",
+    facts=["Antoine Étienne (poss. 1740 Saint-Mihiel – avant 1803), épouse Marie Françoise Jonveaux le 01/12/1762 à Saint-Mihiel ; père de Nicolas Étienne (1780). Source : arbre jacquesmarly (fiche de l'enfant, section Parents, vérifiée §109)."],
+    pdoc=doc("etienne","antoine"))
+add("jean-jonvot", 9, "etienne", "Jean Jonvot",
+    "Ennéaïeul maternel (paternel de Marie Françoise)",
+    "possiblement 1710 Saint-Mihiel – avant 1762 · Époux de Lucie Jolicorps",
+    facts=["Patronyme orthographié Jonvot sur la fiche des parents (la fille est Jonveaux) : variante conservée telle quelle (§109). Marie Françoise Jonveaux (v.1740 Saint-Mihiel – v.1803), épouse Antoine Étienne le 01/12/1762 à Saint-Mihiel ; mère de Nicolas Étienne (1780). Source : arbre jacquesmarly (fiche de l'enfant, section Parents, vérifiée §109)."],
+    pdoc=doc("jonveaux","marie+francoise"))
+add("lucie-jolicorps", 9, "etienne", "Lucie Jolicorps",
+    "Ennéaïeule maternelle (maternelle de Marie Françoise)",
+    "vers 1710 Saint-Mihiel – vers 1762 · Épouse de Jean Jonvot",
+    facts=["Marie Françoise Jonveaux (v.1740 Saint-Mihiel – v.1803), épouse Antoine Étienne le 01/12/1762 à Saint-Mihiel ; mère de Nicolas Étienne (1780). Source : arbre jacquesmarly (fiche de l'enfant, section Parents, vérifiée §109)."],
+    pdoc=doc("jonveaux","marie+francoise"))
+add("jacques-jouron-1695", 9, "desoudin", "Jacques Jouron",
+    "Ennéaïeul paternel (paternel de Jean)",
+    "possiblement 1695 Malancourt – avant 1772 · Époux de Barbe Perottin",
+    facts=["Homonyme distinct de Jacques Jouron (1768-1814) de la branche Étienne : générations et conjointes diffèrent, non fusionnés (§109). Sources familiales (Jean Marie Péridon). Jean Jouron (v.1749 Malancourt – v.1797, vigneron) épouse Barbe Renouard ; père d'Antoine Jouron (v.1777) et d'Anne Marie Antoinette Rose Jouron (v.1780). La fiche de Jean liste Antoine parmi ses enfants : fratrie confirmée (§109), mais le lien PAR d'Antoine vers Jean × Barbe n'est pas posé car le générateur impose un groupe-couple par enfant unique. Source : arbre jacquesmarly (fiche de l'enfant, section Parents, vérifiée §109)."],
+    pdoc=doc("jouron","jean"))
+add("barbe-perottin", 9, "desoudin", "Barbe Perottin",
+    "Ennéaïeule paternelle (maternelle de Jean)",
+    "possiblement 1718 Malancourt – avant 1772 · Épouse de Jacques Jouron",
+    facts=["Jean Jouron (v.1749 Malancourt – v.1797, vigneron) épouse Barbe Renouard ; père d'Antoine Jouron (v.1777) et d'Anne Marie Antoinette Rose Jouron (v.1780). La fiche de Jean liste Antoine parmi ses enfants : fratrie confirmée (§109), mais le lien PAR d'Antoine vers Jean × Barbe n'est pas posé car le générateur impose un groupe-couple par enfant unique. Source : arbre jacquesmarly (fiche de l'enfant, section Parents, vérifiée §109)."],
+    pdoc=doc("jouron","jean"))
+add("jean-renouard-1730", 9, "desoudin", "Jean Renouard",
+    "Ennéaïeul maternel (paternel de Barbe)",
+    "possiblement 1730 · Époux de Marguerite Wacquant",
+    facts=["ANOMALIE DE SOURCE : la fiche donne les parents « possibly 1730 » pour une fille née « about 1740 » — Geneanet signale lui-même l'incompatibilité (parents de 10 ans). Filiation conservée mais dates manifestement fausses (estimations Péridon) : rattachement à confirmer sur les actes de Malancourt (§109). Barbe Renouard (v.1740 Malancourt – avant 1797), épouse Jean Jouron ; mère d'Anne Marie Antoinette Rose Jouron (v.1780) et d'Antoine Jouron (v.1777). Source : arbre jacquesmarly (fiche de l'enfant, section Parents, vérifiée §109)."],
+    pdoc=doc("renouard","barbe"))
+add("marguerite-wacquant", 9, "desoudin", "Marguerite Wacquant",
+    "Ennéaïeule maternelle (maternelle de Barbe)",
+    "possiblement 1730 · Épouse de Jean Renouard",
+    facts=["Même anomalie de dates que sur la carte de Jean Renouard (voir ci-dessus). Barbe Renouard (v.1740 Malancourt – avant 1797), épouse Jean Jouron ; mère d'Anne Marie Antoinette Rose Jouron (v.1780) et d'Antoine Jouron (v.1777). Source : arbre jacquesmarly (fiche de l'enfant, section Parents, vérifiée §109)."],
+    pdoc=doc("renouard","barbe"))
+
 # ---------- Groupes (ordre d'affichage dans chaque rangée) ----------
 # (id groupe, génération, [membres]) ; couple = [père, mère]
 GROUPS = [
@@ -1680,6 +1752,13 @@ GROUPS = [
     ("g13-s108-3", 13, ["jacob-baudin", "marie-blaquemin"]),
     ("g13-s108-4", 13, ["pierre-sorin", "marie-chevallier"]),
     ("g13-s108-5", 13, ["paul-martel", "anne-jeanne-claude"]),
+    ("g13-s109-1", 13, ["claude-bardin", "marie-raulin"]),
+    ("g12-s109-2", 12, ["jean-adam-baumann", "catherine-freytag"]),
+    ("g13-s109-3", 13, ["jean-baumann-1590", "mere-inconnue-jean-adam-baumann"]),
+    ("g9-s109-4", 9, ["nicolas-etienne-1710", "christienne-debuisson"]),
+    ("g9-s109-5", 9, ["jean-jonvot", "lucie-jolicorps"]),
+    ("g9-s109-6", 9, ["jacques-jouron-1695", "barbe-perottin"]),
+    ("g9-s109-7", 9, ["jean-renouard-1730", "marguerite-wacquant"]),
 ]
 
 # Parenté : enfant -> [groupe des parents, père, mère]
@@ -1824,6 +1903,13 @@ PAR = {
     "jean-baudin": ["g13-s108-3", "jacob-baudin", "marie-blaquemin"],
     "philipine-sorin": ["g13-s108-4", "pierre-sorin", "marie-chevallier"],
     "pierre-martel-1641": ["g13-s108-5", "paul-martel", "anne-jeanne-claude"],
+    "claudine-bardin": ["g13-s109-1", "claude-bardin", "marie-raulin"],
+    "marguerite-baumann": ["g12-s109-2", "jean-adam-baumann", "catherine-freytag"],
+    "jean-adam-baumann": ["g13-s109-3", "jean-baumann-1590", "mere-inconnue-jean-adam-baumann"],
+    "antoine-etienne-1740": ["g9-s109-4", "nicolas-etienne-1710", "christienne-debuisson"],
+    "marie-francoise-jonveaux": ["g9-s109-5", "jean-jonvot", "lucie-jolicorps"],
+    "jean-jouron-1749": ["g9-s109-6", "jacques-jouron-1695", "barbe-perottin"],
+    "barbe-renouard": ["g9-s109-7", "jean-renouard-1730", "marguerite-wacquant"],
 }
 
 byid = {p["id"]: p for p in P}

@@ -3448,3 +3448,31 @@ Croisement Python avec l'AHL v110 : **Patte, Blaquemin, Chevallier, Dupontroncé
 - Audits Chromium headless (file://, CDP) : **282 personnes, 141 groupes, 280 traits SVG, 0 chevauchement, 0 erreur console, 0 exception** ; modale testée sur Paul Martel (gén. 13, conjointe Anne Jeanne Claude et enfant Pierre affichés, navigation OK) ; recherche « Dupontroncé » = 6 résultats, « Belloy » = 11 résultats.
 
 **Restes ouverts après §108** : bandeaux restants à vérifier fiche par fiche (Gérard Leconte/Claudine Bardin — parents de Jean Jacques Lecompte, Françoise Claude et Simon Gruyer/Anne Goujat idem, Jean Adam Baumann, Nicolas Étienne v.1710 × Debuisson et Jonvot × Jolicorps, Jean Jouron v.1749 (frère probable d'Antoine) et Barbe Renouard, Louis Deforge × Marguerite Nicolas, Claude Poulain × Pingard, Jean Manciaux × Reine Désoudin, Thomas Bourbon × Bretone, Gabriel Liron × Charrière, Henry Didier, Pierre Arnould × Saintjevin) ; Pierre Gendreau (1813) par occurrence ≥ 2 ; Martial Rouffanche (1812) par occurrence ≥ 2 ; bonnes occurrences Catherine Remy / Jean Petit (v.1672) / Françoise Étienne de Bar-le-Duc ; Augustin Gablion (échecs techniques répétés) ; parents réels de Mathias Leibrock (acte Romanswiller 1790) ; acte Malancourt 1839 (Thérèse Blandin) ; et toujours : parents de Michel Fievet (actes Valenciennes 1956 / Lille n°156), père de Jean Rouffanche, père de Marie Jeanne Collin, père de François Antoine Schaeffer AHL (1767). Aucun ajout à l'arbre AHL sans jonction prouvée par actes, personne par personne.
+
+## §109 — Arbre séparé Fievet/Lesser : bandeaux vérifiés fiche par fiche (Bardin, Baumann ×2, Étienne, Jonveaux, Jouron, Renouard) (282 → 296 personnes, 7 couples) (27/12/2026)
+
+**7 couples ajoutés (14 cartes)** : 282 → **296 personnes**, 141 → **148 groupes**, 140 → **147 liens PAR** ; toujours 13 générations. L'arbre AHL n'est pas modifié (673 personnes, diff nul en `arbre-genealogique-AHL.html`).
+
+### 1) Couples intégrés (§109)
+
+- **Claudine Bardin ← Claude Bardin × Marie Raulin** (sans dates, import Heredis benoitrapenne) — génération 13 (Undécaïeul·e). Mariage Claudine × Gérard Leconte le 19/03/1697 à Bar-le-Duc confirmé par sa fiche ; la fiche de Gérard Leconte lui-même reste illisible (§109, échecs `leconte` et `deconte`) : ses parents restent à vérifier par une autre occurrence.
+- **Marguerite Baumann ← Jean Adam Baumann (v.1624–1706 Keskastel) × Catherine Freytag (v.1634–v.1685)** — génération 12 (Décaïeul·e), imports Heredis bannock/dumontzech ; **Jean Adam Baumann ← Jean Baumann (v.1590) × mère inconnue** (carte d'attente, mère « ? ? » sur la fiche) — génération 13.
+- **Antoine Étienne ← Nicolas Étienne (v.1710) × Christienne Debuisson** et **Marie Françoise Jonveaux ← Jean Jonvot × Lucie Jolicorps** (Saint-Mihiel, sources familiales Péridon / UCGL) — génération 9 (Ennéaïeul·e). Orthographe Jonvot (parents) vs Jonveaux (fille) conservée.
+- **Jean Jouron (v.1749) ← Jacques Jouron (?1695–<1772) × Barbe Perottin (?1718–<1772)** — génération 9 ; homonyme distinct de Jacques Jouron (1768-1814) de la branche Étienne.
+- **Barbe Renouard ← Jean Renouard × Marguerite Wacquant** — génération 9, **avec anomalie conservée** : la souche donne les parents « possibly 1730 » pour une fille « about 1740 » (Geneanet signale lui-même des parents de 10 ans) ; filiation gardée, dates à corriger sur les actes de Malancourt.
+
+### 2) Confirmations et négatifs (§109)
+
+- **Fratrie Jouron confirmée** : la fiche de Jean Jouron (v.1749) liste parmi ses enfants Antoine Jouron (v.1777) et Anne Marie Antoinette Rose — le « probable frère » du §106 devient confirmé, et la carte d'Antoine Jouron est mise à jour en conséquence. Le **lien PAR d'Antoine vers Jean × Barbe n'est pas posé** : le générateur impose un groupe-couple par enfant unique (`groupe réutilisé`), et Jean × Barbe sert déjà de parents d'Anne Marie Rose.
+- **Négatifs souche (fiches lues, aucun parent affiché)** : Françoise Claude (la bonne, épouse de Pierre Martel 1641 — listes d'enfants identiques, aucun parent) ; Simon Gruyer et Anne Goujat (fiches CRIQUET92 sans parents) ; Catherine Freytag (sans section Parents).
+
+### 3) Croisement FL × AHL (§109) — 0 jonction
+
+Croisement Python avec l'AHL v110 : **Raulin, Bardin, Freytag, Baumann, Debuisson, Jonvot, Jolicorps, Perottin, Renouard, Wacquant = 0 occurrence** chacun. **Conclusion §109 : 0 jonction FL → AHL.**
+
+### 4) Vérification
+
+- Générateur : assertions vertes (générations 1-13, un groupe = un enfant, connexité complète depuis les deux racines) ; insertion atomique en une passe + `py_compile` ; une correction de génération (parents de Jean Adam Baumann passés en génération 13) appliquée avant régénération.
+- Audits Chromium headless (file://, CDP) : **296 personnes, 148 groupes, 294 traits SVG, 0 chevauchement, 0 erreur console, 0 exception** ; modale testée sur Jean Baumann (gén. 13, conjointe inconnue et fils Jean Adam affichés, navigation OK) ; recherche « Baumann » = 7 résultats, « Saint-Mihiel » = 8 résultats.
+
+**Restes ouverts après §109** : bandeaux restants à vérifier fiche par fiche (Françoise Claude = négatif clos §109 ; Gérard Leconte/Claudine Bardin-2 — parents de Gérard Leconte, fiche à retrouver par occurrence ; Jean Adam Baumann-2 clos §109 ; Nicolas Étienne v.1710 × Debuisson-2 et Jonvot × Jolicorps-2 ; Jean Jouron v.1749 × Barbe Renouard-2 clos §109 (fratrie d'Antoine confirmée, PAR non posé) ; Louis Deforge × Marguerite Nicolas ; Claude Poulain × Pingard ; Jean Manciaux × Reine Désoudin ; Thomas Bourbon × Bretone ; Gabriel Liron × Charrière ; Henry Didier ; Pierre Arnould × Saintjevin) ; Pierre Gendreau (1813) par occurrence ≥ 2 ; Martial Rouffanche (1812) par occurrence ≥ 2 ; bonnes occurrences Catherine Remy / Jean Petit (v.1672) / Françoise Étienne de Bar-le-Duc ; Augustin Gablion (échecs techniques répétés) ; parents réels de Mathias Leibrock (acte Romanswiller 1790) ; acte Malancourt 1839 (Thérèse Blandin) ; et toujours : parents de Michel Fievet (actes Valenciennes 1956 / Lille n°156), père de Jean Rouffanche, père de Marie Jeanne Collin, père de François Antoine Schaeffer AHL (1767). Aucun ajout à l'arbre AHL sans jonction prouvée par actes, personne par personne.
