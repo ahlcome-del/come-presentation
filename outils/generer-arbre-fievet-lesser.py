@@ -5649,6 +5649,92 @@ add("mere-inconnue-jeanne-lecointe", 12, "malet", "Mère inconnue",
     cls="mention",
     pdoc=doc("lecointe","jeanne",1))
 
+# ---------- §150 : génération 12 (§148) génération 13 — 1 placeholders, 6 souches ----------
+add("??????-dupontrone", 13, "malet", "?????? Dupontroné",
+    "Undécaïeul (père de Palquier Dupontroné)",
+    "<1600 · nom porté tel quel dans la fiche source (souche)",
+    facts=["Fiche propre de Palquier Dupontroné lue §150 : section Parents à placeholders (« ?????? DUPONTRONÉ » <1600 × « ? ? ») — reprise telle quelle, cartes « mention ». Palquier (?1628 – 16/10/1696 Belloy) × Marie Depont rené ; « du marié, son père » en 1695, informé par ses fils Adrien et Jean à son décès. Source : arbre jacquesmarly (vérifié fiche par fiche §150)."],
+    cls="mention",
+    pdoc=doc("dupontrone","palquier"))
+add("mere-inconnue-palquier-dupontrone", 13, "malet", "Mère inconnue",
+    "Undécaïeule (mère de Palquier Dupontroné)",
+    "Mère de Palquier Dupontroné · « ? ? » dans la fiche source (souche)",
+    facts=["Fiche propre de Palquier Dupontroné lue §150 : section Parents à placeholders (« ?????? DUPONTRONÉ » <1600 × « ? ? ») — reprise telle quelle, cartes « mention ». Palquier (?1628 – 16/10/1696 Belloy) × Marie Depont rené ; « du marié, son père » en 1695, informé par ses fils Adrien et Jean à son décès. Source : arbre jacquesmarly (vérifié fiche par fiche §150)."],
+    cls="mention",
+    pdoc=doc("dupontrone","palquier"))
+add("pere-inconnu-marie-depont-rene", 13, "malet", "Père inconnu",
+    "Undécaïeul (père de Marie Depont rené)",
+    "Père de Marie Depont rené · Identité inconnue (souche)",
+    facts=["Fiche propre de Marie Depont rené lue §150 : aucune section Parents affichée (union avant 1665 avec Palquier Dupontroné, †<1701) : souches des deux côtés, cartes « mention » insérées. Source : arbre jacquesmarly (vérifié fiche par fiche §150)."],
+    cls="mention",
+    pdoc=doc("depontrene","marie"))
+add("mere-inconnue-marie-depont-rene", 13, "malet", "Mère inconnue",
+    "Undécaïeule (mère de Marie Depont rené)",
+    "Mère de Marie Depont rené · Dates inconnues (souche)",
+    facts=["Fiche propre de Marie Depont rené lue §150 : aucune section Parents affichée (union avant 1665 avec Palquier Dupontroné, †<1701) : souches des deux côtés, cartes « mention » insérées. Source : arbre jacquesmarly (vérifié fiche par fiche §150)."],
+    cls="mention",
+    pdoc=doc("depontrene","marie"))
+add("pere-inconnu-anthonin-mortier", 13, "malet", "Père inconnu",
+    "Undécaïeul (père de Anthonin Mortier)",
+    "Père de Anthonin Mortier · Identité inconnue (souche)",
+    facts=["Fiche propre d'Anthonin Mortier lue §150 : aucune section Parents affichée (union « ? ? », enfants Catherine et Anthoinette) : souches des deux côtés, cartes « mention » insérées. Source : arbre jacquesmarly (vérifié fiche par fiche §150)."],
+    cls="mention",
+    pdoc=doc("mortier","anthonin"))
+add("mere-inconnue-anthonin-mortier", 13, "malet", "Mère inconnue",
+    "Undécaïeule (mère de Anthonin Mortier)",
+    "Mère de Anthonin Mortier · Dates inconnues (souche)",
+    facts=["Fiche propre d'Anthonin Mortier lue §150 : aucune section Parents affichée (union « ? ? », enfants Catherine et Anthoinette) : souches des deux côtés, cartes « mention » insérées. Source : arbre jacquesmarly (vérifié fiche par fiche §150)."],
+    cls="mention",
+    pdoc=doc("mortier","anthonin"))
+add("pere-inconnu-francois-du-corroy-1637", 13, "malet", "Père inconnu",
+    "Undécaïeul (père de François Du Corroy)",
+    "Père de François Du Corroy · Identité inconnue (souche)",
+    facts=["Fiche propre de François Du Corroy lue §148 (§150 : toujours sans section Parents — corps de fiche vide, seuls le bandeau et l'union avec Louise Dupontroné « larcher » sont portés) : souches des deux côtés, cartes « mention » insérées. François (?1637 – 07/12/1692 Belloy) × Louise Dupontroné ; père de Pierre Du Corroy. Source : arbre jacquesmarly (vérifié fiche par fiche §150)."],
+    cls="mention",
+    pdoc=doc("du+corroy","francois"))
+add("mere-inconnue-francois-du-corroy-1637", 13, "malet", "Mère inconnue",
+    "Undécaïeule (mère de François Du Corroy)",
+    "Mère de François Du Corroy · Dates inconnues (souche)",
+    facts=["Fiche propre de François Du Corroy lue §148 (§150 : toujours sans section Parents — corps de fiche vide, seuls le bandeau et l'union avec Louise Dupontroné « larcher » sont portés) : souches des deux côtés, cartes « mention » insérées. François (?1637 – 07/12/1692 Belloy) × Louise Dupontroné ; père de Pierre Du Corroy. Source : arbre jacquesmarly (vérifié fiche par fiche §150)."],
+    cls="mention",
+    pdoc=doc("du+corroy","francois"))
+add("pere-inconnu-louise-dupontrone-du-corroy", 13, "malet", "Père inconnu",
+    "Undécaïeul (père de Louise Dupontrone)",
+    "Père de Louise Dupontrone · Identité inconnue (souche)",
+    facts=["Fiche propre oc=2 de Louise Dupontroné lue §150 (« Louise DUPONTRONÉ larcher » <1660 × François Du Corroy — le « lar... » tronqué du bandeau §148 ; défaut = homonyme ?1664-1694 × Pierre Letitre, oc=1 = ca1680 × Nicolas Galet, fille de Baltazar : écartées) : aucune section Parents affichée : souches des deux côtés, cartes « mention » insérées. Source : arbre jacquesmarly (vérifié fiche par fiche §150)."],
+    cls="mention",
+    pdoc=doc("dupontrone","louise",2))
+add("mere-inconnue-louise-dupontrone-du-corroy", 13, "malet", "Mère inconnue",
+    "Undécaïeule (mère de Louise Dupontrone)",
+    "Mère de Louise Dupontrone · Dates inconnues (souche)",
+    facts=["Fiche propre oc=2 de Louise Dupontroné lue §150 (« Louise DUPONTRONÉ larcher » <1660 × François Du Corroy — le « lar... » tronqué du bandeau §148 ; défaut = homonyme ?1664-1694 × Pierre Letitre, oc=1 = ca1680 × Nicolas Galet, fille de Baltazar : écartées) : aucune section Parents affichée : souches des deux côtés, cartes « mention » insérées. Source : arbre jacquesmarly (vérifié fiche par fiche §150)."],
+    cls="mention",
+    pdoc=doc("dupontrone","louise",2))
+add("pere-inconnu-louis-boisbergue", 13, "malet", "Père inconnu",
+    "Undécaïeul (père de Louis Boisbergue)",
+    "Père de Louis Boisbergue · Identité inconnue (souche)",
+    facts=["Fiche propre de Louis Boisbergue lue §150 : aucune section Parents affichée (union avec Marguerite Thuillier, †<1699 ; « son mari » présent à la naissance portée ?1649 de Marguerite — libellés de la source, anomalie déjà signalée §148) : souches des deux côtés, cartes « mention » insérées. Source : arbre jacquesmarly (vérifié fiche par fiche §150)."],
+    cls="mention",
+    pdoc=doc("boisbergue","louis"))
+add("mere-inconnue-louis-boisbergue", 13, "malet", "Mère inconnue",
+    "Undécaïeule (mère de Louis Boisbergue)",
+    "Mère de Louis Boisbergue · Dates inconnues (souche)",
+    facts=["Fiche propre de Louis Boisbergue lue §150 : aucune section Parents affichée (union avec Marguerite Thuillier, †<1699 ; « son mari » présent à la naissance portée ?1649 de Marguerite — libellés de la source, anomalie déjà signalée §148) : souches des deux côtés, cartes « mention » insérées. Source : arbre jacquesmarly (vérifié fiche par fiche §150)."],
+    cls="mention",
+    pdoc=doc("boisbergue","louis"))
+add("pere-inconnu-marguerite-thuillier-boisbergue", 13, "malet", "Père inconnu",
+    "Undécaïeul (père de Marguerite Thuillier)",
+    "Père de Marguerite Thuillier · Identité inconnue (souche)",
+    facts=["Fiche propre de Marguerite Thuillier lue §150 : aucune section Parents affichée (union avec Louis Boisbergue ; Jacques Thuillier prêtre officiant à sa naissance ?1649 — parenté non portée, non insérée) : souches des deux côtés, cartes « mention » insérées. Source : arbre jacquesmarly (vérifié fiche par fiche §150)."],
+    cls="mention",
+    pdoc=doc("thuillier","marguerite"))
+add("mere-inconnue-marguerite-thuillier-boisbergue", 13, "malet", "Mère inconnue",
+    "Undécaïeule (mère de Marguerite Thuillier)",
+    "Mère de Marguerite Thuillier · Dates inconnues (souche)",
+    facts=["Fiche propre de Marguerite Thuillier lue §150 : aucune section Parents affichée (union avec Louis Boisbergue ; Jacques Thuillier prêtre officiant à sa naissance ?1649 — parenté non portée, non insérée) : souches des deux côtés, cartes « mention » insérées. Source : arbre jacquesmarly (vérifié fiche par fiche §150)."],
+    cls="mention",
+    pdoc=doc("thuillier","marguerite"))
+
 # ---------- Groupes (ordre d'affichage dans chaque rangée) ----------
 # (id groupe, génération, [membres]) ; couple = [père, mère]
 GROUPS = [
@@ -6169,6 +6255,13 @@ GROUPS = [
     ("g12-s149-24", 12, ["pere-inconnu-francoise-decamps", "mere-inconnue-francoise-decamps"]),
     ("g12-s149-25", 12, ["pere-inconnu-firmin-gosset", "mere-inconnue-firmin-gosset"]),
     ("g12-s149-26", 12, ["pere-inconnu-jeanne-lecointe", "mere-inconnue-jeanne-lecointe"]),
+    ("g13-s150-1", 13, ["??????-dupontrone", "mere-inconnue-palquier-dupontrone"]),
+    ("g13-s150-2", 13, ["pere-inconnu-marie-depont-rene", "mere-inconnue-marie-depont-rene"]),
+    ("g13-s150-3", 13, ["pere-inconnu-anthonin-mortier", "mere-inconnue-anthonin-mortier"]),
+    ("g13-s150-4", 13, ["pere-inconnu-francois-du-corroy-1637", "mere-inconnue-francois-du-corroy-1637"]),
+    ("g13-s150-5", 13, ["pere-inconnu-louise-dupontrone-du-corroy", "mere-inconnue-louise-dupontrone-du-corroy"]),
+    ("g13-s150-6", 13, ["pere-inconnu-louis-boisbergue", "mere-inconnue-louis-boisbergue"]),
+    ("g13-s150-7", 13, ["pere-inconnu-marguerite-thuillier-boisbergue", "mere-inconnue-marguerite-thuillier-boisbergue"]),
 ]
 
 # Parenté : enfant -> [groupe des parents, père, mère]
@@ -6689,6 +6782,13 @@ PAR = {
     "francoise-decamps": ["g12-s149-24", "pere-inconnu-francoise-decamps", "mere-inconnue-francoise-decamps"],
     "firmin-gosset": ["g12-s149-25", "pere-inconnu-firmin-gosset", "mere-inconnue-firmin-gosset"],
     "jeanne-lecointe": ["g12-s149-26", "pere-inconnu-jeanne-lecointe", "mere-inconnue-jeanne-lecointe"],
+    "palquier-dupontrone": ["g13-s150-1", "??????-dupontrone", "mere-inconnue-palquier-dupontrone"],
+    "marie-depont-rene": ["g13-s150-2", "pere-inconnu-marie-depont-rene", "mere-inconnue-marie-depont-rene"],
+    "anthonin-mortier": ["g13-s150-3", "pere-inconnu-anthonin-mortier", "mere-inconnue-anthonin-mortier"],
+    "francois-du-corroy-1637": ["g13-s150-4", "pere-inconnu-francois-du-corroy-1637", "mere-inconnue-francois-du-corroy-1637"],
+    "louise-dupontrone-du-corroy": ["g13-s150-5", "pere-inconnu-louise-dupontrone-du-corroy", "mere-inconnue-louise-dupontrone-du-corroy"],
+    "louis-boisbergue": ["g13-s150-6", "pere-inconnu-louis-boisbergue", "mere-inconnue-louis-boisbergue"],
+    "marguerite-thuillier-boisbergue": ["g13-s150-7", "pere-inconnu-marguerite-thuillier-boisbergue", "mere-inconnue-marguerite-thuillier-boisbergue"],
 }
 
 byid = {p["id"]: p for p in P}
