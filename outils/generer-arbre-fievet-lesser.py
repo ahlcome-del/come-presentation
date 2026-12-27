@@ -4460,6 +4460,132 @@ add("mere-inconnue-marie-jeanne-pingard", 9, "desoudin", "Mère inconnue",
     cls="mention",
     pdoc=doc("poulain","louis+auguste"))
 
+# ---------- §142 : seniors génération 7 §116 — génération 8 (4 nommés, 7 souches) ----------
+add("jean-baptiste-dupontrone-1740", 8, "malet", "Jean Baptiste Dupontroné",
+    "Hexaïeul (père de Nicolas Dupontroné)",
+    "09/03/1740 Belloy-sur-Somme – 18/04/1783 Belloy · Époux de Marie Agnès Holleville",
+    facts=["Fiche propre de Nicolas Dupontroné (18/07/1777 Belloy, ménager, × Marie Honorine Parfaite Dubois 19/10/1810) : section Parents lue §142 (registres AD80, déjà mobilisés §116). Orthographe Dupontroné (fiche) conservée. Nicolas est « informant, son fils » au décès de sa mère en 1804 : cohérence vérifiée. Nicolas Dupontroné (1777 Belloy) épouse Marie Honorine Parfaite Dubois le 19/10/1810 ; père d'Eugène Nicolas Dupontroné (1827). Source : arbre jacquesmarly (vérifié fiche par fiche §142)."],
+    pdoc=doc("dupontrone","nicolas"))
+add("marie-agnes-holleville", 8, "malet", "Marie Agnès Holleville",
+    "Hexaïeule (mère de Nicolas Dupontroné)",
+    "18/06/1740 Belloy-sur-Somme – 20/01/1804 Belloy · Épouse de Jean Baptiste Dupontroné",
+    facts=["Nicolas Dupontroné (1777 Belloy) épouse Marie Honorine Parfaite Dubois le 19/10/1810 ; père d'Eugène Nicolas Dupontroné (1827). Source : arbre jacquesmarly (vérifié fiche par fiche §142)."],
+    pdoc=doc("dupontrone","nicolas"))
+add("jean-baptiste-dubois-1761", 8, "malet", "Jean Baptiste Dubois",
+    "Hexaïeul (père de Marie Honorine Dubois)",
+    "04/01/1761 Belloy-sur-Somme – 13/10/1835 Belloy · Époux de Geneviève Boistel",
+    facts=["Fiche propre de Marie Honorine Parfaite Dubois (22/02/1790 Belloy, × Nicolas Dupontroné 1810) : section Parents lue §142. Jean Baptiste Dubois est « son gendre » déclarant au décès de Geneviève Boistel (1841) : cohérence vérifiée. Marie Honorine Parfaite Dubois (1790 Belloy) épouse Nicolas Dupontroné le 19/10/1810 ; mère d'Eugène Nicolas Dupontroné (1827). Source : arbre jacquesmarly (vérifié fiche par fiche §142)."],
+    pdoc=doc("dubois","marie+honorine+parfaite"))
+add("genevieve-boistel", 8, "malet", "Geneviève Boistel",
+    "Hexaïeule (mère de Marie Honorine Dubois)",
+    "14/04/1761 Belloy-sur-Somme – 25/01/1841 Belloy · Épouse de Jean Baptiste Dubois",
+    facts=["Graphie Boistel (fiche) conservée ; le bandeau porte aussi « BOITEL » pour les ascendants — génération 9, non insérés. Marie Honorine Parfaite Dubois (1790 Belloy) épouse Nicolas Dupontroné le 19/10/1810 ; mère d'Eugène Nicolas Dupontroné (1827). Source : arbre jacquesmarly (vérifié fiche par fiche §142)."],
+    pdoc=doc("dubois","marie+honorine+parfaite"))
+add("victor-patrice-patte", 8, "malet", "Victor Patrice Patte",
+    "Hexaïeul (père de Pierre Léonard Patte)",
+    "21/01/1751 Courcelles-sous-Moyencourt – 04/03/1805 Courcelles · Époux de Marie Françoise Pétronille Petit",
+    facts=["Fiche propre de Pierre Léonard Patte (10/04/1784 Courcelles, tonnelier, × Marie Anne Cécile Crimont 1819) : section Parents lue §142 (registre AD80 film 1740920, déjà mobilisé §116). Pierre Léonard Patte (1784 – <1866 Courcelles) épouse Marie Anne Cécile Crimont le 19/01/1819 ; père de Victoire Aglaé Trophine Patte (1826). Source : arbre jacquesmarly (vérifié fiche par fiche §142)."],
+    pdoc=doc("patte","pierre+leonard"))
+add("marie-francoise-petronille-petit", 8, "malet", "Marie Françoise Pétronille Petit",
+    "Hexaïeule (mère de Pierre Léonard Patte)",
+    "22/05/1758 Courcelles-sous-Moyencourt · Épouse de Victor Patrice Patte",
+    facts=["Les 10 occurrences « petit » de l'arbre AHL relèvent de l'adjectif/prénom usuel : aucun lien avec ce patronyme picard, homonymie documentée. Pierre Léonard Patte (1784 – <1866 Courcelles) épouse Marie Anne Cécile Crimont le 19/01/1819 ; père de Victoire Aglaé Trophine Patte (1826). Source : arbre jacquesmarly (vérifié fiche par fiche §142)."],
+    pdoc=doc("patte","pierre+leonard"))
+add("antoine-michel-crimont", 8, "malet", "Antoine Michel Crimont",
+    "Hexaïeul (père de Marie Anne Cécile Crimont)",
+    "29/09/1762 Courcelles-sous-Moyencourt · Époux de Geneviève Bachimont",
+    facts=["Fiche propre de Marie Anne Cécile Crimont (24/02/1792 Courcelles, × Pierre Léonard Patte 1819) : section Parents lue §142. Antoine Michel est « son père » témoin au mariage de 1819 ; le grand-père Maurice Crimont (1738) y est aussi témoin — génération 9, non inséré. Marie Anne Cécile Crimont (1792 – <1866 Belloy) épouse Pierre Léonard Patte le 19/01/1819 ; mère de Victoire Aglaé Trophine Patte (1826). Source : arbre jacquesmarly (vérifié fiche par fiche §142)."],
+    pdoc=doc("crimont","marie+anne+cecile"))
+add("genevieve-bachimont", 8, "malet", "Geneviève Bachimont",
+    "Hexaïeule (mère de Marie Anne Cécile Crimont)",
+    "avant 1760 · Épouse d'Antoine Michel Crimont",
+    facts=["Sans autres dates portées sur la fiche. Marie Anne Cécile Crimont (1792 – <1866 Belloy) épouse Pierre Léonard Patte le 19/01/1819 ; mère de Victoire Aglaé Trophine Patte (1826). Source : arbre jacquesmarly (vérifié fiche par fiche §142)."],
+    pdoc=doc("crimont","marie+anne+cecile"))
+add("pere-inconnu-jean-claude-bossus", 8, "malet", "Père inconnu",
+    "Hexaïeul (père de Jean-Claude Servais Bossus)",
+    "Père de Jean-Claude Servais Bossus · Identité inconnue (souche)",
+    facts=["Jean-Claude Servais Bossus Bochus (vers 1734 Houffalize — origine « peut-être » au §103, réserve conservée — manœuvre, †28/03/1784 Lachaussée ; × Marie-Louise Boullenger) ; père de Marie-Madeleine Bossus (1784) — sa fiche propre, lue §142, n'affiche pas de parents : souches des deux côtés, cartes « mention » insérées (aucune section Parents). Patronyme double Bossus Bochus porté par la fiche-source. Source : arbre jacquesmarly (vérifié fiche par fiche §142)."],
+    cls="mention",
+    pdoc=doc("bossus","jean+claude+servais"))
+add("mere-inconnue-jean-claude-bossus", 8, "malet", "Mère inconnue",
+    "Hexaïeule (mère de Jean-Claude Servais Bossus)",
+    "Mère de Jean-Claude Servais Bossus · Dates inconnues (souche)",
+    facts=["Jean-Claude Servais Bossus Bochus (vers 1734 Houffalize — origine « peut-être » au §103, réserve conservée — manœuvre, †28/03/1784 Lachaussée ; × Marie-Louise Boullenger) ; père de Marie-Madeleine Bossus (1784) — sa fiche propre, lue §142, n'affiche pas de parents : souches des deux côtés, cartes « mention » insérées (aucune section Parents). Patronyme double Bossus Bochus porté par la fiche-source. Source : arbre jacquesmarly (vérifié fiche par fiche §142)."],
+    cls="mention",
+    pdoc=doc("bossus","jean+claude+servais"))
+add("pere-inconnu-marie-louise-boullenger", 8, "malet", "Père inconnu",
+    "Hexaïeul (père de Marie-Louise Boullenger)",
+    "Père de Marie-Louise Boullenger · Identité inconnue (souche)",
+    facts=["Marie-Louise Boullenger (v.1746 – 10/07/1789 La Chaussée-Tirancourt ; × Jean-Claude Bossus) ; mère de Marie-Madeleine Bossus (1784) — sa fiche propre, lue §142, n'affiche pas de parents : souches des deux côtés, cartes « mention » insérées (aucune section Parents). Son frère Martin Boullenger (v.1739) est « oncle de la mariée » en 1807 (§103). Source : arbre jacquesmarly (vérifié fiche par fiche §142)."],
+    cls="mention",
+    pdoc=doc("boullenger","marie+louise"))
+add("mere-inconnue-marie-louise-boullenger", 8, "malet", "Mère inconnue",
+    "Hexaïeule (mère de Marie-Louise Boullenger)",
+    "Mère de Marie-Louise Boullenger · Dates inconnues (souche)",
+    facts=["Marie-Louise Boullenger (v.1746 – 10/07/1789 La Chaussée-Tirancourt ; × Jean-Claude Bossus) ; mère de Marie-Madeleine Bossus (1784) — sa fiche propre, lue §142, n'affiche pas de parents : souches des deux côtés, cartes « mention » insérées (aucune section Parents). Son frère Martin Boullenger (v.1739) est « oncle de la mariée » en 1807 (§103). Source : arbre jacquesmarly (vérifié fiche par fiche §142)."],
+    cls="mention",
+    pdoc=doc("boullenger","marie+louise"))
+add("pere-inconnu-mathias-leibrock", 8, "schaeffer", "Père inconnu",
+    "Hexaïeul (père de Mathias Leibrock)",
+    "Père de Mathias Leibrock · Identité inconnue (souche)",
+    facts=["Mathias Leibrock (Romanswiller, × Élisabeth Messner) ; père d'Élisabeth Leibrock (1837) — les parents affichés sur sa fiche sont impossibles pour une naissance vers 1790 (documenté §103) : souches des deux côtés, cartes « mention » insérées, sauf acte primaire Romanswiller 1790. Source : arbre jacquesmarly (vérifié fiche par fiche §142)."],
+    cls="mention",
+    pdoc=doc("leibrock","elisabeth"))
+add("mere-inconnue-mathias-leibrock", 8, "schaeffer", "Mère inconnue",
+    "Hexaïeule (mère de Mathias Leibrock)",
+    "Mère de Mathias Leibrock · Dates inconnues (souche)",
+    facts=["Mathias Leibrock (Romanswiller, × Élisabeth Messner) ; père d'Élisabeth Leibrock (1837) — les parents affichés sur sa fiche sont impossibles pour une naissance vers 1790 (documenté §103) : souches des deux côtés, cartes « mention » insérées, sauf acte primaire Romanswiller 1790. Source : arbre jacquesmarly (vérifié fiche par fiche §142)."],
+    cls="mention",
+    pdoc=doc("leibrock","elisabeth"))
+add("pere-inconnu-barbe-graf", 8, "schaeffer", "Père inconnu",
+    "Hexaïeul (père de Barbe Graf)",
+    "Père de Barbe Graf · Identité inconnue (souche)",
+    facts=["Barbe Graf (v.1775 Neuvillers-sur-Fave, × Jean Georges Schaefer l'Aîné) ; mère de Jean Georges Schaefer (1802) — la fiche lue §103 affiche « X Graf × ? ? » comme ses parents, inutilisables : souches des deux côtés, cartes « mention » insérées. Source : arbre jacquesmarly (vérifié fiche par fiche §142)."],
+    cls="mention",
+    pdoc=doc("graf","barbe"))
+add("mere-inconnue-barbe-graf", 8, "schaeffer", "Mère inconnue",
+    "Hexaïeule (mère de Barbe Graf)",
+    "Mère de Barbe Graf · Dates inconnues (souche)",
+    facts=["Barbe Graf (v.1775 Neuvillers-sur-Fave, × Jean Georges Schaefer l'Aîné) ; mère de Jean Georges Schaefer (1802) — la fiche lue §103 affiche « X Graf × ? ? » comme ses parents, inutilisables : souches des deux côtés, cartes « mention » insérées. Source : arbre jacquesmarly (vérifié fiche par fiche §142)."],
+    cls="mention",
+    pdoc=doc("graf","barbe"))
+add("pere-inconnu-francois-blandin", 8, "etienne", "Père inconnu",
+    "Hexaïeul (père de François Blandin)",
+    "Père de François Blandin · Identité inconnue (souche)",
+    facts=["François Blandin (× Marie Madeleine Drouet) ; père de Jean François Blandin (mariage 03/08/1836 Malancourt) — souche définitive §117 : souches des deux côtés, cartes « mention » insérées. Source : arbre jacquesmarly (vérifié fiche par fiche §142)."],
+    cls="mention",
+    pdoc=doc("blandin","jean+francois"))
+add("mere-inconnue-francois-blandin", 8, "etienne", "Mère inconnue",
+    "Hexaïeule (mère de François Blandin)",
+    "Mère de François Blandin · Dates inconnues (souche)",
+    facts=["François Blandin (× Marie Madeleine Drouet) ; père de Jean François Blandin (mariage 03/08/1836 Malancourt) — souche définitive §117 : souches des deux côtés, cartes « mention » insérées. Source : arbre jacquesmarly (vérifié fiche par fiche §142)."],
+    cls="mention",
+    pdoc=doc("blandin","jean+francois"))
+add("pere-inconnu-marie-madeleine-drouet", 8, "etienne", "Père inconnu",
+    "Hexaïeul (père de Marie Madeleine Drouet)",
+    "Père de Marie Madeleine Drouet · Identité inconnue (souche)",
+    facts=["Marie Madeleine Drouet (× François Blandin) ; mère de Jean François Blandin — souche définitive §117 : souches des deux côtés, cartes « mention » insérées. Source : arbre jacquesmarly (vérifié fiche par fiche §142)."],
+    cls="mention",
+    pdoc=doc("blandin","jean+francois"))
+add("mere-inconnue-marie-madeleine-drouet", 8, "etienne", "Mère inconnue",
+    "Hexaïeule (mère de Marie Madeleine Drouet)",
+    "Mère de Marie Madeleine Drouet · Dates inconnues (souche)",
+    facts=["Marie Madeleine Drouet (× François Blandin) ; mère de Jean François Blandin — souche définitive §117 : souches des deux côtés, cartes « mention » insérées. Source : arbre jacquesmarly (vérifié fiche par fiche §142)."],
+    cls="mention",
+    pdoc=doc("blandin","jean+francois"))
+add("pere-inconnu-nicolas-arnould-1760", 8, "desoudin", "Père inconnu",
+    "Hexaïeul (père de Nicolas Arnould 1760)",
+    "Père de Nicolas Arnould 1760 · Identité inconnue (souche)",
+    facts=["Nicolas Arnould (vers 1760 Paris, × Hélène Viard le 23/03/1797 à Malancourt) ; père de Marie Louise Arnould (1804) — sa fiche propre, lue §139, n'affiche pas de parents : souches des deux côtés, cartes « mention » insérées (aucune section Parents). Ne pas confondre avec les homonymes Nicolas Arnould 1654/1684/1713/1834 (§§138-139). Source : arbre jacquesmarly (vérifié fiche par fiche §142)."],
+    cls="mention",
+    pdoc=doc("arnould","nicolas"))
+add("mere-inconnue-nicolas-arnould-1760", 8, "desoudin", "Mère inconnue",
+    "Hexaïeule (mère de Nicolas Arnould 1760)",
+    "Mère de Nicolas Arnould 1760 · Dates inconnues (souche)",
+    facts=["Nicolas Arnould (vers 1760 Paris, × Hélène Viard le 23/03/1797 à Malancourt) ; père de Marie Louise Arnould (1804) — sa fiche propre, lue §139, n'affiche pas de parents : souches des deux côtés, cartes « mention » insérées (aucune section Parents). Ne pas confondre avec les homonymes Nicolas Arnould 1654/1684/1713/1834 (§§138-139). Source : arbre jacquesmarly (vérifié fiche par fiche §142)."],
+    cls="mention",
+    pdoc=doc("arnould","nicolas"))
+
 # ---------- Groupes (ordre d'affichage dans chaque rangée) ----------
 # (id groupe, génération, [membres]) ; couple = [père, mère]
 GROUPS = [
@@ -4874,6 +5000,17 @@ GROUPS = [
     ("g9-s141-19", 9, ["pere-inconnu-jean-vieille", "mere-inconnue-jean-vieille"]),
     ("g9-s141-20", 9, ["pere-inconnu-claude-poulain-1740", "mere-inconnue-claude-poulain-1740"]),
     ("g9-s141-21", 9, ["pere-inconnu-marie-jeanne-pingard", "mere-inconnue-marie-jeanne-pingard"]),
+    ("g8-s142-1", 8, ["jean-baptiste-dupontrone-1740", "marie-agnes-holleville"]),
+    ("g8-s142-2", 8, ["jean-baptiste-dubois-1761", "genevieve-boistel"]),
+    ("g8-s142-3", 8, ["victor-patrice-patte", "marie-francoise-petronille-petit"]),
+    ("g8-s142-4", 8, ["antoine-michel-crimont", "genevieve-bachimont"]),
+    ("g8-s142-5", 8, ["pere-inconnu-jean-claude-bossus", "mere-inconnue-jean-claude-bossus"]),
+    ("g8-s142-6", 8, ["pere-inconnu-marie-louise-boullenger", "mere-inconnue-marie-louise-boullenger"]),
+    ("g8-s142-7", 8, ["pere-inconnu-mathias-leibrock", "mere-inconnue-mathias-leibrock"]),
+    ("g8-s142-8", 8, ["pere-inconnu-barbe-graf", "mere-inconnue-barbe-graf"]),
+    ("g8-s142-9", 8, ["pere-inconnu-francois-blandin", "mere-inconnue-francois-blandin"]),
+    ("g8-s142-10", 8, ["pere-inconnu-marie-madeleine-drouet", "mere-inconnue-marie-madeleine-drouet"]),
+    ("g8-s142-11", 8, ["pere-inconnu-nicolas-arnould-1760", "mere-inconnue-nicolas-arnould-1760"]),
 ]
 
 # Parenté : enfant -> [groupe des parents, père, mère]
@@ -5288,6 +5425,17 @@ PAR = {
     "jean-vieille": ["g9-s141-19", "pere-inconnu-jean-vieille", "mere-inconnue-jean-vieille"],
     "claude-poulain-1740": ["g9-s141-20", "pere-inconnu-claude-poulain-1740", "mere-inconnue-claude-poulain-1740"],
     "marie-jeanne-pingard": ["g9-s141-21", "pere-inconnu-marie-jeanne-pingard", "mere-inconnue-marie-jeanne-pingard"],
+    "nicolas-dupontrone-1777": ["g8-s142-1", "jean-baptiste-dupontrone-1740", "marie-agnes-holleville"],
+    "marie-honorine-dubois-1790": ["g8-s142-2", "jean-baptiste-dubois-1761", "genevieve-boistel"],
+    "pierre-leonard-patte-1784": ["g8-s142-3", "victor-patrice-patte", "marie-francoise-petronille-petit"],
+    "marie-anne-cecile-crimont-1792": ["g8-s142-4", "antoine-michel-crimont", "genevieve-bachimont"],
+    "jean-claude-bossus": ["g8-s142-5", "pere-inconnu-jean-claude-bossus", "mere-inconnue-jean-claude-bossus"],
+    "marie-louise-boullenger": ["g8-s142-6", "pere-inconnu-marie-louise-boullenger", "mere-inconnue-marie-louise-boullenger"],
+    "mathias-leibrock": ["g8-s142-7", "pere-inconnu-mathias-leibrock", "mere-inconnue-mathias-leibrock"],
+    "barbe-graf": ["g8-s142-8", "pere-inconnu-barbe-graf", "mere-inconnue-barbe-graf"],
+    "francois-blandin": ["g8-s142-9", "pere-inconnu-francois-blandin", "mere-inconnue-francois-blandin"],
+    "marie-madeleine-drouet": ["g8-s142-10", "pere-inconnu-marie-madeleine-drouet", "mere-inconnue-marie-madeleine-drouet"],
+    "nicolas-arnould-1760": ["g8-s142-11", "pere-inconnu-nicolas-arnould-1760", "mere-inconnue-nicolas-arnould-1760"],
 }
 
 byid = {p["id"]: p for p in P}
