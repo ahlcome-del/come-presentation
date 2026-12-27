@@ -3971,6 +3971,30 @@ add("elisabeth-maginot-briel", 12, "petit", "Élisabeth Maginot",
     facts=["Même anomalie de dates que ci-dessus. L'Élisabeth Maginot de Bar-le-Duc n'est pas rattachée à la lignée Maginot de Malancourt (§118) ni à celle de Seigneulles (Mengin Maginot §134) : homonymie de patronyme, aucun lien posé. Anne Briel (1671 – 1742 Bar-le-Duc) épouse Jean Pichancourt le 20/02/1691 ; mère de Marguerite Pichancourt (1700). Source : arbre jacquesmarly (vérifié fiche par fiche §136)."],
     pdoc=doc("briel","anne"))
 
+# ---------- §137 : amont §125 Roussel/Collignon — génération 12 ----------
+add("pere-inconnu-roussel", 12, "hutin", "Père inconnu de Germain Roussel",
+    "Décaïeul (père de Germain Roussel)",
+    "Père de Germain Roussel · Identité inconnue (souche)",
+    facts=["Germain Roussel épouse Marie Collignon le 09/04/1709 à Void (Meuse) ; père de Marie Roussel (14/12/1719 Broussey-en-Blois) — sa fiche propre n'affiche pas de parents : souches des deux côtés, cartes « mention » insérées (aucune section Parents). Source : arbre jacquesmarly (vérifié fiche par fiche §137)."],
+    cls="mention",
+    pdoc=doc("roussel","germain"))
+add("mere-inconnue-roussel", 12, "hutin", "Mère inconnue de Germain Roussel",
+    "Décaïeule (mère de Germain Roussel)",
+    "Mère de Germain Roussel · Dates inconnues (souche)",
+    facts=["Germain Roussel épouse Marie Collignon le 09/04/1709 à Void (Meuse) ; père de Marie Roussel (14/12/1719 Broussey-en-Blois) — sa fiche propre n'affiche pas de parents : souches des deux côtés, cartes « mention » insérées (aucune section Parents). Source : arbre jacquesmarly (vérifié fiche par fiche §137)."],
+    cls="mention",
+    pdoc=doc("roussel","germain"))
+add("francois-collignon-void", 12, "hutin", "François Collignon",
+    "Décaïeul (père de Marie Collignon)",
+    "Époux de Nicole Cousin · Dates inconnues (souche)",
+    facts=["Fiche propre de Marie Collignon (épouse Germain Roussel le 09/04/1709 à Void) : section Parents lue §137. Distincte de Barbe Collignon (§124/§135) et de l'homonyme de Savonnières (§125) : aucun lien posé entre ces trois Collignon à ce stade. Marie Collignon épouse Germain Roussel le 09/04/1709 à Void ; mère de Marie Roussel (1719). Source : arbre jacquesmarly (vérifié fiche par fiche §137)."],
+    pdoc=doc("collignon","marie"))
+add("nicole-cousin", 12, "hutin", "Nicole Cousin",
+    "Décaïeule (mère de Marie Collignon)",
+    "Épouse de François Collignon · Dates inconnues (souche)",
+    facts=["Les 9 occurrences « cousin » de l'arbre AHL sont le mot de parenté (cousin germain, mariage entre cousins), non le patronyme Cousin — aucun ancêtre commun prouvé. Marie Collignon épouse Germain Roussel le 09/04/1709 à Void ; mère de Marie Roussel (1719). Source : arbre jacquesmarly (vérifié fiche par fiche §137)."],
+    pdoc=doc("collignon","marie"))
+
 # ---------- Groupes (ordre d'affichage dans chaque rangée) ----------
 # (id groupe, génération, [membres]) ; couple = [père, mère]
 GROUPS = [
@@ -4341,6 +4365,8 @@ GROUPS = [
     ("g12-s136-6", 12, ["pere-inconnu-jeanne-legendre", "mere-inconnue-jeanne-legendre"]),
     ("g12-s136-7", 12, ["pere-inconnu-jean-pichancourt-1660", "mere-inconnue-jean-pichancourt-1660"]),
     ("g12-s136-8", 12, ["jean-briel-1665", "elisabeth-maginot-briel"]),
+    ("g12-s137-1", 12, ["pere-inconnu-roussel", "mere-inconnue-roussel"]),
+    ("g12-s137-2", 12, ["francois-collignon-void", "nicole-cousin"]),
 ]
 
 # Parenté : enfant -> [groupe des parents, père, mère]
@@ -4711,6 +4737,8 @@ PAR = {
     "jeanne-legendre": ["g12-s136-6", "pere-inconnu-jeanne-legendre", "mere-inconnue-jeanne-legendre"],
     "jean-pichancourt-1660": ["g12-s136-7", "pere-inconnu-jean-pichancourt-1660", "mere-inconnue-jean-pichancourt-1660"],
     "anne-briel": ["g12-s136-8", "jean-briel-1665", "elisabeth-maginot-briel"],
+    "germain-roussel": ["g12-s137-1", "pere-inconnu-roussel", "mere-inconnue-roussel"],
+    "marie-collignon-1719": ["g12-s137-2", "francois-collignon-void", "nicole-cousin"],
 }
 
 byid = {p["id"]: p for p in P}

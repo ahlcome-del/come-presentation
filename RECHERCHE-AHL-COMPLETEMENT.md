@@ -3850,3 +3850,12 @@ Les parents des couples génération 11 §126 sont lus fiche par fiche : deux co
 **Souches mentionnées.** Didier Garaudel (†<1732 ×Anne Maillot †<1732 — parents de Rémi v.1700) ; Anne Maillot ; Hyacinthe Maupas (×Marie Jacquot — père de Jeanne v.1700) ; Jean Maginot 1665 (20/05/1665 – 14/02/1714 Bar-le-Duc, occ. 2 ×Jeanne Legendre 1690) ; Jeanne Legendre (v.1659 – 04/07/1737 Bar-le-Duc) ; Jean Pichancourt (10/01/1660 – 23/02/1706 Bar-le-Duc ×Anne Briel 1691). Aucune section Parents sur ces 6 fiches propres.
 
 **État.** Arbre Fievet-Lesser : 734 personnes, 367 groupes, 366 liens PAR, 13 générations — assertions vertes, audit Chromium 0 chevauchement / 0 erreur console / 0 exception. Restent ouverts : les amonts §§125-127 restants (épouses §125 : Roussel/Collignon 1719, Grosdidier femme de Roussel, Dufour ; §127 Jussy/Huvat amonts gen12, Derosne/Cousin, Hodot/Claude, Arnould/Porson, Michaux/Barnabé, Guéry/Arnould, Thirion/Marson, Thirion/Demange amonts gen12) ; la génération 8 §115 sans PAR et les seniors génération 7 §116 ; la génération 9 lesser ; les liens bloqués (1 groupe = 1 enfant) ; les actes primaires.
+
+## §137 — Amont §125 : génération 12 Roussel/Collignon (27/12/2026)
+
+Les parents du couple génération 11 §125 sont lus fiche par fiche : une souche mentionnée (Roussel) et un couple nommé sans dates (Collignon). Cross AHL : Roussel/Collignon = 0 ; les 9 « cousin » AHL sont le mot de parenté, non le patronyme Cousin. Aucun ancêtre commun prouvé.
+
+**Roussel ← père inconnu** × **mère inconnue** (mention) — parents de **Germain Roussel**, époux Marie Collignon le 09/04/1709 à Void ; père de Marie Roussel (14/12/1719 Broussey-en-Blois). Fiche sans Parents.
+**Collignon ← François Collignon** (sans dates) × **Nicole Cousin** (sans dates) — parents de **Marie Collignon**, épouse Germain Roussel (1709) ; mère de Marie Roussel (1719). Distincte de Barbe Collignon (§124) et de l'homonyme de Savonnières (§125) : aucun lien posé.
+
+**État.** Arbre Fievet-Lesser : 738 personnes, 369 groupes, 368 liens PAR, 13 générations — assertions vertes, audit Chromium 0 chevauchement / 0 erreur console / 0 exception. Restent ouverts : les amonts §127 génération 12 (Guéry/Arnould, Thirion/Marson, Hodot/Claude, Thirion/Demange, Michaux/Barnabé, Arnould/Porson, Derosne/Cousin, Jussy/Huvat) ; la génération 8 §115 sans PAR et les seniors génération 7 §116 ; la génération 9 lesser ; les liens bloqués (1 groupe = 1 enfant) ; les actes primaires.
