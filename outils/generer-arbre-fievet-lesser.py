@@ -1641,8 +1641,8 @@ add("marguerite-arnould-1727", 8, "desoudin", "Marguerite Arnould",
     pdoc=doc("mansiaux","marie+marguerite"))
 add("thomas-bourbon", 9, "gandy", "Thomas Bourbon",
     "Ennéaïeul paternel (paternel de François)",
-    "Aubusson (Creuse) · – 08/09/1806 · Époux de Louise Breton",
-    facts=["Transcription des actes d'Aubusson 1792-1855 (gendep23) sur la fiche de François Bourbon : père « Thomas BOURBON, 08/09/1806 Aubusson » (date de décès présumée, seule date portée). François Bourbon (20/02/1790 Aubusson – 18/02/1858, maçon puis marchand et tapissier), épouse Marie Liron le 12/01/1812 à Aubusson ; père de Marie Bourbon (1820). Source : arbre jacquesmarly (fiche de l'enfant, section Parents, vérifiée §110)."],
+    "Aubusson (Creuse) · – 09/08/1806 · Époux de Louise Breton",
+    facts=["Transcription des actes d'Aubusson 1792-1855 (gendep23) sur la fiche de François Bourbon : père « Thomas BOURBON, 09/08/1806 Aubusson » (date de décès présumée, seule date portée). François Bourbon (20/02/1790 Aubusson – 18/02/1858, maçon puis marchand et tapissier), épouse Marie Liron le 12/01/1812 à Aubusson ; père de Marie Bourbon (1820). Source : arbre jacquesmarly (fiche de l'enfant, section Parents, vérifiée §110)."],
     pdoc=doc("bourbon","francois"))
 add("louise-breton", 9, "gandy", "Louise Breton",
     "Ennéaïeule paternelle (maternelle de François)",
@@ -1691,7 +1691,7 @@ add("marie-bonmarin", 10, "etienne", "Marie Bonmarin",
     pdoc=doc("etienne","nicolas",1))
 add("nicolas-jonvot", 10, "etienne", "Nicolas Jonvot",
     "Octaïeul paternel (paternel de Jean)",
-    "Saint-Mihiel · Époux de Barbe Husson · Dates inconnues (souche)",
+    "Saint-Mihiel · Époux de Barbe Husson (mariés le 17/01/1684 à Saint-Mihiel) · Dates inconnues (souche)",
     facts=["Sources familiales (Péridon) sur la fiche de Jean Jonvot. Jean Jonvot (poss. 1710 Saint-Mihiel – avant 1762) épouse Nicole Colliaux le 19/01/1723 puis Lucie Jolicorps le 18/05/1733 à Saint-Mihiel ; père de Marie Françoise Jonveaux (v.1740). Source : arbre jacquesmarly (fiche de l'enfant, section Parents, vérifiée §110)."],
     pdoc=doc("jonvot","jean"))
 add("barbe-husson", 10, "etienne", "Barbe Husson",
@@ -1721,6 +1721,118 @@ add("marie-gerard", 9, "desoudin", "Marie Gérard",
     "Malancourt – avant 1757 · Épouse de Louis Deforge",
     facts=["Louis Deforge (v.1730 Malancourt – avant 1797), épouse Marguerite Nicolas le 10/05/1757 à Malancourt ; père de Catherine Deforge (v.1777). Source : arbre jacquesmarly (fiche de l'enfant, section Parents, vérifiée §111)."],
     pdoc=doc("deforge","louis"))
+
+# ---------- §113 : ratissage souche — Gendreau, Nicolas/Houllier, Deforge, Gérard, Arnould ×2, Manciaux, Bourbon, Liron, Didier, Bracquemart ----------
+add("francois-gendreau-1772", 8, "jeandrot", "François Gendreau",
+    "Hexaïeul paternel (paternel de Pierre)",
+    "15/08/1772 Bajouve (Saint-Julien-Puy-Lavèze) – 29/10/1817 Saint-Julien-Puy-Lavèze · Époux de Françoise Pautry",
+    facts=["Registres d'état civil de Saint-Julien-Puy-Lavèze et Bourg-Lastic (AD63) sur la fiche de Pierre Gendreau (occurrence 1 ; l'occurrence 0 est son frère Pierre, né le 02/02/1818 : homonyme fraternel écarté). Le bandeau donne Mathieu Gendreau (v.1712–1772) × Jeanne Vazeilles en génération supérieure : non vérifié fiche par fiche, non intégré (§113). Pierre Gendreau (28/11/1813 Saint-Julien-Puy-Lavèze, cultivateur) épouse Marie Prunevielle le 20/11/1839 à Bourg-Lastic ; père de François Gendraud (1846). Orthographe fluctuante Gendreau/Gendraud/Jandraud chez les enfants. Fiche occurrence 1 retrouvée §113 après les échecs « gendraud » (homonyme de 1783) et « gendrau » (§107). Source : arbre jacquesmarly (fiche de l'enfant, section Parents, vérifiée §113)."],
+    pdoc=doc("gendreau","pierre",1))
+add("francoise-pautry", 8, "jeandrot", "Françoise Pautry",
+    "Hexaïeule paternelle (maternelle de Pierre)",
+    "10/08/1787 Saint-Julien-Puy-Lavèze · Épouse de François Gendreau",
+    facts=["Le bandeau la donne fille de Jean Poty (v.1759–<1813) × Anne Pelissier : variantes Pautry/Poty non vérifiées fiche par fiche, non intégrées (§113). Pierre Gendreau (28/11/1813 Saint-Julien-Puy-Lavèze, cultivateur) épouse Marie Prunevielle le 20/11/1839 à Bourg-Lastic ; père de François Gendraud (1846). Orthographe fluctuante Gendreau/Gendraud/Jandraud chez les enfants. Fiche occurrence 1 retrouvée §113 après les échecs « gendraud » (homonyme de 1783) et « gendrau » (§107). Source : arbre jacquesmarly (fiche de l'enfant, section Parents, vérifiée §113)."],
+    pdoc=doc("gendreau","pierre",1))
+add("louis-nicolas-1706", 9, "desoudin", "Louis Nicolas",
+    "Ennéaïeul maternel (paternel de Marguerite)",
+    "1706 Malancourt – 1757 Malancourt · Époux de Marguerite Houllier",
+    facts=["Sources familiales (Péridon) et table des mariages de Malancourt sur la fiche de Marguerite Nicolas. Le bandeau donne Jean Nicolas (1680–1732) × Marguerite Camus en génération supérieure : non vérifié fiche par fiche, non intégré (§113). Marguerite Nicolas (06/01/1736 Malancourt – vers 1797), épouse Louis Deforge le 10/05/1757 à Malancourt ; mère de Catherine Deforge (v.1777). Source : arbre jacquesmarly (fiche de l'enfant, section Parents, vérifiée §113)."],
+    pdoc=doc("nicolas","marguerite"))
+add("marguerite-houllier", 9, "desoudin", "Marguerite Houllier",
+    "Ennéaïeule maternelle (maternelle de Marguerite)",
+    "vers 1705 Malancourt – vers 1757 Malancourt · Épouse de Louis Nicolas",
+    facts=["Marguerite Nicolas (06/01/1736 Malancourt – vers 1797), épouse Louis Deforge le 10/05/1757 à Malancourt ; mère de Catherine Deforge (v.1777). Source : arbre jacquesmarly (fiche de l'enfant, section Parents, vérifiée §113)."],
+    pdoc=doc("nicolas","marguerite"))
+add("jean-deforge-malancourt", 10, "desoudin", "Jean Deforge",
+    "Octaïeul paternel (paternel de Louis)",
+    "Malancourt · Époux de Marguerite Didier · Dates inconnues (souche)",
+    facts=["Fiche propre (× Marguerite Didier, père de Louis v.1700) sans section Parents : négatif souche pour sa propre filiation (§113). Louis Deforge (v.1700 Malancourt – avant 1757) épouse Marie Gérard ; père de Louis Deforge (v.1730). Source : arbre jacquesmarly (fiche de l'enfant, section Parents, vérifiée §113)."],
+    pdoc=doc("deforge","louis"))
+add("marguerite-didier", 10, "desoudin", "Marguerite Didier",
+    "Octaïeule paternelle (maternelle de Louis)",
+    "Malancourt – avant 1721 · Épouse de Jean Deforge",
+    facts=["Patronyme Didier de Malancourt : parenté avec Henry Didier (branche §110) non établie, non fusionnée (§113). Louis Deforge (v.1700 Malancourt – avant 1757) épouse Marie Gérard ; père de Louis Deforge (v.1730). Source : arbre jacquesmarly (fiche de l'enfant, section Parents, vérifiée §113)."],
+    pdoc=doc("deforge","louis"))
+add("jean-gerard-malancourt", 10, "desoudin", "Jean Gérard",
+    "Octaïeul maternel (paternel de Marie)",
+    "Malancourt – avant 1721 · Époux de Jeanne Millet",
+    facts=["Fiche propre sans section Parents : souche de la branche Gérard de Malancourt (§113). À ne pas confondre avec Marie Schmitt, née Gérard, de l'arbre AHL (§111) : homonymie déjà écartée. Marie Gérard (Malancourt – avant 1757) épouse Louis Deforge (v.1700) ; mère de Louis Deforge (v.1730). Source : arbre jacquesmarly (fiche de l'enfant, section Parents, vérifiée §113)."],
+    pdoc=doc("gerard","jean"))
+add("jeanne-millet", 10, "desoudin", "Jeanne Millet",
+    "Octaïeule maternelle (maternelle de Marie)",
+    "Malancourt – avant 1721 · Épouse de Jean Gérard",
+    facts=["Marie Gérard (Malancourt – avant 1757) épouse Louis Deforge (v.1700) ; mère de Louis Deforge (v.1730). Source : arbre jacquesmarly (fiche de l'enfant, section Parents, vérifiée §113)."],
+    pdoc=doc("gerard","jean"))
+add("martin-arnould", 9, "desoudin", "Martin Arnould",
+    "Ennéaïeul maternel (paternel de Marguerite)",
+    "vers 1700 Malancourt – avant 1751 · Époux de Geneviève Nicolas",
+    facts=["Sources familiales (Péridon) et table des mariages de Malancourt sur la fiche de Marguerite Arnould. La fiche de Jean Arnould (†<1719) × Jeanne d'Harancy liste un fils Martin (v.1700) parmi ses enfants : rattachement de Martin à vérifier sur sa propre fiche avant intégration (§114). Marguerite Arnould (v.1727 Malancourt), épouse Jean Manciaux le 16/11/1751 à Malancourt ; mère de Marie Marguerite Mansiaux (1772). Marraine de Marguerite Désoudin en 1745. Source : arbre jacquesmarly (fiche de l'enfant, section Parents, vérifiée §113)."],
+    pdoc=doc("arnould","marguerite"))
+add("genevieve-nicolas", 9, "desoudin", "Geneviève Nicolas",
+    "Ennéaïeule maternelle (maternelle de Marguerite)",
+    "Malancourt – avant 1751 · Épouse de Martin Arnould",
+    facts=["Le bandeau la donne fille de Jean Nicolas (†<1719) × Jeanne Millet : non vérifié fiche par fiche, non intégré (§113). Marguerite Arnould (v.1727 Malancourt), épouse Jean Manciaux le 16/11/1751 à Malancourt ; mère de Marie Marguerite Mansiaux (1772). Marraine de Marguerite Désoudin en 1745. Source : arbre jacquesmarly (fiche de l'enfant, section Parents, vérifiée §113)."],
+    pdoc=doc("arnould","marguerite"))
+add("jacques-manciaux-1702", 9, "desoudin", "Jacques Manciaux",
+    "Ennéaïeul paternel (paternel de Jean)",
+    "vers 1702 Malancourt – 09/09/1742 Malancourt · Époux de Reine Désoudin",
+    facts=["Sources familiales (Péridon) et table des mariages de Malancourt sur la fiche de Jean Manciaux (orthographe Manciaux). Le Jean Mansiaux (1777–1857) servi sous l'autre orthographe est un homonyme écarté (§113). Le bandeau donne Robert Manciaux (v.1665–1737) × Jeanne Regnault en génération supérieure : non vérifié fiche par fiche, non intégré (§113). Jean Manciaux (v.1723 Malancourt) épouse Marguerite Arnould le 16/11/1751 à Malancourt ; père de Marie Marguerite Mansiaux (1772). Orthographe Manciaux (parents) / Mansiaux (fille). Source : arbre jacquesmarly (fiche de l'enfant, section Parents, vérifiée §113)."],
+    pdoc=doc("manciaux","jean"))
+add("reine-desoudin", 9, "desoudin", "Reine Désoudin",
+    "Ennéaïeule paternelle (maternelle de Jean)",
+    "vers 1690 Malancourt – vers 1751 Malancourt · Épouse de Jacques Manciaux",
+    facts=["Patronyme Désoudin de Malancourt : un lien avec la branche Désoudin de cet arbre (François Désoudin, père de Jean Désoudin) est possible mais non établi — aucune identité posée (§113). Jean Manciaux (v.1723 Malancourt) épouse Marguerite Arnould le 16/11/1751 à Malancourt ; père de Marie Marguerite Mansiaux (1772). Orthographe Manciaux (parents) / Mansiaux (fille). Source : arbre jacquesmarly (fiche de l'enfant, section Parents, vérifiée §113)."],
+    pdoc=doc("manciaux","jean"))
+add("gilbert-bourbon", 10, "gandy", "Gilbert Bourbon",
+    "Octaïeul paternel (paternel de Thomas)",
+    "Aubusson (Creuse) · Époux de Valérie Mondeneix · Dates inconnues (souche)",
+    facts=["Publication Heredis fagenea (2020) citée sur la fiche de Thomas Bourbon. Le bandeau donne Joseph Bourbon (1708–) en génération supérieure : non vérifié fiche par fiche, non intégré (§113). Thomas Bourbon (Aubusson – 09/08/1806), épouse Louise Breton le 01/12/1781 à Aubusson ; père de François Bourbon (1790). (Date rectifiée §113 : 09/08/1806 lue sur sa propre fiche ; nos cartes lisaient 08/09.) Source : arbre jacquesmarly (fiche de l'enfant, section Parents, vérifiée §113)."],
+    pdoc=doc("bourbon","thomas"))
+add("valerie-mondeneix", 10, "gandy", "Valérie Mondeneix",
+    "Octaïeule paternelle (maternelle de Thomas)",
+    "Épouse de Gilbert Bourbon · Dates inconnues (souche)",
+    facts=["Thomas Bourbon (Aubusson – 09/08/1806), épouse Louise Breton le 01/12/1781 à Aubusson ; père de François Bourbon (1790). (Date rectifiée §113 : 09/08/1806 lue sur sa propre fiche ; nos cartes lisaient 08/09.) Source : arbre jacquesmarly (fiche de l'enfant, section Parents, vérifiée §113)."],
+    pdoc=doc("bourbon","thomas"))
+add("silvain-liron", 10, "gandy", "Silvain Liron",
+    "Octaïeul paternel (paternel de Gabriel)",
+    "Aubusson (Creuse) – 25/11/1806 · Époux de Josèphe Soutier",
+    facts=["Le bandeau donne Jean-Louis Liron × Henriette Sommitté en génération supérieure : non vérifié fiche par fiche, non intégré (§113). Gabriel Liron (v.1760, tapissier à Aubusson), épouse Catherine Charrière ; père de Marie Liron (1788). Source : arbre jacquesmarly (fiche de l'enfant, section Parents, vérifiée §113)."],
+    pdoc=doc("liron","gabriel"))
+add("josephe-soutier", 10, "gandy", "Josèphe Soutier",
+    "Octaïeule paternelle (maternelle de Gabriel)",
+    "18/10/1730 Aubusson – 25/08/1803 Aubusson · Épouse de Silvain Liron",
+    facts=["Gabriel Liron (v.1760, tapissier à Aubusson), épouse Catherine Charrière ; père de Marie Liron (1788). Source : arbre jacquesmarly (fiche de l'enfant, section Parents, vérifiée §113)."],
+    pdoc=doc("liron","gabriel"))
+add("jacques-didier-malancourt", 9, "etienne", "Jacques Didier",
+    "Ennéaïeul paternel (paternel de Henry)",
+    "Malancourt · Époux de Marie Jeanne François · Dates inconnues (souche)",
+    facts=["Le bandeau donne Louis Didier × Anne Noël en génération supérieure : non vérifié fiche par fiche, non intégré (§113). Henry Didier (Malancourt – avant 1809) épouse Marie Françoise Bracquemart le 06/02/1775 à Malancourt ; père de Marie Anne Didier. Source : arbre jacquesmarly (fiche de l'enfant, section Parents, vérifiée §113)."],
+    pdoc=doc("didier","henry"))
+add("marie-jeanne-francois", 9, "etienne", "Marie Jeanne François",
+    "Ennéaïeule paternelle (maternelle de Henry)",
+    "Malancourt · Épouse de Jacques Didier · Dates inconnues (souche)",
+    facts=["Le bandeau la donne fille de Nicolas François (†<1746) × Hélène Charpentier : non vérifié fiche par fiche, non intégré (§113). Henry Didier (Malancourt – avant 1809) épouse Marie Françoise Bracquemart le 06/02/1775 à Malancourt ; père de Marie Anne Didier. Source : arbre jacquesmarly (fiche de l'enfant, section Parents, vérifiée §113)."],
+    pdoc=doc("didier","henry"))
+add("nicolas-arnould-1719", 9, "etienne", "Nicolas Arnould",
+    "Ennéaïeul paternel (paternel de Pierre)",
+    "avant 1719 Malancourt · Époux de Marguerite Saintjevin · Dates incomplètes (souche)",
+    facts=["Le bandeau donne Pierre Arnould (†<1749) × Jeanne Mouton en génération supérieure : non vérifié fiche par fiche, non intégré (§113). Pierre Arnould (Malancourt) épouse Marie Jeanne Jouron le 12/01/1779 à Malancourt ; père de Jean Arnould. Source : arbre jacquesmarly (fiche de l'enfant, section Parents, vérifiée §113)."],
+    pdoc=doc("arnould","pierre"))
+add("marguerite-saintjevin", 9, "etienne", "Marguerite Saintjevin",
+    "Ennéaïeule paternelle (maternelle de Pierre)",
+    "Malancourt · Épouse de Nicolas Arnould · Dates inconnues (souche)",
+    facts=["Pierre Arnould (Malancourt) épouse Marie Jeanne Jouron le 12/01/1779 à Malancourt ; père de Jean Arnould. Source : arbre jacquesmarly (fiche de l'enfant, section Parents, vérifiée §113)."],
+    pdoc=doc("arnould","pierre"))
+add("nicolas-bracquemart", 9, "etienne", "Nicolas Bracquemart",
+    "Ennéaïeul maternel (paternel de Marie Françoise)",
+    "Époux d'Anne Verton · Dates inconnues (souche)",
+    facts=["Marie Françoise Bracquemart (Pévy, Marne), épouse Henry Didier le 06/02/1775 à Malancourt ; mère de Marie Anne Didier. Source : arbre jacquesmarly (fiche de l'enfant, section Parents, vérifiée §113)."],
+    pdoc=doc("bracquemart","marie+francoise"))
+add("anne-verton", 9, "etienne", "Anne Verton",
+    "Ennéaïeule maternelle (maternelle de Marie Françoise)",
+    "Épouse de Nicolas Bracquemart · Dates inconnues (souche)",
+    facts=["Marie Françoise Bracquemart (Pévy, Marne), épouse Henry Didier le 06/02/1775 à Malancourt ; mère de Marie Anne Didier. Source : arbre jacquesmarly (fiche de l'enfant, section Parents, vérifiée §113)."],
+    pdoc=doc("bracquemart","marie+francoise"))
 
 # ---------- Groupes (ordre d'affichage dans chaque rangée) ----------
 # (id groupe, génération, [membres]) ; couple = [père, mère]
@@ -1884,6 +1996,17 @@ GROUPS = [
     ("g10-s110-9", 10, ["nicolas-jonvot", "barbe-husson"]),
     ("g7-s110-10", 7, ["leonard-rouffanche-1770", "marguerite-roby"]),
     ("g9-s111-1", 9, ["louis-deforge-1700", "marie-gerard"]),
+    ("g8-s113-1", 8, ["francois-gendreau-1772", "francoise-pautry"]),
+    ("g9-s113-2", 9, ["louis-nicolas-1706", "marguerite-houllier"]),
+    ("g10-s113-3", 10, ["jean-deforge-malancourt", "marguerite-didier"]),
+    ("g10-s113-4", 10, ["jean-gerard-malancourt", "jeanne-millet"]),
+    ("g9-s113-5", 9, ["martin-arnould", "genevieve-nicolas"]),
+    ("g9-s113-6", 9, ["jacques-manciaux-1702", "reine-desoudin"]),
+    ("g10-s113-7", 10, ["gilbert-bourbon", "valerie-mondeneix"]),
+    ("g10-s113-8", 10, ["silvain-liron", "josephe-soutier"]),
+    ("g9-s113-9", 9, ["jacques-didier-malancourt", "marie-jeanne-francois"]),
+    ("g9-s113-10", 9, ["nicolas-arnould-1719", "marguerite-saintjevin"]),
+    ("g9-s113-11", 9, ["nicolas-bracquemart", "anne-verton"]),
 ]
 
 # Parenté : enfant -> [groupe des parents, père, mère]
@@ -2046,6 +2169,17 @@ PAR = {
     "jean-jonvot": ["g10-s110-9", "nicolas-jonvot", "barbe-husson"],
     "martial-rouffanche": ["g7-s110-10", "leonard-rouffanche-1770", "marguerite-roby"],
     "louis-deforge-1730": ["g9-s111-1", "louis-deforge-1700", "marie-gerard"],
+    "pierre-gendreau": ["g8-s113-1", "francois-gendreau-1772", "francoise-pautry"],
+    "marguerite-nicolas-1736": ["g9-s113-2", "louis-nicolas-1706", "marguerite-houllier"],
+    "louis-deforge-1700": ["g10-s113-3", "jean-deforge-malancourt", "marguerite-didier"],
+    "marie-gerard": ["g10-s113-4", "jean-gerard-malancourt", "jeanne-millet"],
+    "marguerite-arnould-1727": ["g9-s113-5", "martin-arnould", "genevieve-nicolas"],
+    "jean-manciaux-1723": ["g9-s113-6", "jacques-manciaux-1702", "reine-desoudin"],
+    "thomas-bourbon": ["g10-s113-7", "gilbert-bourbon", "valerie-mondeneix"],
+    "gabriel-liron-1760": ["g10-s113-8", "silvain-liron", "josephe-soutier"],
+    "henry-didier": ["g9-s113-9", "jacques-didier-malancourt", "marie-jeanne-francois"],
+    "pierre-arnould-malancourt": ["g9-s113-10", "nicolas-arnould-1719", "marguerite-saintjevin"],
+    "marie-francoise-bracquemart": ["g9-s113-11", "nicolas-bracquemart", "anne-verton"],
 }
 
 byid = {p["id"]: p for p in P}
