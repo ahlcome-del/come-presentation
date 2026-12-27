@@ -3339,3 +3339,49 @@ Bandeaux des fiches lues au §105, portés en prudence sur les cartes des enfant
 - Audits Chromium headless (file://, CDP) : **220 personnes, 110 groupes, 218 traits SVG, 0 chevauchement, 0 erreur console, 0 exception** ; modale testée sur Jean Jacques Lecompte (conjointe Anne Martel et enfant Gérard affichés, navigation modale vers Gérard OK) ; recherche « Baudin » = 2 résultats, « Malancourt » = 21 résultats.
 
 **Restes ouverts après §105** : fiche de Marie Barbe Ziegler seule (épouse de Léonard Stauffert) ; parents des épouses de générations 5-7 restantes (Anne Bacaud et conjoint, etc.) ; vérification fiche par fiche des bandeaux des §§104-105 ; seconde tentative sur Augustin Gablion par variante d'URL ; identité à établir de la Françoise Étienne de Bar-le-Duc (la fiche homonyme de Liffol-le-Petit écartée) ; parents d'Anne Élisabeth Klein (vrai négatif §104) ; et toujours : parents de Michel Fievet (actes Valenciennes 1956 / Lille n°156), père de Jean Rouffanche, père de Marie Jeanne Collin, père de François Antoine Schaeffer AHL (1767), acte Malancourt 1839 (Blandin). Aucun ajout à l'arbre AHL sans jonction prouvée par actes, personne par personne.
+
+## §106 — Arbre séparé Fievet/Lesser : 20 couples vérifiés fiche par fiche (conjoints des générations 5-10 + bandeaux des §§104-105) (27/12/2026)
+
+Continuation des §§104-105, consigne maintenue : croiser chaque nouveau patronyme avec l'arbre AHL avant intégration, aucune jonction FL → AHL sans preuve par actes. **20 couples ajoutés (40 cartes)** : 220 → **260 personnes**, 110 → **130 groupes**, 109 → **129 liens PAR**, toujours 12 générations. L'arbre AHL n'est pas modifié (673 personnes, diff nul).
+
+### 1) Bandeaux des §§104-105 désormais vérifiés fiche par fiche et intégrés
+
+- **Jean Jacques Lecompte ← Gérard Leconte ou Deconte × Claudine Bardin** (sans dates) ; **Anne Martel ← Pierre Martel (04/12/1641 Combles-en-Barrois – 19/02/1725) × Françoise Claude (v.1642 – 17/04/1720)** — la mère d'Anne est Françoise Claude, et non Jeanne Hurat (épouse de Paul Martel, génération du bandeau) ; **Nicolas Gruyer ← Simon Gruyer × Anne Goujat** (sans dates ; Nicolas épouse Marguerite Baudin le 04/02/1721 à Longeville, Heredis criquet92) ; **Marguerite Baudin ← Jean Baudin × Philipine Sorin (13/08/1662 Longeville)**.
+- **François Langenfeld ← Jean Martin Langenfeld (v.1660 – 31/03/1743 Rech) × Marie Appoline Knell (1659 Rech – 1703)** ; **Odile Boppert ← Charles Boppert (1665 Keskastel – 1732) × Marguerite Baumann (1668 Keskastel – 1738)** ; **Françoise Dalichamp ← Simon Dalichamp (1671 Trémont-sur-Saulx – 1743) × Françoise Seroux (1684 Trémont – 1753)** ; **Nicolas Mercier (1691) ← Nicolas Mercier (v.1660) × Marie Nachot (v.1660)** — trois Nicolas Mercier se succèdent à Bar-le-Duc (v.1660, 1691, v.1730).
+
+### 2) Conjoints des générations 5-10 intégrés
+
+- **Anne Bacaud ← François Bacaud (23/03/1788 Aubusson) × Marie Tabard** (v.1785).
+- **Marie Nougier ← Pierre Nougier (1786 Javerdat – 1844) × Françoise Terlaud (1791 Saint-Junien – 1851)** ; mariage Rouffanche × Nougier le 25/01/1853 à Javerdat (témoins : Joseph Rouffanche, Léonard Nougier, Jean Lecomte).
+- **Jean Désoudin ← François Désoudin (1735 Malancourt – 1791) × Anne Mélinette (v.1737 – 1792)** ; **Anne Marie Rose Jouron ← Jean Jouron (v.1749 Malancourt – v.1797) × Barbe Renouard (v.1740 – <1797)**.
+- **Nicolas Étienne ← Antoine Étienne (v.1740 Saint-Mihiel – <1803) × Marie Françoise Jonveaux (v.1740 – v.1803)** ; **Anne Marie Bliard ← Henri Bliard × Jeanne Cohault** (sans dates ; Anne Marie épouse successivement Labbé en 1785, Millet en 1794, puis Nicolas Étienne en 1803).
+- **Jean Baptiste Jouron ← Antoine Jouron (v.1777 Malancourt – 1847) × Catherine Deforge (v.1777 – <1836)** ; **Lucie Poulain ← Louis Auguste Poulain (v.1778 – 1854 Malancourt) × Marie Marguerite Mansiaux (v.1772 – 1863)**.
+- **François Léger Gandy ← Léger Gandy (24/03/1800 Forest, Moutier-Rozeille) × Marie Kalousset (1799 Aubusson – 1864)** — deux Léger Gandy se succèdent (le petit-fils °1842) ; **Marie Bourbon ← François Bourbon (1790 Aubusson – 1858) × Marie Liron (1788 Aubusson)**.
+- **Jean Chambaraud ← Pierre Chambaraud (v.1787 – <1868) × Marie Baron (v.1791 – <1868)** ; **Jean François Malet ← Claude Mallet (1699 Lachaussée-de-Picquigny – 1768) × Geneviève Rousseau (1702 – 1766)** — patronyme Mallet/Malet oscillant dans la souche sommoise.
+
+### 3) Croisement FL × AHL (§106) — 0 jonction
+
+Croisement Python des nouveaux patronxymes avec l'AHL v110 : **Bacaud, Tabard, Leconte/Lecompte/Deconte, Bardin, Goujat, Sorin, Knell, Baumann, Dalichamp, Nachot, Nougier, Terlaud, Mélinette, Jonveaux, Bliard, Cohault, Deforge, Poulain, Mansiaux, Renouard, Gandy, Kalousset, Bourbon, Liron, Chambaraud, Baron, Mallet, Rousseau = 0 occurrence dans l'AHL**. Seuls « Claude » (prénom générique, 26 mentions) et « Vieille » (1 mention = Lydie Vieille AHL) ressortent : la Vieille de notre lignée Malet est **Marie Anne Louise Vieille de Molliens-Vidame (Somme, 1754)**, sans aucun rapport avec Lydie Vieille — piège confirmé sur fiche. La souche Seroux de Trémont (Françoise Seroux 1684) et celle de Mognéville (Nicolas Seroux 1712, §104) ne sont pas fusionnées : parenté non établie. **Conclusion §106 : 0 jonction FL → AHL.**
+
+### 4) Sondes négatives et homonymes écartés (§106)
+
+- **Marie Barbe Ziegler** (épouse de Léonard Stauffert) : fiche lue, **aucune section Parents** — négatif définitif dans cette souche.
+- **Catherine Remy** : la fiche servie est un nourrisson de Liffol-le-Petit (1726-1726, Nicolas Remy × Barbe Renaud) — **homonyme écartée**, notre Catherine (épouse de Jean Petit v.1672) reste sans fiche obtenue.
+- **Jean Petit** : la fiche servie est un Picard de Belloy-sur-Somme (1668-1699, Anthoine Petit × Françoise Domont) — **homonyme écarté**, notre Jean Petit (v.1672 Haironville) reste sans fiche obtenue.
+- **Martial Rouffanche (1812)** : les occurrences servies sont son fils (°1857, dont la fiche confirme notre couple Martial × Marie Nougier) et un cousin (°1868 Peyrilhac) — notre Martial reste introuvé parmi les homonymes ; parents toujours inconnus.
+- **Anne Marie Rose Jouron** : échec technique à `p=anne+marie+rose`, fiche obtenue à `p=anne+marie+antoinette+rose` (parents intégrés ci-dessus).
+
+### 5) Anomalies de source relevées (§106)
+
+- Marie Appoline Knell †1703, alors que son fils présumé François a un fils Christophe né en 1722 : remariage de Jean Martin Langenfeld possible mais non documenté par la souche — porté sur la carte avec prudence.
+- Claude Seroux (v.1650), parrain en 1710 dit « jeune homme à marier » sur l'acte : âge incohérent, anomalie conservée.
+- La souche signale elle-même des incohérences de témoins dans la famille Désoudin/Mélinette (événements datés avant la naissance des intéressés).
+- Nicolas Étienne décède le 07/03/1815 à la « maison de répression » de Saint-Denis — fait porté sur la carte sans commentaire.
+- Antoine Jouron, témoin au mariage Désoudin × Arnould de 1830, est dit « oncle maternel du marié à cause de son épouse » : lien exact ambigu (probable frère d'Anne Marie Rose Jouron d'après le bandeau), non tranché.
+
+### 6) Vérification
+
+- Générateur : assertions vertes (générations, un groupe = un enfant, connexité complète depuis les deux racines) ; insertion atomique en une passe + `py_compile`.
+- Audits Chromium headless (file://, CDP) : **260 personnes, 130 groupes, 258 traits SVG, 0 chevauchement, 0 erreur console, 0 exception** ; modale testée sur Pierre Martel (conjointe Françoise Claude et enfant Anne Martel affichés) ; recherche « Martel » = 6 résultats, « Aubusson » = 18 résultats.
+
+**Restes ouverts après §106** : conjoints des générations 5-7 restants (Jean-Claude Bossus, Marie Louise Boullenger, Mathias Leibrock, Élisabeth Messner, Jean Georges Schaefer, Barbe Graf, Pierre Gendreau, Marie Prunevielle, Marie Anne Louise Vieille — parents de l'épouse Malet —, Jean François Blandin et Anne Marie Louise Arnould (gén.6, parents de Thérèse Blandin déjà intégrés par index Ancestry, fiche père à retenter), Françoise Meyer (gén.10), Honoré Demougin, Sylvie Dupont) ; parents de Martial Rouffanche (1812) par autre occurrence ; bonnes occurrences des fiches Catherine Remy et Jean Petit (v.1672) ; Augustin Gablion par la variante « Gabilion » ; identité de la Françoise Étienne de Bar-le-Duc (bonne occurrence) ; bandeaux du §106 non vérifiés fiche par fiche (Jean Deconte, Claude Bardin × Marie Raulin, lignée Paul Martel, Jean Adam Baumann, Debuisson, Jonvot, Perottin, Renouard × Wacquant, Deforge × Nicolas, Poulain × Pingard, Mansiaux × Désoudin/Arnould, Bourbon × Bretone, Liron × Charrière) ; et toujours : parents de Michel Fievet (actes Valenciennes 1956 / Lille n°156), père de Jean Rouffanche, père de Marie Jeanne Collin, père de François Antoine Schaeffer AHL (1767), acte Malancourt 1839 (Blandin). Aucun ajout à l'arbre AHL sans jonction prouvée par actes, personne par personne.

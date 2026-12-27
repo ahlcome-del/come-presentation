@@ -1217,6 +1217,208 @@ add("marguerite-tarrier", 7, "jeandrot", "Marguerite Tarrier",
     facts=["Décédée alors que sa fille Marie a deux ans ; Marie vit ensuite « chez sa grand-mère et non chez son père » (recensement 1866, Saint-Médard) — grand-mère maternelle ou paternelle non précisée par la souche. Marie Pallaudeau (17/09/1838 Plagne, Saint-Médard, couturière), épouse François Gendraud le 26/10/1871 à Saint-Médard (contrat le 25/10/1871 à Aubusson) ; mère de Marie Louise Jeandrot (1874). Source : arbre jacquesmarly (fiche de l'enfant, section Parents, vérifiée §105)."],
     pdoc=doc("pallaudeau","marie"))
 
+# ---------- §106 : conjoints des générations 5-10 + bandeaux des §§103-105 vérifiés fiche par fiche ----------
+add("francois-bacaud-1788", 8, "gandy", "François Bacaud",
+    "Hexaïeul maternel (paternel de Anne)",
+    "23/03/1788 Aubusson · Époux de Marie Tabard",
+    facts=["Déclarant de la naissance de sa fille Anne en 1824, « son père » (rue de la côte du mont, Aubusson) ; témoins de l'acte : Jean Michel Bacaud (1790) et Gabriel Bacaud (v.1758). Anne Bacaud (13/04/1824 Aubusson, lingère puis ouvrière en tapisserie), épouse Jean Chambaraud le 18/09/1845 à Aubusson ; sources familiales Triquet-Fruchart et transcription gendep23 des mariages d'Aubusson. Source : arbre jacquesmarly (fiche de l'enfant, section Parents, vérifiée §106)."],
+    pdoc=doc("bacaud","anne"))
+add("marie-tabard", 8, "gandy", "Marie Tabard",
+    "Hexaïeule maternelle (maternelle de Anne)",
+    "vers 1785 · Épouse de François Bacaud · Dates inconnues (souche)",
+    facts=["Anne Bacaud (13/04/1824 Aubusson, lingère puis ouvrière en tapisserie), épouse Jean Chambaraud le 18/09/1845 à Aubusson ; sources familiales Triquet-Fruchart et transcription gendep23 des mariages d'Aubusson. Source : arbre jacquesmarly (fiche de l'enfant, section Parents, vérifiée §106)."],
+    pdoc=doc("bacaud","anne"))
+add("gerard-leconte-deconte", 12, "petit", "Gérard Leconte ou Deconte",
+    "Décaïeul paternel (paternel de Jean Jacques)",
+    "Époux de Claudine Bardin · Dates inconnues (souche)",
+    facts=["Le patronyme familial oscille dans la souche : Lecompte / Leconte / Deconte — l'arbre AHL ne contient aucune de ces formes (§106). Le bandeau de la fiche de Jean Jacques le donne fils de Jean Deconte × Marie (inconnue) : non vérifié fiche par fiche, donc non intégré (§106). Jean Jacques Lecompte, époux d'Anne Martel, père de Gérard Lecomte (1724-1804 Bar-le-Duc). Source : arbre jacquesmarly (fiche de l'enfant, section Parents, vérifiée §106)."],
+    pdoc=doc("lecompte","jean+jacques"))
+add("claudine-bardin", 12, "petit", "Claudine Bardin",
+    "Décaïeule paternelle (maternelle de Jean Jacques)",
+    "Épouse de Gérard Leconte · Dates inconnues (souche)",
+    facts=["Le bandeau la donne fille de Claude Bardin × Marie Raulin : non vérifié fiche par fiche, donc non intégré (§106). Jean Jacques Lecompte, époux d'Anne Martel, père de Gérard Lecomte (1724-1804 Bar-le-Duc). Source : arbre jacquesmarly (fiche de l'enfant, section Parents, vérifiée §106)."],
+    pdoc=doc("lecompte","jean+jacques"))
+add("pierre-martel-1641", 12, "petit", "Pierre Martel",
+    "Décaïeul maternel (paternel de Anne)",
+    "04/12/1641 Combles-en-Barrois – 19/02/1725 Combles-en-Barrois · Époux de Françoise Claude",
+    facts=["Le bandeau le donne fils de Paul Martel (<1615-1696) × Anne Jeanne Claude (<1620-1685), lui-même fils d'André Martel (1591-<1646) × Jeanne Hurat (1594-1651) : non vérifié fiche par fiche, donc non intégré (§106). Anne Martel, baptisée le 20/01/1679 à Combles-en-Barrois (registre AD Meuse, parrain Pierre Michel), épouse Jean Jacques Lecompte ; mère de Gérard Lecomte (1724). Source : arbre jacquesmarly (fiche de l'enfant, section Parents, vérifiée §106)."],
+    pdoc=doc("martel","anne"))
+add("francoise-claude", 12, "petit", "Françoise Claude",
+    "Décaïeule maternelle (maternelle de Anne)",
+    "vers 1642 Combles-en-Barrois – 17/04/1720 Combles-en-Barrois · Épouse de Pierre Martel",
+    facts=["Anne Martel, baptisée le 20/01/1679 à Combles-en-Barrois (registre AD Meuse, parrain Pierre Michel), épouse Jean Jacques Lecompte ; mère de Gérard Lecomte (1724). Source : arbre jacquesmarly (fiche de l'enfant, section Parents, vérifiée §106)."],
+    pdoc=doc("martel","anne"))
+add("simon-gruyer", 12, "petit", "Simon Gruyer",
+    "Décaïeul paternel (paternel de Nicolas)",
+    "Époux d'Anne Goujat · Dates inconnues (souche)",
+    facts=["Nicolas Gruyer épouse Marguerite Baudin le 04/02/1721 à Longeville-en-Barrois (date complétée depuis la publication Heredis criquet92) et décède avant 1749 ; père d'Anne Gruyer (1726). Source : arbre jacquesmarly (fiche de l'enfant, section Parents, vérifiée §106)."],
+    pdoc=doc("gruyer","nicolas"))
+add("anne-goujat", 12, "petit", "Anne Goujat",
+    "Décaïeule paternelle (maternelle de Nicolas)",
+    "Épouse de Simon Gruyer · Dates inconnues (souche)",
+    facts=["Nicolas Gruyer épouse Marguerite Baudin le 04/02/1721 à Longeville-en-Barrois (date complétée depuis la publication Heredis criquet92) et décède avant 1749 ; père d'Anne Gruyer (1726). Source : arbre jacquesmarly (fiche de l'enfant, section Parents, vérifiée §106)."],
+    pdoc=doc("gruyer","nicolas"))
+add("jean-baudin", 12, "petit", "Jean Baudin",
+    "Décaïeul maternel (paternel de Marguerite)",
+    "Époux de Philipine Sorin · Dates inconnues (souche)",
+    facts=["Le bandeau le donne fils de Jacob Baudin × Marie Blaquemin : non vérifié fiche par fiche, donc non intégré (§106). Marguerite Baudin épouse Nicolas Gruyer le 04/02/1721 à Longeville-en-Barrois (publication Heredis criquet92) ; mère d'Anne Gruyer (1726), qui épouse Gérard Lecomte en 1749. Source : arbre jacquesmarly (fiche de l'enfant, section Parents, vérifiée §106)."],
+    pdoc=doc("baudin","marguerite"))
+add("philipine-sorin", 12, "petit", "Philipine Sorin",
+    "Décaïeule maternelle (maternelle de Marguerite)",
+    "13/08/1662 Longeville-en-Barrois · Épouse de Jean Baudin",
+    facts=["Le bandeau la donne fille de Pierre Sorin (v.1615-1672) × Marie Chevallier : non vérifié fiche par fiche, donc non intégré (§106). Marguerite Baudin épouse Nicolas Gruyer le 04/02/1721 à Longeville-en-Barrois (publication Heredis criquet92) ; mère d'Anne Gruyer (1726), qui épouse Gérard Lecomte en 1749. Source : arbre jacquesmarly (fiche de l'enfant, section Parents, vérifiée §106)."],
+    pdoc=doc("baudin","marguerite"))
+add("jean-martin-langenfeld", 11, "lesser", "Jean Martin Langenfeld",
+    "Ennéaïeul paternel (paternel de François)",
+    "vers 1660 – 31/03/1743 Rech (Sarralbe, Moselle) · Époux de Marie Appoline Knell",
+    facts=["François Langenfeld, époux d'Odile Boppert, père de Christophe Langenfeld (03/12/1722 Keskastel) et de Philippe. Source : arbre jacquesmarly (fiche de l'enfant, section Parents, vérifiée §106)."],
+    pdoc=doc("langenfeld","francois"))
+add("marie-appoline-knell", 11, "lesser", "Marie Appoline Knell",
+    "Ennéaïeule paternelle (maternelle de François)",
+    "1659 Rech – 24/07/1703 Rech · Épouse de Jean Martin Langenfeld",
+    facts=["Morte en 1703, dix-neuf ans avant la naissance de Christophe Langenfeld (1722) : la souche ne dit pas si elle est la mère de Christophe ou si Jean Martin s'est remarié — rattachement conservé tel quel, à confirmer sur actes (§106). François Langenfeld, époux d'Odile Boppert, père de Christophe Langenfeld (03/12/1722 Keskastel) et de Philippe. Source : arbre jacquesmarly (fiche de l'enfant, section Parents, vérifiée §106)."],
+    pdoc=doc("langenfeld","francois"))
+add("charles-boppert", 11, "lesser", "Charles Boppert",
+    "Ennéaïeul maternel (paternel de Odile)",
+    "1665 Keskastel – 31/12/1732 Keskastel · Époux de Marguerite Baumann",
+    facts=["Odile Boppert, épouse de François Langenfeld, mère de Christophe Langenfeld (1722 Keskastel). Source : arbre jacquesmarly (fiche de l'enfant, section Parents, vérifiée §106)."],
+    pdoc=doc("boppert","odile"))
+add("marguerite-baumann", 11, "lesser", "Marguerite Baumann",
+    "Ennéaïeule maternelle (maternelle de Odile)",
+    "10/1668 Keskastel – 23/12/1738 Keskastel · Épouse de Charles Boppert",
+    facts=["Le bandeau la donne fille de Jean Adam Baumann (v.1624-1706), lui-même fils de Jean Baumann (v.1590) × Catherine Freytag : non vérifié fiche par fiche, donc non intégré (§106). Odile Boppert, épouse de François Langenfeld, mère de Christophe Langenfeld (1722 Keskastel). Source : arbre jacquesmarly (fiche de l'enfant, section Parents, vérifiée §106)."],
+    pdoc=doc("boppert","odile"))
+add("simon-dalichamp", 11, "petit", "Simon Dalichamp",
+    "Ennéaïeul maternel (paternel de Françoise)",
+    "07/07/1671 Trémont-sur-Saulx – 10/09/1743 Trémont-sur-Saulx · Époux de Françoise Seroux",
+    facts=["Françoise Dalichamp (26/01/1710 Trémont – 15/04/1746), épouse Jean Baptiste Maxe le 24/11/1739 à Trémont ; mère de Jean Maxe (1740). Registres paroissiaux (AD Meuse). Source : arbre jacquesmarly (fiche de l'enfant, section Parents, vérifiée §106)."],
+    pdoc=doc("dalichamp","francoise"))
+add("francoise-seroux-1684", 11, "petit", "Françoise Seroux",
+    "Ennéaïeule maternelle (maternelle de Françoise)",
+    "28/03/1684 Trémont – 01/05/1753 Trémont-sur-Saulx · Épouse de Simon Dalichamp",
+    facts=["Une autre souche Seroux existe dans cet arbre (Nicolas Seroux 1712 Mognéville, §104) : parenté entre les deux souches Seroux de Meuse non établie, aucune fusion. Le parrain de sa fille en 1710 est Claude Seroux (v.1650), dit « jeune homme à marier » sur l'acte : âge incohérent avec la mention, anomalie de source conservée. Françoise Dalichamp (26/01/1710 Trémont – 15/04/1746), épouse Jean Baptiste Maxe le 24/11/1739 à Trémont ; mère de Jean Maxe (1740). Registres paroissiaux (AD Meuse). Source : arbre jacquesmarly (fiche de l'enfant, section Parents, vérifiée §106)."],
+    pdoc=doc("dalichamp","francoise"))
+add("nicolas-mercier-1660", 12, "collin", "Nicolas Mercier",
+    "Décaïeul paternel (paternel de Nicolas)",
+    "vers 1660 · Époux de Marie Nachot · Dates inconnues (souche)",
+    facts=["À ne pas confondre avec son fils (1691) ni son petit-fils homonyme (v.1730) : trois Nicolas Mercier se succèdent à Bar-le-Duc. Nicolas Mercier, baptisé le 23/04/1691 à Bar-le-Duc (Notre-Dame, AD Meuse ; parrain Claude Lariche, marraine Anne Fauconnet), épouse Agnès Sergent ; père de Marguerite Mercier (v.1740) et de Nicolas Mercier (v.1730). Source : arbre jacquesmarly (fiche de l'enfant, section Parents, vérifiée §106)."],
+    pdoc=doc("mercier","nicolas"))
+add("marie-nachot", 12, "collin", "Marie Nachot",
+    "Décaïeule paternelle (maternelle de Nicolas)",
+    "vers 1660 · Épouse de Nicolas Mercier · Dates inconnues (souche)",
+    facts=["Nicolas Mercier, baptisé le 23/04/1691 à Bar-le-Duc (Notre-Dame, AD Meuse ; parrain Claude Lariche, marraine Anne Fauconnet), épouse Agnès Sergent ; père de Marguerite Mercier (v.1740) et de Nicolas Mercier (v.1730). Source : arbre jacquesmarly (fiche de l'enfant, section Parents, vérifiée §106)."],
+    pdoc=doc("mercier","nicolas"))
+add("pierre-nougier", 7, "rouffanche", "Pierre Nougier",
+    "Pentisaïeul maternel (paternel de Marie)",
+    "05/05/1786 Javerdat – 21/05/1844 Lascaux, Javerdat · Époux de Françoise Terlaud",
+    facts=["Marie Nougier (01/02/1821 Javerdat, servante puis cultivatrice), épouse Martial Rouffanche le 25/01/1853 à Javerdat (témoins : Joseph Rouffanche, frère de l'époux ; Léonard Nougier, frère de l'épouse ; Jean Lecomte, beau-frère de l'épouse) ; mère de Marie Rouffanche (1854). Source : arbre jacquesmarly (fiche de l'enfant, section Parents, vérifiée §106)."],
+    pdoc=doc("nougier","marie"))
+add("francoise-terlaud", 7, "rouffanche", "Françoise Terlaud",
+    "Pentisaïeule maternelle (maternelle de Marie)",
+    "07/06/1791 Saint-Junien – 06/05/1851 Javerdat · Épouse de Pierre Nougier",
+    facts=["Marie Nougier (01/02/1821 Javerdat, servante puis cultivatrice), épouse Martial Rouffanche le 25/01/1853 à Javerdat (témoins : Joseph Rouffanche, frère de l'époux ; Léonard Nougier, frère de l'épouse ; Jean Lecomte, beau-frère de l'épouse) ; mère de Marie Rouffanche (1854). Source : arbre jacquesmarly (fiche de l'enfant, section Parents, vérifiée §106)."],
+    pdoc=doc("nougier","marie"))
+add("francois-desoudin-1735", 8, "desoudin", "François Désoudin",
+    "Hexaïeul paternel (paternel de Jean)",
+    "24/12/1735 Malancourt – 28/01/1791 Malancourt · Époux d'Anne Mélinette",
+    facts=["Jean Désoudin (13/03/1774 Malancourt – 22/12/1863), moulier, épouse Anne Marie Rose Jouron le 10/09/1801 à Malancourt ; père de Nicolas Désoudin (1803). Source : arbre jacquesmarly (fiche de l'enfant, section Parents, vérifiée §106)."],
+    pdoc=doc("desoudin","jean"))
+add("anne-melinette", 8, "desoudin", "Anne Mélinette",
+    "Hexaïeule paternelle (maternelle de Jean)",
+    "vers 1737 – 30/10/1792 Malancourt · Épouse de François Désoudin",
+    facts=["La souche signale elle-même des incohérences de témoins pour cette famille (événements datés avant la naissance des intéressés) : rattachements conservés tels quels, à confirmer sur actes (§106). Un Henry Mélinette est témoin au mariage Désoudin × Arnould de 1830 (« oncle maternel du marié à cause de son épouse ») : parenté Mélinette précise non établie. Jean Désoudin (13/03/1774 Malancourt – 22/12/1863), moulier, épouse Anne Marie Rose Jouron le 10/09/1801 à Malancourt ; père de Nicolas Désoudin (1803). Source : arbre jacquesmarly (fiche de l'enfant, section Parents, vérifiée §106)."],
+    pdoc=doc("desoudin","jean"))
+add("antoine-etienne-1740", 8, "etienne", "Antoine Étienne",
+    "Hexaïeul paternel (paternel de Nicolas)",
+    "vers 1740 Saint-Mihiel – avant 1803 Saint-Mihiel · Époux de Marie Françoise Jonveaux",
+    facts=["Le bandeau le donne fils de Nicolas Étienne (v.1710) × Christienne Debuisson, lui-même fils de François Étienne (v.1680-v.1729) × Marie Bonmarin : non vérifié fiche par fiche, donc non intégré (§106). Nicolas Étienne (13/01/1780 Saint-Mihiel – 07/03/1815 Saint-Denis, « maison de répression »), marchand, épouse Anne Marie Bliard le 03/12/1803 à Malancourt ; père de Denis Étienne (1803), seul enfant connu de l'union. Source : arbre jacquesmarly (fiche de l'enfant, section Parents, vérifiée §106)."],
+    pdoc=doc("etienne","nicolas"))
+add("marie-francoise-jonveaux", 8, "etienne", "Marie Françoise Jonveaux",
+    "Hexaïeule paternelle (maternelle de Nicolas)",
+    "vers 1740 Saint-Mihiel – vers 1803 Saint-Mihiel · Épouse d'Antoine Étienne",
+    facts=["Le bandeau la donne fille de Jean Jonvot (v.1710-<1762) × Lucie Jolicorps : non vérifié fiche par fiche, donc non intégré (§106). Nicolas Étienne (13/01/1780 Saint-Mihiel – 07/03/1815 Saint-Denis, « maison de répression »), marchand, épouse Anne Marie Bliard le 03/12/1803 à Malancourt ; père de Denis Étienne (1803), seul enfant connu de l'union. Source : arbre jacquesmarly (fiche de l'enfant, section Parents, vérifiée §106)."],
+    pdoc=doc("etienne","nicolas"))
+add("henri-bliard", 8, "etienne", "Henri Bliard",
+    "Hexaïeul maternel (paternel de Anne Marie)",
+    "Époux de Jeanne Cohault · Dates inconnues (souche)",
+    facts=["Anne Marie Bliard (13/05/1767 Malancourt), épouse successivement Jacques Labbé (1785), Jacques Millet (1794, †1803) puis Nicolas Étienne (03/12/1803) ; mère de Denis Étienne (1803). Source : arbre jacquesmarly (fiche de l'enfant, section Parents, vérifiée §106)."],
+    pdoc=doc("bliard","anne+marie"))
+add("jeanne-cohault", 8, "etienne", "Jeanne Cohault",
+    "Hexaïeule maternelle (maternelle de Anne Marie)",
+    "Épouse d'Henri Bliard · Dates inconnues (souche)",
+    facts=["Anne Marie Bliard (13/05/1767 Malancourt), épouse successivement Jacques Labbé (1785), Jacques Millet (1794, †1803) puis Nicolas Étienne (03/12/1803) ; mère de Denis Étienne (1803). Source : arbre jacquesmarly (fiche de l'enfant, section Parents, vérifiée §106)."],
+    pdoc=doc("bliard","anne+marie"))
+add("antoine-jouron-1777", 7, "desoudin", "Antoine Jouron",
+    "Pentisaïeul paternel (paternel de Jean Baptiste)",
+    "vers 1777 Malancourt – 1847 Malancourt · Époux de Catherine Deforge",
+    facts=["Le bandeau de la fiche d'Anne Marie Rose Jouron la montre aux côtés d'Antoine Jouron, probable frère (Jean Jouron v.1749 × Barbe Renouard) : parenté probable mais non confirmée fiche par fiche (§106). Antoine est témoin au mariage Désoudin × Arnould de 1830, dit « oncle maternel du marié à cause de son épouse » : formulation du lien ambiguë, non tranchée. Jean Baptiste Jouron (v.1807 Malancourt, manoeuvre), épouse Lucie Poulain le 19/06/1836 à Malancourt ; père de Louise Sophie Jouron (1841). Source : arbre jacquesmarly (fiche de l'enfant, section Parents, vérifiée §106)."],
+    pdoc=doc("jouron","jean+baptiste"))
+add("catherine-deforge", 7, "desoudin", "Catherine Deforge",
+    "Pentisaïeule paternelle (maternelle de Jean Baptiste)",
+    "vers 1777 Malancourt – avant 1836 · Épouse d'Antoine Jouron",
+    facts=["Le bandeau la donne fille de Louis Deforge (v.1730-<1797) × Marguerite Nicolas : non vérifié fiche par fiche, donc non intégré (§106). Jean Baptiste Jouron (v.1807 Malancourt, manoeuvre), épouse Lucie Poulain le 19/06/1836 à Malancourt ; père de Louise Sophie Jouron (1841). Source : arbre jacquesmarly (fiche de l'enfant, section Parents, vérifiée §106)."],
+    pdoc=doc("jouron","jean+baptiste"))
+add("louis-auguste-poulain", 7, "desoudin", "Louis Auguste Poulain",
+    "Pentisaïeul maternel (paternel de Lucie)",
+    "vers 1778 – 14/09/1854 Malancourt · Époux de Marie Marguerite Mansiaux",
+    facts=["Le bandeau le donne fils de Claude Poulain (v.1740) × Marie Jeanne Pingard : non vérifié fiche par fiche, donc non intégré (§106). Lucie Poulain (v.1800 Malancourt, moulière), épouse Jean Baptiste Jouron le 19/06/1836 à Malancourt ; mère de Louise Sophie Jouron (1841). Source : arbre jacquesmarly (fiche de l'enfant, section Parents, vérifiée §106)."],
+    pdoc=doc("poulain","lucie"))
+add("marie-marguerite-mansiaux", 7, "desoudin", "Marie Marguerite Mansiaux",
+    "Pentisaïeule maternelle (maternelle de Lucie)",
+    "vers 1772 Malancourt – 28/11/1863 Malancourt · Épouse de Louis Auguste Poulain",
+    facts=["Le bandeau la donne fille de Jean Manciaux (v.1723) × Reine Désoudin (v.1690-v.1751), avec une Marguerite Arnould (v.1727) dans les générations supérieures : indices non vérifiés, non intégrés (§106). Les Désoudin/Arnould de Malancourt de cet arbre pourraient donc être cousins des Poulain/Mansiaux : aucune identité établie. Lucie Poulain (v.1800 Malancourt, moulière), épouse Jean Baptiste Jouron le 19/06/1836 à Malancourt ; mère de Louise Sophie Jouron (1841). Source : arbre jacquesmarly (fiche de l'enfant, section Parents, vérifiée §106)."],
+    pdoc=doc("poulain","lucie"))
+add("jean-jouron-1749", 8, "desoudin", "Jean Jouron",
+    "Hexaïeul maternel (paternel de Anne Marie Rose)",
+    "vers 1749 Malancourt – vers 1797 Malancourt · Époux de Barbe Renouard",
+    facts=["Le bandeau le donne fils de Jacques Jouron (v.1695-<1772) × Barbe Perottin (1718-<1772) : non vérifié fiche par fiche, donc non intégré (§106). Anne Marie Antoinette Rose Jouron (v.1780 Malancourt – 24/06/1850), épouse Jean Désoudin le 10/09/1801 à Malancourt ; mère de Nicolas Désoudin (1803) et d'une fratrie de treize enfants. Source : arbre jacquesmarly (fiche de l'enfant, section Parents, vérifiée §106)."],
+    pdoc=doc("jouron","anne+marie+antoinette+rose"))
+add("barbe-renouard", 8, "desoudin", "Barbe Renouard",
+    "Hexaïeule maternelle (maternelle de Anne Marie Rose)",
+    "vers 1740 Malancourt – avant 1797 · Épouse de Jean Jouron",
+    facts=["Le bandeau la donne fille de Jean Renouard (v.1730) × Marguerite Wacquant (v.1730) : non vérifié fiche par fiche, donc non intégré (§106). Anne Marie Antoinette Rose Jouron (v.1780 Malancourt – 24/06/1850), épouse Jean Désoudin le 10/09/1801 à Malancourt ; mère de Nicolas Désoudin (1803) et d'une fratrie de treize enfants. Source : arbre jacquesmarly (fiche de l'enfant, section Parents, vérifiée §106)."],
+    pdoc=doc("jouron","anne+marie+antoinette+rose"))
+add("leger-gandy-1800", 8, "gandy", "Léger Gandy",
+    "Hexaïeul paternel (paternel de François Léger)",
+    "24/03/1800 Forest, Moutier-Rozeille (Creuse) · Époux de Marie Kalousset",
+    facts=["À ne pas confondre avec son petit-fils homonyme Léger Gandy (06/06/1842 Aubusson) : deux Léger Gandy se succèdent. François Léger Gandy (10/03/1823 Aubusson, tapissier), épouse Marie Bourbon le 08/04/1841 à Aubusson ; père de Jules Gervais Gandy (1845). Source : arbre jacquesmarly (fiche de l'enfant, section Parents, vérifiée §106)."],
+    pdoc=doc("gandy","francois+leger"))
+add("marie-kalousset", 8, "gandy", "Marie Kalousset",
+    "Hexaïeule paternelle (maternelle de François Léger)",
+    "24/03/1799 Aubusson – 17/03/1864 Aubusson · Épouse de Léger Gandy",
+    facts=["François Léger Gandy (10/03/1823 Aubusson, tapissier), épouse Marie Bourbon le 08/04/1841 à Aubusson ; père de Jules Gervais Gandy (1845). Source : arbre jacquesmarly (fiche de l'enfant, section Parents, vérifiée §106)."],
+    pdoc=doc("gandy","francois+leger"))
+add("francois-bourbon-1790", 8, "gandy", "François Bourbon",
+    "Hexaïeul maternel (paternel de Marie)",
+    "20/02/1790 Aubusson – 18/02/1858 Aubusson · Époux de Marie Liron",
+    facts=["Le bandeau le donne fils de Thomas Bourbon (†1806) × Louise Bretone : non vérifié fiche par fiche, donc non intégré (§106). Marie Bourbon (28/12/1820 Aubusson), épouse François Léger Gandy le 08/04/1841 à Aubusson ; mère de Jules Gervais Gandy (1845). Source : arbre jacquesmarly (fiche de l'enfant, section Parents, vérifiée §106)."],
+    pdoc=doc("bourbon","marie"))
+add("marie-liron", 8, "gandy", "Marie Liron",
+    "Hexaïeule maternelle (maternelle de Marie)",
+    "12/04/1788 Aubusson · Épouse de François Bourbon",
+    facts=["Le bandeau la donne fille de Gabriel Liron (v.1760) × Catherine Charrière : non vérifié fiche par fiche, donc non intégré (§106). Marie Bourbon (28/12/1820 Aubusson), épouse François Léger Gandy le 08/04/1841 à Aubusson ; mère de Jules Gervais Gandy (1845). Source : arbre jacquesmarly (fiche de l'enfant, section Parents, vérifiée §106)."],
+    pdoc=doc("bourbon","marie"))
+add("pierre-chambaraud-1787", 8, "gandy", "Pierre Chambaraud",
+    "Hexaïeul paternel (paternel de Jean)",
+    "vers 1787 – avant 1868 · Époux de Marie Baron",
+    facts=["Déclarant « son père » à la naissance de son fils Jean en 1824 (rue des Méris, Aubusson). Jean Chambaraud (08/01/1824 Aubusson, tailleur de pierre puis tapissier), épouse Anne Bacaud le 18/09/1845 à Aubusson ; père de Marie Chambaraud (1846). Source : arbre jacquesmarly (fiche de l'enfant, section Parents, vérifiée §106)."],
+    pdoc=doc("chambaraud","jean"))
+add("marie-baron", 8, "gandy", "Marie Baron",
+    "Hexaïeule paternelle (maternelle de Jean)",
+    "vers 1791 – avant 1868 · Épouse de Pierre Chambaraud",
+    facts=["Jean Chambaraud (08/01/1824 Aubusson, tailleur de pierre puis tapissier), épouse Anne Bacaud le 18/09/1845 à Aubusson ; père de Marie Chambaraud (1846). Source : arbre jacquesmarly (fiche de l'enfant, section Parents, vérifiée §106)."],
+    pdoc=doc("chambaraud","jean"))
+add("claude-mallet-1699", 8, "malet", "Claude Mallet",
+    "Hexaïeul paternel (paternel de Jean François)",
+    "03/03/1699 Lachaussée-de-Picquigny (Somme) – 06/01/1768 Lachaussée-de-Picquigny · Époux de Geneviève Rousseau",
+    facts=["Le patronyme oscille Mallet/Malet dans la souche sommoise. Jean François Malet (v.1737 Lachaussée-de-Picquigny, cabaretier puis laboureur – 17/08/1793 La Chaussée-Tirancourt), épouse Marie Anne Louise Vieille ; père notamment de Jean-Claude Malet (1787) et Charles François Malet (v.1775), les deux lignées Malet de cet arbre. La Vieille de Molliens-Vidame (Somme) n'a aucun rapport avec Lydie Vieille de l'arbre AHL (§106). Source : arbre jacquesmarly (fiche de l'enfant, section Parents, vérifiée §106)."],
+    pdoc=doc("malet","jean+francois"))
+add("genevieve-rousseau", 8, "malet", "Geneviève Rousseau",
+    "Hexaïeule paternelle (maternelle de Jean François)",
+    "29/08/1702 Lachaussée-de-Picquigny – 02/07/1766 Lachaussée-de-Picquigny · Épouse de Claude Mallet",
+    facts=["Jean François Malet (v.1737 Lachaussée-de-Picquigny, cabaretier puis laboureur – 17/08/1793 La Chaussée-Tirancourt), épouse Marie Anne Louise Vieille ; père notamment de Jean-Claude Malet (1787) et Charles François Malet (v.1775), les deux lignées Malet de cet arbre. La Vieille de Molliens-Vidame (Somme) n'a aucun rapport avec Lydie Vieille de l'arbre AHL (§106). Source : arbre jacquesmarly (fiche de l'enfant, section Parents, vérifiée §106)."],
+    pdoc=doc("malet","jean+francois"))
+
 # ---------- Groupes (ordre d'affichage dans chaque rangée) ----------
 # (id groupe, génération, [membres]) ; couple = [père, mère]
 GROUPS = [
@@ -1330,6 +1532,26 @@ GROUPS = [
     ("g7-s105-5", 7, ["jacques-jouron-1768", "elisabeth-desoudin-1768"]),
     ("g7-s105-6", 7, ["nicolas-arnould-1760", "helene-viard"]),
     ("g7-s105-7", 7, ["jean-pallaudeau", "marguerite-tarrier"]),
+    ("g8-s106-1", 8, ["francois-bacaud-1788", "marie-tabard"]),
+    ("g12-s106-2", 12, ["gerard-leconte-deconte", "claudine-bardin"]),
+    ("g12-s106-3", 12, ["pierre-martel-1641", "francoise-claude"]),
+    ("g12-s106-4", 12, ["simon-gruyer", "anne-goujat"]),
+    ("g12-s106-5", 12, ["jean-baudin", "philipine-sorin"]),
+    ("g11-s106-6", 11, ["jean-martin-langenfeld", "marie-appoline-knell"]),
+    ("g11-s106-7", 11, ["charles-boppert", "marguerite-baumann"]),
+    ("g11-s106-8", 11, ["simon-dalichamp", "francoise-seroux-1684"]),
+    ("g12-s106-9", 12, ["nicolas-mercier-1660", "marie-nachot"]),
+    ("g7-s106-10", 7, ["pierre-nougier", "francoise-terlaud"]),
+    ("g8-s106-11", 8, ["francois-desoudin-1735", "anne-melinette"]),
+    ("g8-s106-12", 8, ["antoine-etienne-1740", "marie-francoise-jonveaux"]),
+    ("g8-s106-13", 8, ["henri-bliard", "jeanne-cohault"]),
+    ("g7-s106-14", 7, ["antoine-jouron-1777", "catherine-deforge"]),
+    ("g7-s106-15", 7, ["louis-auguste-poulain", "marie-marguerite-mansiaux"]),
+    ("g8-s106-16", 8, ["jean-jouron-1749", "barbe-renouard"]),
+    ("g8-s106-17", 8, ["leger-gandy-1800", "marie-kalousset"]),
+    ("g8-s106-18", 8, ["francois-bourbon-1790", "marie-liron"]),
+    ("g8-s106-19", 8, ["pierre-chambaraud-1787", "marie-baron"]),
+    ("g8-s106-20", 8, ["claude-mallet-1699", "genevieve-rousseau"]),
 ]
 
 # Parenté : enfant -> [groupe des parents, père, mère]
@@ -1443,6 +1665,26 @@ PAR = {
     "anne-jouron": ["g7-s105-5", "jacques-jouron-1768", "elisabeth-desoudin-1768"],
     "marie-louise-arnould": ["g7-s105-6", "nicolas-arnould-1760", "helene-viard"],
     "marie-pallaudeau": ["g7-s105-7", "jean-pallaudeau", "marguerite-tarrier"],
+    "anne-bacaud": ["g8-s106-1", "francois-bacaud-1788", "marie-tabard"],
+    "jean-jacques-lecompte": ["g12-s106-2", "gerard-leconte-deconte", "claudine-bardin"],
+    "anne-martel": ["g12-s106-3", "pierre-martel-1641", "francoise-claude"],
+    "nicolas-gruyer": ["g12-s106-4", "simon-gruyer", "anne-goujat"],
+    "marguerite-baudin": ["g12-s106-5", "jean-baudin", "philipine-sorin"],
+    "francois-langenfeld": ["g11-s106-6", "jean-martin-langenfeld", "marie-appoline-knell"],
+    "odile-boppert": ["g11-s106-7", "charles-boppert", "marguerite-baumann"],
+    "francoise-dalichamp": ["g11-s106-8", "simon-dalichamp", "francoise-seroux-1684"],
+    "nicolas-mercier-1691": ["g12-s106-9", "nicolas-mercier-1660", "marie-nachot"],
+    "marie-nougier": ["g7-s106-10", "pierre-nougier", "francoise-terlaud"],
+    "jean-desoudin": ["g8-s106-11", "francois-desoudin-1735", "anne-melinette"],
+    "nicolas-etienne": ["g8-s106-12", "antoine-etienne-1740", "marie-francoise-jonveaux"],
+    "anne-marie-bliard": ["g8-s106-13", "henri-bliard", "jeanne-cohault"],
+    "jean-baptiste-jouron": ["g7-s106-14", "antoine-jouron-1777", "catherine-deforge"],
+    "lucie-poulain": ["g7-s106-15", "louis-auguste-poulain", "marie-marguerite-mansiaux"],
+    "anne-marie-rose-jouron": ["g8-s106-16", "jean-jouron-1749", "barbe-renouard"],
+    "francois-leger-gandy": ["g8-s106-17", "leger-gandy-1800", "marie-kalousset"],
+    "marie-bourbon": ["g8-s106-18", "francois-bourbon-1790", "marie-liron"],
+    "jean-chambaraud": ["g8-s106-19", "pierre-chambaraud-1787", "marie-baron"],
+    "jean-francois-malet": ["g8-s106-20", "claude-mallet-1699", "genevieve-rousseau"],
 }
 
 byid = {p["id"]: p for p in P}
