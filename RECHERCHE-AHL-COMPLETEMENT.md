@@ -3419,3 +3419,32 @@ Croisement Python avec l'AHL v110 : **Messner, Prunevielle, Verdier, Drouet, Did
 - Audits Chromium headless (file://, CDP) : **272 personnes, 136 groupes, 270 traits SVG, 0 chevauchement, 0 erreur console, 0 exception** ; modale testée sur Jean Arnould (conjointe Marie Anne Didier et enfant Anne Marie Louise affichés, navigation modale OK) ; recherche « Romanswiller » = 5 résultats, « Malancourt » = 37 résultats.
 
 **Restes ouverts après §107** : parents de Jean-Claude Servais Bossus (fiche à retenter) ; Pierre Gendreau (1813) par occurrence ≥ 2 ; Honoré Demougin et Sylvie Dupont (fiches inaccessibles, variantes à retenter) ; parents réels de Mathias Leibrock (acte Romanswiller 1790) ; Augustin Gablion par la variante « Gabilion » ; bonnes occurrences des fiches Catherine Remy, Jean Petit (v.1672) et Françoise Étienne de Bar-le-Duc ; bandeaux des §§106-107 non vérifiés fiche par fiche (Deconte, Bardin × Raulin, lignée Paul Martel, Jean Adam Baumann, Debuisson, Jonvot, Perottin, Renouard × Wacquant, Deforge × Nicolas, Poulain × Pingard, Mansiaux × Désoudin/Arnould, Bourbon × Bretone, Liron × Charrière, Didier, Saintjevin/Jouron des Arnould) ; acte Malancourt 1839 (Thérèse Blandin) ; et toujours : parents de Michel Fievet (actes Valenciennes 1956 / Lille n°156), père de Jean Rouffanche, père de Marie Jeanne Collin, père de François Antoine Schaeffer AHL (1767). Aucun ajout à l'arbre AHL sans jonction prouvée par actes, personne par personne.
+
+## §108 — Arbre séparé Fievet/Lesser : Demougin/Dupontroncé + génération 13 (Baudin, Sorin, Martel) (272 → 282 personnes, 5 couples) (27/12/2026)
+
+**5 couples ajoutés (10 cartes)** : 272 → **282 personnes**, 136 → **141 groupes**, 135 → **140 liens PAR** ; l'arbre gagne une **13e génération** (rôle « Undécaïeul·e »). L'arbre AHL n'est pas modifié (673 personnes, diff nul).
+
+### 1) Couples intégrés (§108)
+
+- **Honoré Pascal Demougin ← père inconnu (carte d'attente) × Marie-Louise Demougin (v.1806 Paris – 1863 Rainecourt)** : né le 18/05/1842 à l'Hôtel-Dieu d'Amiens, enfant naturel (fiche obtenue au nom complet « Honoré Pascal » après échecs) ; alias « Adrien Courrier » sur certains actes.
+- **Sylvie Dupontroncé ← Eugène Nicolas Dupontroncé (1827 Belloy-sur-Somme) × Victoire Aglaé Trophine Patte (1826 Courcelles-sous-Moyencourt – 1866)** — le patronyme complet est **Dupontroncé** : nos cartes existantes le tronquaient en « Dupont roné », corrigé sur les 2 occurrences (§108), y compris la mention chez Honoré Demougin.
+- **Jean Baudin ← Jacob Baudin × Marie Blaquemin** (sans dates ; import GEDCOM Heredis benoitrapenne) ; **Philipine Sorin ← Pierre Sorin × Marie Chevallier** (sans dates, même import) — génération 13.
+- **Pierre Martel (1641) ← Paul Martel (<1615 – 1696) × Anne Jeanne Claude (<1620 – 1685)** — fiche **occurrence 2** (`oc=2`), sourcée par des publications Heredis (perchap, ginou18, ninette, dlavocat) — génération 13. Au passage, la fonction `doc()` du générateur honore désormais son paramètre `oc` (auparavant ignoré), sans changer les URL existantes.
+
+### 2) Homonymies démêlées et anomalies (§108)
+
+- **Deux Pierre Martel de Combles-en-Barrois portent la même date de décès (19/02/1725)** dans la souche : (a) Pierre (v.1635-1725), × Lucie Arnould en 1681, fils de Matthias Martel × Barbe Toussaint ; (b) le nôtre (04/12/1641-1725), × Françoise Claude avant 1665, fils de Paul Martel × Anne Jeanne Claude, père d'Anne (1679). Fiches distinctes (oc=0 vs oc=2) : **non fusionnées** ; la filiation de (b) repose sur sa propre fiche et celle d'Anne Martel (§106). Le « Combles, 80360, Somme » de décès de Paul Martel est suspect (Combles-en-Barrois, Meuse, attendu) : anomalie conservée sur la carte.
+- **Barbe Toussaint** (mère du Pierre (a)) n'est pas intégrée ; Toussaint est présent dans l'AHL (Anna-Maria Toussaint, 31 mentions) : homonymie sans identité, aucune jonction.
+- **Jean-Claude Servais Bossus** : fiche enfin obtenue (au nom complet) — **aucune section Parents** : négatif souche définitif (né v.1734 à Houffalize, d'après la mention au décès de son épouse Boullenger).
+- **Augustin Gablion** : échec technique ×3 (`gablion`, `gabilion`, avec/sans oc) — toujours introuvé.
+
+### 3) Croisement FL × AHL (§108) — 0 jonction
+
+Croisement Python avec l'AHL v110 : **Patte, Blaquemin, Chevallier, Dupontroncé, Courrier (alias Demougin), Sorin, Baudin = 0 occurrence** (Demougin déjà vérifié §107). Seul « Toussaint » ressort (31 mentions), pour la branche homonyme non intégrée ci-dessus. **Conclusion §108 : 0 jonction FL → AHL.**
+
+### 4) Vérification
+
+- Générateur : assertions vertes (générations 1-13, un groupe = un enfant, connexité complète depuis les deux racines) ; insertion atomique en une passe + `py_compile`.
+- Audits Chromium headless (file://, CDP) : **282 personnes, 141 groupes, 280 traits SVG, 0 chevauchement, 0 erreur console, 0 exception** ; modale testée sur Paul Martel (gén. 13, conjointe Anne Jeanne Claude et enfant Pierre affichés, navigation OK) ; recherche « Dupontroncé » = 6 résultats, « Belloy » = 11 résultats.
+
+**Restes ouverts après §108** : bandeaux restants à vérifier fiche par fiche (Gérard Leconte/Claudine Bardin — parents de Jean Jacques Lecompte, Françoise Claude et Simon Gruyer/Anne Goujat idem, Jean Adam Baumann, Nicolas Étienne v.1710 × Debuisson et Jonvot × Jolicorps, Jean Jouron v.1749 (frère probable d'Antoine) et Barbe Renouard, Louis Deforge × Marguerite Nicolas, Claude Poulain × Pingard, Jean Manciaux × Reine Désoudin, Thomas Bourbon × Bretone, Gabriel Liron × Charrière, Henry Didier, Pierre Arnould × Saintjevin) ; Pierre Gendreau (1813) par occurrence ≥ 2 ; Martial Rouffanche (1812) par occurrence ≥ 2 ; bonnes occurrences Catherine Remy / Jean Petit (v.1672) / Françoise Étienne de Bar-le-Duc ; Augustin Gablion (échecs techniques répétés) ; parents réels de Mathias Leibrock (acte Romanswiller 1790) ; acte Malancourt 1839 (Thérèse Blandin) ; et toujours : parents de Michel Fievet (actes Valenciennes 1956 / Lille n°156), père de Jean Rouffanche, père de Marie Jeanne Collin, père de François Antoine Schaeffer AHL (1767). Aucun ajout à l'arbre AHL sans jonction prouvée par actes, personne par personne.

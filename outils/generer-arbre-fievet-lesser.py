@@ -17,7 +17,10 @@ AHL = os.path.join(ROOT, "arbre-genealogique-AHL.html")
 OUT = os.path.join(ROOT, "arbre-fievet-lesser.html")
 
 def doc(n, p, oc=None):
-    u = f"https://gw.geneanet.org/jacquesmarly?lang=fr&n={n}&p={p}&type=tree"
+    u = f"https://gw.geneanet.org/jacquesmarly?lang=fr&n={n}&p={p}"
+    if oc is not None:
+        u += f"&oc={oc}"
+    u += "&type=tree"
     return u
 
 # branche -> couleur du haut de carte
@@ -508,10 +511,10 @@ add("anne-lecomte", 9, "petit", "Anne Lecomte",
 # Gen 5 : parents de Louise Demangin et de Marie Rouffanche
 add("honore-demougin", 5, "malet", "Honoré Pascal Demougin",
     "Trisaïeul maternel (paternel de Louise)",
-    "18/05/1842 Amiens · Époux de Sylvie Dupont roné",
+    "18/05/1842 Amiens · Époux de Sylvie Dupontroncé",
     facts=["Né à l'Hôtel-Dieu d'Amiens (Somme) le 18/05/1842 ; déclaré « son père » à la naissance de sa fille Louise Demangin (1873, Belloy-sur-Somme). L'orthographe fluctue : Demougin (père) / Demangin (fille). Source : arbre jacquesmarly (fiche de Louise Demangin, vérifiée §103)."],
     pdoc=doc("demangin", "louise"))
-add("sylvie-dupont", 5, "malet", "Sylvie Victoire Aglaé Dupont roné",
+add("sylvie-dupont", 5, "malet", "Sylvie Victoire Aglaé Dupontroncé",
     "Trisaïeule maternelle (maternelle de Louise)",
     "11/10/1849 Belloy-sur-Somme · Épouse d'Honoré Pascal Demougin",
     facts=["Née à Belloy-sur-Somme (Somme) ; épouse Honoré Pascal Demougin, mère de Louise Demangin (1873) et Julienne Demangin (1878, d'après la souche). Source : arbre jacquesmarly (fiche de Louise Demangin, vérifiée §103)."],
@@ -1481,6 +1484,58 @@ add("mere-inconnue-vieille", 8, "malet", "Mère inconnue de Marie Anne Louise Vi
     facts=["La fiche affiche « X Lefèvre » comme mère : patronyme connu, prénom non donné — carte d'attente, à remplacer si un acte la nomme. Marie Anne Louise Vieille (baptisée le 27/03/1754 à Molliens-Vidame, fileuse – 18/11/1832 Lachaussée), épouse Jean François Malet ; mère de Charles François et Jean-Claude Malet. Identité reconstruite par la souche à partir du seul baptême trouvé à l'époque, avec des âges divergents selon les actes (52 ans au mariage d'un fils, 79 ans au décès) : prudence maintenue. Source : arbre jacquesmarly (fiche de l'enfant, section Parents, vérifiée §107)."],
     pdoc=doc("vieille","marie+anne+louise"))
 
+# ---------- §108 : Demougin/Dupontroncé (Somme) + générations 13 Baudin/Sorin/Martel ----------
+add("pere-inconnu-demougin", 6, "malet", "Père inconnu d'Honoré Pascal Demougin",
+    "Quadrisaïeul maternel (paternel de Honoré Pascal)",
+    "Enfant naturel (Hôtel-Dieu d'Amiens, 1842)",
+    facts=["Honoré Pascal Demougin est né le 18/05/1842 à l'Hôtel-Dieu d'Amiens, enfant naturel de Marie-Louise Demougin ; il porte aussi le surnom « Adrien Courrier » sur certains actes. Père non nommé dans la souche : carte d'attente (motif « mention », comme les autres inconnus de cet arbre). Honoré Pascal Demougin (18/05/1842 Amiens, domestique puis manouvrier), épouse Eugénie Catel en 1864 puis Sylvie Victoire Aglaé Dupontroncé le 19/01/1871 à Belloy-sur-Somme ; père de Louise Demangin (1873). Source : arbre jacquesmarly (fiche de l'enfant, section Parents, vérifiée §108)."],
+    pdoc=doc("demougin","honore+pascal"))
+add("marie-louise-demougin-1806", 6, "malet", "Marie-Louise Demougin",
+    "Quadrisaïeule maternelle (maternelle de Honoré Pascal)",
+    "vers 1806 Paris – 25/04/1863 Rainecourt (Somme) · Mère d'Honoré Pascal Demougin",
+    facts=["Honoré Pascal Demougin (18/05/1842 Amiens, domestique puis manouvrier), épouse Eugénie Catel en 1864 puis Sylvie Victoire Aglaé Dupontroncé le 19/01/1871 à Belloy-sur-Somme ; père de Louise Demangin (1873). Source : arbre jacquesmarly (fiche de l'enfant, section Parents, vérifiée §108)."],
+    pdoc=doc("demougin","honore+pascal"))
+add("eugene-nicolas-dupontrone", 6, "malet", "Eugène Nicolas Dupontroncé",
+    "Quadrisaïeul maternel (paternel de Sylvie Victoire Aglaé)",
+    "29/06/1827 Belloy-sur-Somme · Époux de Victoire Aglaé Trophine Patte",
+    facts=["Déclarant « son père » à la naissance de sa fille Sylvie en 1849. Le patronyme complet est Dupontroncé : nos cartes le tronquaient en « Dupont roné » (§§102-107) — corrigé §108. Sylvie Victoire Aglaé Dupontroncé (11/10/1849 Belloy-sur-Somme, journalière), épouse Honoré Pascal Demougin le 19/01/1871 à Belloy-sur-Somme ; mère de Louise Demangin (1873) et Julienne Demangin (1878). Source : arbre jacquesmarly (fiche de l'enfant, section Parents, vérifiée §108)."],
+    pdoc=doc("dupontrone","sylvie+victoire+aglae"))
+add("victoire-aglae-patte", 6, "malet", "Victoire Aglaé Trophine Patte",
+    "Quadrisaïeule maternelle (maternelle de Sylvie Victoire Aglaé)",
+    "18/12/1826 Courcelles-sous-Moyencourt – 07/07/1866 Belloy-sur-Somme · Épouse d'Eugène Nicolas Dupontroncé",
+    facts=["Sylvie Victoire Aglaé Dupontroncé (11/10/1849 Belloy-sur-Somme, journalière), épouse Honoré Pascal Demougin le 19/01/1871 à Belloy-sur-Somme ; mère de Louise Demangin (1873) et Julienne Demangin (1878). Source : arbre jacquesmarly (fiche de l'enfant, section Parents, vérifiée §108)."],
+    pdoc=doc("dupontrone","sylvie+victoire+aglae"))
+add("jacob-baudin", 13, "petit", "Jacob Baudin",
+    "Undécaïeul paternel (paternel de Jean)",
+    "Époux de Marie Blaquemin · Dates inconnues (souche)",
+    facts=["Données importées de la publication Heredis de benoitrapenne (GEDCOM rapen, 2015/2016) : rattachements à confirmer sur les actes de Longeville-en-Barrois (§108). Jean Baudin épouse Philipine Sorin le 13/05/1688 à Longeville-en-Barrois (publication Heredis benoitrapenne) ; père de Marguerite Baudin, épouse de Nicolas Gruyer (1721). Source : arbre jacquesmarly (fiche de l'enfant, section Parents, vérifiée §108)."],
+    pdoc=doc("baudin","jean"))
+add("marie-blaquemin", 13, "petit", "Marie Blaquemin",
+    "Undécaïeule paternelle (maternelle de Jean)",
+    "Épouse de Jacob Baudin · Dates inconnues (souche)",
+    facts=["Jean Baudin épouse Philipine Sorin le 13/05/1688 à Longeville-en-Barrois (publication Heredis benoitrapenne) ; père de Marguerite Baudin, épouse de Nicolas Gruyer (1721). Source : arbre jacquesmarly (fiche de l'enfant, section Parents, vérifiée §108)."],
+    pdoc=doc("baudin","jean"))
+add("pierre-sorin", 13, "petit", "Pierre Sorin",
+    "Undécaïeul maternel (paternel de Philipine)",
+    "Époux de Marie Chevallier · Dates inconnues (souche)",
+    facts=["Import GEDCOM benoitrapenne (2015/2016) : aucune date sur la fiche ; le bandeau le donne v.1615-1672, non vérifié fiche par fiche, donc non intégré (§108). Philipine Sorin (13/08/1662 Longeville-en-Barrois), épouse Jean Baudin le 13/05/1688 à Longeville-en-Barrois ; mère de Marguerite Baudin. Source : arbre jacquesmarly (fiche de l'enfant, section Parents, vérifiée §108)."],
+    pdoc=doc("sorin","philipine"))
+add("marie-chevallier", 13, "petit", "Marie Chevallier",
+    "Undécaïeule maternelle (maternelle de Philipine)",
+    "Longeville-en-Barrois · Épouse de Pierre Sorin · Dates inconnues (souche)",
+    facts=["Philipine Sorin (13/08/1662 Longeville-en-Barrois), épouse Jean Baudin le 13/05/1688 à Longeville-en-Barrois ; mère de Marguerite Baudin. Source : arbre jacquesmarly (fiche de l'enfant, section Parents, vérifiée §108)."],
+    pdoc=doc("sorin","philipine"))
+add("paul-martel", 13, "petit", "Paul Martel",
+    "Undécaïeul paternel (paternel de Pierre)",
+    "avant 1615 – 12/09/1696 · Époux d'Anne Jeanne Claude",
+    facts=["Fiche occurrence 2 de Pierre Martel (oc=2), sourcée par des publications Heredis (perchap, ginou18, ninette, dlavocat). La fiche donne Paul décédé à « Combles, 80360, Somme » — lieu suspect (Combles-en-Barrois, Meuse, attendu) : anomalie conservée. À ne pas confondre avec Pierre Martel (v.1635-1725, × Lucie Arnould, fils de Matthias Martel × Barbe Toussaint), homonyme de Combles dont la fiche porte la même date de décès (19/02/1725) : duplication suspecte de la souche, non fusionnée (§108). Le bandeau donne Paul fils d'André Martel (1591-<1646) × Jeanne Hurat (1594-1651) : non vérifié fiche par fiche, non intégré. Pierre Martel (04/12/1641 Combles-en-Barrois – 19/02/1725), épouse Françoise Claude avant 1665 ; père d'Anne Martel (1679). Source : arbre jacquesmarly (fiche de l'enfant, section Parents, vérifiée §108)."],
+    pdoc=doc("martel","pierre",2))
+add("anne-jeanne-claude", 13, "petit", "Anne Jeanne Claude",
+    "Undécaïeule paternelle (maternelle de Pierre)",
+    "avant 1620 – 07/12/1685 · Épouse de Paul Martel",
+    facts=["Pierre Martel (04/12/1641 Combles-en-Barrois – 19/02/1725), épouse Françoise Claude avant 1665 ; père d'Anne Martel (1679). Source : arbre jacquesmarly (fiche de l'enfant, section Parents, vérifiée §108)."],
+    pdoc=doc("martel","pierre",2))
+
 # ---------- Groupes (ordre d'affichage dans chaque rangée) ----------
 # (id groupe, génération, [membres]) ; couple = [père, mère]
 GROUPS = [
@@ -1620,6 +1675,11 @@ GROUPS = [
     ("g7-s107-4", 7, ["francois-blandin", "marie-madeleine-drouet"]),
     ("g7-s107-5", 7, ["jean-arnould-malancourt", "marie-anne-didier"]),
     ("g8-s107-6", 8, ["jean-vieille", "mere-inconnue-vieille"]),
+    ("g6-s108-1", 6, ["pere-inconnu-demougin", "marie-louise-demougin-1806"]),
+    ("g6-s108-2", 6, ["eugene-nicolas-dupontrone", "victoire-aglae-patte"]),
+    ("g13-s108-3", 13, ["jacob-baudin", "marie-blaquemin"]),
+    ("g13-s108-4", 13, ["pierre-sorin", "marie-chevallier"]),
+    ("g13-s108-5", 13, ["paul-martel", "anne-jeanne-claude"]),
 ]
 
 # Parenté : enfant -> [groupe des parents, père, mère]
@@ -1759,6 +1819,11 @@ PAR = {
     "jean-francois-blandin": ["g7-s107-4", "francois-blandin", "marie-madeleine-drouet"],
     "anne-marie-louise-arnould": ["g7-s107-5", "jean-arnould-malancourt", "marie-anne-didier"],
     "marie-anne-vieille": ["g8-s107-6", "jean-vieille", "mere-inconnue-vieille"],
+    "honore-demougin": ["g6-s108-1", "pere-inconnu-demougin", "marie-louise-demougin-1806"],
+    "sylvie-dupont": ["g6-s108-2", "eugene-nicolas-dupontrone", "victoire-aglae-patte"],
+    "jean-baudin": ["g13-s108-3", "jacob-baudin", "marie-blaquemin"],
+    "philipine-sorin": ["g13-s108-4", "pierre-sorin", "marie-chevallier"],
+    "pierre-martel-1641": ["g13-s108-5", "paul-martel", "anne-jeanne-claude"],
 }
 
 byid = {p["id"]: p for p in P}
