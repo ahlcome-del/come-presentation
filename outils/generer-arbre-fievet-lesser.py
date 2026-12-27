@@ -1986,6 +1986,108 @@ add("marie-inconnue-deconte", 13, "petit", "Marie (nom inconnu)",
     facts=["La fiche écrit « Marie XXXF » : prénom Marie, patronyme inconnu. Carte « nom inconnu » sur le modèle des autres inconnus de cet arbre (§114). Gérard Leconte ou Deconte épouse Claudine Bardin le 19/03/1697 à Bar-le-Duc ; père de Jean Jacques Lecompte. Source : arbre jacquesmarly (vérifié fiche par fiche §114)."],
     pdoc=doc("leconte+ou+deconte","gerard"))
 
+# ---------- §115 : génération 7 ratissée — Désoudin, Houllier, Jouron, Pallaudeau/Tarrier, Roby, Terlaud, Viard, Rouffanche, Nougier ----------
+add("nicolas-desoudin-1706", 9, "desoudin", "Nicolas Désoudin",
+    "Ennéaïeul (père de François Désoudin)",
+    "vers 1706 Malancourt – 28/06/1795 Malancourt · Époux de Nicolle Nicolas",
+    facts=["Fiche propre de François Désoudin (24/12/1735, manouvrier/mouillier) : section Parents lue §115. Nicolas (v.1706) est le fils de Nicolas Désoudin (v.1670) × Barbe Blaise, déjà dans l'arbre (§114) — mais leur groupe est lié à Reine Désoudin (contrainte 1 enfant/groupe du générateur) : ce lien n'est pas posé, le fait est consigné ici. François Désoudin (24/12/1735 Malancourt – 28/01/1791), manouvrier puis mouillier, épouse Anne Mélinette le 08/01/1759 à Malancourt ; père de Jean Désoudin (1774) et d'Élisabeth Désoudin (1768, lien non posé : le groupe François × Anne est lié à Jean). Source : arbre jacquesmarly (vérifié fiche par fiche §115)."],
+    pdoc=doc("desoudin","francois"))
+add("nicolle-nicolas-1711", 9, "desoudin", "Nicolle Nicolas",
+    "Ennéaïeule (mère de François Désoudin)",
+    "1711 Malancourt – avant 1773 Malancourt · Épouse de Nicolas Désoudin",
+    facts=["Le bandeau de la fiche de François Désoudin la donne fille de Jean Nicolas (1680–1732) × Marguerite Camus, déjà dans l'arbre (§114) — groupe lié à Louis Nicolas : lien non posé (même contrainte), fait consigné ici. Nicolle Nicolas n'est pas confondue avec Geneviève Nicolas (§114). François Désoudin (24/12/1735 Malancourt – 28/01/1791), manouvrier puis mouillier, épouse Anne Mélinette le 08/01/1759 à Malancourt ; père de Jean Désoudin (1774) et d'Élisabeth Désoudin (1768, lien non posé : le groupe François × Anne est lié à Jean). Source : arbre jacquesmarly (vérifié fiche par fiche §115)."],
+    pdoc=doc("desoudin","francois"))
+add("pierre-houllier", 11, "desoudin", "Pierre Houllier",
+    "Ennéaïeul (père de Louis Houllier)",
+    "Malancourt · Époux de ? (nom inconnu) · Dates inconnues (souche)",
+    facts=["Fiche propre de Louis Houllier (manouvrier) : section Parents lue §115 — Pierre Houllier comme père, mère « ? ? ». Le bandeau qui faisait de Barbe Saintjevin la mère de Louis est trompeur : Barbe Saintjevin est l'épouse de Louis (§114), sa mère reste inconnue. Louis Houllier (v.1680 Malancourt, manouvrier) épouse Barbe Saintjevin ; père de Marguerite Houllier (v.1705). Source : arbre jacquesmarly (vérifié fiche par fiche §115)."],
+    pdoc=doc("houllier","louis"))
+add("mere-inconnue-houllier", 11, "desoudin", "Mère inconnue de Louis Houllier",
+    "Ennéaïeule (mère de Louis Houllier)",
+    "Dates et nom inconnus (souche)",
+    facts=["Carte « nom inconnu » sur le modèle des autres inconnus de cet arbre (§115). Louis Houllier (v.1680 Malancourt, manouvrier) épouse Barbe Saintjevin ; père de Marguerite Houllier (v.1705). Source : arbre jacquesmarly (vérifié fiche par fiche §115)."],
+    pdoc=doc("houllier","louis"))
+add("jacques-jouron-1743", 8, "etienne", "Jacques Jouron",
+    "Hexaïeul (père de Jacques Jouron)",
+    "14/07/1743 Malancourt – avant 1802 Malancourt · Époux de Marie Labbé",
+    facts=["Fiche propre de Jacques Jouron (19/09/1768, ménetrier) : section Parents lue §115. Le bandeau donne Jacques Jouron (v.1715) × Marguerite Regnauld en génération supérieure : non vérifié fiche par fiche, non intégré (§115). Jacques Jouron (19/09/1768 Malancourt – 12/04/1814, ménetrier) épouse Élisabeth Désoudin le 10/10/1802 à Malancourt ; père d'Anne Jouron (1803). Source : arbre jacquesmarly (vérifié fiche par fiche §115)."],
+    pdoc=doc("jouron","jacques"))
+add("marie-labbe", 8, "etienne", "Marie Labbé",
+    "Hexaïeule (mère de Jacques Jouron)",
+    "vers 1740 Malancourt – avant 1787 Malancourt · Épouse de Jacques Jouron",
+    facts=["Le bandeau la donne fille de Nicolas Labbé × Anne Lahausse : non vérifié fiche par fiche, non intégré (§115). Jacques Jouron (19/09/1768 Malancourt – 12/04/1814, ménetrier) épouse Élisabeth Désoudin le 10/10/1802 à Malancourt ; père d'Anne Jouron (1803). Source : arbre jacquesmarly (vérifié fiche par fiche §115)."],
+    pdoc=doc("jouron","jacques"))
+add("etienne-paleaudeau-1769", 8, "jeandrot", "Étienne Paleaudeau",
+    "Hexaïeul (père de Jean Pallaudeau)",
+    "29/11/1769 Empeau (Saint-Médard) – 06/03/1864 Empeau · Époux d'Anthoinette Maumy",
+    facts=["Registres d'état civil de Saint-Médard (AD23) sur la fiche de Jean Pallaudeau. Orthographe Paleaudeau (père) / Pallaudeau (fils) conservée. Geneanet signale sur cette fiche des témoins avant naissance / après décès : anomalies conservées (§115). Jean Pallaudeau (12/08/1808 Saint-Médard – 24/05/1882, maçon puis tailleur de pierre) épouse Marguerite Tarrier (contrat le 14/02/1837 à Aubusson), puis Marguerite Filloux en 1843 ; père de Marie Pallaudeau (1838). Source : arbre jacquesmarly (vérifié fiche par fiche §115)."],
+    pdoc=doc("pallaudeau","jean"))
+add("anthoinette-maumy-1771", 8, "jeandrot", "Anthoinette Maumy",
+    "Hexaïeule (mère de Jean Pallaudeau)",
+    "02/11/1771 Empeau (Saint-Médard) – 23/08/1811 Empeau · Épouse d'Étienne Paleaudeau",
+    facts=["Jean Pallaudeau (12/08/1808 Saint-Médard – 24/05/1882, maçon puis tailleur de pierre) épouse Marguerite Tarrier (contrat le 14/02/1837 à Aubusson), puis Marguerite Filloux en 1843 ; père de Marie Pallaudeau (1838). Source : arbre jacquesmarly (vérifié fiche par fiche §115)."],
+    pdoc=doc("pallaudeau","jean"))
+add("pere-inconnu-tarrier", 8, "jeandrot", "Père inconnu de Marguerite Tarrier",
+    "Hexaïeul (père de Marguerite Tarrier)",
+    "Nom inconnu · Fiche : « ? ? »",
+    facts=["Marguerite Tarrier est notée « Enfant naturel » sur sa fiche propre (contrat de mariage du 14/02/1837, Saint-Médard, AD23) : père « ? ? », seule sa mère Marie Tarrier est nommée. Carte « nom inconnu » sur le modèle des autres inconnus de cet arbre (§115). Marguerite Tarrier (16/03/1810 Plagne, Saint-Médard – 01/07/1840 Empeau), enfant naturel de Marie Tarrier, épouse Jean Pallaudeau (contrat 14/02/1837) ; mère de Marie Pallaudeau (1838) et François Pallaudeau (1840). Source : arbre jacquesmarly (vérifié fiche par fiche §115)."],
+    pdoc=doc("tarrier","marguerite"))
+add("marie-tarrier-1775", 8, "jeandrot", "Marie Tarrier",
+    "Hexaïeule (mère de Marguerite Tarrier)",
+    "vers 1775 · Mère de Marguerite Tarrier (enfant naturel)",
+    facts=["Le bandeau de Marguerite Tarrier donne Marie fille de François Tarrier (v.1746–1796) × Marie Maureau (v.1751–1813) : non vérifié fiche par fiche, non intégré (§116). Marguerite Tarrier (16/03/1810 Plagne, Saint-Médard – 01/07/1840 Empeau), enfant naturel de Marie Tarrier, épouse Jean Pallaudeau (contrat 14/02/1837) ; mère de Marie Pallaudeau (1838) et François Pallaudeau (1840). Source : arbre jacquesmarly (vérifié fiche par fiche §115)."],
+    pdoc=doc("tarrier","marguerite"))
+add("francois-robit", 8, "rouffanche", "François Robit",
+    "Hexaïeul (père de Marguerite Roby)",
+    "Oradour-sur-Glane (Haute-Vienne) · Époux de Marguerite Marlieu · Dates inconnues (souche)",
+    facts=["Fiche propre de Marguerite Roby : section Parents lue §115 ; François Robit y est « le père de la mariée » sur l'acte de mariage du 21/05/1798. Orthographe Robit/Roby/Robi (sur l'acte de naissance de Martial) conservée. Marguerite Roby/Robit (v.1779 Oradour-sur-Glane – 09/08/1844) épouse Léonard Rouffanche le 21/05/1798 à Oradour-sur-Glane ; mère de Martial Rouffanche (1812). Source : arbre jacquesmarly (vérifié fiche par fiche §115)."],
+    pdoc=doc("roby","marguerite"))
+add("marguerite-marlieu", 8, "rouffanche", "Marguerite Marlieu",
+    "Hexaïeule (mère de Marguerite Roby)",
+    "Oradour-sur-Glane – avant 1798 · Épouse de François Robit",
+    facts=["Marguerite Roby/Robit (v.1779 Oradour-sur-Glane – 09/08/1844) épouse Léonard Rouffanche le 21/05/1798 à Oradour-sur-Glane ; mère de Martial Rouffanche (1812). Source : arbre jacquesmarly (vérifié fiche par fiche §115)."],
+    pdoc=doc("roby","marguerite"))
+add("francois-terlaud", 8, "rouffanche", "François Terlaud",
+    "Hexaïeul (père de Françoise Terlaud)",
+    "Saint-Junien (Haute-Vienne) · Époux de Marie Barathaud · Dates inconnues (souche)",
+    facts=["Fiche propre de Françoise Terlaud (07/06/1791 Saint-Junien) : section Parents lue §115. Anomalie à confirmer : sur son acte de mariage (15/09/1807), le même François Terlaud est dit « oncle de l'épouse » — homonymie père/oncle possible dans la souche (§115). Françoise Terlaud (07/06/1791 Saint-Junien – 06/05/1851 Javerdat) épouse Pierre Nougier le 15/09/1807 à Saint-Junien ; mère de Léonard Nougier (v.1817). Source : arbre jacquesmarly (vérifié fiche par fiche §115)."],
+    pdoc=doc("terlaud","francoise"))
+add("marie-barathaud", 8, "rouffanche", "Marie Barathaud",
+    "Hexaïeule (mère de Françoise Terlaud)",
+    "Épouse de François Terlaud · Dates inconnues (souche)",
+    facts=["Françoise Terlaud (07/06/1791 Saint-Junien – 06/05/1851 Javerdat) épouse Pierre Nougier le 15/09/1807 à Saint-Junien ; mère de Léonard Nougier (v.1817). Source : arbre jacquesmarly (vérifié fiche par fiche §115)."],
+    pdoc=doc("terlaud","francoise"))
+add("francois-viard-1730", 8, "desoudin", "François Viard",
+    "Hexaïeul (père de Hélène Viard)",
+    "vers 1730 Malancourt – avant 1797 Malancourt · Époux d'Elisabeth Mathias",
+    facts=["Fiche propre d'Hélène Viard (v.1765 Malancourt) : section Parents lue §115. Dates « possibly 1730 » de la souche conservées telles quelles. Le bandeau donne François fils de Nicolas Viard × Anne Ruet : non vérifié fiche par fiche, non intégré (§115). Hélène Viard (v.1765 Malancourt – v.1830), propriétaire, épouse Nicolas Arnould le 23/03/1797 à Malancourt ; mère de Marie Louise Arnould (1804). Source : arbre jacquesmarly (vérifié fiche par fiche §115)."],
+    pdoc=doc("viard","helene"))
+add("elisabeth-mathias-1730", 8, "desoudin", "Elisabeth Mathias",
+    "Hexaïeule (mère de Hélène Viard)",
+    "vers 1730 Malancourt · Épouse de François Viard",
+    facts=["Elisabeth Mathias (patronyme Mathias) n'est pas confondue avec Mathias Leibrock (§115). Hélène Viard (v.1765 Malancourt – v.1830), propriétaire, épouse Nicolas Arnould le 23/03/1797 à Malancourt ; mère de Marie Louise Arnould (1804). Source : arbre jacquesmarly (vérifié fiche par fiche §115)."],
+    pdoc=doc("viard","helene"))
+add("anthoine-roufanche", 8, "rouffanche", "Anthoine Roufanche",
+    "Hexaïeul (père de Léonard Rouffanche)",
+    "Oradour-sur-Glane – avant 1798 · Époux de Marguerite Grand",
+    facts=["Fiche occurrence 3 de Léonard Rouffanche lue §115 (occurrences 0, 1, 2 = Léonard 1886, Léonard 1878, Léonard v.1840 : homonymes écartés). Orthographe Roufanche (un seul « f ») sur la fiche du père, conservée. Léonard Rouffanche (14/04/1770 Les Grattes, Oradour-sur-Glane – 01/03/1831, sabotier/propriétaire) épouse Marguerite Roby le 21/05/1798 à Oradour-sur-Glane ; père de Martial Rouffanche (1812). Source : arbre jacquesmarly (vérifié fiche par fiche §115)."],
+    pdoc=doc("rouffanche","leonard",3))
+add("marguerite-grand", 8, "rouffanche", "Marguerite Grand",
+    "Hexaïeule (mère de Léonard Rouffanche)",
+    "Épouse d'Anthoine Roufanche · Dates inconnues (souche)",
+    facts=["« Grand » dans l'arbre AHL est l'adjectif/prénom usuel, pas ce patronyme haut-viennois : aucun lien (§115). Léonard Rouffanche (14/04/1770 Les Grattes, Oradour-sur-Glane – 01/03/1831, sabotier/propriétaire) épouse Marguerite Roby le 21/05/1798 à Oradour-sur-Glane ; père de Martial Rouffanche (1812). Source : arbre jacquesmarly (vérifié fiche par fiche §115)."],
+    pdoc=doc("rouffanche","leonard",3))
+add("pierre-nougier-pere", 8, "rouffanche", "Pierre Nougier",
+    "Hexaïeul (père de Pierre Nougier)",
+    "Javerdat (Haute-Vienne) – avant 1807 · Époux de Marie Boyer",
+    facts=["Fiche propre de Pierre Nougier fils (05/05/1786 Javerdat, laboureur) : section Parents lue §115. Homonymie père/fils Pierre Nougier documentée (ids distincts), aucunement fusionnés. Pierre Nougier (05/05/1786 Javerdat – 21/05/1844 Lascaux, laboureur) épouse Françoise Terlaud le 15/09/1807 à Saint-Junien ; père de Léonard Nougier (v.1817). Source : arbre jacquesmarly (vérifié fiche par fiche §115)."],
+    pdoc=doc("nougier","pierre"))
+add("marie-boyer-1743", 8, "rouffanche", "Marie Boyer",
+    "Hexaïeule (mère de Pierre Nougier)",
+    "15/11/1743 Veyrac – 24/01/1794 Lascaux (Javerdat) · Épouse de Pierre Nougier",
+    facts=["Pierre Nougier (05/05/1786 Javerdat – 21/05/1844 Lascaux, laboureur) épouse Françoise Terlaud le 15/09/1807 à Saint-Junien ; père de Léonard Nougier (v.1817). Source : arbre jacquesmarly (vérifié fiche par fiche §115)."],
+    pdoc=doc("nougier","pierre"))
+
 # ---------- Groupes (ordre d'affichage dans chaque rangée) ----------
 # (id groupe, génération, [membres]) ; couple = [père, mère]
 GROUPS = [
@@ -2174,6 +2276,16 @@ GROUPS = [
     ("g11-s114-13", 11, ["jean-louis-liron", "henriette-sommitte"]),
     ("g6-s114-14", 6, ["jean-baptiste-depontrene-1782", "therese-opportune-carbonnier-1779"]),
     ("g13-s114-15", 13, ["jean-deconte", "marie-inconnue-deconte"]),
+    ("g9-s115-1", 9, ["nicolas-desoudin-1706", "nicolle-nicolas-1711"]),
+    ("g11-s115-2", 11, ["pierre-houllier", "mere-inconnue-houllier"]),
+    ("g8-s115-3", 8, ["jacques-jouron-1743", "marie-labbe"]),
+    ("g8-s115-4", 8, ["etienne-paleaudeau-1769", "anthoinette-maumy-1771"]),
+    ("g8-s115-5", 8, ["pere-inconnu-tarrier", "marie-tarrier-1775"]),
+    ("g8-s115-6", 8, ["francois-robit", "marguerite-marlieu"]),
+    ("g8-s115-7", 8, ["francois-terlaud", "marie-barathaud"]),
+    ("g8-s115-8", 8, ["francois-viard-1730", "elisabeth-mathias-1730"]),
+    ("g8-s115-9", 8, ["anthoine-roufanche", "marguerite-grand"]),
+    ("g8-s115-10", 8, ["pierre-nougier-pere", "marie-boyer-1743"]),
 ]
 
 # Parenté : enfant -> [groupe des parents, père, mère]
@@ -2362,6 +2474,16 @@ PAR = {
     "silvain-liron": ["g11-s114-13", "jean-louis-liron", "henriette-sommitte"],
     "josephine-emilie-depontrene": ["g6-s114-14", "jean-baptiste-depontrene-1782", "therese-opportune-carbonnier-1779"],
     "gerard-leconte-deconte": ["g13-s114-15", "jean-deconte", "marie-inconnue-deconte"],
+    "francois-desoudin-1735": ["g9-s115-1", "nicolas-desoudin-1706", "nicolle-nicolas-1711"],
+    "louis-houllier-1680": ["g11-s115-2", "pierre-houllier", "mere-inconnue-houllier"],
+    "jacques-jouron-1768": ["g8-s115-3", "jacques-jouron-1743", "marie-labbe"],
+    "jean-pallaudeau": ["g8-s115-4", "etienne-paleaudeau-1769", "anthoinette-maumy-1771"],
+    "marguerite-tarrier": ["g8-s115-5", "pere-inconnu-tarrier", "marie-tarrier-1775"],
+    "marguerite-roby": ["g8-s115-6", "francois-robit", "marguerite-marlieu"],
+    "francoise-terlaud": ["g8-s115-7", "francois-terlaud", "marie-barathaud"],
+    "helene-viard": ["g8-s115-8", "francois-viard-1730", "elisabeth-mathias-1730"],
+    "leonard-rouffanche-1770": ["g8-s115-9", "anthoine-roufanche", "marguerite-grand"],
+    "pierre-nougier": ["g8-s115-10", "pierre-nougier-pere", "marie-boyer-1743"],
 }
 
 byid = {p["id"]: p for p in P}
