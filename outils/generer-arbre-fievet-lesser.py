@@ -2731,6 +2731,70 @@ add("marie-gendraud-1708", 11, "jeandrot", "Marie Gendraud",
     facts=["Françoise Bonys (04/11/1747 Saint-Julien-Près-Herment) épouse Jacques Pelissier le 05/02/1765 ; mère d'Anne Pelissier (1770). Source : arbre jacquesmarly (vérifié fiche par fiche §121)."],
     pdoc=doc("bonys","francoise"))
 
+# ---------- §122 : parents des couples §117 (maris) — Bacaud, Kualussek, Gandy, Mallet, Prunevielle, Verdier ----------
+add("michel-bacaud-pere", 10, "gandy", "Michel Bacaud",
+    "Octaïeul (père de Michel Bacaud)",
+    "avant 1802 · Époux de Léonarde Lecour · Dates incomplètes (souche)",
+    facts=["Fiche propre de Michel Bacaud (01/11/1764 Aubusson, tapissier puis marchand et débitant de tabacs) : section Parents lue §122. Homonyme de son père (même prénom Michel), non fusionné. Michel Bacaud (01/11/1764 Aubusson) épouse Marie Langlois le 30/10/1786 à Aubusson puis Christine Mauricaud le 12/07/1802 ; père de François Bacaud (23/03/1788). Source : arbre jacquesmarly (vérifié fiche par fiche §122)."],
+    pdoc=doc("bacaud","michel"))
+add("leonarde-lecour", 10, "gandy", "Léonarde Lecour",
+    "Octaïeule (mère de Michel Bacaud)",
+    "avant 1802 · Épouse de Michel Bacaud · Dates incomplètes (souche)",
+    facts=["Michel Bacaud (01/11/1764 Aubusson) épouse Marie Langlois le 30/10/1786 à Aubusson puis Christine Mauricaud le 12/07/1802 ; père de François Bacaud (23/03/1788). Source : arbre jacquesmarly (vérifié fiche par fiche §122)."],
+    pdoc=doc("bacaud","michel"))
+add("georges-kualussek", 10, "gandy", "Georges Kualussek",
+    "Octaïeul (père de François Kualussek)",
+    "Mollvreitz (Bohême) · Époux d'Élisabeth Chorier · Dates inconnues (souche)",
+    facts=["Fiche propre de François Kualussek (probablement prisonnier de guerre autrichien au dépôt d'Aubusson en 1798, tailleur d'habit en 1819) : section Parents lue §122. François Kualussek épouse Anne Marguerite Tanty le 14/02/1798 à Aubusson (26 pluviôse an VI) ; père de Marie Kalousset (24/03/1799). Source : arbre jacquesmarly (vérifié fiche par fiche §122)."],
+    pdoc=doc("kualussek","francois"))
+add("elisabeth-chorier", 10, "gandy", "Élisabeth Chorier",
+    "Octaïeule (mère de François Kualussek)",
+    "Mollvreitz (Bohême) · Épouse de Georges Kualussek · Dates inconnues (souche)",
+    facts=["François Kualussek épouse Anne Marguerite Tanty le 14/02/1798 à Aubusson (26 pluviôse an VI) ; père de Marie Kalousset (24/03/1799). Source : arbre jacquesmarly (vérifié fiche par fiche §122)."],
+    pdoc=doc("kualussek","francois"))
+add("pierre-gandy-pere", 10, "gandy", "Pierre Gandy",
+    "Octaïeul (père de Pierre Gandy)",
+    "Époux d'Anne Fradet · Dates inconnues (souche)",
+    facts=["Fiche propre de Pierre Gandy (06/05/1760 Saint-Pardoux-le-Neuf – 06/06/1815 Aubusson, journalier), occurrence 1 lue §122 (l'occurrence 0 est Pierre Gandy, né le 31/10/1825, son petit-fils) : section Parents. Homonyme de son père (même prénom Pierre), non fusionné. Pierre Gandy (06/05/1760 – 06/06/1815) épouse Jeanne Francillon le 19/01/1790 à Alleyrat puis Marie Anne Crepiat le 29/03/1799 à Felletin ; père de Léger Gandy (1800) de la seconde union. Source : arbre jacquesmarly (vérifié fiche par fiche §122)."],
+    pdoc=doc("gandy","pierre",1))
+add("anne-fradet", 10, "gandy", "Anne Fradet",
+    "Octaïeule (mère de Pierre Gandy)",
+    "Épouse de Pierre Gandy · Dates inconnues (souche)",
+    facts=["Pierre Gandy (06/05/1760 – 06/06/1815) épouse Jeanne Francillon le 19/01/1790 à Alleyrat puis Marie Anne Crepiat le 29/03/1799 à Felletin ; père de Léger Gandy (1800) de la seconde union. Source : arbre jacquesmarly (vérifié fiche par fiche §122)."],
+    pdoc=doc("gandy","pierre",1))
+add("x-mallet-1650", 10, "malet", "X Mallet",
+    "Octaïeul (père de Pierre Mallet)",
+    "vers 1650 · Époux d'une inconnue · Prénom inconnu (source : « X Mallet »)",
+    facts=["Fiche propre de Pierre Mallet (avant 1670 – avant 1720, Lachaussée) : section Parents lue §122 — père porté « X Mallet » (prénom inconnu), frère Guillaume relevé comme témoin au mariage de 1696. Pierre Mallet (avant 1670 – avant 1720) épouse Marie Lefebure le 23/02/1696 à Lachaussée-de-Picquigny (registres AD80) ; père de Claude Mallet (03/03/1699). Source : arbre jacquesmarly (vérifié fiche par fiche §122)."],
+    pdoc=doc("mallet","pierre"))
+add("mere-inconnue-mallet", 10, "malet", "Mère inconnue de Pierre Mallet",
+    "Octaïeule (mère de Pierre Mallet)",
+    "Épouse de X Mallet · Dates inconnues (souche)",
+    facts=["Pierre Mallet (avant 1670 – avant 1720) épouse Marie Lefebure le 23/02/1696 à Lachaussée-de-Picquigny (registres AD80) ; père de Claude Mallet (03/03/1699). Source : arbre jacquesmarly (vérifié fiche par fiche §122)."],
+    cls="mention",
+    pdoc=doc("mallet","pierre"))
+add("x-prunevielle", 10, "jeandrot", "X Prunevielle",
+    "Octaïeul (père de Antoine Prunevielle)",
+    "Époux d'une inconnue · Prénom inconnu (source : « X Prunevielle »)",
+    facts=["Fiche propre d'Antoine Prunevielle (vers 1745 – 14/04/1817 Bosjean, cultivateur) : section Parents lue §122 — père porté « X Prunevielle » (prénom inconnu). Antoine Prunevielle (vers 1745 – 14/04/1817) épouse Marguerite Many avant 1780 puis Magdeleine Tartry vers 1780 (seconde union relevée §122, non intégrée comme couple) ; père de Mathieu Prunevielle (vers 1777) de la première union. Source : arbre jacquesmarly (vérifié fiche par fiche §122)."],
+    pdoc=doc("prunevielle","antoine"))
+add("mere-inconnue-prunevielle", 10, "jeandrot", "Mère inconnue d'Antoine Prunevielle",
+    "Octaïeule (mère de Antoine Prunevielle)",
+    "Épouse de X Prunevielle · Dates inconnues (souche)",
+    facts=["Antoine Prunevielle (vers 1745 – 14/04/1817) épouse Marguerite Many avant 1780 puis Magdeleine Tartry vers 1780 (seconde union relevée §122, non intégrée comme couple) ; père de Mathieu Prunevielle (vers 1777) de la première union. Source : arbre jacquesmarly (vérifié fiche par fiche §122)."],
+    cls="mention",
+    pdoc=doc("prunevielle","antoine"))
+add("guillaume-verdier-1730", 10, "jeandrot", "Guillaume Verdier",
+    "Octaïeul (père de Jean Verdier)",
+    "vers 1730 · Époux d'Anne Roudet",
+    facts=["Fiche propre de Jean Verdier (10/08/1755 Bourg-Lastic – 31/07/1830), occurrence 4 lue §122 (occurrences 0 à 3 : Jean Verdier v.1780 fils de Guillaume, †1817 fils de François, v.1770 fils de Jacque, « Moullon » v.1780 × Bourjon — homonymes écartés) : section Parents. Guillaume et Anne sont aussi parents du Jean Verdier v.1780 (fratrie), lien non posé (contrainte 1 groupe = 1 enfant). Jean Verdier (10/08/1755 Bourg-Lastic – 31/07/1830) épouse Marie Tronche le 14/02/1775 à Bourg-Lastic ; père de Jeanne Verdier (vers 1781). Source : arbre jacquesmarly (vérifié fiche par fiche §122)."],
+    pdoc=doc("verdier","jean",4))
+add("anne-roudet", 10, "jeandrot", "Anne Roudet",
+    "Octaïeule (mère de Jean Verdier)",
+    "Épouse de Guillaume Verdier · Dates inconnues (souche)",
+    facts=["Jean Verdier (10/08/1755 Bourg-Lastic – 31/07/1830) épouse Marie Tronche le 14/02/1775 à Bourg-Lastic ; père de Jeanne Verdier (vers 1781). Source : arbre jacquesmarly (vérifié fiche par fiche §122)."],
+    pdoc=doc("verdier","jean",4))
+
 # ---------- Groupes (ordre d'affichage dans chaque rangée) ----------
 # (id groupe, génération, [membres]) ; couple = [père, mère]
 GROUPS = [
@@ -2992,6 +3056,12 @@ GROUPS = [
     ("g11-s121-9", 11, ["ligier-chassaigne-1680", "mere-inconnue-chassaigne"]),
     ("g11-s121-10", 11, ["michel-pelissier-pere", "halise-viser"]),
     ("g11-s121-11", 11, ["gilbert-boni", "marie-gendraud-1708"]),
+    ("g10-s122-1", 10, ["michel-bacaud-pere", "leonarde-lecour"]),
+    ("g10-s122-2", 10, ["georges-kualussek", "elisabeth-chorier"]),
+    ("g10-s122-3", 10, ["pierre-gandy-pere", "anne-fradet"]),
+    ("g10-s122-4", 10, ["x-mallet-1650", "mere-inconnue-mallet"]),
+    ("g10-s122-5", 10, ["x-prunevielle", "mere-inconnue-prunevielle"]),
+    ("g10-s122-6", 10, ["guillaume-verdier-1730", "anne-roudet"]),
 ]
 
 # Parenté : enfant -> [groupe des parents, père, mère]
@@ -3253,6 +3323,12 @@ PAR = {
     "marie-chassaigne": ["g11-s121-9", "ligier-chassaigne-1680", "mere-inconnue-chassaigne"],
     "jacques-pelissier-1735": ["g11-s121-10", "michel-pelissier-pere", "halise-viser"],
     "francoise-bonys": ["g11-s121-11", "gilbert-boni", "marie-gendraud-1708"],
+    "michel-bacaud-1764": ["g10-s122-1", "michel-bacaud-pere", "leonarde-lecour"],
+    "francois-kualussek": ["g10-s122-2", "georges-kualussek", "elisabeth-chorier"],
+    "pierre-gandy-1760": ["g10-s122-3", "pierre-gandy-pere", "anne-fradet"],
+    "pierre-mallet-avant1670": ["g10-s122-4", "x-mallet-1650", "mere-inconnue-mallet"],
+    "antoine-prunevielle-1745": ["g10-s122-5", "x-prunevielle", "mere-inconnue-prunevielle"],
+    "jean-verdier-1755": ["g10-s122-6", "guillaume-verdier-1730", "anne-roudet"],
 }
 
 byid = {p["id"]: p for p in P}
