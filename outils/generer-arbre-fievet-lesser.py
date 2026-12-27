@@ -2795,6 +2795,49 @@ add("anne-roudet", 10, "jeandrot", "Anne Roudet",
     facts=["Jean Verdier (10/08/1755 Bourg-Lastic – 31/07/1830) épouse Marie Tronche le 14/02/1775 à Bourg-Lastic ; père de Jeanne Verdier (vers 1781). Source : arbre jacquesmarly (vérifié fiche par fiche §122)."],
     pdoc=doc("verdier","jean",4))
 
+# ---------- §123 : parents des épouses §117 — Langlois, Tronche, Tanty, Crepiat ----------
+add("x-langlois", 10, "gandy", "X Langlois",
+    "Octaïeul (père de Marie Langlois)",
+    "Époux d'une inconnue · Prénom inconnu (source : « X Langlois »)",
+    facts=["Fiche propre de Marie Langlois (†avant 1802, épouse Michel Bacaud le 30/10/1786 à Aubusson) : section Parents lue §123 — père porté « X Langlois » (prénom inconnu). Marie Langlois (avant 1802) épouse Michel Bacaud le 30/10/1786 à Aubusson ; mère de François Bacaud (23/03/1788). Source : arbre jacquesmarly (vérifié fiche par fiche §123)."],
+    pdoc=doc("langlois","marie"))
+add("mere-inconnue-langlois", 10, "gandy", "Mère inconnue de Marie Langlois",
+    "Octaïeule (mère de Marie Langlois)",
+    "Épouse de X Langlois · Dates inconnues (souche)",
+    facts=["Marie Langlois (avant 1802) épouse Michel Bacaud le 30/10/1786 à Aubusson ; mère de François Bacaud (23/03/1788). Source : arbre jacquesmarly (vérifié fiche par fiche §123)."],
+    cls="mention",
+    pdoc=doc("langlois","marie"))
+add("antoine-tronche", 10, "jeandrot", "Antoine Tronche",
+    "Octaïeul (père de Marie Tronche)",
+    "vers 1734 – avant le 06/02/1769 Bourg-Lastic (Puy-de-Dôme) · Époux de Marguerite Debail",
+    facts=["Fiche propre de Marie Tronche (vers le 30/10/1757 Bourg-Lastic – 08/04/1816) : section Parents lue §123. Marie Tronche (vers 1757 – 08/04/1816) épouse Jean Verdier le 14/02/1775 à Bourg-Lastic ; mère de Jeanne Verdier (vers 1781). Source : arbre jacquesmarly (vérifié fiche par fiche §123)."],
+    pdoc=doc("tronche","marie"))
+add("marguerite-debail", 10, "jeandrot", "Marguerite Debail",
+    "Octaïeule (mère de Marie Tronche)",
+    "vers 1735 Bourg-Lastic – 21/06/1777 Le Moulin de Chez François, Bourg-Lastic (Puy-de-Dôme) · Épouse d'Antoine Tronche",
+    facts=["Nom porté « Debail (Debal) » sur la fiche : alias Debal conservé. Marie Tronche (vers 1757 – 08/04/1816) épouse Jean Verdier le 14/02/1775 à Bourg-Lastic ; mère de Jeanne Verdier (vers 1781). Source : arbre jacquesmarly (vérifié fiche par fiche §123)."],
+    pdoc=doc("tronche","marie"))
+add("jean-tanty", 10, "gandy", "Jean Tanty",
+    "Octaïeul (père de Anne Marguerite Tanty)",
+    "Époux de Léonarde Lamarche · Dates inconnues (souche)",
+    facts=["Fiche propre d'Anne Marguerite Tanty (vers 1766 Aubusson) : section Parents lue §123. Anne Marguerite Tanty (vers 1766 Aubusson) épouse Gilbert Chambaraud le 18/06/1793 à Aubusson puis François Kualussek le 14/02/1798 ; mère de Marie Kalousset (1799) de la seconde union — identité unique confirmée sur sa fiche, aucun doublon. Source : arbre jacquesmarly (vérifié fiche par fiche §123)."],
+    pdoc=doc("tanty","anne+marguerite"))
+add("leonarde-lamarche", 10, "gandy", "Léonarde Lamarche",
+    "Octaïeule (mère de Anne Marguerite Tanty)",
+    "Épouse de Jean Tanty · Dates inconnues (souche)",
+    facts=["Anne Marguerite Tanty (vers 1766 Aubusson) épouse Gilbert Chambaraud le 18/06/1793 à Aubusson puis François Kualussek le 14/02/1798 ; mère de Marie Kalousset (1799) de la seconde union — identité unique confirmée sur sa fiche, aucun doublon. Source : arbre jacquesmarly (vérifié fiche par fiche §123)."],
+    pdoc=doc("tanty","anne+marguerite"))
+add("rene-crepiat", 10, "gandy", "René Crépiat",
+    "Octaïeul (père de Marie Anne Crepiat)",
+    "vers 1739 – 27/06/1793 Felletin (Creuse) · Époux de Jeanne Bourbon",
+    facts=["Fiche propre de Marie Anne Crepiat (vers 1761 Felletin – 22/12/1840 Aubusson, journalière) : section Parents lue §123. Marie Anne Crepiat (vers 1761 Felletin – 22/12/1840 Aubusson) épouse Pierre Gandy le 29/03/1799 à Felletin ; mère de Léger Gandy (1800). Source : arbre jacquesmarly (vérifié fiche par fiche §123)."],
+    pdoc=doc("crepiat","marie+anne"))
+add("jeanne-bourbon-1752", 10, "gandy", "Jeanne Bourbon",
+    "Octaïeule (mère de Marie Anne Crepiat)",
+    "vers 1752 – 27/04/1802 Marcelleix, Le Mas-d'Artige (Creuse) · Épouse de René Crépiat",
+    facts=["ANOMALIE DE SOURCE : Geneanet signale la mère âgée de 9 ans à la naissance de Marie Anne (v.1752 pour v.1761) — dates approximatives conservées telles quelles, rattachement à confirmer sur les actes de Felletin. Marie Anne Crepiat (vers 1761 Felletin – 22/12/1840 Aubusson) épouse Pierre Gandy le 29/03/1799 à Felletin ; mère de Léger Gandy (1800). Source : arbre jacquesmarly (vérifié fiche par fiche §123)."],
+    pdoc=doc("crepiat","marie+anne"))
+
 # ---------- Groupes (ordre d'affichage dans chaque rangée) ----------
 # (id groupe, génération, [membres]) ; couple = [père, mère]
 GROUPS = [
@@ -3062,6 +3105,10 @@ GROUPS = [
     ("g10-s122-4", 10, ["x-mallet-1650", "mere-inconnue-mallet"]),
     ("g10-s122-5", 10, ["x-prunevielle", "mere-inconnue-prunevielle"]),
     ("g10-s122-6", 10, ["guillaume-verdier-1730", "anne-roudet"]),
+    ("g10-s123-1", 10, ["x-langlois", "mere-inconnue-langlois"]),
+    ("g10-s123-2", 10, ["antoine-tronche", "marguerite-debail"]),
+    ("g10-s123-3", 10, ["jean-tanty", "leonarde-lamarche"]),
+    ("g10-s123-4", 10, ["rene-crepiat", "jeanne-bourbon-1752"]),
 ]
 
 # Parenté : enfant -> [groupe des parents, père, mère]
@@ -3329,6 +3376,10 @@ PAR = {
     "pierre-mallet-avant1670": ["g10-s122-4", "x-mallet-1650", "mere-inconnue-mallet"],
     "antoine-prunevielle-1745": ["g10-s122-5", "x-prunevielle", "mere-inconnue-prunevielle"],
     "jean-verdier-1755": ["g10-s122-6", "guillaume-verdier-1730", "anne-roudet"],
+    "marie-langlois": ["g10-s123-1", "x-langlois", "mere-inconnue-langlois"],
+    "marie-tronche": ["g10-s123-2", "antoine-tronche", "marguerite-debail"],
+    "anne-marguerite-tanty": ["g10-s123-3", "jean-tanty", "leonarde-lamarche"],
+    "marie-anne-crepiat": ["g10-s123-4", "rene-crepiat", "jeanne-bourbon-1752"],
 }
 
 byid = {p["id"]: p for p in P}
