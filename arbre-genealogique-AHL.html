@@ -634,7 +634,7 @@
 <body>
 <header id="siteHeader">
 <h1>Arbre généalogique — Branche paternelle AHL</h1>
-<p class="subtitle">739 personnes · 33 générations · v129</p><p style="font-size:.82rem;margin-top:4px">Lignes des nobles (gén. 25-32) : <span style="color:#7d3c98;font-weight:bold">━ Brabant</span> · <span style="color:#935116;font-weight:bold">━ Souabe/Byzance</span> · <span style="color:#2471a3;font-weight:bold">━ Bourgogne</span> · <span style="color:#b03a2e;font-weight:bold">━ Dreux/Capet</span> · <span style="color:#b9770e;font-weight:bold">━ Glymes</span> · <span style="color:#117a65;font-weight:bold">━ Raulet</span> · <span style="color:#229954;font-weight:bold">━ Juppleu/Bolland</span> · <span style="color:#7d6608;font-weight:bold">━ Herbais</span> · <span style="color:#76448a;font-weight:bold">━ Pamele</span> · <span style="color:#707b7c;font-weight:bold">━ Walhain</span></p>
+<p class="subtitle">739 personnes · 33 générations · v130</p><p style="font-size:.82rem;margin-top:4px">Lignes des nobles (gén. 25-32) : <span style="color:#7d3c98;font-weight:bold">━ Brabant</span> · <span style="color:#935116;font-weight:bold">━ Souabe/Byzance</span> · <span style="color:#2471a3;font-weight:bold">━ Bourgogne</span> · <span style="color:#b03a2e;font-weight:bold">━ Dreux/Capet</span> · <span style="color:#b9770e;font-weight:bold">━ Glymes</span> · <span style="color:#117a65;font-weight:bold">━ Raulet</span> · <span style="color:#229954;font-weight:bold">━ Juppleu/Bolland</span> · <span style="color:#7d6608;font-weight:bold">━ Herbais</span> · <span style="color:#76448a;font-weight:bold">━ Pamele</span> · <span style="color:#707b7c;font-weight:bold">━ Walhain</span></p>
 <div class="legend legend-light" id="legend">
 <span class="legend-item"><span class="swatch swatch-root"></span> ★ Moi</span>
 <span class="legend-item"><span class="swatch swatch-found"></span> Trouvée en ligne</span>
@@ -1973,6 +1973,7 @@
     });
     inv.dataset.total = total;
     contentH = inv.offsetHeight + 38;   // v44 : hauteur contenu approx. (bounds) pour syncViewportHeight
+    window.__ahlPAR = PAR; // v130 : expose PAR au bloc d'outils
     draw(PAR, CX);
   }
 
@@ -2968,6 +2969,643 @@
   window.addEventListener('resize', function () { if (isTreeOnly()) fitToScreen(); else fitAll(); });
   if (document.fonts && document.fonts.ready) document.fonts.ready.then(fitAll);
   fitAll();
+
+  /* ===== v130 : outils annexes (bloc autonome dans l'IIFE principale) =====
+     Mini-carte de repérage, isolement de lignée, visite guidée, carte des lieux,
+     frise historique, exports GEDCOM/CSV/PDF, QR code, liens d'archives dans
+     la fiche personne. Chaque fonction est isolée par safe130() : si l'une
+     échoue, les autres continuent. Accès IIFE : PAR130, BRANCH, BCOL, rel(),
+     stagePos(), bounds(), apply(), tx/ty/scale, minScale, MAX, openPanel. */
+  (function () {
+    var PAR130 = window.__ahlPAR || {};
+    function safe130(nom, fn) { try { fn(); } catch (e) { if (window.console) console.error('[ahl130] ' + nom, e); } }
+    function el130(id) { return document.getElementById(id); }
+    function txt130(node, sel) { var e = node.querySelector(sel); return e ? e.textContent.trim().replace(/\s+/g, ' ') : ''; }
+    function nameOf130(id) { var n = el130(id); return n ? (txt130(n, '.name') || id) : id; }
+    function norm130(t) { return (t || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/œ/g, 'oe').replace(/æ/g, 'ae'); }
+    function esc130(s) { return String(s || '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;'); }
+
+    var PHOTOS130 = {
+      'jacques-1913': {
+        src: 'photos/jacques-ahl-1913-fort-queuleu.jpg',
+        caption: 'Jacques Ahl (1913-1992), matricule n° 11956 du 21.4.44 — camp du Struthof selon sa fiche biographique (puis Dachau, n° 103885).'
+      }
+    };
+    /* branches des générations 1-4 (même repli que le module de recherche) */
+    var EXTRA_BRANCH130 = {
+      'n630': 'ahl', 'n631': 'ahl', 'n632': 'ahl', 'isolde': 'ahl', 'emeline': 'ahl', 'lucile': 'ahl',
+      'jacques': 'ahl', 'veronique': 'ahl', 'jean-paul': 'ahl', 'laure': 'ahl', 'gilbert': 'ahl',
+      'elfriede': 'ahl', 'jacques-1913': 'ahl', 'anne-collin': 'collin', 'robert': 'mohrbach',
+      'lucie': 'untereiner', 'n633': 'eschrich', 'marie-therese': 'eschrich',
+      'christian-legrand': 'eschrich', 'nicole': 'eschrich', 'n634': 'clerc'
+    };
+    function branchOf130(id) {
+      var n = el130(id); if (!n) return '';
+      if (BRANCH[id]) return BRANCH[id];
+      for (var i = 0; i < n.classList.length; i++) { var c = n.classList[i]; if (c.indexOf('br-') === 0) return c.slice(3); }
+      return EXTRA_BRANCH130[id] || '';
+    }
+
+    var children130 = {};
+    Object.keys(PAR130).forEach(function (c) {
+      [PAR130[c][1], PAR130[c][2]].forEach(function (p) { (children130[p] = children130[p] || []).push(c); });
+    });
+
+    /* ---------- vue : centrage ---------- */
+    var viewRaf130 = 0;
+    function clampScale130(z) { return Math.max(minScale || 0.03, Math.min(MAX, z || scale)); }
+    function centerAt130(x, y, z) {
+      var vw = viewport.clientWidth || 800, vh = viewport.clientHeight || 600;
+      var tz = clampScale130(z);
+      tx = vw / 2 - x * tz; ty = vh / 2 - y * tz; scale = tz; apply();
+    }
+    function animateCenter130(x, y, z, done) {
+      if (viewRaf130) cancelAnimationFrame(viewRaf130);
+      var vw = viewport.clientWidth || 800, vh = viewport.clientHeight || 600;
+      var tz = clampScale130(z);
+      var t0 = { tx: tx, ty: ty, s: scale };
+      var t1 = { tx: vw / 2 - x * tz, ty: vh / 2 - y * tz, s: tz };
+      var depart = null, duree = 850;
+      function pas(ts) {
+        if (!depart) depart = ts;
+        var k = Math.min(1, (ts - depart) / duree), e = 1 - Math.pow(1 - k, 3);
+        tx = t0.tx + (t1.tx - t0.tx) * e; ty = t0.ty + (t1.ty - t0.ty) * e; scale = t0.s + (t1.s - t0.s) * e; apply();
+        if (k < 1) viewRaf130 = requestAnimationFrame(pas);
+        else { viewRaf130 = 0; if (done) done(); }
+      }
+      viewRaf130 = requestAnimationFrame(pas);
+    }
+    function centerOnNode130(id, z, anime) {
+      var n = el130(id); if (!n) return false;
+      var p = stagePos(n);
+      var tz = Math.min(z || Math.max(scale, 0.55), 1.05);
+      if (anime) animateCenter130(p.x + p.w / 2, p.y + p.h / 2, tz);
+      else centerAt130(p.x + p.w / 2, p.y + p.h / 2, tz);
+      return true;
+    }
+
+
+    function openPanel130(id) {
+      var n = el130(id); if (!n) return;
+      try { n.dispatchEvent(new MouseEvent('click', { bubbles: true })); } catch (e) {}
+    }
+    function closePanel130() {
+      var b = document.querySelector('#personPanel .pp-close'); if (b) b.click();
+    }
+
+    /* ---------- utilitaires presse-papiers / téléchargement ---------- */
+    function copyText130(t, btn) {
+      function fini() { if (btn) { var o = btn.textContent; btn.textContent = '✓ Copié'; setTimeout(function () { btn.textContent = o; }, 1600); } }
+      function repli() {
+        var ta = document.createElement('textarea'); ta.value = t;
+        ta.style.position = 'fixed'; ta.style.opacity = '0'; document.body.appendChild(ta);
+        ta.select(); try { document.execCommand('copy'); } catch (e) {}
+        document.body.removeChild(ta); fini();
+      }
+      if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(t).then(fini, repli);
+      else repli();
+    }
+    function pageUrl130() { return location.href.split('#')[0].split('?')[0]; }
+    function versionedUrl130() { return pageUrl130() + '?v=130'; }
+    function download130(nom, contenu, type) {
+      var b = new Blob([contenu], { type: type || 'text/plain;charset=utf-8' });
+      var u = URL.createObjectURL(b); var a = document.createElement('a');
+      a.href = u; a.download = nom; document.body.appendChild(a); a.click();
+      setTimeout(function () { URL.revokeObjectURL(u); a.remove(); }, 400);
+    }
+
+    /* ---------- extraction des données des cartes ---------- */
+    function lieuNet130(r) {
+      r = (r || '').split('(')[0];
+      r = r.replace(/,?\s*(sous le nom de|dit)\b.*$/, '');
+      r = r.split(',')[0].split('·')[0].split(';')[0];
+      r = r.replace(/\s+(en|le|la|vers|ca)\s+\d{3,4}.*$/, '');
+      r = r.replace(/^à\s+/, '');
+      return r.replace(/\s+/g, ' ').trim();
+    }
+    function extraireLieu130(seg) {
+      var i = seg.indexOf(' à '); if (i < 0) return '';
+      return lieuNet130(seg.slice(i + 3));
+    }
+    function anneeDans130(s) {
+      var m = (s.match(/\d{3,4}(?!\d)/g) || []);
+      for (var i = 0; i < m.length; i++) { var v = +m[i]; if (v >= 800 && v <= 2026) return m[i]; }
+      return '';
+    }
+    function annees130(det) {
+      var segs = det.split('·');
+      var res = { b: '', d: '', bp: '', dp: '' };
+      var seg0 = segs[0] || '';
+      res.b = anneeDans130(seg0);
+      var ys = (seg0.match(/\d{3,4}(?!\d)/g) || []).filter(function (y) { var v = +y; return v >= 800 && v <= 2026; });
+      if (ys.length >= 2 && /[-–—]/.test(seg0)) res.d = ys[1];
+      if (/^(né|née|bapt)/i.test(seg0.trim())) res.bp = extraireLieu130(seg0);
+      segs.forEach(function (s) {
+        var t = s.trim();
+        if (t.charAt(0) === '†') { if (!res.d) res.d = anneeDans130(t); if (!res.dp) res.dp = extraireLieu130(t); }
+      });
+      return res;
+    }
+    function sexe130(role, det) {
+      var extra = '';
+      (det || '').split('·').forEach(function (s) { var t0 = s.trim(); if (/^(Époux|Épouse|Père|Mère|Fils|Fille|Frère|Sœur|Soeur|Veuf|Veuve)/.test(t0)) extra += ' ' + t0; });
+      var t = norm130(role + ' ' + extra);
+      if (/(epouse|fille|mere|veuve|soeur|tante|niece|cousine)/.test(t)) return 'F';
+      if (/(epoux|fils|pere|veuf|frere|oncle|neveu|cousin)/.test(t)) return 'M';
+      return '';
+    }
+    function personnes130() {
+      var out = [];
+      document.querySelectorAll('#stage .node').forEach(function (n) {
+        var det = txt130(n, '.details');
+        var a = annees130(det);
+        var role = txt130(n, '.role');
+        out.push({
+          id: n.id, name: txt130(n, '.name'), occ: txt130(n, '.occ'),
+          gen: +(n.getAttribute('data-gen') || 0), role: role,
+          details: det, marriage: txt130(n, '.marriage'), fact: txt130(n, '.fact'),
+          branch: branchOf130(n.id), birthYear: a.b, deathYear: a.d,
+          birthPlace: a.bp, deathPlace: a.dp, sex: sexe130(role, det)
+        });
+      });
+      return out;
+    }
+
+    /* ---------- exports GEDCOM / CSV / PDF ---------- */
+    function noteLignes130(texte) {
+      var out = [], s = (texte || '').replace(/\s+/g, ' '), premier = true;
+      if (!s) return out;
+      while (s.length) { out.push((premier ? '1 NOTE ' : '2 CONT ') + s.slice(0, 240)); s = s.slice(240); premier = false; }
+      return out;
+    }
+    function gedcom130() {
+      var pers = personnes130(); var byId = {};
+      pers.forEach(function (p, i) { p._x = '@I' + (i + 1) + '@'; byId[p.id] = p; });
+      var fams = {}, famList = [];
+      function cleFam(a, b) { return [a, b].sort().join('|'); }
+      document.querySelectorAll('#stage .grp.couple').forEach(function (g) {
+        var ns = Array.prototype.slice.call(g.querySelectorAll('.node'));
+        if (ns.length !== 2) return;
+        var a = byId[ns[0].id], b = byId[ns[1].id]; if (!a || !b) return;
+        var husb = (a.sex === 'F' && b.sex !== 'F') ? b : a;
+        var wife = (husb === a) ? b : a;
+        var k = cleFam(husb.id, wife.id); if (fams[k]) return;
+        var f = { id: 'F' + (famList.length + 1), husb: husb, wife: wife, chil: [] };
+        fams[k] = f; famList.push(f);
+      });
+      Object.keys(PAR130).forEach(function (c) {
+        var ch = byId[c]; if (!ch) return;
+        var k = cleFam(PAR130[c][1], PAR130[c][2]); var f = fams[k];
+        if (!f) {
+          if (!byId[PAR130[c][2]] || !byId[PAR130[c][2]]) return;
+          f = { id: 'F' + (famList.length + 1), husb: byId[PAR130[c][2]], wife: byId[PAR130[c][2]], chil: [] };
+          fams[k] = f; famList.push(f);
+        }
+        f.chil.push(ch); ch._fam = f.id;
+      });
+      var L = ['0 HEAD', '1 SOUR ArbreAHL', '2 VERS v130', '1 GEDC', '2 VERS 5.5.1', '2 FORM LINEAGE-LINKED', '1 CHAR UTF-8'];
+      pers.forEach(function (p) {
+        L.push('0 ' + p._x + ' INDI');
+        if (p.name) L.push('1 NAME ' + p.name.replace(/\//g, ' '));
+        if (p.sex) L.push('1 SEX ' + p.sex);
+        if (p.occ) L.push('1 OCCU ' + p.occ);
+        if (p.birthYear) { L.push('1 BIRT'); L.push('2 DATE ' + p.birthYear); if (p.birthPlace) L.push('2 PLAC ' + p.birthPlace); }
+        if (p.deathYear) { L.push('1 DEAT'); L.push('2 DATE ' + p.deathYear); if (p.deathPlace) L.push('2 PLAC ' + p.deathPlace); }
+        if (p._fam) L.push('1 FAMC @' + p._fam + '@');
+        if (p.gen) L.push('1 _GEN ' + p.gen);
+        noteLignes130([p.role, p.details, p.marriage, p.fact].filter(Boolean).join(' | ')).forEach(function (l) { L.push(l); });
+      });
+      famList.forEach(function (f) {
+        L.push('0 @' + f.id + '@ FAM');
+        L.push('1 HUSB ' + f.husb._x); L.push('1 WIFE ' + f.wife._x);
+        f.chil.forEach(function (ch) { L.push('1 CHIL ' + ch._x); });
+      });
+      L.push('0 TRLR');
+      return L.join('\r\n') + '\r\n';
+    }
+    function csvCell130(v) { v = String(v == null ? '' : v); return /[";\n]/.test(v) ? '"' + v.replace(/"/g, '""') + '"' : v; }
+    function csv130() {
+      var lignes = ['\ufeffid;name;gen;branch;sex;birth_year;birth_place;death_year;death_place;occ;role;details'];
+      personnes130().forEach(function (p) {
+        lignes.push([p.id, p.name, p.gen, p.branch, p.sex, p.birthYear, p.birthPlace, p.deathYear, p.deathPlace, p.occ, p.role, p.details].map(csvCell130).join(';'));
+      });
+      return lignes.join('\r\n');
+    }
+    function pdfBranche130() {
+      var sel = el130('filterBranch'); var val = sel ? sel.value : '';
+      var label = (sel && sel.selectedIndex >= 0) ? sel.options[sel.selectedIndex].text.replace(/\s*\(\d+\)\s*$/, '') : '';
+      if (!val) label = 'lignée complète';
+      var pers = personnes130().filter(function (p) { return !val || p.branch === val; });
+      pers.sort(function (a, b) { return a.gen - b.gen || a.name.localeCompare(b.name, 'fr'); });
+      var rows = pers.map(function (p) {
+        var dates = [p.birthYear, p.deathYear].filter(Boolean).join(' – ');
+        var lieux = [p.birthPlace ? '° ' + p.birthPlace : '', p.deathPlace ? '† ' + p.deathPlace : ''].filter(Boolean).join(' · ');
+        return '<tr><td>' + p.gen + '</td><td><b>' + esc130(p.name) + '</b></td><td>' + esc130(dates) + '</td><td>' + esc130(lieux) + '</td><td>' + esc130(p.occ) + '</td></tr>';
+      }).join('');
+      var html = '<!doctype html><html lang="fr"><head><meta charset="utf-8"><title>Arbre AHL — ' + esc130(label) + '</title>'
+        + '<style>body{font-family:Georgia,serif;margin:24px;color:#222}h1{font-size:20px}table{border-collapse:collapse;width:100%;font-size:12px}td,th{border-bottom:1px solid #ccc;padding:4px 6px;text-align:left}@media print{button{display:none}}</style></head><body>'
+        + '<h1>Arbre généalogique AHL — ' + esc130(label) + '</h1>'
+        + '<p>' + pers.length + ' personnes · généré le ' + new Date().toLocaleDateString('fr-FR') + ' depuis ' + esc130(pageUrl130()) + ' (v130)</p>'
+        + '<button onclick="window.print()">Imprimer / enregistrer en PDF</button>'
+        + '<table><thead><tr><th>Gén.</th><th>Nom</th><th>Dates</th><th>Lieux</th><th>Profession / qualité</th></tr></thead><tbody>' + rows + '</tbody></table></body></html>';
+      var w = window.open('', '_blank'); if (!w) return;
+      w.document.open(); w.document.write(html); w.document.close(); w.focus();
+    }
+
+    /* ---------- lieux ---------- */
+    function extraireLieuSeg130(seg) { return extraireLieu130(seg); }
+    function lieux130() {
+      var map = {};
+      function ajouter(lieu, id) {
+        lieu = (lieu || '').trim(); if (lieu.length < 2) return;
+        var cle = norm130(lieu);
+        if (!map[cle]) map[cle] = { nom: lieu, pers: {} };
+        map[cle].pers[id] = true;
+      }
+      document.querySelectorAll('#stage .node').forEach(function (n) {
+        txt130(n, '.details').split('·').forEach(function (seg) {
+          var t = seg.trim(), tn = norm130(t);
+          if (/^(\d|†|°|nee|ne|bapt)/.test(tn)) { var l = extraireLieuSeg130(t); if (l) ajouter(l, n.id); }
+        });
+        var mg = txt130(n, '.marriage');
+        if (mg) { var lm = extraireLieuSeg130(mg); if (lm) ajouter(lm, n.id); }
+      });
+      return Object.keys(map).map(function (k) { return { nom: map[k].nom, ids: Object.keys(map[k].pers) }; })
+        .sort(function (a, b) { return b.ids.length - a.ids.length || a.nom.localeCompare(b.nom, 'fr'); });
+    }
+
+    /* ---------- lignée isolée ---------- */
+    var lineage130 = null, chip130 = null;
+    function calcLineage130(root) {
+      var set = {}; set[root] = true; var pile = [root], c;
+      while (pile.length) { c = pile.pop(); var p = PAR130[c]; if (p) [p[1], p[2]].forEach(function (x) { if (!set[x]) { set[x] = true; pile.push(x); } }); }
+      pile = [root];
+      while (pile.length) { c = pile.pop(); (children130[c] || []).forEach(function (ch) { if (!set[ch]) { set[ch] = true; pile.push(ch); } }); }
+      return set;
+    }
+    function buildChip130() {
+      if (chip130) return chip130;
+      var c = document.createElement('div'); c.id = 'ahl130Chip'; c.className = 'ahl130-chip'; c.hidden = true;
+      var t = document.createElement('span'); t.className = 'ahl130-chip-txt'; c.appendChild(t);
+      var x = document.createElement('button'); x.type = 'button'; x.textContent = '✕ Tout réafficher';
+      x.addEventListener('click', function () { clearLineage130(); });
+      c.appendChild(x); document.body.appendChild(c); chip130 = c; return c;
+    }
+    function cacherChip130() { if (chip130) chip130.hidden = true; }
+    function appliquerLineage130(root) {
+      clearLineage130();
+      var set = calcLineage130(root); var centers = [];
+      document.querySelectorAll('#stage .node').forEach(function (n) {
+        if (set[n.id]) { n.classList.add('ahl130-lin'); centers.push(rel(n).cx); }
+        else n.classList.add('ahl130-dim');
+      });
+      var svg = el130('links');
+      if (svg) Array.prototype.forEach.call(svg.querySelectorAll('path'), function (pa) {
+        var m = (pa.getAttribute('d') || '').match(/^M\s*(-?[\d.]+)/); var garder = false;
+        if (m) { var x = parseFloat(m[1]); for (var i = 0; i < centers.length; i++) { if (Math.abs(centers[i] - x) <= 10) { garder = true; break; } } }
+        pa.style.opacity = garder ? '' : '0.07';
+      });
+      lineage130 = { root: root, set: set };
+      var c = buildChip130();
+      c.querySelector('.ahl130-chip-txt').textContent = 'Lignée de ' + nameOf130(root) + ' — ' + Object.keys(set).length + ' personnes isolées';
+      c.hidden = false;
+    }
+    function majBoutonLineage130() {
+      var b = document.querySelector('.ahl130-lineage-btn'); if (!b) return;
+      var id = b.getAttribute('data-pid');
+      b.textContent = (lineage130 && lineage130.root === id) ? 'Tout réafficher' : 'Isoler la lignée';
+    }
+    function clearLineage130() {
+      document.querySelectorAll('.ahl130-dim,.ahl130-lin').forEach(function (n) { n.classList.remove('ahl130-dim'); n.classList.remove('ahl130-lin'); });
+      var svg = el130('links');
+      if (svg) Array.prototype.forEach.call(svg.querySelectorAll('path'), function (pa) { pa.style.opacity = ''; });
+      lineage130 = null; cacherChip130(); majBoutonLineage130();
+    }
+
+    /* ---------- toast ---------- */
+    var toastEl130 = null;
+    function toast130(txt) {
+      if (!toastEl130) { toastEl130 = document.createElement('div'); toastEl130.id = 'ahl130Toast'; toastEl130.className = 'ahl130-toast'; toastEl130.hidden = true; document.body.appendChild(toastEl130); }
+      toastEl130.textContent = txt; toastEl130.hidden = false;
+    }
+    function cacherToast130() { if (toastEl130) toastEl130.hidden = true; }
+
+    /* ---------- visite guidée (lignée paternelle de Côme, n630) ---------- */
+    var tour130 = null;
+    function arretsTour130() {
+      var arrets = [], cur = 'n630', garde = 0;
+      while (cur && PAR130[cur] && garde++ < 40) { arrets.push({ child: cur, f: PAR130[cur][1], m: PAR130[cur][2] }); cur = PAR130[cur][1]; }
+      return arrets;
+    }
+    function startTour130() {
+      var arrets = arretsTour130(); if (!arrets.length) return;
+      stopTour130(true);
+      var i = 0, btn = el130('ahl130BtnTour');
+      if (btn) btn.textContent = '■ Arrêter la visite';
+      function montrer() {
+        var a = arrets[i], ef = el130(a.f), em = el130(a.m);
+        if (!ef || !em) return;
+        var pf = stagePos(ef), pm = stagePos(em);
+        animateCenter130((pf.x + pf.w / 2 + pm.x + pm.w / 2) / 2, (pf.y + pf.h / 2 + pm.y + pm.h / 2) / 2, Math.max(scale, 0.5));
+        toast130('Gén. ' + (ef.getAttribute('data-gen') || '?') + ' — ' + nameOf130(a.f) + ' × ' + nameOf130(a.m) + ' · parents de ' + nameOf130(a.child));
+      }
+      montrer();
+      var timer = setInterval(function () { i++; if (i >= arrets.length) { stopTour130(false); return; } montrer(); }, 4300);
+      tour130 = { timer: timer };
+    }
+    function stopTour130(muet) {
+      if (tour130) clearInterval(tour130.timer);
+      tour130 = null;
+      var btn = el130('ahl130BtnTour'); if (btn) btn.textContent = '▶ Visite guidée';
+      if (!muet) cacherToast130();
+    }
+
+    /* ---------- frise historique ---------- */
+    var FRISE130 = [
+      { annee: '1793', titre: 'Citoyenneté française pour les mennonites', texte: 'Les mennonites d’Alsace-Moselle, dont la famille Ahl d’Eywiller, obtiennent les droits de citoyens français.', gen: 'gén. 6-7', id: 'jacques-1877' },
+      { annee: '1871', titre: 'Annexion de l’Alsace-Moselle à l’Empire allemand', texte: 'La famille d’Eywiller vit sous l’Empire allemand : école et service militaire allemands.', gen: 'gén. 5', id: 'jacques-1877' },
+      { annee: '1914-1918', titre: 'Première Guerre mondiale', texte: 'Joseph Collin est mobilisé dès août 1914 ; Ernest Jessel, soldat au régiment allemand IR 117, est tué en septembre 1914 ; les anabaptistes sont mobilisés comme les autres.', gen: 'gén. 4-5', id: 'joseph-collin' },
+      { annee: '1918', titre: 'Retour de l’Alsace-Moselle à la France', texte: 'Anne Collin, née en 1915 à Dieffenbach-au-Val alors en Empire allemand, grandit dans une Alsace redevenue française.', gen: 'gén. 4', id: 'anne-collin' },
+      { annee: '1940-1945', titre: 'Annexion de fait, incorporation de force, Résistance', texte: 'Robert Mohrbach est incorporé de force en 1942. Jacques Ahl (1913), boulanger et résistant du groupe Mario, est arrêté en 1944 et déporté — Queuleu, Struthof (n° 11956), Dachau (n° 103885).', gen: 'gén. 4', id: 'jacques-1913' },
+      { annee: '1945', titre: 'Libération', texte: 'Jacques Ahl est libéré de Dachau le 29 avril 1945.', gen: 'gén. 4', id: 'jacques-1913' }
+    ];
+    var friseEl130 = null;
+    function buildFrise130() {
+      if (friseEl130) return friseEl130;
+      var p = document.createElement('aside'); p.id = 'ahl130Frise'; p.setAttribute('aria-label', 'Frise historique');
+      var head = document.createElement('div'); head.className = 'ahl130-frise-head';
+      var t = document.createElement('span'); t.textContent = 'Frise historique'; head.appendChild(t);
+      var x = document.createElement('button'); x.type = 'button'; x.textContent = '×'; x.className = 'ahl130-frise-close'; x.setAttribute('aria-label', 'Fermer la frise');
+      x.addEventListener('click', function () { p.classList.remove('open'); });
+      head.appendChild(x); p.appendChild(head);
+      var intro = document.createElement('p'); intro.className = 'ahl130-frise-intro';
+      intro.textContent = 'Les périodes qui ont marqué la famille — cliquez pour centrer la carte sur la génération concernée.';
+      p.appendChild(intro);
+      FRISE130.forEach(function (ev) {
+        var b = document.createElement('button'); b.type = 'button'; b.className = 'ahl130-frise-ev';
+        var a1 = document.createElement('span'); a1.className = 'ahl130-frise-annee'; a1.textContent = ev.annee;
+        var a2 = document.createElement('span'); a2.className = 'ahl130-frise-titre'; a2.textContent = ev.titre;
+        var a3 = document.createElement('span'); a3.className = 'ahl130-frise-texte'; a3.textContent = ev.texte;
+        var a4 = document.createElement('span'); a4.className = 'ahl130-frise-gen'; a4.textContent = ev.gen + ' · ' + nameOf130(ev.id);
+        b.appendChild(a1); b.appendChild(a2); b.appendChild(a3); b.appendChild(a4);
+        b.addEventListener('click', function () { centerOnNode130(ev.id, null, true); });
+        p.appendChild(b);
+      });
+      document.body.appendChild(p); friseEl130 = p; return p;
+    }
+    function toggleFrise130() { buildFrise130().classList.toggle('open'); }
+
+    /* ---------- modale générique (lieux, QR) ---------- */
+    var modal130 = null, modalBody130 = null, iframeLieux130 = null;
+    function buildModal130() {
+      if (modal130) return modal130;
+      var m = document.createElement('div'); m.id = 'ahl130Modal'; m.className = 'ahl130-modal'; m.hidden = true;
+      var box = document.createElement('div'); box.className = 'ahl130-modal-box';
+      var x = document.createElement('button'); x.type = 'button'; x.className = 'ahl130-modal-close'; x.textContent = '×'; x.setAttribute('aria-label', 'Fermer');
+      x.addEventListener('click', fermerModal130);
+      var body = document.createElement('div'); body.className = 'ahl130-modal-body';
+      box.appendChild(x); box.appendChild(body); m.appendChild(box); document.body.appendChild(m);
+      m.addEventListener('click', function (e) { if (e.target === m) fermerModal130(); });
+      modal130 = m; modalBody130 = body; return m;
+    }
+    function ouvrirModal130(noeud) { var m = buildModal130(); modalBody130.innerHTML = ''; modalBody130.appendChild(noeud); m.hidden = false; }
+    function fermerModal130() { if (modal130) modal130.hidden = true; }
+    function ouvrirQR130() {
+      var d = document.createElement('div'); d.className = 'ahl130-qr';
+      var u = versionedUrl130();
+      var h = document.createElement('h3'); h.textContent = 'QR code de cette page (v130)'; d.appendChild(h);
+      var img = document.createElement('img'); img.alt = 'QR code vers l’arbre AHL v130'; img.width = 240; img.height = 240;
+      img.src = 'https://api.qrserver.com/v1/create-qr-code/?size=240x240&margin=10&data=' + encodeURIComponent(u);
+      d.appendChild(img);
+      var p = document.createElement('p'); p.className = 'ahl130-qr-url'; p.textContent = u; d.appendChild(p);
+      var b = document.createElement('button'); b.type = 'button'; b.className = 'ahl130-btn'; b.textContent = 'Copier le lien';
+      b.addEventListener('click', function () { copyText130(u, b); }); d.appendChild(b);
+      var p2 = document.createElement('p'); p2.className = 'ahl130-qr-note';
+      p2.textContent = 'À scanner : le lien porte le paramètre ?v=130, qui empêche le navigateur de resservir une ancienne version gardée en cache.';
+      d.appendChild(p2);
+      ouvrirModal130(d);
+    }
+    function ouvrirLieux130() {
+      var wrap = document.createElement('div'); wrap.className = 'ahl130-lieux';
+      var h = document.createElement('h3'); h.textContent = 'Carte des lieux de l’arbre'; wrap.appendChild(h);
+      var grid = document.createElement('div'); grid.className = 'ahl130-lieux-grid';
+      var gauche = document.createElement('div');
+      if (!iframeLieux130) {
+        iframeLieux130 = document.createElement('iframe');
+        iframeLieux130.title = 'Carte OpenStreetMap — Alsace-Moselle'; iframeLieux130.loading = 'lazy';
+        iframeLieux130.src = 'https://www.openstreetmap.org/export/embed.html?bbox=5.9%2C47.8%2C8.7%2C49.7&layer=mapnik';
+      }
+      iframeLieux130.className = 'ahl130-lieux-iframe';
+      gauche.appendChild(iframeLieux130);
+      var cap = document.createElement('p'); cap.className = 'ahl130-lieux-cap';
+      cap.textContent = 'La carte montre l’Alsace-Moselle ; la liste recense les lieux de naissance, de mariage et de décès cités dans les fiches.';
+      gauche.appendChild(cap); grid.appendChild(gauche);
+      var droite = document.createElement('div'); droite.className = 'ahl130-lieux-list';
+      var lieux = lieux130();
+      var pIntro = document.createElement('p');
+      pIntro.textContent = lieux.length + ' lieux · cliquez un nom pour centrer la carte sur cette personne.';
+      droite.appendChild(pIntro);
+      lieux.slice(0, 80).forEach(function (l) {
+        var div = document.createElement('div'); div.className = 'ahl130-lieu';
+        var b = document.createElement('b'); b.textContent = l.nom; div.appendChild(b);
+        var s = document.createElement('span'); s.textContent = ' (' + l.ids.length + ')'; div.appendChild(s);
+        var a = document.createElement('a'); a.href = 'https://www.openstreetmap.org/search?query=' + encodeURIComponent(l.nom); a.target = '_blank'; a.rel = 'noopener'; a.textContent = 'carte ↗'; div.appendChild(a);
+        var pers = document.createElement('div'); pers.className = 'ahl130-lieu-pers';
+        l.ids.slice(0, 14).forEach(function (id) {
+          var pb = document.createElement('button'); pb.type = 'button'; pb.textContent = nameOf130(id);
+          pb.addEventListener('click', function () { fermerModal130(); centerOnNode130(id, null, true); setTimeout(function () { openPanel130(id); }, 950); });
+          pers.appendChild(pb);
+        });
+        if (l.ids.length > 14) { var sp = document.createElement('span'); sp.textContent = '… +' + (l.ids.length - 14); pers.appendChild(sp); }
+        div.appendChild(pers); droite.appendChild(div);
+      });
+      grid.appendChild(droite); wrap.appendChild(grid);
+      ouvrirModal130(wrap);
+    }
+
+    /* ---------- mini-carte de repérage ---------- */
+    var minimap130 = { visible: true, off: null, cv: null, ctx: null, wrap: null, W: 280, H: 120 };
+    function initMinimap130() {
+      var bb = bounds(); if (!bb) return;
+      var W = 280;
+      var H = Math.round(W * (bb.y2 - bb.y1) / Math.max(1, bb.x2 - bb.x1));
+      H = Math.max(70, Math.min(170, H));
+      minimap130.W = W; minimap130.H = H;
+      var wrap = document.createElement('div'); wrap.id = 'ahl130Map'; wrap.title = 'Carte de repérage — cliquez ou glissez pour vous déplacer dans l’arbre';
+      var cv = document.createElement('canvas'); cv.width = W; cv.height = H; wrap.appendChild(cv);
+      document.body.appendChild(wrap);
+      minimap130.wrap = wrap; minimap130.cv = cv; minimap130.ctx = cv.getContext('2d');
+      var sx = W / (bb.x2 - bb.x1), sy = H / (bb.y2 - bb.y1);
+      var off = document.createElement('canvas'); off.width = W; off.height = H;
+      var o = off.getContext('2d');
+      o.fillStyle = '#faf7f0'; o.fillRect(0, 0, W, H);
+      document.querySelectorAll('#stage .node').forEach(function (n) {
+        var p = stagePos(n);
+        o.fillStyle = BCOL[branchOf130(n.id)] || '#9a938a';
+        o.beginPath(); o.arc((p.x + p.w / 2 - bb.x1) * sx, (p.y + p.h / 2 - bb.y1) * sy, n.id === 'n630' ? 3 : 1.6, 0, 6.2832); o.fill();
+      });
+      minimap130.off = off;
+      function dessiner() {
+        var c = minimap130.ctx; if (!c || !minimap130.off) return;
+        c.clearRect(0, 0, W, H); c.drawImage(minimap130.off, 0, 0);
+        var vx = -tx / scale, vy = -ty / scale, vw = viewport.clientWidth / scale, vh = viewport.clientHeight / scale;
+        var x1 = (vx - bb.x1) * sx, y1 = (vy - bb.y1) * sy;
+        c.fillStyle = 'rgba(230,126,34,0.10)'; c.fillRect(x1, y1, vw * sx, vh * sy);
+        c.strokeStyle = '#e67e22'; c.lineWidth = 1.6; c.strokeRect(x1, y1, vw * sx, vh * sy);
+      }
+      dessiner();
+      var last = { tx: 1e18, ty: 0, s: 0 };
+      (function boucle() {
+        requestAnimationFrame(boucle);
+        if (!minimap130.visible) return;
+        if (Math.abs(tx - last.tx) > 0.01 || Math.abs(ty - last.ty) > 0.01 || Math.abs(scale - last.s) > 0.00001) { last = { tx: tx, ty: ty, s: scale }; dessiner(); }
+      })();
+      function sauter(e) {
+        var r = cv.getBoundingClientRect();
+        var fx = (e.clientX - r.left) / r.width, fy = (e.clientY - r.top) / r.height;
+        if (viewRaf130) { cancelAnimationFrame(viewRaf130); viewRaf130 = 0; }
+        centerAt130(bb.x1 + fx * (bb.x2 - bb.x1), bb.y1 + fy * (bb.y2 - bb.y1), scale);
+      }
+      cv.addEventListener('pointerdown', function (e) {
+        try { cv.setPointerCapture(e.pointerId); } catch (err) {}
+        sauter(e);
+        function mv(ev) { sauter(ev); }
+        function up() { cv.removeEventListener('pointermove', mv); cv.removeEventListener('pointerup', up); }
+        cv.addEventListener('pointermove', mv); cv.addEventListener('pointerup', up);
+      });
+    }
+    function toggleMinimap130(btn) {
+      minimap130.visible = !minimap130.visible;
+      if (minimap130.wrap) minimap130.wrap.style.display = minimap130.visible ? '' : 'none';
+      if (btn) btn.textContent = minimap130.visible ? 'Masquer la carte de repérage' : 'Afficher la carte de repérage';
+    }
+
+    /* ---------- fiche personne : photo, actions, archives ---------- */
+    function archivesUrls130(node) {
+      var nom = txt130(node, '.name');
+      var principal = nom.split(',')[0].trim();
+      var neeM = nom.match(/née\s+([^\s,]+)/i);
+      var qMatch = principal + (neeM ? ' ' + neeM[1] : '');
+      var mots = principal.split(/\s+/).filter(Boolean);
+      var nomFam = mots.length ? mots[mots.length - 1] : principal;
+      var prenom = mots.slice(0, -1).join(' ') || principal;
+      return [
+        { label: 'INSEE — décès (matchID)', url: 'https://deces.matchid.io/search?q=' + encodeURIComponent(qMatch) },
+        { label: 'Geneanet — recherche', url: 'https://www.geneanet.org/recherche/?nom=' + encodeURIComponent(nomFam) + '&prenom=' + encodeURIComponent(prenom) },
+        { label: 'Wikipédia — recherche', url: 'https://fr.wikipedia.org/w/index.php?search=' + encodeURIComponent(principal) }
+      ];
+    }
+    function injectPanel130() {
+      var aside = el130('personPanel');
+      if (!aside || !aside.classList.contains('open')) return;
+      var ppBody = aside.querySelector('.pp-body');
+      if (!ppBody || ppBody.querySelector('.ahl130-extra')) return;
+      var sel = document.querySelector('#stage .node.panel-selected');
+      if (!sel) return;
+      var id = sel.id;
+      var box = document.createElement('div'); box.className = 'ahl130-extra';
+      var ph = PHOTOS130[id];
+      if (ph) {
+        var h = document.createElement('h4'); h.textContent = 'Photo'; box.appendChild(h);
+        var img = document.createElement('img'); img.className = 'ahl130-photo'; img.src = ph.src; img.alt = 'Photo de ' + nameOf130(id); img.loading = 'lazy';
+        var cap = document.createElement('p'); cap.className = 'ahl130-photo-cap'; cap.textContent = ph.caption;
+        box.appendChild(img); box.appendChild(cap);
+      }
+      var hb = document.createElement('h4'); hb.textContent = 'Actions'; box.appendChild(hb);
+      var row = document.createElement('div'); row.className = 'ahl130-actions';
+      var bCopy = document.createElement('button'); bCopy.type = 'button'; bCopy.textContent = 'Copier le lien direct';
+      bCopy.addEventListener('click', function () { copyText130(pageUrl130() + '#' + id, bCopy); });
+      var bLin = document.createElement('button'); bLin.type = 'button'; bLin.className = 'ahl130-lineage-btn'; bLin.setAttribute('data-pid', id);
+      bLin.textContent = (lineage130 && lineage130.root === id) ? 'Tout réafficher' : 'Isoler la lignée';
+      bLin.addEventListener('click', function () {
+        if (lineage130 && lineage130.root === id) clearLineage130();
+        else appliquerLineage130(id);
+        majBoutonLineage130();
+      });
+      var bCenter = document.createElement('button'); bCenter.type = 'button'; bCenter.textContent = 'Centrer sur la carte';
+      bCenter.addEventListener('click', function () { closePanel130(); centerOnNode130(id, null, true); });
+      row.appendChild(bCopy); row.appendChild(bLin); row.appendChild(bCenter); box.appendChild(row);
+      var ha = document.createElement('h4'); ha.textContent = 'Rechercher cette personne ailleurs'; box.appendChild(ha);
+      var ul = document.createElement('ul'); ul.className = 'ahl130-archives';
+      archivesUrls130(sel).forEach(function (l) {
+        var li = document.createElement('li'); var a = document.createElement('a');
+        a.href = l.url; a.target = '_blank'; a.rel = 'noopener noreferrer'; a.textContent = l.label + ' ↗';
+        li.appendChild(a); ul.appendChild(li);
+      });
+      box.appendChild(ul);
+      ppBody.appendChild(box);
+    }
+
+    /* ---------- barre d’outils ---------- */
+    function mkBtn130(id, label, title, fn) {
+      var b = document.createElement('button'); b.type = 'button'; b.id = id; b.className = 'ahl130-btn'; b.textContent = label; if (title) b.title = title;
+      b.addEventListener('click', fn); return b;
+    }
+    function initToolbar130() {
+      var tb = document.querySelector('.toolbar'); if (!tb) return;
+      var tip = tb.querySelector('.tip');
+      function inserer(node) { if (tip) tb.insertBefore(node, tip); else tb.appendChild(node); }
+      inserer(mkBtn130('ahl130BtnTour', '▶ Visite guidée', 'La lignée de Côme, génération par génération', function () { if (tour130) stopTour130(false); else startTour130(); }));
+      inserer(mkBtn130('ahl130BtnPlaces', 'Carte des lieux', 'Lieux de naissance, mariage et décès de l’arbre', function () { ouvrirLieux130(); }));
+      inserer(mkBtn130('ahl130BtnFrise', 'Frise', 'Les grandes périodes traversées par la famille', function () { toggleFrise130(); }));
+      var wrap = document.createElement('span'); wrap.className = 'ahl130-menu-wrap';
+      var menu = document.createElement('div'); menu.className = 'ahl130-menu'; menu.id = 'ahl130Menu'; menu.hidden = true;
+      var bOutils = mkBtn130('ahl130BtnOutils', 'Outils ▾', 'Exports et partage', function (e) { e.stopPropagation(); menu.hidden = !menu.hidden; });
+      wrap.appendChild(bOutils);
+      function item(label, fn) {
+        var b = document.createElement('button'); b.type = 'button'; b.className = 'ahl130-menu-item'; b.textContent = label;
+        b.addEventListener('click', function () { menu.hidden = true; fn.call(b); });
+        menu.appendChild(b); return b;
+      }
+      item('↓ Export GEDCOM (Heredis, Gramps…)', function () { download130('arbre-AHL-v130.ged', gedcom130(), 'text/plain;charset=utf-8'); });
+      item('↓ Export CSV (tableur)', function () { download130('arbre-AHL-v130.csv', csv130(), 'text/csv;charset=utf-8'); });
+      item('PDF de la branche affichée', function () { pdfBranche130(); });
+      item('↓ Télécharger l’arbre (ce fichier)', function () {
+        var a = document.createElement('a'); a.href = 'arbre-genealogique-AHL.html'; a.download = 'arbre-genealogique-AHL-v130.html';
+        document.body.appendChild(a); a.click(); a.remove();
+      });
+      item('QR code de la page', function () { ouvrirQR130(); });
+      item('Copier le lien de la page (v130)', function () { copyText130(versionedUrl130(), this); });
+      item('Masquer la carte de repérage', function () { toggleMinimap130(this); });
+      wrap.appendChild(menu); inserer(wrap);
+      document.addEventListener('click', function (e) { if (!wrap.contains(e.target)) menu.hidden = true; });
+    }
+
+    /* ---------- divers : Échap global, arrêt visite à la première interaction ---------- */
+    function initDivers130() {
+      document.addEventListener('keydown', function (e) {
+        if (e.key !== 'Escape') return;
+        if (tour130) stopTour130(false);
+        if (modal130 && !modal130.hidden) fermerModal130();
+        if (friseEl130) friseEl130.classList.remove('open');
+      });
+      viewport.addEventListener('pointerdown', function () {
+        if (tour130) stopTour130(false);
+        if (viewRaf130) { cancelAnimationFrame(viewRaf130); viewRaf130 = 0; }
+      }, true);
+      viewport.addEventListener('wheel', function () { if (tour130) stopTour130(false); }, { passive: true });
+    }
+
+    safe130('barre d’outils', initToolbar130);
+    safe130('mini-carte', initMinimap130);
+    safe130('divers', initDivers130);
+    safe130('panneau personne', function () {
+      var essais = 0;
+      (function brancher() {
+        var aside = el130('personPanel');
+        if (!aside) { if (++essais < 100) setTimeout(brancher, 150); return; }
+        var obs = new MutationObserver(function () { injectPanel130(); });
+        obs.observe(aside, { childList: true, subtree: true, attributes: true, attributeFilter: ['class'] });
+        injectPanel130();
+      })();
+    });
+    window.__ahl130 = {
+      gedcom130: gedcom130, csv130: csv130, lieux130: lieux130, personnes130: personnes130,
+      calcLineage130: calcLineage130, appliquerLineage130: appliquerLineage130, clearLineage130: clearLineage130,
+      PHOTOS130: PHOTOS130, startTour130: startTour130, stopTour130: stopTour130
+    };
+  })();
+
 })();
 </script>
 <script>
@@ -3854,5 +4492,68 @@
 
 })();
 </script>
+<style id="ahl130-css">
+/* v130 : outils annexes (mini-carte, lignée, frise, modales, exports) */
+.ahl130-btn{font:inherit;font-size:.82rem;padding:.34rem .65rem;border:1px solid #b8ab93;border-radius:999px;background:#fff8ec;color:#3d3423;cursor:pointer;margin-left:.35rem}
+.ahl130-btn:hover{background:#f3e7cf}
+#ahl130Map{position:fixed;left:12px;bottom:12px;z-index:9000;background:rgba(250,247,240,.95);border:1px solid #b8ab93;border-radius:10px;box-shadow:0 4px 16px rgba(60,45,20,.25);padding:6px;cursor:pointer;touch-action:none}
+#ahl130Map canvas{display:block}
+@media (max-width:700px){#ahl130Map canvas{width:168px;height:auto}}
+.ahl130-menu-wrap{position:relative;display:inline-block;margin-left:.35rem}
+.ahl130-menu-wrap .ahl130-btn{margin-left:0}
+.ahl130-menu{position:absolute;top:calc(100% + 6px);left:0;min-width:290px;background:#fffdf7;border:1px solid #b8ab93;border-radius:12px;box-shadow:0 10px 30px rgba(60,45,20,.3);padding:6px;z-index:12000;display:flex;flex-direction:column;gap:2px}
+.ahl130-menu[hidden]{display:none}
+.ahl130-menu-item{text-align:left;font:inherit;font-size:.85rem;padding:.45rem .6rem;background:transparent;border:0;border-radius:8px;cursor:pointer;color:#3d3423}
+.ahl130-menu-item:hover{background:#f3e7cf}
+.node.ahl130-dim{opacity:.13!important;filter:grayscale(.75)!important}
+.node.ahl130-lin{outline:3px solid #e67e22!important;outline-offset:2px}
+#ahl130Chip{position:fixed;top:70px;left:50%;transform:translateX(-50%);z-index:9500;background:#3d3423;color:#fdf6e9;border-radius:999px;padding:.45rem .8rem;display:flex;gap:.6rem;align-items:center;font-size:.85rem;box-shadow:0 6px 20px rgba(0,0,0,.35);max-width:94vw}
+#ahl130Chip[hidden]{display:none}
+#ahl130Chip button{font:inherit;font-size:.8rem;background:#e67e22;color:#fff;border:0;border-radius:999px;padding:.2rem .55rem;cursor:pointer}
+#ahl130Toast{position:fixed;left:50%;bottom:22px;transform:translateX(-50%);z-index:9500;background:rgba(43,33,24,.93);color:#f7efdd;padding:.6rem 1rem;border-radius:999px;font-size:.9rem;max-width:92vw;text-align:center;box-shadow:0 6px 20px rgba(0,0,0,.35)}
+#ahl130Toast[hidden]{display:none}
+#ahl130Frise{position:fixed;top:0;left:0;height:100dvh;width:min(340px,92vw);background:#fffdf7;border-right:2px solid #d8cfc0;box-shadow:8px 0 28px rgba(0,0,0,.2);z-index:11000;transform:translateX(-105%);transition:transform .25s ease;overflow-y:auto;padding:14px;box-sizing:border-box}
+#ahl130Frise.open{transform:translateX(0)}
+.ahl130-frise-head{display:flex;justify-content:space-between;align-items:center;font-weight:bold;font-size:1.05rem;margin-bottom:6px}
+.ahl130-frise-close{background:transparent;border:0;font-size:1.4rem;cursor:pointer;color:#6b5b3e}
+.ahl130-frise-intro{font-size:.85rem;color:#665f55;margin:.2rem 0 .6rem}
+.ahl130-frise-ev{display:block;width:100%;text-align:left;background:#fff8ec;border:1px solid #e0d3b8;border-radius:10px;padding:.6rem .7rem;margin:.45rem 0;cursor:pointer;font:inherit;color:#3d3423;box-sizing:border-box}
+.ahl130-frise-ev:hover{background:#f3e7cf}
+.ahl130-frise-annee{display:block;font-weight:bold;color:#b5651d}
+.ahl130-frise-titre{display:block;font-weight:bold;margin:.1rem 0}
+.ahl130-frise-texte{display:block;font-size:.85rem}
+.ahl130-frise-gen{display:block;font-size:.75rem;color:#8a7a5c;margin-top:.2rem;font-style:italic}
+.ahl130-modal{position:fixed;inset:0;background:rgba(30,24,16,.55);z-index:12000;display:flex;align-items:center;justify-content:center;padding:14px}
+.ahl130-modal[hidden]{display:none}
+.ahl130-modal-box{position:relative;background:#fffdf7;border-radius:16px;max-width:min(1040px,96vw);width:100%;max-height:92dvh;overflow:auto;padding:18px 20px;box-shadow:0 18px 50px rgba(0,0,0,.4);box-sizing:border-box}
+.ahl130-modal-close{position:absolute;top:8px;right:12px;background:transparent;border:0;font-size:1.6rem;cursor:pointer;color:#6b5b3e;z-index:2}
+.ahl130-lieux-grid{display:grid;grid-template-columns:1.15fr 1fr;gap:16px}
+@media (max-width:760px){.ahl130-lieux-grid{grid-template-columns:1fr}}
+.ahl130-lieux-iframe{width:100%;height:430px;border:1px solid #d8cfc0;border-radius:10px}
+.ahl130-lieux-cap{font-size:.82rem;color:#665f55}
+.ahl130-lieux-list{overflow-y:auto;max-height:500px;padding-right:4px}
+.ahl130-lieu{border-bottom:1px solid #eadfc8;padding:.45rem 0;font-size:.9rem}
+.ahl130-lieu a{margin-left:.45rem;font-size:.8rem}
+.ahl130-lieu-pers{margin-top:.25rem;display:flex;flex-wrap:wrap;gap:.25rem}
+.ahl130-lieu-pers button{font:inherit;font-size:.75rem;background:#f3e7cf;border:1px solid #d8c9a3;border-radius:999px;padding:.15rem .5rem;cursor:pointer;color:#3d3423}
+.ahl130-lieu-pers button:hover{background:#ecd9ae}
+.ahl130-lieu-pers span{font-size:.75rem;color:#8a7a5c;align-self:center}
+.ahl130-qr{text-align:center}
+.ahl130-qr img{border:1px solid #d8cfc0;border-radius:10px}
+.ahl130-qr-url{word-break:break-all;font-size:.85rem}
+.ahl130-qr-note{font-size:.82rem;color:#665f55;max-width:420px;margin:.7rem auto 0}
+.ahl130-extra{border-top:2px solid #e6d9bd;margin-top:12px;padding-top:10px}
+.ahl130-extra h4{margin:.7rem 0 .35rem;font-size:.95rem}
+.ahl130-photo{width:100%;max-width:320px;border:1px solid #d8cfc0;border-radius:10px;display:block}
+.ahl130-photo-cap{font-size:.82rem;color:#665f55}
+.ahl130-actions{display:flex;flex-wrap:wrap;gap:.4rem}
+.ahl130-actions button{font:inherit;font-size:.82rem;padding:.35rem .6rem;border:1px solid #b8ab93;border-radius:999px;background:#fff8ec;color:#3d3423;cursor:pointer}
+.ahl130-actions button:hover{background:#f3e7cf}
+.ahl130-archives{margin:.2rem 0;padding-left:1.1rem}
+.ahl130-archives li{margin:.25rem 0}
+@media print{#ahl130Map,#ahl130Chip,#ahl130Toast,#ahl130Frise,.ahl130-modal,.ahl130-menu-wrap,#ahl130BtnTour,#ahl130BtnPlaces,#ahl130BtnFrise{display:none!important}.ahl130-extra{display:none!important}}
+.toolbar{display:flex;flex-wrap:wrap;align-items:center;row-gap:.4rem}
+</style>
+
 </body>
 </html>
