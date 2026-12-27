@@ -634,7 +634,7 @@
 <body>
 <header id="siteHeader">
 <h1>Arbre généalogique — Branche paternelle AHL</h1>
-<p class="subtitle">739 personnes · 33 générations · v130</p><p style="font-size:.82rem;margin-top:4px">Lignes des nobles (gén. 25-32) : <span style="color:#7d3c98;font-weight:bold">━ Brabant</span> · <span style="color:#935116;font-weight:bold">━ Souabe/Byzance</span> · <span style="color:#2471a3;font-weight:bold">━ Bourgogne</span> · <span style="color:#b03a2e;font-weight:bold">━ Dreux/Capet</span> · <span style="color:#b9770e;font-weight:bold">━ Glymes</span> · <span style="color:#117a65;font-weight:bold">━ Raulet</span> · <span style="color:#229954;font-weight:bold">━ Juppleu/Bolland</span> · <span style="color:#7d6608;font-weight:bold">━ Herbais</span> · <span style="color:#76448a;font-weight:bold">━ Pamele</span> · <span style="color:#707b7c;font-weight:bold">━ Walhain</span></p>
+<p class="subtitle">739 personnes · 33 générations · v131</p><p style="font-size:.82rem;margin-top:4px">Lignes des nobles (gén. 25-32) : <span style="color:#7d3c98;font-weight:bold">━ Brabant</span> · <span style="color:#935116;font-weight:bold">━ Souabe/Byzance</span> · <span style="color:#2471a3;font-weight:bold">━ Bourgogne</span> · <span style="color:#b03a2e;font-weight:bold">━ Dreux/Capet</span> · <span style="color:#b9770e;font-weight:bold">━ Glymes</span> · <span style="color:#117a65;font-weight:bold">━ Raulet</span> · <span style="color:#229954;font-weight:bold">━ Juppleu/Bolland</span> · <span style="color:#7d6608;font-weight:bold">━ Herbais</span> · <span style="color:#76448a;font-weight:bold">━ Pamele</span> · <span style="color:#707b7c;font-weight:bold">━ Walhain</span></p>
 <div class="legend legend-light" id="legend">
 <span class="legend-item"><span class="swatch swatch-root"></span> ★ Moi</span>
 <span class="legend-item"><span class="swatch swatch-found"></span> Trouvée en ligne</span>
@@ -2970,7 +2970,7 @@
   if (document.fonts && document.fonts.ready) document.fonts.ready.then(fitAll);
   fitAll();
 
-  /* ===== v130 : outils annexes (bloc autonome dans l'IIFE principale) =====
+  /* ===== v131 : outils annexes (bloc autonome dans l'IIFE principale) =====
      Mini-carte de repérage, isolement de lignée, visite guidée, carte des lieux,
      frise historique, exports GEDCOM/CSV/PDF, QR code, liens d'archives dans
      la fiche personne. Chaque fonction est isolée par safe130() : si l'une
@@ -3163,7 +3163,7 @@
         }
         f.chil.push(ch); ch._fam = f.id;
       });
-      var L = ['0 HEAD', '1 SOUR ArbreAHL', '2 VERS v130', '1 GEDC', '2 VERS 5.5.1', '2 FORM LINEAGE-LINKED', '1 CHAR UTF-8'];
+      var L = ['0 HEAD', '1 SOUR ArbreAHL', '2 VERS v131', '1 GEDC', '2 VERS 5.5.1', '2 FORM LINEAGE-LINKED', '1 CHAR UTF-8'];
       pers.forEach(function (p) {
         L.push('0 ' + p._x + ' INDI');
         if (p.name) L.push('1 NAME ' + p.name.replace(/\//g, ' '));
@@ -3184,7 +3184,7 @@
       return L.join('\r\n') + '\r\n';
     }
     function csvCell130(v) { v = String(v == null ? '' : v); return /[";\n]/.test(v) ? '"' + v.replace(/"/g, '""') + '"' : v; }
-    function csv130() {
+    function csv131() {
       var lignes = ['\ufeffid;name;gen;branch;sex;birth_year;birth_place;death_year;death_place;occ;role;details'];
       personnes130().forEach(function (p) {
         lignes.push([p.id, p.name, p.gen, p.branch, p.sex, p.birthYear, p.birthPlace, p.deathYear, p.deathPlace, p.occ, p.role, p.details].map(csvCell130).join(';'));
@@ -3205,7 +3205,7 @@
       var html = '<!doctype html><html lang="fr"><head><meta charset="utf-8"><title>Arbre AHL — ' + esc130(label) + '</title>'
         + '<style>body{font-family:Georgia,serif;margin:24px;color:#222}h1{font-size:20px}table{border-collapse:collapse;width:100%;font-size:12px}td,th{border-bottom:1px solid #ccc;padding:4px 6px;text-align:left}@media print{button{display:none}}</style></head><body>'
         + '<h1>Arbre généalogique AHL — ' + esc130(label) + '</h1>'
-        + '<p>' + pers.length + ' personnes · généré le ' + new Date().toLocaleDateString('fr-FR') + ' depuis ' + esc130(pageUrl130()) + ' (v130)</p>'
+        + '<p>' + pers.length + ' personnes · généré le ' + new Date().toLocaleDateString('fr-FR') + ' depuis ' + esc130(pageUrl130()) + ' (v131)</p>'
         + '<button onclick="window.print()">Imprimer / enregistrer en PDF</button>'
         + '<table><thead><tr><th>Gén.</th><th>Nom</th><th>Dates</th><th>Lieux</th><th>Profession / qualité</th></tr></thead><tbody>' + rows + '</tbody></table></body></html>';
       var w = window.open('', '_blank'); if (!w) return;
@@ -3252,25 +3252,142 @@
       c.appendChild(x); document.body.appendChild(c); chip130 = c; return c;
     }
     function cacherChip130() { if (chip130) chip130.hidden = true; }
-    function appliquerLineage130(root) {
-      clearLineage130();
-      var set = calcLineage130(root); var centers = [];
-      document.querySelectorAll('#stage .node').forEach(function (n) {
-        if (set[n.id]) { n.classList.add('ahl130-lin'); centers.push(rel(n).cx); }
-        else n.classList.add('ahl130-dim');
-      });
-      var svg = el130('links');
-      if (svg) Array.prototype.forEach.call(svg.querySelectorAll('path'), function (pa) {
-        var m = (pa.getAttribute('d') || '').match(/^M\s*(-?[\d.]+)/); var garder = false;
-        if (m) { var x = parseFloat(m[1]); for (var i = 0; i < centers.length; i++) { if (Math.abs(centers[i] - x) <= 10) { garder = true; break; } } }
-        pa.style.opacity = garder ? '' : '0.07';
-      });
-      lineage130 = { root: root, set: set };
-      var c = buildChip130();
-      c.querySelector('.ahl130-chip-txt').textContent = 'Lignée de ' + nameOf130(root) + ' — ' + Object.keys(set).length + ' personnes isolées';
-      c.hidden = false;
+    var spouse130 = {};
+    document.querySelectorAll('#stage .grp.couple').forEach(function (g) {
+      var ns = Array.prototype.slice.call(g.querySelectorAll('.node'));
+      if (ns.length === 2) { spouse130[ns[0].id] = ns[1].id; spouse130[ns[1].id] = ns[0].id; }
+    });
+    var DOWNTO130 = { emeline: 'jacques', lucile: 'jacques', laure: 'veronique' };
+    var reappliquer130 = false;
+
+    function parseD130(d) {
+      var pts = [], cx = 0, cy = 0, re = /([MHV])\s*(-?[\d.]+)(?:,(-?[\d.]+))?/g, m;
+      while ((m = re.exec(d || ''))) {
+        if (m[1] === 'M') { cx = parseFloat(m[2]); cy = parseFloat(m[3]); }
+        else if (m[1] === 'H') cx = parseFloat(m[2]);
+        else cy = parseFloat(m[2]);
+        pts.push([cx, cy]);
+      }
+      return pts;
     }
-    function majBoutonLineage130() {
+    /* v131 : liens gardes deduits de la geometrie REELLE du dessin —
+       mar (bord droit du pere -> bord gauche de la mere, a mi-hauteur),
+       anc verticale (centre du couple -> bas de l'enfant), stub vertical
+       enfant -> bus horizontal au niveau busY -> descente verticale au
+       stemX jusqu'a la barre de mariage. On suit les segments tels qu'ils
+       sont traces (path elements eventuellement multi-segments). */
+    function cheminsGarder130(bloodSet, set130) {
+      var G = {};
+      document.querySelectorAll('#stage .node').forEach(function (n) { G[n.id] = rel(n); });
+      var paths = Array.prototype.slice.call(document.querySelectorAll('#links path'));
+      var segs = [];
+      paths.forEach(function (p, pi) {
+        var pts = parseD130(p.getAttribute('d') || '');
+        for (var i = 0; i + 1 < pts.length; i++) segs.push({ x1: pts[i][0], y1: pts[i][1], x2: pts[i + 1][0], y2: pts[i + 1][1], pi: pi });
+      });
+      var keep = {};
+      function proche(a, b) { return Math.abs(a - b) <= 2; }
+      function segTrouve(x1, y1, x2, y2) {
+        for (var i = 0; i < segs.length; i++) { var s = segs[i];
+          if ((proche(s.x1, x1) && proche(s.y1, y1) && proche(s.x2, x2) && proche(s.y2, y2)) ||
+              (proche(s.x1, x2) && proche(s.y1, y2) && proche(s.x2, x1) && proche(s.y2, y1))) return s.pi; }
+        return -1;
+      }
+      function garderMar(f, m) {
+        var F = G[f], M = G[m]; if (!F || !M) return;
+        var by = (F.cy + M.cy) / 2;
+        var pi = segTrouve(F.x + F.w, by, M.x, by); if (pi >= 0) keep[pi] = true;
+      }
+      function garderFamille(c, cibleX) {
+        var C = G[c]; if (!C) return null;
+        var busY = null, piStub = -1, i, s;
+        for (i = 0; i < segs.length; i++) { s = segs[i];
+          if (!proche(s.x1, C.cx) || !proche(s.x2, C.cx)) continue;
+          var autre = null;
+          if (proche(s.y1, C.b)) autre = s.y2; else if (proche(s.y2, C.b)) autre = s.y1;
+          if (autre !== null && autre > C.b + 2 && (busY === null || autre < busY)) { busY = autre; piStub = s.pi; }
+        }
+        if (busY === null) return null;
+        keep[piStub] = true;
+        var disp = segs.filter(function (sg) { return proche(sg.y1, busY) && proche(sg.y2, busY) && Math.abs(sg.y1 - sg.y2) <= 1; });
+        var lo = C.cx, hi = C.cx, progress = true, tours = 0;
+        while (progress && tours++ < 40) {
+          progress = false;
+          if (lo <= Math.min(C.cx, cibleX) + 2 && hi >= Math.max(C.cx, cibleX) - 2) break;
+          disp.forEach(function (sg) {
+            var a = Math.min(sg.x1, sg.x2), b = Math.max(sg.x1, sg.x2);
+            if (b >= lo - 2 && a <= hi + 2 && (a < lo || b > hi)) { lo = Math.min(lo, a); hi = Math.max(hi, b); keep[sg.pi] = true; progress = true; }
+          });
+        }
+        return busY;
+      }
+      function garderVerticale(x, yA, yB) {
+        var lo = Math.min(yA, yB), hi = Math.max(yA, yB);
+        for (var i = 0; i < segs.length; i++) { var s = segs[i];
+          if (!proche(s.x1, x) || !proche(s.x2, x) || Math.abs(s.x1 - s.x2) > 1) continue;
+          var a = Math.min(s.y1, s.y2), b = Math.max(s.y1, s.y2);
+          if (a <= lo + 2 && b >= hi - 2) { keep[s.pi] = true; return true; }
+        }
+        return false;
+      }
+      Object.keys(bloodSet).forEach(function (c) {
+        var pr = PAR130[c];
+        if (pr) {
+          var f = pr[1], m = pr[2], F = G[f], M = G[m], C = G[c];
+          if (!F || !M || !C) return;
+          garderMar(f, m);
+          var by = (F.cy + M.cy) / 2, mx = (F.x + F.w + M.x) / 2;
+          if (Math.abs(C.cx - mx) <= 60) {
+            var pi = segTrouve(mx, by, mx, C.b); if (pi >= 0) keep[pi] = true;
+          } else {
+            var busY = garderFamille(c, mx);
+            if (busY !== null) garderVerticale(mx, by, busY);
+          }
+        } else if (DOWNTO130[c]) {
+          var tgt = G[DOWNTO130[c]];
+          if (tgt) { var by2 = garderFamille(c, tgt.cx); if (by2 !== null) garderVerticale(tgt.cx, tgt.y, by2); }
+        }
+      });
+      document.querySelectorAll('#stage .grp.couple').forEach(function (g) {
+        var ns = Array.prototype.slice.call(g.querySelectorAll('.node'));
+        if (ns.length !== 2) return;
+        if (!set130[ns[0].id] || !set130[ns[1].id]) return;
+        var A = G[ns[0].id], B = G[ns[1].id];
+        var L = A.x <= B.x ? A : B, R = A.x <= B.x ? B : A;
+        var pi = segTrouve(L.x + L.w, (L.cy + R.cy) / 2, R.x, (L.cy + R.cy) / 2);
+        if (pi >= 0) keep[pi] = true;
+      });
+      return { paths: paths, keep: keep };
+    }
+    function appliquerLineage130(root) {
+      reappliquer130 = true;
+      try {
+        clearLineage130();
+        var blood = calcLineage130(root);
+        var set130 = {};
+        Object.keys(blood).forEach(function (k) { set130[k] = true; var s = spouse130[k]; if (s) set130[s] = true; });
+        document.querySelectorAll('#stage .node').forEach(function (n) {
+          if (set130[n.id]) n.classList.add('ahl130-lin'); else n.classList.add('ahl130-dim');
+        });
+        var res = cheminsGarder130(blood, set130);
+        res.paths.forEach(function (p, i) { p.style.opacity = res.keep[i] ? '' : '0.07'; });
+        lineage130 = { root: root, set: blood };
+        var c = buildChip130();
+        c.querySelector('.ahl130-chip-txt').textContent = 'Lignée de ' + nameOf130(root) + ' — ' + Object.keys(set130).length + ' personnes isolées';
+        c.hidden = false;
+      } finally { reappliquer130 = false; }
+    }
+    function reappliquerChemins130() {
+      if (!lineage130 || reappliquer130) return;
+      var blood = lineage130.set, set130 = {};
+      Object.keys(blood).forEach(function (k) { set130[k] = true; var s = spouse130[k]; if (s) set130[s] = true; });
+      reappliquer130 = true;
+      try {
+        var res = cheminsGarder130(blood, set130);
+        res.paths.forEach(function (p, i) { p.style.opacity = res.keep[i] ? '' : '0.07'; });
+      } finally { reappliquer130 = false; }
+    }
+        function majBoutonLineage130() {
       var b = document.querySelector('.ahl130-lineage-btn'); if (!b) return;
       var id = b.getAttribute('data-pid');
       b.textContent = (lineage130 && lineage130.root === id) ? 'Tout réafficher' : 'Isoler la lignée';
@@ -3373,10 +3490,14 @@
     function ouvrirQR130() {
       var d = document.createElement('div'); d.className = 'ahl130-qr';
       var u = versionedUrl130();
-      var h = document.createElement('h3'); h.textContent = 'QR code de cette page (v130)'; d.appendChild(h);
-      var img = document.createElement('img'); img.alt = 'QR code vers l’arbre AHL v130'; img.width = 240; img.height = 240;
+      var h = document.createElement('h3'); h.textContent = 'QR code de cette page (v131)'; d.appendChild(h);
+      var img = document.createElement('img'); img.alt = 'QR code vers l’arbre AHL v131'; img.width = 240; img.height = 240;
       img.src = 'https://api.qrserver.com/v1/create-qr-code/?size=240x240&margin=10&data=' + encodeURIComponent(u);
       d.appendChild(img);
+      var errq = document.createElement('p'); errq.className = 'ahl130-qr-note'; errq.hidden = true;
+      errq.textContent = 'Image du QR indisponible (connexion requise) — le lien ci-dessus reste utilisable.';
+      d.appendChild(errq);
+      img.addEventListener('error', function () { img.style.display = 'none'; errq.hidden = false; });
       var p = document.createElement('p'); p.className = 'ahl130-qr-url'; p.textContent = u; d.appendChild(p);
       var b = document.createElement('button'); b.type = 'button'; b.className = 'ahl130-btn'; b.textContent = 'Copier le lien';
       b.addEventListener('click', function () { copyText130(u, b); }); d.appendChild(b);
@@ -3557,15 +3678,25 @@
         b.addEventListener('click', function () { menu.hidden = true; fn.call(b); });
         menu.appendChild(b); return b;
       }
-      item('↓ Export GEDCOM (Heredis, Gramps…)', function () { download130('arbre-AHL-v130.ged', gedcom130(), 'text/plain;charset=utf-8'); });
-      item('↓ Export CSV (tableur)', function () { download130('arbre-AHL-v130.csv', csv130(), 'text/csv;charset=utf-8'); });
+      item('↓ Export GEDCOM (Heredis, Gramps…)', function () { download130('arbre-AHL-v131.ged', gedcom130(), 'text/plain;charset=utf-8'); });
+      item('↓ Export CSV (tableur)', function () { download130('arbre-AHL-v131.csv', csv131(), 'text/csv;charset=utf-8'); });
       item('PDF de la branche affichée', function () { pdfBranche130(); });
       item('↓ Télécharger l’arbre (ce fichier)', function () {
-        var a = document.createElement('a'); a.href = 'arbre-genealogique-AHL.html'; a.download = 'arbre-genealogique-AHL-v130.html';
-        document.body.appendChild(a); a.click(); a.remove();
+        function repliAncre() {
+          var a = document.createElement('a'); a.href = 'arbre-genealogique-AHL.html'; a.download = 'arbre-genealogique-AHL-v131.html';
+          document.body.appendChild(a); a.click(); setTimeout(function () { a.remove(); }, 500);
+        }
+        if (location.protocol.indexOf('http') === 0) {
+          fetch('arbre-genealogique-AHL.html').then(function (r) { return r.blob(); }).then(function (b) {
+            var u = URL.createObjectURL(b);
+            var a = document.createElement('a'); a.href = u; a.download = 'arbre-genealogique-AHL-v131.html';
+            document.body.appendChild(a); a.click();
+            setTimeout(function () { URL.revokeObjectURL(u); a.remove(); }, 500);
+          }).catch(repliAncre);
+        } else repliAncre();
       });
       item('QR code de la page', function () { ouvrirQR130(); });
-      item('Copier le lien de la page (v130)', function () { copyText130(versionedUrl130(), this); });
+      item('Copier le lien de la page (v131)', function () { copyText130(versionedUrl130(), this); });
       item('Masquer la carte de repérage', function () { toggleMinimap130(this); });
       wrap.appendChild(menu); inserer(wrap);
       document.addEventListener('click', function (e) { if (!wrap.contains(e.target)) menu.hidden = true; });
@@ -3589,6 +3720,15 @@
     safe130('barre d’outils', initToolbar130);
     safe130('mini-carte', initMinimap130);
     safe130('divers', initDivers130);
+    safe130('lignée après redessin', function () {
+      var svg = el130('links'); if (!svg) return;
+      var t = null;
+      var obs = new MutationObserver(function () {
+        if (!lineage130) return;
+        clearTimeout(t); t = setTimeout(reappliquerChemins130, 30);
+      });
+      obs.observe(svg, { childList: true });
+    });
     safe130('panneau personne', function () {
       var essais = 0;
       (function brancher() {
@@ -3600,7 +3740,7 @@
       })();
     });
     window.__ahl130 = {
-      gedcom130: gedcom130, csv130: csv130, lieux130: lieux130, personnes130: personnes130,
+      gedcom130: gedcom130, csv131: csv131, lieux130: lieux130, personnes130: personnes130,
       calcLineage130: calcLineage130, appliquerLineage130: appliquerLineage130, clearLineage130: clearLineage130,
       PHOTOS130: PHOTOS130, startTour130: startTour130, stopTour130: stopTour130
     };
@@ -4501,7 +4641,7 @@
 @media (max-width:700px){#ahl130Map canvas{width:168px;height:auto}}
 .ahl130-menu-wrap{position:relative;display:inline-block;margin-left:.35rem}
 .ahl130-menu-wrap .ahl130-btn{margin-left:0}
-.ahl130-menu{position:absolute;top:calc(100% + 6px);left:0;min-width:290px;background:#fffdf7;border:1px solid #b8ab93;border-radius:12px;box-shadow:0 10px 30px rgba(60,45,20,.3);padding:6px;z-index:12000;display:flex;flex-direction:column;gap:2px}
+.ahl130-menu{position:absolute;top:calc(100% + 6px);right:0;left:auto;min-width:290px;max-width:92vw;background:#fffdf7;border:1px solid #b8ab93;border-radius:12px;box-shadow:0 10px 30px rgba(60,45,20,.3);padding:6px;z-index:12000;display:flex;flex-direction:column;gap:2px}
 .ahl130-menu[hidden]{display:none}
 .ahl130-menu-item{text-align:left;font:inherit;font-size:.85rem;padding:.45rem .6rem;background:transparent;border:0;border-radius:8px;cursor:pointer;color:#3d3423}
 .ahl130-menu-item:hover{background:#f3e7cf}
@@ -4551,6 +4691,7 @@
 .ahl130-actions button:hover{background:#f3e7cf}
 .ahl130-archives{margin:.2rem 0;padding-left:1.1rem}
 .ahl130-archives li{margin:.25rem 0}
+.legend-branches{flex-wrap:wrap;max-width:100%}
 @media print{#ahl130Map,#ahl130Chip,#ahl130Toast,#ahl130Frise,.ahl130-modal,.ahl130-menu-wrap,#ahl130BtnTour,#ahl130BtnPlaces,#ahl130BtnFrise{display:none!important}.ahl130-extra{display:none!important}}
 .toolbar{display:flex;flex-wrap:wrap;align-items:center;row-gap:.4rem}
 </style>
