@@ -4114,3 +4114,14 @@ Deux couples en queues de rangées 9 et 10 (fiches pfeiffer27 lues directement) 
 **Contrôles.** Audit structurel : 0 groupe malformé, 0 erreur console ; géométrie offset : **0 chevauchement** sur 697 noeuds ; SVG : 1375 → 1383 paths (+8 pour 2 enfants) ; capture rangées 9-10 visionnée. Racines après v114 : 310 sur 697 cartes (383 entrées PAR).
 
 **Reste côté AHL.** André Sins ← Nicolas Sins × Catherine (dahlem en échec ×2) ; Nicolas Dintinger ← Mathias (romer en échec ×3, à re-sonder autrement) ; Anna Maria Buchholtzer (pfeiffer27 en échec ×2) ; François Baillot (jeff25260) ; racines gen.10-11 jstm1944 (Jacquemin, Beyer, Collin — parents déjà sondés muets pour Joseph Collin). Fournées courtes, audit + captures à chaque fois.
+
+## §162 — AHL v115 : Baillot et François intégrés, dates complètes (701 pers., 33 gén.)
+
+Deux couples de génération 12 en queue de rangée 12 (arbre jeff25260, fiches propres balayées par `oc` — défaut et oc=1/2 = homonymes 1731/1711/1784 écartés) :
+
+- François Baillot (gen.11, 16/09/1688 Maizières-lès-Metz – 17/08/1749 Talange, maître d'école, oc=3) ← **Jean Baillot 1651 – 12/03/1693 Talange × Anne Huguet 1653 – 17/09/1719 Talange**.
+- Madeleine François (gen.11, 02/03/1682 Talange – 21/03/1744, oc=1 — le défaut est l'homonyme 1841) ← **Jacques François 1654 – 09/04/1704 Talange × Marguerite Beausillon 1650 Talange – 09/09/1707 Talange**.
+
+**Contrôles.** Audit structurel : 0 groupe malformé, 0 erreur console ; géométrie offset : **0 chevauchement** sur 701 noeuds ; SVG : 1383 → 1391 paths (+8 pour 2 enfants) ; capture queue de rangée 12 visionnée (Muller → Baillot → François). Racines après v115 : 308 sur 701 cartes (385 entrées PAR).
+
+**Session AHL du 27/12 (v111→v115, §158-§162) : 673 → 701 personnes (+28 cartes, +15 liens PAR dont 1 lien seul Forfert), audits verts à chaque batch, aucun chevauchement, lisibilité préservée (queues de rangées, pas de 229).** Reste côté AHL : André Sins (dahlem inaccessible ×3), Nicolas Dintinger (romer inaccessible ×3), Anna Maria Buchholtzer (pfeiffer27 en échec ×2), Jean Michel Ulrich (fiche pf1969 sans bloc Parents), puis les ~300 autres racines gen.1-11 à sonder fiche par fiche. Côté Fievet-Lesser : §158 jeandrot en réserve (fetches faits, insertion en attente de reprise).
