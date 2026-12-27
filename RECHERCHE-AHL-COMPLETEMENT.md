@@ -3529,3 +3529,33 @@ Croisement Python avec l'AHL v110 : « Gérard » = 4 occurrences, toutes pour l
 - Audits Chromium headless (file://, CDP) : **318 personnes, 159 groupes, 316 traits SVG, 0 chevauchement, 0 erreur console, 0 exception** ; modale testée sur Louis Deforge (v.1700) (gén. 9, conjointe Marie Gérard et fils Louis affichés, navigation OK) ; recherche « Deforge » = 6 résultats, « Malancourt » = 53 résultats.
 
 **Restes ouverts après §111** : bandeaux de génération supérieure restants (Jean Deforge × Marguerite Didier ; Jean Gérard × Jeanne Millet ; parents de Marguerite Nicolas (1736) ; Jacques Manciaux × Reine Désoudin et parents propres de Marguerite Arnould (1727) ; parents de Thomas Bourbon et de Gabriel Liron (Silvain ?) ; parents de Henry Didier (Jacques Didier ?) et de Marie Françoise Bracquemart ; Pierre Arnould ← Nicolas Arnould × Marguerite Saintjevin et Marie Jeanne Jouron ← Jean Médard Jouron ; parents de François Étienne (1680) et de Nicolas Jonvot ; parents de Léonard Rouffanche (1770)) ; parents de Gérard Leconte (fiche illisible ×3 — retenter par `oc`) ; Pierre Gendreau (1813) par occurrence ≥ 2 ; bonnes occurrences Catherine Remy / Jean Petit (v.1672) / Françoise Étienne de Bar-le-Duc ; Augustin Gablion (échecs techniques répétés) ; parents réels de Mathias Leibrock (acte Romanswiller 1790) ; acte Malancourt 1839 (Thérèse Blandin) ; et toujours : parents de Michel Fievet (actes Valenciennes 1956 / Lille n°156), père de Jean Rouffanche, père de Marie Jeanne Collin, père de François Antoine Schaeffer AHL (1767). Aucun ajout à l'arbre AHL sans jonction prouvée par actes, personne par personne.
+
+## §112 — RATISSAGE DE MASSE AHL × Fievet/Lesser : 673 × 318 personnes, 0 ancêtre commun prouvé, aucun ajout à l'AHL (27/12/2026)
+
+**Consigne du 27/12/2026** : retour à l'arbre AHL, ratissage de masse contre l'arbre Fievet/Lesser, loin et large, toutes dates ; **ajouter à l'AHL uniquement si un ancêtre commun est trouvé**.
+
+### 1) Méthode du ratissage (§112)
+
+- Extraction des deux corpus complets : **673 cartes AHL** (`arbre-genealogique-AHL.html` v110) × **318 personnes FL** (liste `P` du générateur, §§102-111).
+- Patronymes : 159 FL × 233 AHL, intersection exacte = **8 patronymes** (collin, gerard, gerber, klein, meyer, richard, schaeffer, schmitt). 72 paires candidat notées (prénom commun, proximité de dates dans les textes, jetons rares partagés — lieux).
+- Balayage des variantes orthographiques (ratio ≥ 0,78) et balayage corpus complet dans les deux sens (patronymes FL dans les textes AHL et inversement) — « loin et large, peu importe la date ».
+
+### 2) Verdicts, patronyme par patronyme (§112)
+
+- **collin** (FL 6 × AHL 9) : deux souches disjointes et géographiquement séparées. FL = **Bar-le-Duc uniquement** (Jean v.1660 × Françoise de Paradis ; Pierre 1693 ; André 1734 ; Jean Baptiste 1769 × Marie Anne Seroux ; Marie Anne 1796 ; Marie Jeanne 1817). AHL = **Dieffenbach-au-Val / Neubois uniquement** (Nicolas ca1685 × Marie Madeleine Beyer ; Nicolas 1720 × Marguerite Klein ; Mathias 1750 × Marie Anne Colling ; Mathieu 1799 ; Jean Baptiste 1839 × Sophie Lentz ; Laurent 1864 ; Joseph 1890 ; Anne 1915 × Jacques Ahl). Le candidat fort du scoring (Jean Baptiste Collin des deux côtés) est un **homonyme** : 1769 Bar-le-Duc / 1770s tisserand ≠ 1839 Dieffenbach. Sources distinctes (jacquesmarly vs jstm1944). **Aucune personne commune.**
+- **klein** : FL Anne Élisabeth Klein (v.1740 **Keskastel**, × Augustin Gablion) ≠ AHL Anne Barbe Klein (1690–1761 **Maisonsgoutte**, × Jean Michel Ulrich), Elisabeth Klein (1664–1744 × Jean Untereiner), Marie Marguerite Klein-Collin (1722–1773), Marguerite Ahl née Klein. Souche distincte déjà notée §103, confirmée par les dates et lieux : **aucune identité**.
+- **schmitt** : FL Élisabeth Schmitt (v.1730 **Keskastel**, × Jean Feuerstolz) ≠ AHL Vincent Schmitt (v.1660 **Gros Rederching** × Marie Gérard) → Jean Jacques (1676–1726) → Anne Marie (1701–1763 Veckersviller). Variante **Schmidt** AHL (Hirschland) également distincte. **Aucune filiation prouvée.**
+- **meyer** : FL Françoise Meyer (†<1778, **Bettring** Moselle, × Léonard Leser) ≠ AHL Marie Meyer (ca1663 Blienschwiller), Catherine Meyer–Zimmermann (v.1690), Catherine Meyer–Kehrer (v.1772). **Souches distinctes.**
+- **gerber** : FL Anna Margaretha Gerber (1681–1749 **Strasbourg**, × Johann Georg Menninger) ≠ AHL Anna Maria Gerber (1791–1864 **Dieffenbach**, Val de Villé) — un siècle d'écart.
+- **richard** : FL Anne Richard (1733 Seigneulles – 1814 Rosnes, Meuse) ≠ AHL Anne Christine Richard (v.1641–1725, × Leyenberger).
+- **schaeffer** : FL Louise Schaeffer (1868 Cosswiller, fille de Georges **Schaefer**) ≠ AHL Crescence Schaeffer (1798–1860 × Wendling) et François Antoine Schaeffer (1767, père toujours inconnu côté AHL).
+- **gerard** : clos §111 (AHL : Marie Schmitt née Gérard, Alsace ; FL : Marie Gérard de Malancourt — homonymes).
+
+### 3) Variantes et corpus (§112) — que des faux amis
+
+- Variantes proches : bolla ~ **bolland** AHL = noblesse belge XIVᵉ (Gesves, fille de Guillaume de Bolland 1326–1386) ≠ Bolla de Bettring ; schaefer ~ schaeffer, schmitt ~ schmidt, toussine ~ toussaint, mercier ~ meier, collin ~ colling, francher ~ france : toutes déjà écartées ou sans personne commune.
+- Tokens corpus : les occurrences croisées restantes sont des **prénoms** (Nicolas, Claude, Étienne, François, Louis, Martin…), des mots communs (« petit-fils », La Petite Pierre), une mention « Petit Colas » AHL (Lydie Petit Colas, épouse de Jacob Toussaint ca1580, Alsace — sans lien avec les Petit de Bar-le-Duc v.1672), les homonymies déjà documentées (Arnould en prénom médiéval, Raulet de Jodoigne, Lydie Vieille, Robert Mertz en source), ou les renvois croisés d'identification déjà portés sur les cartes FL.
+
+### 4) Conclusion (§112)
+
+**0 ancêtre commun prouvé entre l'arbre AHL (673 personnes) et l'arbre Fievet/Lesser (318 personnes), tous patronymes et toutes dates confondus.** Conformément à la consigne, **l'arbre AHL n'est pas modifié** (diff nul) ; l'arbre FL non plus (régénération identique à l'import, 345 038 caractères). Prochaine étape possible sur ce front : ratisser la souche `jacquesmarly` par les patronymes AHL pour les cases « parent inconnu » restantes côté FL (Michel Fievet, Jean Rouffanche, Marie Jeanne Collin, Pierre Gendreau 1813, Gérard Leconte) — aucune jonction ne sera déclarée sans preuve par actes, personne par personne.
