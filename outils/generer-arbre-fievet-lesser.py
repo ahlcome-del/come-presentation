@@ -933,6 +933,218 @@ add("demuth-honnert", 12, "lesser", "Demuth Honnert",
     facts=["Épouse de Jacques Bolla, mère de Catherine Bolla (1665). Source : arbre jacquesmarly (fiche de Catherine Bolla, vérifiée §103)."],
     pdoc=doc("bolla", "catherine"), cls="found")
 
+# ---------- §104 : génération supplémentaire vérifiée fiche par fiche ----------
+add("michel-koelle", 9, "ettel", "Michel Koellé",
+    "Heptaïeul paternel (paternel de George)",
+    "vers 1730 · Époux de Salomé Karcher",
+    facts=["Fiche minimale de la souche (dates « vers 1730 » seulement, sans lieu) : George est journalier sur l'acte de naissance de sa fille Catherine (1807), tonnelier sur son acte de décès (Weiterswiller, maison n°34). Source : arbre jacquesmarly (fiche de l'enfant, section Parents, vérifiée §104)."],
+    pdoc=doc("koelle","george"), cls="found")
+add("salome-karcher", 9, "ettel", "Salomé Karcher",
+    "Heptaïeule paternelle (maternelle de George)",
+    "vers 1730 · Épouse de Michel Koellé",
+    facts=["Fiche minimale de la souche (dates « vers 1730 » seulement, sans lieu) : George est journalier sur l'acte de naissance de sa fille Catherine (1807), tonnelier sur son acte de décès (Weiterswiller, maison n°34). Source : arbre jacquesmarly (fiche de l'enfant, section Parents, vérifiée §104)."],
+    pdoc=doc("koelle","george"), cls="found")
+add("jean-philippe-flach", 9, "ettel", "Jean Philippe Flach",
+    "Heptaïeul paternel (paternel de Anne Marguerite)",
+    "vers 1730 – avant 1826 · Époux d'Anne Marie Haehnel",
+    facts=["Fiche minimale de la souche (dates « vers 1730 » seulement) ; un Philippe Jacques Haehnel (v.1796) est témoin au décès d'Anne Marguerite en 1826. Source : arbre jacquesmarly (fiche de l'enfant, section Parents, vérifiée §104)."],
+    pdoc=doc("flach","anne+marguerite"), cls="found")
+add("anne-marie-haehnel", 9, "ettel", "Anne Marie Haehnel",
+    "Heptaïeule paternelle (maternelle de Anne Marguerite)",
+    "vers 1730 · Épouse de Jean Philippe Flach",
+    facts=["Fiche minimale de la souche (dates « vers 1730 » seulement) ; un Philippe Jacques Haehnel (v.1796) est témoin au décès d'Anne Marguerite en 1826. Source : arbre jacquesmarly (fiche de l'enfant, section Parents, vérifiée §104)."],
+    pdoc=doc("flach","anne+marguerite"), cls="found")
+add("antoine-huttin", 9, "hutin", "Antoine Huttin",
+    "Heptaïeul paternel (paternel de Claude Jean)",
+    "25/04/1740 Broussey-en-Blois – 14/12/1791 Naives-en-Blois · Époux de Marguerite Grosdidier",
+    facts=["Présent comme témoin au décès de son père François Huttin en 1791. Claude Jean (bonnetier en 1789, boucher sur son acte de décès) épouse Jeanne Barbe Bouchon le 21/04/1789 à Naives-en-Blois. Source : arbre jacquesmarly (fiche de l'enfant, section Parents, vérifiée §104)."],
+    pdoc=doc("hutin","claude+jean"))
+add("marguerite-grosdidier", 9, "hutin", "Marguerite Grosdidier",
+    "Heptaïeule paternelle (maternelle de Claude Jean)",
+    "20/07/1738 Naives – 07/10/1777 Naives-en-Blois · Épouse d'Antoine Huttin",
+    facts=["Un Antoine Grosdidier, « cousin issu de germain » de Claude Jean, est témoin de son mariage en 1789. Claude Jean (bonnetier en 1789, boucher sur son acte de décès) épouse Jeanne Barbe Bouchon le 21/04/1789 à Naives-en-Blois. Source : arbre jacquesmarly (fiche de l'enfant, section Parents, vérifiée §104)."],
+    pdoc=doc("hutin","claude+jean"))
+add("claude-bouchon-1725", 9, "hutin", "Claude Bouchon",
+    "Heptaïeul paternel (paternel de Jeanne Barbe)",
+    "10/12/1725 Naives-en-Blois – 24/05/1799 Naives-en-Blois · Époux de Françoise Jannot",
+    facts=["Claude Jean Hutin est « manoeuvre sur acte de décès de son beau-père » en 1799. Jeanne Barbe et Claude Jean Hutin sont confirmés le 30/04/1780 à Void, neuf ans avant leur mariage — fratrie d'église paroissiale documentée. Source : arbre jacquesmarly (fiche de l'enfant, section Parents, vérifiée §104)."],
+    pdoc=doc("bouchon","jeanne+barbe"))
+add("francoise-jannot", 9, "hutin", "Françoise Jannot",
+    "Heptaïeule paternelle (maternelle de Jeanne Barbe)",
+    "vers 1730 Naives-en-Blois – 07/06/1802 Naives-en-Blois · Épouse de Claude Bouchon",
+    facts=["Jeanne Barbe et Claude Jean Hutin sont confirmés le 30/04/1780 à Void, neuf ans avant leur mariage — fratrie d'église paroissiale documentée. Source : arbre jacquesmarly (fiche de l'enfant, section Parents, vérifiée §104)."],
+    pdoc=doc("bouchon","jeanne+barbe"))
+add("jean-guyon", 9, "hutin", "Jean Guyon",
+    "Heptaïeul paternel (paternel de Jean Pierre)",
+    "vers 1739 – 02/03/1794 Racrange · Époux de Christine Veis",
+    facts=["Orthographe Guyon (père) / Guion (fils) ; Jean Pierre, menuisier à Bar-le-Duc, épouse Jeanne Thérèse Mini le 24/11/1805 à Bar-sur-Ornain. Source : arbre jacquesmarly (fiche de l'enfant, section Parents, vérifiée §104)."],
+    pdoc=doc("guion","jean+pierre"))
+add("christine-veis", 9, "hutin", "Christine Veis",
+    "Heptaïeule paternelle (maternelle de Jean Pierre)",
+    "vers 1746 Bermering – 03/11/1788 Racrange · Épouse de Jean Guyon",
+    facts=["Orthographe Guyon (père) / Guion (fils) ; Jean Pierre, menuisier à Bar-le-Duc, épouse Jeanne Thérèse Mini le 24/11/1805 à Bar-sur-Ornain. Source : arbre jacquesmarly (fiche de l'enfant, section Parents, vérifiée §104)."],
+    pdoc=doc("guion","jean+pierre"))
+add("louis-miny", 9, "hutin", "Louis Miny",
+    "Heptaïeul paternel (paternel de Jeanne Thérèse)",
+    "vers 1750 · Époux de Marie Jeanne Desjardin",
+    facts=["Son nom s'écrit aussi Mini ; son fils Antoine Miny (v.1783) est « frère de l'épouse » au mariage de 1805. Jeanne Thérèse est baptisée le 11/07/1773 à Neufchâteau (paroisse Saint-Christophe), parrain son oncle Vincent Maggi ; son acte de mariage la dit née à Mouzon (Meuse) — divergence relevée par la souche, à trancher sur les actes. Source : arbre jacquesmarly (fiche de l'enfant, section Parents, vérifiée §104)."],
+    pdoc=doc("mini","jeanne+therese"), cls="found")
+add("marie-jeanne-desjardin", 9, "hutin", "Marie Jeanne Desjardin",
+    "Heptaïeule paternelle (maternelle de Jeanne Thérèse)",
+    "Épouse de Louis Miny · Dates inconnues",
+    facts=["La marraine de Jeanne Thérèse en 1773 est sa grand-mère Jeanne Thérèse Maurice — côté maternel ou paternel non précisé par la souche. Jeanne Thérèse est baptisée le 11/07/1773 à Neufchâteau (paroisse Saint-Christophe), parrain son oncle Vincent Maggi ; son acte de mariage la dit née à Mouzon (Meuse) — divergence relevée par la souche, à trancher sur les actes. Source : arbre jacquesmarly (fiche de l'enfant, section Parents, vérifiée §104)."],
+    pdoc=doc("mini","jeanne+therese"), cls="found")
+add("hiacinte-garaudel", 9, "petit", "Hiacinte Garaudel",
+    "Heptaïeul paternel (paternel de Claude)",
+    "23/01/1733 Bar-le-Duc · Époux de Catherine Maginot",
+    facts=["Un Hyacinthe Garaudel (v.1770), frère de Claude, est témoin de son mariage de 1797. Claude Garaudel, cordier à Bar-le-Duc, épouse en 1ères noces Marguerite Bardot le 11/08/1789 (homonyme distincte de Marguerite Bardot 1777 de Rosnes, épouse de Claude Radouant : âges incompatibles), puis Marie Catherine Maxe en 1797. Source : arbre jacquesmarly (fiche de l'enfant, section Parents, vérifiée §104)."],
+    pdoc=doc("garaudel","claude"))
+add("catherine-maginot", 9, "petit", "Catherine Maginot",
+    "Heptaïeule paternelle (maternelle de Claude)",
+    "27/09/1732 Bar-le-Duc · Épouse d'Hiacinte Garaudel",
+    facts=["Son frère Claude Maginot est parrain de Claude Garaudel en 1761 et « oncle de l'époux » en 1789. Claude Garaudel, cordier à Bar-le-Duc, épouse en 1ères noces Marguerite Bardot le 11/08/1789 (homonyme distincte de Marguerite Bardot 1777 de Rosnes, épouse de Claude Radouant : âges incompatibles), puis Marie Catherine Maxe en 1797. Source : arbre jacquesmarly (fiche de l'enfant, section Parents, vérifiée §104)."],
+    pdoc=doc("garaudel","claude"))
+add("pierre-guery-1753", 9, "guery", "Pierre Guéry",
+    "Heptaïeul maternel (paternel de Pierre Martin)",
+    "06/06/1753 Combles-en-Barrois – 30/12/1809 Combles-en-Barrois · Époux de Catherine Hodot",
+    facts=["« Père de l'époux » au mariage de Pierre Martin en 1806 ; veuf, il décède presque un an après sa femme. Pierre Martin Guéry, bûcheron puis voiturier, épouse Marie Anne Michaux le 07/01/1806 à Combles-en-Barrois ; la famille Guéry de Combles est celle des émouleurs (François, puis Jules à Rosnes). Source : arbre jacquesmarly (fiche de l'enfant, section Parents, vérifiée §104)."],
+    pdoc=doc("guery","pierre+martin"))
+add("catherine-hodot", 9, "guery", "Catherine Hodot",
+    "Heptaïeule maternelle (maternelle de Pierre Martin)",
+    "25/11/1753 Combles-en-Barrois – 26/12/1813 Combles-en-Barrois · Épouse de Pierre Guéry",
+    facts=["Son fils Pierre Martin déclare son décès en 1813, « fils de la défunte, 32 ans ». Pierre Martin Guéry, bûcheron puis voiturier, épouse Marie Anne Michaux le 07/01/1806 à Combles-en-Barrois ; la famille Guéry de Combles est celle des émouleurs (François, puis Jules à Rosnes). Source : arbre jacquesmarly (fiche de l'enfant, section Parents, vérifiée §104)."],
+    pdoc=doc("guery","pierre+martin"))
+add("francois-michaux", 9, "guery", "François Michaux",
+    "Heptaïeul maternel (paternel de Marie Anne)",
+    "07/05/1737 Combles-en-Barrois – 10/08/1819 Combles-en-Barrois · Époux de Thérèse Derosne",
+    facts=["Témoin au mariage de sa fille Marie Anne en 1806, avec ses fils Antoine (v.1775) et Nicolas Antoine (1771). Marie Anne, baptisée le 30/11/1777 à Combles-en-Barrois, épouse Pierre Martin Guéry en 1806 ; plusieurs Michaux sont cousins témoins au mariage de François Guéry en 1840. Source : arbre jacquesmarly (fiche de l'enfant, section Parents, vérifiée §104)."],
+    pdoc=doc("michaux","marie+anne"))
+add("therese-derosne", 9, "guery", "Thérèse Derosne",
+    "Heptaïeule maternelle (maternelle de Marie Anne)",
+    "18/04/1742 Combles-en-Barrois – 09/09/1818 Combles-en-Barrois · Épouse de François Michaux",
+    facts=["Sa sœur Marie Derone/Derose est marraine de Marie Anne en 1777. Marie Anne, baptisée le 30/11/1777 à Combles-en-Barrois, épouse Pierre Martin Guéry en 1806 ; plusieurs Michaux sont cousins témoins au mariage de François Guéry en 1840. Source : arbre jacquesmarly (fiche de l'enfant, section Parents, vérifiée §104)."],
+    pdoc=doc("michaux","marie+anne"))
+add("francois-raulet-1734", 9, "raulet", "François Raulet",
+    "Heptaïeul maternel (paternel de Jean)",
+    "28/08/1734 Courouvre – avant 1798 · Époux de Marie Revigny",
+    facts=["Ses frères Nicolas (v.1749) et Joseph (v.1748) sont « oncles » au mariage de Jean en 1798. Raulet de Longchamps-sur-Aire (manoeuvres), à distinguer des Raulet nobles de l'arbre AHL (ligne Glymes, gen. 26) : aucune identité établie. Jean Raulet épouse Jeanne Dauxin le 18/02/1798. Source : arbre jacquesmarly (fiche de l'enfant, section Parents, vérifiée §104)."],
+    pdoc=doc("raulet","jean"))
+add("marie-revigny", 9, "raulet", "Marie Revigny",
+    "Heptaïeule maternelle (maternelle de Jean)",
+    "24/01/1734 Longchamps-sur-Aire – 31/01/1808 Longchamps-sur-Aire · Épouse de François Raulet",
+    facts=["Son fils Jean déclare son décès en 1808, « fils à la défunte ». Raulet de Longchamps-sur-Aire (manoeuvres), à distinguer des Raulet nobles de l'arbre AHL (ligne Glymes, gen. 26) : aucune identité établie. Jean Raulet épouse Jeanne Dauxin le 18/02/1798. Source : arbre jacquesmarly (fiche de l'enfant, section Parents, vérifiée §104)."],
+    pdoc=doc("raulet","jean"))
+add("nicolas-dauxin-1729", 9, "raulet", "Nicolas Dauxin",
+    "Heptaïeul maternel (paternel de Jeanne)",
+    "01/10/1729 Courouvre – 06/02/1800 Longchamps-sur-Aire · Époux de Lucie Janvier",
+    facts=["Témoin au décès de son gendre... : il assiste au mariage de sa fille Jeanne en 1798 ; un Nicolas Dauxin (1755), frère de Jeanne, est aussi témoin. Jeanne Dauxin, baptisée le 04/03/1771 (son acte de mariage dit « 15 mars 1770 » — écart d'un an relevé par la souche), épouse Jean Raulet en 1798. Source : arbre jacquesmarly (fiche de l'enfant, section Parents, vérifiée §104)."],
+    pdoc=doc("dauxin","jeanne"))
+add("lucie-janvier", 9, "raulet", "Lucie Janvier",
+    "Heptaïeule maternelle (maternelle de Jeanne)",
+    "16/01/1728 Issoncourt – 23/03/1785 Longchamps-sur-Aire · Épouse de Nicolas Dauxin",
+    facts=["Jeanne Dauxin, baptisée le 04/03/1771 (son acte de mariage dit « 15 mars 1770 » — écart d'un an relevé par la souche), épouse Jean Raulet en 1798. Source : arbre jacquesmarly (fiche de l'enfant, section Parents, vérifiée §104)."],
+    pdoc=doc("dauxin","jeanne"))
+add("jean-feuerstolz", 9, "lesser", "Jean Feuerstolz",
+    "Heptaïeul paternel (paternel de Pierre)",
+    "vers 1730 · Époux d'Élisabeth Schmitt",
+    facts=["Fiche minimale de la souche (dates « vers 1730 » seulement) ; Pierre Feuerstolz, journalier à Keskastel, est père d'Anne Marie (1802). Schmitt de Keskastel, souche distincte des Schmitt (Schmidt) de Hirschland de l'arbre AHL : aucune identité établie. Source : arbre jacquesmarly (fiche de l'enfant, section Parents, vérifiée §104)."],
+    pdoc=doc("feuerstolz","pierre"), cls="found")
+add("elisabeth-schmitt", 9, "lesser", "Élisabeth Schmitt",
+    "Heptaïeule paternelle (maternelle de Pierre)",
+    "vers 1730 – avant 1818 · Épouse de Jean Feuerstolz",
+    facts=["Fiche minimale de la souche (dates « vers 1730 » seulement) ; Pierre Feuerstolz, journalier à Keskastel, est père d'Anne Marie (1802). Schmitt de Keskastel, souche distincte des Schmitt (Schmidt) de Hirschland de l'arbre AHL : aucune identité établie. Source : arbre jacquesmarly (fiche de l'enfant, section Parents, vérifiée §104)."],
+    pdoc=doc("feuerstolz","pierre"), cls="found")
+add("christophe-bardot", 9, "raulet", "Christophe Bardot",
+    "Heptaïeul maternel (paternel de Marguerite)",
+    "02/01/1727 Rosnes – 21/11/1783 Rosnes · Époux d'Anne Richard",
+    facts=["Décédé six ans avant la naissance de sa fille Marguerite — elle est orpheline de père, sa mère Anne Richard vit jusqu'en 1814. Marguerite Bardot (1777-), baptisée le 25/10/1777 à Rosnes (parrain Claude Bardot v.1750, marraine Marie Jeanne Foury), épouse Claude Radouant le 21/07/1801. À ne pas confondre avec l'homonyme Marguerite Bardot, 1ère épouse de Claude Garaudel en 1789. Source : arbre jacquesmarly (fiche de l'enfant, section Parents, vérifiée §104)."],
+    pdoc=doc("bardot","marguerite"))
+add("anne-richard", 9, "raulet", "Anne Richard",
+    "Heptaïeule maternelle (maternelle de Marguerite)",
+    "28/11/1733 Seigneulles – 14/05/1814 Rosnes · Épouse de Christophe Bardot",
+    facts=["Veuve en 1783, elle est encore « résidente à Rosnes » sur l'acte de mariage de sa fille en 1801. Marguerite Bardot (1777-), baptisée le 25/10/1777 à Rosnes (parrain Claude Bardot v.1750, marraine Marie Jeanne Foury), épouse Claude Radouant le 21/07/1801. À ne pas confondre avec l'homonyme Marguerite Bardot, 1ère épouse de Claude Garaudel en 1789. Source : arbre jacquesmarly (fiche de l'enfant, section Parents, vérifiée §104)."],
+    pdoc=doc("bardot","marguerite"))
+add("francois-langenfeld", 10, "lesser", "François Langenfeld",
+    "Octaïeul paternel (paternel de Christophe)",
+    "Époux d'Odile Boppert · Dates inconnues (souche)",
+    facts=["Le bandeau de la fiche de Christophe le donne fils de Jean Martin Langenfeld (v.1660-1743) × Marie Appoline Knell — non vérifié fiche par fiche, donc non intégré (§104). Christophe Langenfeld, menuisier à Keskastel (sur l'acte de décès de sa fille Barbe), épouse Barbe Schmelzer le 07/05/1754 à Keskastel. Source : arbre jacquesmarly (fiche de l'enfant, section Parents, vérifiée §104)."],
+    pdoc=doc("langenfeld","christophe"), cls="found")
+add("odile-boppert", 10, "lesser", "Odile Boppert",
+    "Octaïeule paternelle (maternelle de Christophe)",
+    "Épouse de François Langenfeld · Dates inconnues (souche)",
+    facts=["Le bandeau de Christophe la donne fille de Charles Boppert (1665-1732) × Marguerite Baumann — non vérifié fiche par fiche, donc non intégré (§104). Christophe Langenfeld, menuisier à Keskastel (sur l'acte de décès de sa fille Barbe), épouse Barbe Schmelzer le 07/05/1754 à Keskastel. Source : arbre jacquesmarly (fiche de l'enfant, section Parents, vérifiée §104)."],
+    pdoc=doc("langenfeld","christophe"), cls="found")
+add("adam-schmelzer", 10, "lesser", "Adam Schmelzer",
+    "Octaïeul paternel (paternel de Barbe)",
+    "14/07/1699 Keskastel – 26/03/1754 Keskastel · Époux d'Ottilia Soulier",
+    facts=["Décédé six semaines avant le mariage de sa fille Barbe (07/05/1754). Barbe Schmelzer épouse Christophe Langenfeld le 07/05/1754 à Keskastel, quelques semaines après la mort de ses deux parents. Source : arbre jacquesmarly (fiche de l'enfant, section Parents, vérifiée §104)."],
+    pdoc=doc("schmelzer","barbe"))
+add("ottilia-soulier", 10, "lesser", "Ottilia Soulier",
+    "Octaïeule paternelle (maternelle de Barbe)",
+    "11/06/1711 Keskastel – 01/04/1754 Keskastel · Épouse d'Adam Schmelzer",
+    facts=["Décédée un mois avant le mariage de sa fille Barbe. Barbe Schmelzer épouse Christophe Langenfeld le 07/05/1754 à Keskastel, quelques semaines après la mort de ses deux parents. Source : arbre jacquesmarly (fiche de l'enfant, section Parents, vérifiée §104)."],
+    pdoc=doc("schmelzer","barbe"))
+add("jean-baptiste-maxe", 10, "petit", "Jean Baptiste Maxe",
+    "Octaïeul paternel (paternel de Jean)",
+    "vers 1720 – 22/09/1762 Trémont-sur-Saulx · Époux de Françoise Dalichamp",
+    facts=["Jean Maxe, scieur de long à Trémont, épouse Marianne Busselot le 29/01/1765 ; son parrain en 1740 est Jean Busselot — déjà un lien Maxe × Busselot une génération avant son mariage. Source : arbre jacquesmarly (fiche de l'enfant, section Parents, vérifiée §104)."],
+    pdoc=doc("maxe","jean"))
+add("francoise-dalichamp", 10, "petit", "Françoise Dalichamp",
+    "Octaïeule paternelle (maternelle de Jean)",
+    "26/01/1710 Trémont – 15/04/1746 Trémont · Épouse de Jean Baptiste Maxe",
+    facts=["Décédée alors que son fils Jean a six ans ; le bandeau de la fiche de Jean la donne fille de Simon Dalichamp × Françoise Seroux — non vérifié fiche par fiche, donc non intégré (§104). Jean Maxe, scieur de long à Trémont, épouse Marianne Busselot le 29/01/1765 ; son parrain en 1740 est Jean Busselot — déjà un lien Maxe × Busselot une génération avant son mariage. Source : arbre jacquesmarly (fiche de l'enfant, section Parents, vérifiée §104)."],
+    pdoc=doc("maxe","jean"))
+add("francois-busselot-pere", 10, "petit", "François Busselot",
+    "Octaïeul paternel (paternel de Marianne)",
+    "15/09/1713 Trémont – 09/05/1773 Trémont-sur-Saulx · Époux de Marie Anne Couchot",
+    facts=["Marianne Busselot, baptisée le 10/04/1741 à Trémont (parrain Claude Busselot, frère de son père), épouse Jean Maxe en 1765. Source : arbre jacquesmarly (fiche de l'enfant, section Parents, vérifiée §104)."],
+    pdoc=doc("busselot","marianne"))
+add("marie-anne-couchot", 10, "petit", "Marie Anne Couchot",
+    "Octaïeule paternelle (maternelle de Marianne)",
+    "16/02/1711 Trémont – après 08/02/1774 Trémont-sur-Saulx · Épouse de François Busselot",
+    facts=["Sa marraine (baptême de Marianne, 1741) est Marie Anne Leclerc (1669-), probable grand-mère maternelle — non tranché par la souche. Marianne Busselot, baptisée le 10/04/1741 à Trémont (parrain Claude Busselot, frère de son père), épouse Jean Maxe en 1765. Source : arbre jacquesmarly (fiche de l'enfant, section Parents, vérifiée §104)."],
+    pdoc=doc("busselot","marianne"))
+add("jean-radouant-1714", 10, "raulet", "Jean Radouant",
+    "Octaïeul maternel (paternel de Pierre)",
+    "07/1714 Rosnes – 13/08/1754 Rosnes · Époux de Marie Larcher",
+    facts=["Décédé alors que son fils Pierre a neuf ans. Pierre Radouant, tissier à Rosnes, épouse Marguerite Francher le 03/02/1768, un mois après la mort de sa mère ; son parrain de baptême (1745) est Pierre Larcher, probable parent maternel. Source : arbre jacquesmarly (fiche de l'enfant, section Parents, vérifiée §104)."],
+    pdoc=doc("radouant","pierre"))
+add("marie-larcher-1713", 10, "raulet", "Marie Larcher",
+    "Octaïeule maternelle (maternelle de Pierre)",
+    "07/1713 Rosnes – 23/01/1768 Rosnes · Épouse de Jean Radouant",
+    facts=["À ne pas confondre avec sa belle-fille homonyme Marie Larcher (1751-1812), 2nde épouse de Pierre Radouant en 1794. Pierre Radouant, tissier à Rosnes, épouse Marguerite Francher le 03/02/1768, un mois après la mort de sa mère ; son parrain de baptême (1745) est Pierre Larcher, probable parent maternel. Source : arbre jacquesmarly (fiche de l'enfant, section Parents, vérifiée §104)."],
+    pdoc=doc("radouant","pierre"))
+add("claude-prancher-1713", 10, "raulet", "Claude Francher (Prancher)",
+    "Octaïeul maternel (paternel de Marguerite)",
+    "18/02/1713 Rosnes – 08/04/1789 Rosnes · Époux de Marie Marson",
+    facts=["Son gendre Pierre Radouant assiste à son décès en 1789, « son époux »... témoin. Le nom fluctue Francher/Prancher. Marguerite Francher/Prancher, baptisée le 11/04/1741 à Rosnes, épouse Pierre Radouant en 1768 ; mère de Claude Radouant (1770). Source : arbre jacquesmarly (fiche de l'enfant, section Parents, vérifiée §104)."],
+    pdoc=doc("prancher","marguerite"))
+add("marie-marson", 10, "raulet", "Marie Marson",
+    "Octaïeule maternelle (maternelle de Marguerite)",
+    "01/01/1716 Rosnes – 15/03/1797 Rosnes · Épouse de Claude Francher",
+    facts=["François Marson (1709), probable frère, est parrain de sa fille Marguerite en 1741. Marguerite Francher/Prancher, baptisée le 11/04/1741 à Rosnes, épouse Pierre Radouant en 1768 ; mère de Claude Radouant (1770). Source : arbre jacquesmarly (fiche de l'enfant, section Parents, vérifiée §104)."],
+    pdoc=doc("prancher","marguerite"))
+add("nicolas-seroux", 10, "collin", "Nicolas Seroux",
+    "Octaïeul maternel (paternel de Marie Anne)",
+    "11/07/1712 Mognéville – 05/02/1770 Trémont · Époux d'Anne Chenu",
+    facts=["Marie Anne Seroux, baptisée le 10/12/1763 à Trémont, épouse Jean Baptiste Collin le 10/03/1793 à Bar-sur-Ornain (témoins : André Collin, frère de l'époux) ; les Seroux de Trémont sont voisins des Maxe/Busselot, même paroisse. Source : arbre jacquesmarly (fiche de l'enfant, section Parents, vérifiée §104)."],
+    pdoc=doc("seroux","marie+anne"))
+add("anne-chenu", 10, "collin", "Anne Chenu",
+    "Octaïeule maternelle (maternelle de Marie Anne)",
+    "26/06/1721 Trémont – 15/03/1773 Trémont · Épouse de Nicolas Seroux",
+    facts=["Son cousin Nicolas Chenut est parrain de sa fille Marie Anne en 1763. Marie Anne Seroux, baptisée le 10/12/1763 à Trémont, épouse Jean Baptiste Collin le 10/03/1793 à Bar-sur-Ornain (témoins : André Collin, frère de l'époux) ; les Seroux de Trémont sont voisins des Maxe/Busselot, même paroisse. Source : arbre jacquesmarly (fiche de l'enfant, section Parents, vérifiée §104)."],
+    pdoc=doc("seroux","marie+anne"))
+add("jean-petit-1672", 11, "petit", "Jean Petit",
+    "Ennéaïeul paternel (paternel de Claude)",
+    "vers 1672 Haironville · Époux de Catherine Remy",
+    facts=["Le bandeau de la fiche de Claude le donne fils de Didier Petit × Catherine Quinarde — non vérifié fiche par fiche, donc non intégré (§104). Claude Petit (tisserand, † avant 1770), père de Nicolas Petit (1739) et Jean Étienne Petit (v.1731) ; Haironville, berceau de la souche Petit de Bar-le-Duc dans cet arbre. Source : arbre jacquesmarly (fiche de l'enfant, section Parents, vérifiée §104)."],
+    pdoc=doc("petit","claude"), cls="found")
+add("catherine-remy", 11, "petit", "Catherine Remy",
+    "Ennéaïeule paternelle (maternelle de Claude)",
+    "Épouse de Jean Petit · Dates inconnues (souche)",
+    facts=["Le bandeau de la fiche de Claude la donne fille de Claude Remy × Anne Chambredieu — non vérifié fiche par fiche, donc non intégré (§104). Claude Petit (tisserand, † avant 1770), père de Nicolas Petit (1739) et Jean Étienne Petit (v.1731) ; Haironville, berceau de la souche Petit de Bar-le-Duc dans cet arbre. Source : arbre jacquesmarly (fiche de l'enfant, section Parents, vérifiée §104)."],
+    pdoc=doc("petit","claude"), cls="found")
+
 # ---------- Groupes (ordre d'affichage dans chaque rangée) ----------
 # (id groupe, génération, [membres]) ; couple = [père, mère]
 GROUPS = [
@@ -1018,6 +1230,27 @@ GROUPS = [
     ("g11-menninger-gp", 11, ["johann-georg-menninger", "anna-margaretha-gerber"]),
     ("g12-collin-gp", 12, ["jean-collin", "francoise-de-paradis"]),
     ("g12-bolla-gp", 12, ["jacques-bolla", "demuth-honnert"]),
+    ("g9-s104-1", 9, ["michel-koelle", "salome-karcher"]),
+    ("g9-s104-2", 9, ["jean-philippe-flach", "anne-marie-haehnel"]),
+    ("g9-s104-3", 9, ["antoine-huttin", "marguerite-grosdidier"]),
+    ("g9-s104-4", 9, ["claude-bouchon-1725", "francoise-jannot"]),
+    ("g9-s104-5", 9, ["jean-guyon", "christine-veis"]),
+    ("g9-s104-6", 9, ["louis-miny", "marie-jeanne-desjardin"]),
+    ("g9-s104-7", 9, ["hiacinte-garaudel", "catherine-maginot"]),
+    ("g9-s104-8", 9, ["pierre-guery-1753", "catherine-hodot"]),
+    ("g9-s104-9", 9, ["francois-michaux", "therese-derosne"]),
+    ("g9-s104-10", 9, ["francois-raulet-1734", "marie-revigny"]),
+    ("g9-s104-11", 9, ["nicolas-dauxin-1729", "lucie-janvier"]),
+    ("g9-s104-12", 9, ["jean-feuerstolz", "elisabeth-schmitt"]),
+    ("g9-s104-13", 9, ["christophe-bardot", "anne-richard"]),
+    ("g10-s104-14", 10, ["francois-langenfeld", "odile-boppert"]),
+    ("g10-s104-15", 10, ["adam-schmelzer", "ottilia-soulier"]),
+    ("g10-s104-16", 10, ["jean-baptiste-maxe", "francoise-dalichamp"]),
+    ("g10-s104-17", 10, ["francois-busselot-pere", "marie-anne-couchot"]),
+    ("g10-s104-18", 10, ["jean-radouant-1714", "marie-larcher-1713"]),
+    ("g10-s104-19", 10, ["claude-prancher-1713", "marie-marson"]),
+    ("g10-s104-20", 10, ["nicolas-seroux", "anne-chenu"]),
+    ("g11-s104-21", 11, ["jean-petit-1672", "catherine-remy"]),
 ]
 
 # Parenté : enfant -> [groupe des parents, père, mère]
@@ -1103,6 +1336,27 @@ PAR = {
     "georg-heinrich-menninger": ["g11-menninger-gp", "johann-georg-menninger", "anna-margaretha-gerber"],
     "pierre-collin": ["g12-collin-gp", "jean-collin", "francoise-de-paradis"],
     "catherine-bolla": ["g12-bolla-gp", "jacques-bolla", "demuth-honnert"],
+    "george-koelle": ["g9-s104-1", "michel-koelle", "salome-karcher"],
+    "anne-marguerite-flach": ["g9-s104-2", "jean-philippe-flach", "anne-marie-haehnel"],
+    "claude-jean-hutin": ["g9-s104-3", "antoine-huttin", "marguerite-grosdidier"],
+    "jeanne-barbe-bouchon": ["g9-s104-4", "claude-bouchon-1725", "francoise-jannot"],
+    "jean-pierre-guion": ["g9-s104-5", "jean-guyon", "christine-veis"],
+    "jeanne-therese-mini": ["g9-s104-6", "louis-miny", "marie-jeanne-desjardin"],
+    "claude-garaudel": ["g9-s104-7", "hiacinte-garaudel", "catherine-maginot"],
+    "pierre-martin-guery": ["g9-s104-8", "pierre-guery-1753", "catherine-hodot"],
+    "marie-anne-michaux": ["g9-s104-9", "francois-michaux", "therese-derosne"],
+    "jean-raulet": ["g9-s104-10", "francois-raulet-1734", "marie-revigny"],
+    "jeanne-dauxin": ["g9-s104-11", "nicolas-dauxin-1729", "lucie-janvier"],
+    "pierre-feuerstolz": ["g9-s104-12", "jean-feuerstolz", "elisabeth-schmitt"],
+    "marguerite-bardot": ["g9-s104-13", "christophe-bardot", "anne-richard"],
+    "christophe-langenfeld": ["g10-s104-14", "francois-langenfeld", "odile-boppert"],
+    "barbe-schmelzer": ["g10-s104-15", "adam-schmelzer", "ottilia-soulier"],
+    "jean-maxe": ["g10-s104-16", "jean-baptiste-maxe", "francoise-dalichamp"],
+    "marianne-busselot": ["g10-s104-17", "francois-busselot-pere", "marie-anne-couchot"],
+    "pierre-radouant": ["g10-s104-18", "jean-radouant-1714", "marie-larcher-1713"],
+    "marguerite-francher": ["g10-s104-19", "claude-prancher-1713", "marie-marson"],
+    "marie-anne-seroux": ["g10-s104-20", "nicolas-seroux", "anne-chenu"],
+    "claude-petit": ["g11-s104-21", "jean-petit-1672", "catherine-remy"],
 }
 
 byid = {p["id"]: p for p in P}

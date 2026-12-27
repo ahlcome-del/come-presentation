@@ -3253,3 +3253,42 @@ Cartes ajoutées par génération (toutes sourcées fiche par fiche, sauf mentio
 - Arbre AHL : diff nul, toujours 673 personnes. Dossier `photos/` non suivi, inchangé.
 
 **Restes ouverts** : parents de Michel Fievet (actes Valenciennes 02/06/1956 / Lille n°156 à demander) ; père de Jean Rouffanche (enfant naturel 1897) ; père de Marie Jeanne Collin (« ? ? » en 1817, carte `pere-inconnu-collin` conservée en mention) ; parents de Joséphine Émilie Depont ; parents de François Antoine Schaeffer AHL (1767) ; confirmation par actes des couples Blandin (Malancourt 1839), Bolla (Bettring) et Garaudel (Bar-le-Duc 1832). Aucun ajout à l'arbre AHL sans jonction prouvée par actes, personne par personne.
+
+## §104 — Arbre séparé Fievet/Lesser : la génération des grands-parents (164 → 206 personnes, 21 couples vérifiés fiche par fiche) (27/12/2026)
+
+Continuation du §103 : pour chaque personne de l'arbre séparé encore sans parents affichés dont la fiche `jacquesmarly` (`type=tree`) le permet, la section « Parents » de la fiche est lue et le couple intégré. **21 couples ajoutés (42 cartes)** : 164 → **206 personnes**, 82 → **103 groupes**, 81 → **102 liens PAR**, toujours 12 générations (la nouvelle couche comble les générations 9 à 11). L'arbre AHL n'est pas modifié (diff nul vérifié, 673 personnes) — aucun de ces couples ne crée de jonction FL → AHL (voir les pièges d'homonymie au §3).
+
+### 1) Couples intégrés, par enfant (§104)
+
+- **Enfants de génération 8 → parents génération 9** : George Koellé ← Michel Koellé (v.1730) × Salomé Karcher (v.1730) [souche minimale] ; Anne Marguerite Flach ← Jean Philippe Flach (v.1730 – <1826) × Anne Marie Haehnel (v.1730) [souche minimale] ; Claude Jean Hutin ← Antoine Huttin (1740 Broussey-en-Blois – 1791) × Marguerite Grosdidier (1738 Naives – 1777) ; Jeanne Barbe Bouchon ← Claude Bouchon (1725-1799) × Françoise Jannot (v.1730-1802) ; Jean Pierre Guion ← Jean Guyon (v.1739-1794 Racrange) × Christine Veis (v.1746 Bermering – 1788) ; Jeanne Thérèse Mini ← Louis Miny (v.1750) × Marie Jeanne Desjardin (sans dates) ; Claude Garaudel ← Hiacinte Garaudel (1733 Bar-le-Duc) × Catherine Maginot (1732 Bar-le-Duc) ; Pierre Martin Guéry ← Pierre Guéry (1753-1809 Combles) × Catherine Hodot (1753-1813) ; Marie Anne Michaux ← François Michaux (1737-1819) × Thérèse Derosne (1742-1818) ; Jean Raulet ← François Raulet (1734 Courouvre – <1798) × Marie Revigny (1734-1808) ; Jeanne Dauxin ← Nicolas Dauxin (1729-1800) × Lucie Janvier (1728-1785) ; Pierre Feuerstolz ← Jean Feuerstolz (v.1730) × Élisabeth Schmitt (v.1730-<1818) [souche minimale] ; Marguerite Bardot ← Christophe Bardot (1727-1783 Rosnes) × Anne Richard (1733 Seigneulles – 1814 Rosnes, veuve 31 ans avant le mariage de sa fille).
+- **Enfants de génération 9 → parents génération 10** : Christophe Langenfeld ← François Langenfeld × Odile Boppert (sans dates, souche) ; Barbe Schmelzer ← Adam Schmelzer (1699-1754 Keskastel) × Ottilia Soulier (1711-1754) — décédés quelques semaines avant le mariage de leur fille le 07/05/1754 ; Jean Maxe ← Jean Baptiste Maxe (v.1720-1762) × Françoise Dalichamp (1710-1746) ; Marianne Busselot ← François Busselot (1713-1773) × Marie Anne Couchot (1711->1774) ; Pierre Radouant ← Jean Radouant (1714-1754) × Marie Larcher (1713-1768) ; Marguerite Francher ← Claude Francher/Prancher (1713-1789) × Marie Marson (1716-1797) ; Marie Anne Seroux ← Nicolas Seroux (1712 Mognéville – 1770) × Anne Chenu (1721-1773).
+- **Enfant de génération 10 → parents génération 11** : Claude Petit ← Jean Petit (v.1672 Haironville) × Catherine Remy (sans dates) — Haironville, berceau de la souche Petit de Bar-le-Duc dans cet arbre.
+
+### 2) Bandeaux non intégrés (indices seulement, fiches à vérifier)
+
+Les bandeaux d'ancêtres des fiches lues (§104) proposent des générations supplémentaires **non intégrées** faute de lecture fiche par fiche : François Langenfeld fils de Jean Martin Langenfeld (v.1660-1743) × Marie Appoline Knell (1659-1703), Odile Boppert fille de Charles Boppert (1665-1732) × Marguerite Baumann (1668-1738) ; Françoise Dalichamp fille de Simon Dalichamp × Françoise Seroux ; Jean Petit fils de Didier Petit × Catherine Quinarde, Catherine Remy fille de Claude Remy × Anne Chambredieu. Ces mentions sont portées en prudence sur les cartes des enfants concernés, pas en cartes propres.
+
+### 3) Pièges d'homonymie relevés (§104)
+
+- **Marguerite Bardot ×2** : l'épouse de Claude Radouant (1777 Rosnes, parents Christophe Bardot × Anne Richard — intégrés ci-dessus) ≠ Marguerite Bardot, 1ère épouse de Claude Garaudel (11/08/1789, † avant 1797) : âges incompatibles, deux personnes distinctes. (Dans la souche, l'enfant Marie Madeleine Garaudel v.1799 est rattaché à la 1ère union alors que Claude épouse Marie Catherine Maxe en 1797 — rattachement ou date à confirmer sur actes.)
+- **Marie Larcher ×2** : Marie Larcher (1713-1768), mère de Pierre Radouant, ≠ sa belle-fille homonyme Marie Larcher (1751-1812), 2nde épouse de Pierre en 1794. Non intégrée (hors lignée).
+- **Raulet de Longchamps ≠ Raulet nobles AHL** (ligne Glymes, gén. 26) ; **Schmitt de Keskastel ≠ Schmidt/Schmitt de Hirschland (AHL)** : aucune identité, aucune fusion — confirmé sur les fiches (lieux et époques disjoints).
+
+### 4) Sondes négatives §104
+
+- **Anne Élisabeth Klein** (v.1740 Keskastel, épouse d'Augustin Gablion) : fiche lue, **aucune section Parents** — parents inconnus dans l'arbre.
+- **Augustin Gablion** (v.1740 Landeau, Bavière) : fiche Failed ×2 (`n=gablion&p=augustin`, avec et sans `oc=1`) — échec technique, pas une absence. Parents toujours inconnus.
+
+### 5) Anomalies de source relevées (§104)
+
+- Jeanne Dauxin : baptisée le 04/03/1771 à Longchamps-sur-Aire, mais « 15 mars 1770 » sur son acte de mariage — écart d'un an signalé sur la carte de ses parents.
+- Jeanne Thérèse Mini : baptisée à Neufchâteau (11/07/1773), mais « née à Mouzon-Meuse » sur son acte de mariage (1805) — les deux mentions sont portées sur la carte de sa mère.
+- Jean Maxe : son parrain (1740) est Jean Busselot, futur beau-père une génération plus tard — lien Maxe × Busselot antérieur au mariage de 1765, noté sur la carte du père.
+- Marie Jeanne Desjardin (mère de Jeanne Thérèse Mini) : sans dates dans la souche ; la marraine de 1773, Jeanne Thérèse Maurice, est dite « sa grand-mère » sans côté précisé — non tranché.
+
+### 6) Vérification
+
+- Générateur : assertions vertes (générations, un groupe = un enfant, connexité complète depuis les deux racines).
+- Audits Chromium headless (file://, CDP) : **206 personnes, 103 groupes, 204 traits SVG, 0 chevauchement, 0 erreur console, 0 exception** ; modale testée sur Claude Jean Hutin (Père : Antoine Huttin / Mère : Marguerite Grosdidier affichés) et Michel Koellé ; recherche « Grosdidier » = 2 résultats.
+
+**Restes ouverts après §104** : parents des couples de génération 10 encore minimaux/célibataires de fiche (Claude Bouvier × Anne Bajolos, Joseph Joggerts × Anne Marie Tangeneckert, Gérard Lecomte × Anne Gruyer, Johannes Ettel × Anna Elisabetha Keysser, Jean Martin Fried × Anne Catherine Silberg, Léonard Stauffert × Marie Barbe Ziegler, Maria Salomé Arnold, Françoise Étienne de Bar-le-Duc, Marguerite Mercier, Claudette Claudin) ; parents des épouses de générations 5-7 (Anne Jouron, Marie Louise Arnould, Marie Pallaudeau, Anne Bacaud et conjoint, etc.) ; vérification fiche par fiche des bandeaux du §2 ; parents d'Augustin Gablion et d'Anne Élisabeth Klein ; et toujours : parents de Michel Fievet (actes Valenciennes 1956 / Lille n°156), père de Jean Rouffanche, père de Marie Jeanne Collin, parents de Joséphine Émilie Depont. Aucun ajout à l'arbre AHL sans jonction prouvée par actes, personne par personne.
