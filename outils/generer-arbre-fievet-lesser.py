@@ -4159,6 +4159,68 @@ add("margueritte-derosne", 12, "guery", "Margueritte Derosne",
     facts=["Graphie « Margueritte » portée par la fiche-source, conservée telle quelle. ANOMALIE conservée : naissance 1680 et mariage 1689 donnent une épouse de 8 ans (signalée par Geneanet, déjà relevée §127) — date de naissance ou de mariage à confirmer sur l'acte ; filiation nominale conservée. Marguerite Marie Huvat (née 1680 Combles) épouse Claude Jussy le 05/07/1689 ; mère d'Anne Jussy (1705). Source : arbre jacquesmarly (vérifié fiche par fiche §139)."],
     pdoc=doc("huvat","marguerite+marie"))
 
+# ---------- §140 : amonts génération 9 lesser — génération 10, 5 souches (Leser, Gablion, Klein, Feuerstolz, Schmitt) ----------
+add("pere-inconnu-n-leser", 10, "lesser", "Père inconnu",
+    "Octaïeul (père de N. Leser)",
+    "Père de N. Leser · Identité inconnue (souche)",
+    facts=["« N. Leser », père de Nicolas Leser (1766-1818), n'est nommé que par son initiale dans l'arbre jacquesmarly : aucun prénom, aucune date, aucune fiche propre — ses parents sont inconnus, souches des deux côtés, cartes « mention » insérées. Sujet acte primaire : baptême de Nicolas Leser (1766) à identifier pour lever l'initiale. Source : arbre jacquesmarly (vérifié fiche par fiche §140 ; §104 pour Feuerstolz/Schmitt)."],
+    cls="mention",
+    pdoc=doc("leser","nicolas"))
+add("mere-inconnue-n-leser", 10, "lesser", "Mère inconnue",
+    "Octaïeule (mère de N. Leser)",
+    "Mère de N. Leser · Dates inconnues (souche)",
+    facts=["« N. Leser », père de Nicolas Leser (1766-1818), n'est nommé que par son initiale dans l'arbre jacquesmarly : aucun prénom, aucune date, aucune fiche propre — ses parents sont inconnus, souches des deux côtés, cartes « mention » insérées. Sujet acte primaire : baptême de Nicolas Leser (1766) à identifier pour lever l'initiale. Source : arbre jacquesmarly (vérifié fiche par fiche §140 ; §104 pour Feuerstolz/Schmitt)."],
+    cls="mention",
+    pdoc=doc("leser","nicolas"))
+add("pere-inconnu-augustin-gablion", 10, "lesser", "Père inconnu",
+    "Octaïeul (père de Augustin Gablion)",
+    "Père de Augustin Gablion · Identité inconnue (souche)",
+    facts=["Augustin Gablion (vers 1740 Landeau, Bavière, tisserand ; × Anne Élisabeth Klein) ; père de Catherine Gabilion (28/10/1770 Landeau – 08/10/1847 Keskastel) — sa fiche propre, lue §140, n'affiche pas de parents : souches des deux côtés, cartes « mention » insérées (aucune section Parents). Source : arbre jacquesmarly (vérifié fiche par fiche §140 ; §104 pour Feuerstolz/Schmitt)."],
+    cls="mention",
+    pdoc=doc("gablion","augustin"))
+add("mere-inconnue-augustin-gablion", 10, "lesser", "Mère inconnue",
+    "Octaïeule (mère de Augustin Gablion)",
+    "Mère de Augustin Gablion · Dates inconnues (souche)",
+    facts=["Augustin Gablion (vers 1740 Landeau, Bavière, tisserand ; × Anne Élisabeth Klein) ; père de Catherine Gabilion (28/10/1770 Landeau – 08/10/1847 Keskastel) — sa fiche propre, lue §140, n'affiche pas de parents : souches des deux côtés, cartes « mention » insérées (aucune section Parents). Source : arbre jacquesmarly (vérifié fiche par fiche §140 ; §104 pour Feuerstolz/Schmitt)."],
+    cls="mention",
+    pdoc=doc("gablion","augustin"))
+add("pere-inconnu-anne-elisabeth-klein", 10, "lesser", "Père inconnu",
+    "Octaïeul (père de Anne Élisabeth Klein)",
+    "Père de Anne Élisabeth Klein · Identité inconnue (souche)",
+    facts=["Anne Élisabeth Klein (vers 1740 Keskastel, résidence Landeau ; × Augustin Gablion) ; mère de Catherine Gabilion (1770) — sa fiche propre, lue §140, n'affiche pas de parents : souches des deux côtés, cartes « mention » insérées (aucune section Parents). Klein de Keskastel, souche distincte des Klein des arbres Ahl : aucune identité établie (§103). Source : arbre jacquesmarly (vérifié fiche par fiche §140 ; §104 pour Feuerstolz/Schmitt)."],
+    cls="mention",
+    pdoc=doc("klein","anne+elisabeth"))
+add("mere-inconnue-anne-elisabeth-klein", 10, "lesser", "Mère inconnue",
+    "Octaïeule (mère de Anne Élisabeth Klein)",
+    "Mère de Anne Élisabeth Klein · Dates inconnues (souche)",
+    facts=["Anne Élisabeth Klein (vers 1740 Keskastel, résidence Landeau ; × Augustin Gablion) ; mère de Catherine Gabilion (1770) — sa fiche propre, lue §140, n'affiche pas de parents : souches des deux côtés, cartes « mention » insérées (aucune section Parents). Klein de Keskastel, souche distincte des Klein des arbres Ahl : aucune identité établie (§103). Source : arbre jacquesmarly (vérifié fiche par fiche §140 ; §104 pour Feuerstolz/Schmitt)."],
+    cls="mention",
+    pdoc=doc("klein","anne+elisabeth"))
+add("pere-inconnu-jean-feuerstolz", 10, "lesser", "Père inconnu",
+    "Octaïeul (père de Jean Feuerstolz)",
+    "Père de Jean Feuerstolz · Identité inconnue (souche)",
+    facts=["Jean Feuerstolz (vers 1730 ; × Élisabeth Schmitt) ; père de Pierre Feuerstolz, journalier à Keskastel — sa fiche minimale, lue §104, n'affiche pas de parents : souches des deux côtés, cartes « mention » insérées (aucune section Parents). Source : arbre jacquesmarly (vérifié fiche par fiche §140 ; §104 pour Feuerstolz/Schmitt)."],
+    cls="mention",
+    pdoc=doc("feuerstolz","pierre"))
+add("mere-inconnue-jean-feuerstolz", 10, "lesser", "Mère inconnue",
+    "Octaïeule (mère de Jean Feuerstolz)",
+    "Mère de Jean Feuerstolz · Dates inconnues (souche)",
+    facts=["Jean Feuerstolz (vers 1730 ; × Élisabeth Schmitt) ; père de Pierre Feuerstolz, journalier à Keskastel — sa fiche minimale, lue §104, n'affiche pas de parents : souches des deux côtés, cartes « mention » insérées (aucune section Parents). Source : arbre jacquesmarly (vérifié fiche par fiche §140 ; §104 pour Feuerstolz/Schmitt)."],
+    cls="mention",
+    pdoc=doc("feuerstolz","pierre"))
+add("pere-inconnu-elisabeth-schmitt", 10, "lesser", "Père inconnu",
+    "Octaïeul (père de Élisabeth Schmitt)",
+    "Père de Élisabeth Schmitt · Identité inconnue (souche)",
+    facts=["Élisabeth Schmitt (vers 1730 – avant 1818 ; × Jean Feuerstolz) ; mère de Pierre Feuerstolz — sa fiche minimale, lue §104, n'affiche pas de parents : souches des deux côtés, cartes « mention » insérées (aucune section Parents). Schmitt de Keskastel, souche distincte des Schmitt (Schmidt) de Hirschland de l'arbre AHL : aucune identité établie (§104). Source : arbre jacquesmarly (vérifié fiche par fiche §140 ; §104 pour Feuerstolz/Schmitt)."],
+    cls="mention",
+    pdoc=doc("feuerstolz","pierre"))
+add("mere-inconnue-elisabeth-schmitt", 10, "lesser", "Mère inconnue",
+    "Octaïeule (mère de Élisabeth Schmitt)",
+    "Mère de Élisabeth Schmitt · Dates inconnues (souche)",
+    facts=["Élisabeth Schmitt (vers 1730 – avant 1818 ; × Jean Feuerstolz) ; mère de Pierre Feuerstolz — sa fiche minimale, lue §104, n'affiche pas de parents : souches des deux côtés, cartes « mention » insérées (aucune section Parents). Schmitt de Keskastel, souche distincte des Schmitt (Schmidt) de Hirschland de l'arbre AHL : aucune identité établie (§104). Source : arbre jacquesmarly (vérifié fiche par fiche §140 ; §104 pour Feuerstolz/Schmitt)."],
+    cls="mention",
+    pdoc=doc("feuerstolz","pierre"))
+
 # ---------- Groupes (ordre d'affichage dans chaque rangée) ----------
 # (id groupe, génération, [membres]) ; couple = [père, mère]
 GROUPS = [
@@ -4547,6 +4609,11 @@ GROUPS = [
     ("g12-s139-6", 12, ["antoine-cousin-1653", "jeanne-martel-cousin"]),
     ("g12-s139-7", 12, ["jean-jussy", "claudine-cl"]),
     ("g12-s139-8", 12, ["claude-huvat", "margueritte-derosne"]),
+    ("g10-s140-1", 10, ["pere-inconnu-n-leser", "mere-inconnue-n-leser"]),
+    ("g10-s140-2", 10, ["pere-inconnu-augustin-gablion", "mere-inconnue-augustin-gablion"]),
+    ("g10-s140-3", 10, ["pere-inconnu-anne-elisabeth-klein", "mere-inconnue-anne-elisabeth-klein"]),
+    ("g10-s140-4", 10, ["pere-inconnu-jean-feuerstolz", "mere-inconnue-jean-feuerstolz"]),
+    ("g10-s140-5", 10, ["pere-inconnu-elisabeth-schmitt", "mere-inconnue-elisabeth-schmitt"]),
 ]
 
 # Parenté : enfant -> [groupe des parents, père, mère]
@@ -4935,6 +5002,11 @@ PAR = {
     "barbe-cousin-1669": ["g12-s139-6", "antoine-cousin-1653", "jeanne-martel-cousin"],
     "claude-jussy": ["g12-s139-7", "jean-jussy", "claudine-cl"],
     "marguerite-marie-huvat": ["g12-s139-8", "claude-huvat", "margueritte-derosne"],
+    "n-leser": ["g10-s140-1", "pere-inconnu-n-leser", "mere-inconnue-n-leser"],
+    "augustin-gablion": ["g10-s140-2", "pere-inconnu-augustin-gablion", "mere-inconnue-augustin-gablion"],
+    "anne-elisabeth-klein": ["g10-s140-3", "pere-inconnu-anne-elisabeth-klein", "mere-inconnue-anne-elisabeth-klein"],
+    "jean-feuerstolz": ["g10-s140-4", "pere-inconnu-jean-feuerstolz", "mere-inconnue-jean-feuerstolz"],
+    "elisabeth-schmitt": ["g10-s140-5", "pere-inconnu-elisabeth-schmitt", "mere-inconnue-elisabeth-schmitt"],
 }
 
 byid = {p["id"]: p for p in P}

@@ -3889,3 +3889,15 @@ Les parents des 8 derniers époux génération 11 §127 sont lus fiche par fiche
 8) **Huvat ← Claude Huvat** (sans dates) × **Margueritte Derosne** (sans dates, graphie conservée) — parents de **Marguerite Marie Huvat** (30/12/1680 Combles) ; mère d'Anne Jussy (1705). ANOMALIE conservée : épouse de 8 ans au mariage de 1689 (signalée par Geneanet, déjà relevée §127) — à confirmer sur l'acte.
 
 **État.** Arbre Fievet-Lesser : 770 personnes, 385 groupes, 384 liens PAR, 13 générations — assertions vertes, audit Chromium 0 chevauchement / 0 erreur console / 0 exception. Les amonts §§124-127 génération 12 sont désormais couverts (§§134-139). Restent ouverts : la génération 8 §115 sans PAR et les seniors génération 7 §116 ; la génération 9 lesser ; les liens bloqués (1 groupe = 1 enfant) ; les actes primaires.
+
+## §140 — Amonts génération 9 lesser : génération 10 en souches (27/12/2026)
+
+Les parents des 5 époux génération 9 lesser sans PAR sont traités : 5 souches mentionnées, 0 couple nommé. Aucun nom nouveau : aucun cross AHL applicable (les pièges Klein de Keskastel ≠ Klein AHL et Schmitt de Keskastel ≠ Schmidt de Hirschland sont déjà documentés §§103-104).
+
+1) **N. Leser ← père inconnu** × **mère inconnue** (mention) — « N. Leser », père de Nicolas Leser (1766-1818), n'est nommé que par son initiale dans jacquesmarly : aucun prénom, aucune date, aucune fiche propre. Acte primaire visé : baptême de Nicolas Leser (1766).
+2) **Gablion ← père inconnu** × **mère inconnue** (mention) — Augustin Gablion (v.1740 Landeau, Bavière, tisserand ; × Anne Élisabeth Klein), père de Catherine Gabilion (1770) ; fiche propre lue §140 sans Parents.
+3) **Klein ← père inconnu** × **mère inconnue** (mention) — Anne Élisabeth Klein (v.1740 Keskastel) ; fiche propre lue §140 sans Parents.
+4) **Feuerstolz ← père inconnu** × **mère inconnue** (mention) — Jean Feuerstolz (v.1730) ; fiche minimale lue §104 sans Parents.
+5) **Schmitt ← père inconnu** × **mère inconnue** (mention) — Élisabeth Schmitt (v.1730 – <1818) ; fiche minimale lue §104 sans Parents.
+
+**État.** Arbre Fievet-Lesser : 780 personnes, 390 groupes, 389 liens PAR, 13 générations — assertions vertes, audit Chromium 0 chevauchement / 0 erreur console / 0 exception. La branche lesser est désormais complète en PAR jusqu'aux souches génération 10. Restent ouverts : la génération 8 §115 sans PAR et les seniors génération 7 §116 ; les liens bloqués (1 groupe = 1 enfant) ; les actes primaires (dont baptême Nicolas Leser 1766 pour lever le « N. »).
