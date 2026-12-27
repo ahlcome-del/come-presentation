@@ -2838,6 +2838,119 @@ add("jeanne-bourbon-1752", 10, "gandy", "Jeanne Bourbon",
     facts=["ANOMALIE DE SOURCE : Geneanet signale la mère âgée de 9 ans à la naissance de Marie Anne (v.1752 pour v.1761) — dates approximatives conservées telles quelles, rattachement à confirmer sur les actes de Felletin. Marie Anne Crepiat (vers 1761 Felletin – 22/12/1840 Aubusson) épouse Pierre Gandy le 29/03/1799 à Felletin ; mère de Léger Gandy (1800). Source : arbre jacquesmarly (vérifié fiche par fiche §123)."],
     pdoc=doc("crepiat","marie+anne"))
 
+# ---------- §124 : parents des couples génération 10 raulet (§119) ----------
+add("francois-gervaise-1676", 11, "raulet", "François Gervaise",
+    "Endécaïeul (père de Marie Gervaise)",
+    "31/01/1676 Chaumont-sur-Aire (Meuse) – 25/08/1753 Longchamps-sur-Aire · Époux de Ludivine Colson",
+    facts=["Fiche propre de Marie Gervaise (22/05/1707 Longchamps – 15/09/1785) : section Parents lue §124. Marie Gervaise (22/05/1707 – 15/09/1785) épouse Jean Raulet le 05/02/1731 à Longchamps-sur-Aire ; mère de Marie Raulet (vers 1732) — Jean Raulet ici = le Jean de Courouvre (19/04/1707 – 23/08/1780). Source : arbre jacquesmarly (vérifié fiche par fiche §124)."],
+    pdoc=doc("gervaise","marie"))
+add("ludivine-colson", 11, "raulet", "Ludivine Colson",
+    "Endécaïeule (mère de Marie Gervaise)",
+    "30/01/1681 Longchamps-sur-Aire – 20/11/1743 Longchamps-sur-Aire · Épouse de François Gervaise",
+    facts=["Marie Gervaise (22/05/1707 – 15/09/1785) épouse Jean Raulet le 05/02/1731 à Longchamps-sur-Aire ; mère de Marie Raulet (vers 1732) — Jean Raulet ici = le Jean de Courouvre (19/04/1707 – 23/08/1780). Source : arbre jacquesmarly (vérifié fiche par fiche §124)."],
+    pdoc=doc("gervaise","marie"))
+add("andre-revigny", 11, "raulet", "André Revigny",
+    "Endécaïeul (père de Claude Revigny)",
+    "vers 1670 – avant le 23/02/1725 · Époux de Marie Delafaim",
+    facts=["Fiche propre de Claude Revigny (vers 1700 – 02/12/1770, « décédé d'une attaque d'apoplexie ») : section Parents lue §124. Claude Revigny (vers 1700 – 02/12/1770) épouse Catherine Humblot le 06/02/1725 à Longchamps-sur-Aire ; père de Marie Revigny (24/01/1734 – 31/01/1808). Source : arbre jacquesmarly (vérifié fiche par fiche §124)."],
+    pdoc=doc("revigny","claude"))
+add("marie-delafaim", 11, "raulet", "Marie Delafaim",
+    "Endécaïeule (mère de Claude Revigny)",
+    "vers 1670 . Dates du couple estimées par la source",
+    facts=["Épouse d'André Revigny. Claude Revigny (vers 1700 – 02/12/1770) épouse Catherine Humblot le 06/02/1725 à Longchamps-sur-Aire ; père de Marie Revigny (24/01/1734 – 31/01/1808). Source : arbre jacquesmarly (vérifié fiche par fiche §124)."],
+    pdoc=doc("revigny","claude"))
+add("pere-inconnu-humblot", 11, "raulet", "Père inconnu de Catherine Humblot",
+    "Endécaïeul (père de Catherine Humblot)",
+    "Père de l'enfant naturel · Identité inconnue (souche)",
+    facts=["Catherine Humblot (1701 Longchamps – 1769) épouse Claude Revigny le 06/02/1725 à Longchamps-sur-Aire ; mère de Marie Revigny (1734). Source : arbre jacquesmarly (vérifié fiche par fiche §124)."],
+    cls="mention",
+    pdoc=doc("humblot","catherine"))
+add("marguerite-humblot-1665", 11, "raulet", "Marguerite Humblot",
+    "Endécaïeule (mère de Catherine Humblot)",
+    "18/04/1665 Longchamps-sur-Aire – avant le 23/02/1725 · Mère de Catherine Humblot",
+    facts=["Fiche propre de Catherine Humblot (bapt. 24/02/1701, « Enfant naturel ») : section Parents lue §124 — mère seule nommée, père « ? ? ». Catherine Humblot (1701 Longchamps – 1769) épouse Claude Revigny le 06/02/1725 à Longchamps-sur-Aire ; mère de Marie Revigny (1734). Source : arbre jacquesmarly (vérifié fiche par fiche §124)."],
+    pdoc=doc("humblot","catherine"))
+add("nicolas-doxin", 11, "raulet", "Nicolas Doxin",
+    "Endécaïeul (père de Jean Doxin (vers 1693))",
+    "Époux de Nicolle Galhorgne · Dates inconnues (souche)",
+    facts=["Fiche propre de Jean Doxin (vers 1693 Longchamps actuel – 16/01/1776), occurrence 1 (celle de l'arbre, épouse Barbe Collignon le 15/01/1726 à Courouvre) : section Parents lue §124 — le défaut sans occurrence est un homonyme postérieur (né en 1753, fils de Nicolas Dauxin × Lucie Janvier, écarté). Jean Doxin (vers 1693 – 16/01/1776) épouse Barbe Collignon le 15/01/1726 à Courouvre ; père de Nicolas Dauxin (01/10/1729 – 06/02/1800) — les variantes Doxin/Dauxin sont conservées comme sur la fiche. Source : arbre jacquesmarly (vérifié fiche par fiche §124)."],
+    pdoc=doc("doxin","jean",1))
+add("nicolle-galhorgne", 11, "raulet", "Nicolle Galhorgne",
+    "Endécaïeule (mère de Jean Doxin (vers 1693))",
+    "Épouse de Nicolas Doxin · Dates inconnues (souche)",
+    facts=["Jean Doxin (vers 1693 – 16/01/1776) épouse Barbe Collignon le 15/01/1726 à Courouvre ; père de Nicolas Dauxin (01/10/1729 – 06/02/1800) — les variantes Doxin/Dauxin sont conservées comme sur la fiche. Source : arbre jacquesmarly (vérifié fiche par fiche §124)."],
+    pdoc=doc("doxin","jean",1))
+add("cristophe-collignon", 11, "raulet", "Cristophe Collignon",
+    "Endécaïeul (père de Barbe Collignon)",
+    "Époux de Barbe Cordier · Dates inconnues (souche)",
+    facts=["Fiche propre de Barbe Collignon (22/06/1701 Courouvre – 22/06/1775 Longchamps), occurrence 1 (celle de l'arbre, épouse Jean Doxin en 1726) : section Parents lue §124 — le défaut sans occurrence est une homonyme de Savonnières sans lien, écartée. Prénom « Cristophe » conservé tel que porté. Barbe Collignon (22/06/1701 – 22/06/1775) épouse Jean Doxin le 15/01/1726 à Courouvre ; mère de Nicolas Dauxin (1729). Source : arbre jacquesmarly (vérifié fiche par fiche §124)."],
+    pdoc=doc("collignon","barbe",1))
+add("barbe-cordier", 11, "raulet", "Barbe Cordier",
+    "Endécaïeule (mère de Barbe Collignon)",
+    "Épouse de Cristophe Collignon · Dates inconnues (souche)",
+    facts=["Barbe Collignon (22/06/1701 – 22/06/1775) épouse Jean Doxin le 15/01/1726 à Courouvre ; mère de Nicolas Dauxin (1729). Source : arbre jacquesmarly (vérifié fiche par fiche §124)."],
+    pdoc=doc("collignon","barbe",1))
+add("jean-janvier-1665", 11, "raulet", "Jean Janvier",
+    "Endécaïeul (père de Nicolas Janvier)",
+    "vers 1665 – 06/02/1727 Rignaucourt - Mondrecourt (Meuse) · Époux de Marie Richier",
+    facts=["Fiche propre de Nicolas Janvier (15/06/1704 Longchamps – 27/09/1763 Pierrefitte-sur-Aire) : section Parents lue §124 — Jean y est le père (le « François » d'une autre relevée §119 est écarté, Nicolas retenu). Nicolas Janvier (1704 – 1763) épouse Barbe Bigeard le 12/11/1727 à Issoncourt puis Marie Mangeot le 07/01/1733 à Bar-le-Duc ; père de Lucie Janvier (16/01/1728 – 23/03/1785) de la première union. Source : arbre jacquesmarly (vérifié fiche par fiche §124)."],
+    pdoc=doc("janvier","nicolas"))
+add("marie-richier", 11, "raulet", "Marie Richier",
+    "Endécaïeule (mère de Nicolas Janvier)",
+    "vers 1657 – 29/11/1733 Belrain (Meuse) · Épouse de Jean Janvier",
+    facts=["Nicolas Janvier (1704 – 1763) épouse Barbe Bigeard le 12/11/1727 à Issoncourt puis Marie Mangeot le 07/01/1733 à Bar-le-Duc ; père de Lucie Janvier (16/01/1728 – 23/03/1785) de la première union. Source : arbre jacquesmarly (vérifié fiche par fiche §124)."],
+    pdoc=doc("janvier","nicolas"))
+add("nicolas-bigeard-1645", 11, "raulet", "Nicolas Bigeard",
+    "Endécaïeul (père de Barbe Bigeard)",
+    "1645 – avant 1727 Issoncourt (Meuse) · Époux de Marie Legrosdidier",
+    facts=["Fiche propre de Barbe Bigeard (bapt. 04/07/1700 Issoncourt – 30/07/1732 Mondrecourt) : section Parents lue §124. Barbe Bigeard (1700 – 1732) épouse Nicolas Janvier le 12/11/1727 à Issoncourt ; mère de Lucie Janvier (1728) — le second mariage de Nicolas (1733, Marie Mangeot) est mentionné sur la fiche de Lucie, sans lien posé. Source : arbre jacquesmarly (vérifié fiche par fiche §124)."],
+    pdoc=doc("bigeard","barbe"))
+add("marie-legrosdidier", 11, "raulet", "Marie Legrosdidier",
+    "Endécaïeule (mère de Barbe Bigeard)",
+    "vers 1664 – 01/02/1726 Issoncourt (Meuse) · Épouse de Nicolas Bigeard",
+    facts=["Barbe Bigeard (1700 – 1732) épouse Nicolas Janvier le 12/11/1727 à Issoncourt ; mère de Lucie Janvier (1728) — le second mariage de Nicolas (1733, Marie Mangeot) est mentionné sur la fiche de Lucie, sans lien posé. Source : arbre jacquesmarly (vérifié fiche par fiche §124)."],
+    pdoc=doc("bigeard","barbe"))
+add("noel-bardot-1664", 11, "raulet", "Noël Bardot",
+    "Endécaïeul (père de Nicolas Bardot (1689))",
+    "08/09/1664 Rosnes (Meuse) – 19/01/1721 Rosnes · Époux de Marguerite Humbert",
+    facts=["Fiche propre de Nicolas Bardot (15/06/1689 Rosnes – 18/04/1743 Rosnes), occurrence 11 (celle de l'arbre, épouse Lucie Brichard en 1718) : section Parents lue §124 — les occurrences 1 à 10 sont des homonymes (le né en 1722 par défaut, fils du couple ici inséré ; le né en 1759, descendant écarté). Nicolas Bardot (1689 – 1743) épouse Lucie Brichard le 29/01/1718 à Rosnes ; père de Christophe Bardot (02/01/1727 – 21/11/1783). Source : arbre jacquesmarly (vérifié fiche par fiche §124)."],
+    pdoc=doc("bardot","nicolas",11))
+add("marguerite-humbert-1665", 11, "raulet", "Marguerite Humbert",
+    "Endécaïeule (mère de Nicolas Bardot (1689))",
+    "1665 Rosnes – Épouse de Noël Bardot",
+    facts=["Nicolas Bardot (1689 – 1743) épouse Lucie Brichard le 29/01/1718 à Rosnes ; père de Christophe Bardot (02/01/1727 – 21/11/1783). Source : arbre jacquesmarly (vérifié fiche par fiche §124)."],
+    pdoc=doc("bardot","nicolas",11))
+add("jacques-brichard-1652", 11, "raulet", "Jacques Brichard",
+    "Endécaïeul (père de Lucie Brichard)",
+    "09/06/1652 Rosnes (Meuse) – 17/02/1724 Rosnes · Époux de Jeanne Herbillon",
+    facts=["Fiche propre de Lucie Brichard (04/04/1695 Rosnes – 06/12/1754 Rosnes) : section Parents lue §124. Lucie Brichard (1695 – 1754) épouse Nicolas Bardot le 29/01/1718 à Rosnes ; mère de Christophe Bardot (1727). Source : arbre jacquesmarly (vérifié fiche par fiche §124)."],
+    pdoc=doc("brichard","lucie"))
+add("jeanne-herbillon", 11, "raulet", "Jeanne Herbillon",
+    "Endécaïeule (mère de Lucie Brichard)",
+    "24/08/1667 Rosnes – 11/05/1738 Raival (Meuse) · Épouse de Jacques Brichard",
+    facts=["Lucie Brichard (1695 – 1754) épouse Nicolas Bardot le 29/01/1718 à Rosnes ; mère de Christophe Bardot (1727). Source : arbre jacquesmarly (vérifié fiche par fiche §124)."],
+    pdoc=doc("brichard","lucie"))
+add("dominique-richard", 11, "raulet", "Dominique Richard",
+    "Endécaïeul (père de Claude Richard (de Seigneulles))",
+    "12/04/1678 Érize-la-Brûlée (Meuse) – 12/05/1748 Érize-la-Brûlée · Époux d'Anne Brulefer",
+    facts=["Fiche propre de Claude Richard (Seigneulles, †avant 1757) : section Parents lue §124. Claude Richard (†avant 1757 Seigneulles) épouse Anne Antoine le 04/02/1733 à Seigneulles ; père d'Anne Richard (28/11/1733 – 14/05/1814). Source : arbre jacquesmarly (vérifié fiche par fiche §124)."],
+    pdoc=doc("richard","claude"))
+add("anne-brulefer", 11, "raulet", "Anne Brulefer",
+    "Endécaïeule (mère de Claude Richard (de Seigneulles))",
+    "27/12/1673 Érize-la-Brûlée – 04/12/1742 Érize-la-Brûlée · Épouse de Dominique Richard",
+    facts=["Claude Richard (†avant 1757 Seigneulles) épouse Anne Antoine le 04/02/1733 à Seigneulles ; père d'Anne Richard (28/11/1733 – 14/05/1814). Source : arbre jacquesmarly (vérifié fiche par fiche §124)."],
+    pdoc=doc("richard","claude"))
+add("francois-anthoine-1656", 11, "raulet", "François Anthoine",
+    "Endécaïeul (père de Anne Antoine)",
+    "vers 1656 Seigneulles – 27/03/1716 Seigneulles · Époux de Lucie Maginot",
+    facts=["Fiche propre d'Anne Antoine (05/03/1708 Seigneulles) : section Parents lue §124 — le patronyme est porté « Anthoine » chez le père et « Antoine » chez la fille, graphies conservées. Anne Antoine (05/03/1708 Seigneulles) épouse Claude Richard le 04/02/1733 à Seigneulles ; mère d'Anne Richard (1733). Source : arbre jacquesmarly (vérifié fiche par fiche §124)."],
+    pdoc=doc("antoine","anne"))
+add("lucie-maginot-1682", 11, "raulet", "Lucie Maginot",
+    "Endécaïeule (mère de Anne Antoine)",
+    "15/10/1682 Seigneulles – 22/09/1715 Seigneulles · Épouse de François Anthoine",
+    facts=["Anne Antoine (05/03/1708 Seigneulles) épouse Claude Richard le 04/02/1733 à Seigneulles ; mère d'Anne Richard (1733). Source : arbre jacquesmarly (vérifié fiche par fiche §124)."],
+    pdoc=doc("antoine","anne"))
+
 # ---------- Groupes (ordre d'affichage dans chaque rangée) ----------
 # (id groupe, génération, [membres]) ; couple = [père, mère]
 GROUPS = [
@@ -3109,6 +3222,17 @@ GROUPS = [
     ("g10-s123-2", 10, ["antoine-tronche", "marguerite-debail"]),
     ("g10-s123-3", 10, ["jean-tanty", "leonarde-lamarche"]),
     ("g10-s123-4", 10, ["rene-crepiat", "jeanne-bourbon-1752"]),
+    ("g11-s124-1", 11, ["francois-gervaise-1676", "ludivine-colson"]),
+    ("g11-s124-2", 11, ["andre-revigny", "marie-delafaim"]),
+    ("g11-s124-3", 11, ["pere-inconnu-humblot", "marguerite-humblot-1665"]),
+    ("g11-s124-4", 11, ["nicolas-doxin", "nicolle-galhorgne"]),
+    ("g11-s124-5", 11, ["cristophe-collignon", "barbe-cordier"]),
+    ("g11-s124-6", 11, ["jean-janvier-1665", "marie-richier"]),
+    ("g11-s124-7", 11, ["nicolas-bigeard-1645", "marie-legrosdidier"]),
+    ("g11-s124-8", 11, ["noel-bardot-1664", "marguerite-humbert-1665"]),
+    ("g11-s124-9", 11, ["jacques-brichard-1652", "jeanne-herbillon"]),
+    ("g11-s124-10", 11, ["dominique-richard", "anne-brulefer"]),
+    ("g11-s124-11", 11, ["francois-anthoine-1656", "lucie-maginot-1682"]),
 ]
 
 # Parenté : enfant -> [groupe des parents, père, mère]
@@ -3380,6 +3504,17 @@ PAR = {
     "marie-tronche": ["g10-s123-2", "antoine-tronche", "marguerite-debail"],
     "anne-marguerite-tanty": ["g10-s123-3", "jean-tanty", "leonarde-lamarche"],
     "marie-anne-crepiat": ["g10-s123-4", "rene-crepiat", "jeanne-bourbon-1752"],
+    "marie-gervaise": ["g11-s124-1", "francois-gervaise-1676", "ludivine-colson"],
+    "claude-revigny": ["g11-s124-2", "andre-revigny", "marie-delafaim"],
+    "catherine-humblot": ["g11-s124-3", "pere-inconnu-humblot", "marguerite-humblot-1665"],
+    "jean-doxin": ["g11-s124-4", "nicolas-doxin", "nicolle-galhorgne"],
+    "barbe-collignon": ["g11-s124-5", "cristophe-collignon", "barbe-cordier"],
+    "nicolas-janvier-1704": ["g11-s124-6", "jean-janvier-1665", "marie-richier"],
+    "barbe-bigeard": ["g11-s124-7", "nicolas-bigeard-1645", "marie-legrosdidier"],
+    "nicolas-bardot-1689": ["g11-s124-8", "noel-bardot-1664", "marguerite-humbert-1665"],
+    "lucie-brichard": ["g11-s124-9", "jacques-brichard-1652", "jeanne-herbillon"],
+    "claude-richard-seigneulles": ["g11-s124-10", "dominique-richard", "anne-brulefer"],
+    "anne-antoine-1708": ["g11-s124-11", "francois-anthoine-1656", "lucie-maginot-1682"],
 }
 
 byid = {p["id"]: p for p in P}
