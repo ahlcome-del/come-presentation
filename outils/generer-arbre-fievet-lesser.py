@@ -3645,6 +3645,40 @@ add("inconnue-lachaud", 11, "gandy", "???? Lachaud",
     pdoc=doc("bourbon","jeanne"),
     )
 
+# ---------- §133 : amonts §124 (Gervaise, Bardot, Richard) — génération 12 ----------
+add("francois-gervaise-pere", 12, "raulet", "François Gervaise",
+    "Décaïeul (père de François Gervaise)",
+    "Chaumont-sur-Aire (Meuse) · Époux de Marie Lemosle",
+    facts=["Fiche propre de François Gervaise (31/01/1676 Chaumont-sur-Aire – 25/08/1753 Longchamps-sur-Aire) : section Parents lue §133. ANOMALIE MAJEURE conservée : la fiche porte pour le père une naissance le 28/02/1720 à Chaumont-sur-Aire, postérieure de 44 ans à celle du fils — date visiblement erronée/agrégée (un témoin François Gervaise « vers 1680 » figure au mariage de 1704) : filiation nominale conservée, dates du père non reprises, à confirmer sur l'acte. Geneanet signale aussi un témoin Denis Gervaise après son propre décès sur cette fiche. François Gervaise (1676 Chaumont-sur-Aire – 1753 Longchamps-sur-Aire) épouse Ludivine Colson le 28/01/1704 à Chaumont-sur-Aire (bans 05/01/1704) ; père de Marie Gervaise (22/05/1707 Longchamps-sur-Aire, épouse Nicolas Bardot). Père et fils homonymes distingués — sous réserve de l'anomalie de date paternelle signalée. Source : arbre jacquesmarly (vérifié fiche par fiche §133)."],
+    pdoc=doc("gervaise","francois"))
+add("marie-lemosle", 12, "raulet", "Marie Lemosle",
+    "Décaïeule (mère de François Gervaise)",
+    "vers 1655 Chaumont-sur-Aire – 25/08/1721 Chaumont-sur-Aire · Épouse de François Gervaise",
+    facts=["L'âge de la mère (v.1655) est compatible avec la naissance de François (1676), contrairement à la date portée pour le père. François Gervaise (1676 Chaumont-sur-Aire – 1753 Longchamps-sur-Aire) épouse Ludivine Colson le 28/01/1704 à Chaumont-sur-Aire (bans 05/01/1704) ; père de Marie Gervaise (22/05/1707 Longchamps-sur-Aire, épouse Nicolas Bardot). Père et fils homonymes distingués — sous réserve de l'anomalie de date paternelle signalée. Source : arbre jacquesmarly (vérifié fiche par fiche §133)."],
+    pdoc=doc("gervaise","francois"))
+add("noel-bardot-pere", 12, "raulet", "Noël Bardot",
+    "Décaïeul (père de Noël Bardot)",
+    "vers 1640 · Époux de Gabrielle Estienne",
+    facts=["Lecture du bandeau généalogique de la fiche de Noël Bardot (1664 – 1721 ; section Parents inexploitée par l'outil) : parents lus §133 — Noël père et fils homonymes distingués par leurs dates. Noël Bardot (1664 – 1721) épouse Marguerite Humbert (1665) ; père de Nicolas Bardot (1689 – 1743). Fratrie portée : Marguerite 1661, Nicolas 1662, Jacques 1666, Jean 1668, Anne 1670, Pierre 1675. Source : arbre jacquesmarly (vérifié fiche par fiche §133)."],
+    pdoc=doc("bardot","noel"))
+add("gabrielle-estienne", 12, "raulet", "Gabrielle Estienne",
+    "Décaïeule (mère de Noël Bardot)",
+    "vers 1640 · Épouse de Noël Bardot père",
+    facts=["Noël Bardot (1664 – 1721) épouse Marguerite Humbert (1665) ; père de Nicolas Bardot (1689 – 1743). Fratrie portée : Marguerite 1661, Nicolas 1662, Jacques 1666, Jean 1668, Anne 1670, Pierre 1675. Source : arbre jacquesmarly (vérifié fiche par fiche §133)."],
+    pdoc=doc("bardot","noel"))
+add("pere-inconnu-richard-dominique", 12, "raulet", "Père inconnu de Dominique Richard",
+    "Décaïeul (père de Dominique Richard)",
+    "Père de Dominique Richard · Identité inconnue (souche)",
+    facts=["Dominique Richard (12/04/1678 Érize-la-Brûlée – 12/05/1748 Érize-la-Brûlée) épouse Anne Brulefer vers 1699 ; père de Claude Richard (Seigneulles, †avant 1757) — sa fiche propre n'affiche pas de parents : souches des deux côtés, cartes « mention » insérées (aucune section Parents). Piège documenté : Dominique Richard d'Érize-la-Brûlée ≠ Anne Christine Richard (vers 1641, lignée Leyenberger suisse de l'arbre AHL) — aucun ancêtre commun prouvé. Source : arbre jacquesmarly (vérifié fiche par fiche §133)."],
+    cls="mention",
+    pdoc=doc("richard","dominique"))
+add("mere-inconnue-richard-dominique", 12, "raulet", "Mère inconnue de Dominique Richard",
+    "Décaïeule (mère de Dominique Richard)",
+    "Mère de Dominique Richard · Dates inconnues (souche)",
+    facts=["Dominique Richard (12/04/1678 Érize-la-Brûlée – 12/05/1748 Érize-la-Brûlée) épouse Anne Brulefer vers 1699 ; père de Claude Richard (Seigneulles, †avant 1757) — sa fiche propre n'affiche pas de parents : souches des deux côtés, cartes « mention » insérées (aucune section Parents). Piège documenté : Dominique Richard d'Érize-la-Brûlée ≠ Anne Christine Richard (vers 1641, lignée Leyenberger suisse de l'arbre AHL) — aucun ancêtre commun prouvé. Source : arbre jacquesmarly (vérifié fiche par fiche §133)."],
+    cls="mention",
+    pdoc=doc("richard","dominique"))
+
 # ---------- Groupes (ordre d'affichage dans chaque rangée) ----------
 # (id groupe, génération, [membres]) ; couple = [père, mère]
 GROUPS = [
@@ -3986,6 +4020,9 @@ GROUPS = [
     ("g11-s132-2", 11, ["pere-inconnu-debail", "mere-inconnue-debail"]),
     ("g11-s132-3", 11, ["jean-crepiat-pere", "marie-tournisson"]),
     ("g11-s132-4", 11, ["leonard-bourbon", "inconnue-lachaud"]),
+    ("g12-s133-1", 12, ["francois-gervaise-pere", "marie-lemosle"]),
+    ("g12-s133-2", 12, ["noel-bardot-pere", "gabrielle-estienne"]),
+    ("g12-s133-3", 12, ["pere-inconnu-richard-dominique", "mere-inconnue-richard-dominique"]),
 ]
 
 # Parenté : enfant -> [groupe des parents, père, mère]
@@ -4327,6 +4364,9 @@ PAR = {
     "marguerite-debail": ["g11-s132-2", "pere-inconnu-debail", "mere-inconnue-debail"],
     "rene-crepiat": ["g11-s132-3", "jean-crepiat-pere", "marie-tournisson"],
     "jeanne-bourbon-1752": ["g11-s132-4", "leonard-bourbon", "inconnue-lachaud"],
+    "francois-gervaise-1676": ["g12-s133-1", "francois-gervaise-pere", "marie-lemosle"],
+    "noel-bardot-1664": ["g12-s133-2", "noel-bardot-pere", "gabrielle-estienne"],
+    "dominique-richard": ["g12-s133-3", "pere-inconnu-richard-dominique", "mere-inconnue-richard-dominique"],
 }
 
 byid = {p["id"]: p for p in P}
