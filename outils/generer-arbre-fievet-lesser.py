@@ -3799,6 +3799,84 @@ add("anne-poyart", 12, "raulet", "Anne Poyart",
     facts=["Lucie Maginot (1682 Seigneulles – 1715) épouse François Anthoine le 21/07/1705 à Seigneulles ; mère de Marie Anthoine (1706). Distincte de Catherine Maginot de Malancourt (§118) : aucun lien posé entre les deux familles Maginot à ce stade. Source : arbre jacquesmarly (vérifié fiche par fiche §134)."],
     pdoc=doc("maginot","lucie"))
 
+# ---------- §135 : amonts des maris §124 — génération 12 ----------
+add("pere-inconnu-andre-revigny", 12, "raulet", "Père inconnu",
+    "Décaïeul (père de André Revigny)",
+    "Père de André Revigny · Identité inconnue (souche)",
+    facts=["André Revigny (possiblement 1670 – avant 1723) épouse Marie Delafaim ; père de Claude Revigny (vers 1700 – 02/12/1770 Longchamps-sur-Aire, « décédé d'une attaque d'apoplexie » §124) — sa fiche propre n'affiche pas de parents : souches des deux côtés, cartes « mention » insérées (aucune section Parents). Source : arbre jacquesmarly (vérifié fiche par fiche §135)."],
+    cls="mention",
+    pdoc=doc("revigny","andre"))
+add("mere-inconnue-andre-revigny", 12, "raulet", "Mère inconnue",
+    "Décaïeule (mère de André Revigny)",
+    "Mère de André Revigny · Dates inconnues (souche)",
+    facts=["André Revigny (possiblement 1670 – avant 1723) épouse Marie Delafaim ; père de Claude Revigny (vers 1700 – 02/12/1770 Longchamps-sur-Aire, « décédé d'une attaque d'apoplexie » §124) — sa fiche propre n'affiche pas de parents : souches des deux côtés, cartes « mention » insérées (aucune section Parents). Source : arbre jacquesmarly (vérifié fiche par fiche §135)."],
+    cls="mention",
+    pdoc=doc("revigny","andre"))
+add("pere-inconnu-nicolas-doxin", 12, "raulet", "Père inconnu",
+    "Décaïeul (père de Nicolas Doxin)",
+    "Père de Nicolas Doxin · Identité inconnue (souche)",
+    facts=["Nicolas Doxin (résidant à Rambluzin en 1726, noté sur l'acte de mariage de son fils) épouse Nicolle Galhorgne ; père de Jean Doxin (vers 1693 – 16/01/1776 Longchamps) — sa fiche propre n'affiche pas de parents : souches des deux côtés, cartes « mention » insérées (aucune section Parents). Graphie Doxin/Dauxin conservée (§124). Source : arbre jacquesmarly (vérifié fiche par fiche §135)."],
+    cls="mention",
+    pdoc=doc("doxin","nicolas"))
+add("mere-inconnue-nicolas-doxin", 12, "raulet", "Mère inconnue",
+    "Décaïeule (mère de Nicolas Doxin)",
+    "Mère de Nicolas Doxin · Dates inconnues (souche)",
+    facts=["Nicolas Doxin (résidant à Rambluzin en 1726, noté sur l'acte de mariage de son fils) épouse Nicolle Galhorgne ; père de Jean Doxin (vers 1693 – 16/01/1776 Longchamps) — sa fiche propre n'affiche pas de parents : souches des deux côtés, cartes « mention » insérées (aucune section Parents). Graphie Doxin/Dauxin conservée (§124). Source : arbre jacquesmarly (vérifié fiche par fiche §135)."],
+    cls="mention",
+    pdoc=doc("doxin","nicolas"))
+add("anthoine-collignon", 12, "raulet", "Anthoine Collignon",
+    "Décaïeul (père de Cristophe Collignon)",
+    "Avant 1695 · Époux de Catherine Venard",
+    facts=["Fiche propre de Cristophe Collignon (orthographe « Cristophe » conservée telle que portée) : section Parents lue §135. Cristophe Collignon épouse Barbe Cordier le 26/06/1695 à Courouvre ; père de Barbe Collignon (22/06/1701 – 1775). Source : arbre jacquesmarly (vérifié fiche par fiche §135)."],
+    pdoc=doc("collignon","cristophe"))
+add("catherine-venard", 12, "raulet", "Catherine Venard",
+    "Décaïeule (mère de Cristophe Collignon)",
+    "Épouse d'Anthoine Collignon · Dates inconnues (souche)",
+    facts=["Cristophe Collignon épouse Barbe Cordier le 26/06/1695 à Courouvre ; père de Barbe Collignon (22/06/1701 – 1775). Source : arbre jacquesmarly (vérifié fiche par fiche §135)."],
+    pdoc=doc("collignon","cristophe"))
+add("jean-janvier-aine", 12, "raulet", "Jean Janvier « l'Aîné »",
+    "Décaïeul (père de Jean Janvier)",
+    "vers 1630 – après 1690 · Époux de X Husson",
+    facts=["Fiche propre de Jean Janvier (vers 1665 – 06/02/1727 Rignaucourt) : section Parents lue §135. Père et fils homonymes distingués par le surnom « l'Aîné » et les dates. Jean Janvier (vers 1665 – 1727) épouse Marie Richier le 28/11/1690 à Sorcy-Saint-Martin ; père de Nicolas Janvier (15/06/1704 Longchamps-sur-Aire, ×2 dont Marie Mangeot 1733 mentionnée §124 sans doublon). Source : arbre jacquesmarly (vérifié fiche par fiche §135)."],
+    pdoc=doc("janvier","jean"))
+add("x-husson", 12, "raulet", "X Husson",
+    "Décaïeule (mère de Jean Janvier)",
+    "Avant 1671 · Épouse de Jean Janvier l'Aîné",
+    facts=["Prénom inconnu porté « X Husson » sur la fiche : patronyme conservé tel que porté. Jean Janvier (vers 1665 – 1727) épouse Marie Richier le 28/11/1690 à Sorcy-Saint-Martin ; père de Nicolas Janvier (15/06/1704 Longchamps-sur-Aire, ×2 dont Marie Mangeot 1733 mentionnée §124 sans doublon). Source : arbre jacquesmarly (vérifié fiche par fiche §135)."],
+    pdoc=doc("janvier","jean"))
+add("pere-inconnu-nicolas-bigeard-1645", 12, "raulet", "Père inconnu",
+    "Décaïeul (père de Nicolas Bigeard)",
+    "Père de Nicolas Bigeard · Identité inconnue (souche)",
+    facts=["Nicolas Bigeard (1645 Issoncourt – avant 1727) épouse Marie Legrosdidier en 1680 ; père de Barbe Bigeard (04/07/1700 Issoncourt) — sa fiche propre n'affiche pas de parents : souches des deux côtés, cartes « mention » insérées (aucune section Parents). Source : arbre jacquesmarly (vérifié fiche par fiche §135)."],
+    cls="mention",
+    pdoc=doc("bigeard","nicolas"))
+add("mere-inconnue-nicolas-bigeard-1645", 12, "raulet", "Mère inconnue",
+    "Décaïeule (mère de Nicolas Bigeard)",
+    "Mère de Nicolas Bigeard · Dates inconnues (souche)",
+    facts=["Nicolas Bigeard (1645 Issoncourt – avant 1727) épouse Marie Legrosdidier en 1680 ; père de Barbe Bigeard (04/07/1700 Issoncourt) — sa fiche propre n'affiche pas de parents : souches des deux côtés, cartes « mention » insérées (aucune section Parents). Source : arbre jacquesmarly (vérifié fiche par fiche §135)."],
+    cls="mention",
+    pdoc=doc("bigeard","nicolas"))
+add("christophe-brichard-1620", 12, "raulet", "Christophe Brichard",
+    "Décaïeul (père de Jacques Brichard)",
+    "vers 1620 – 27/09/1668 Rosnes (Meuse) · Époux de Catherine Bazin",
+    facts=["Fiche propre de Jacques Brichard (09/06/1652 Rosnes – 17/02/1724 Rosnes) : section Parents lue §135. ANOMALIE mineure signalée par Geneanet : Jacques serait parrain en 1651 avant sa naissance de 1652 (date de baptême de Humbert Herbillon) — sans incidence sur la filiation portée. Jacques Brichard (1652 Rosnes – 1724) épouse Jeanne Herbillon le 04/06/1691 à Rosnes ; père de Lucie Brichard (04/04/1695 Rosnes). Père et fils (Christophe 1708) homonymes en bordure distingués. Source : arbre jacquesmarly (vérifié fiche par fiche §135)."],
+    pdoc=doc("brichard","jacques"))
+add("catherine-bazin", 12, "raulet", "Catherine Bazin",
+    "Décaïeule (mère de Jacques Brichard)",
+    "vers 1620 – 18/05/1685 Rosnes · Épouse de Christophe Brichard",
+    facts=["Jacques Brichard (1652 Rosnes – 1724) épouse Jeanne Herbillon le 04/06/1691 à Rosnes ; père de Lucie Brichard (04/04/1695 Rosnes). Père et fils (Christophe 1708) homonymes en bordure distingués. Source : arbre jacquesmarly (vérifié fiche par fiche §135)."],
+    pdoc=doc("brichard","jacques"))
+add("didier-anthoine", 12, "raulet", "Didier Anthoine",
+    "Décaïeul (père de François Anthoine)",
+    "Mort en 1708 Seigneulles (Meuse) · Époux de Marguerite Rinard",
+    facts=["Fiche propre de François Anthoine (vers 1656 – 27/03/1716 Seigneulles, « mayeur » de la paroisse sur son acte de décès) : section Parents lue §135. La fiche porte « 11/03/1708 Seigneulles » (lue comme décès 1708 ; bandeau : « † 1708 », fils d'Antoine Anthoine †1679 et Jeanne de Coucy — amont au-delà, non inséré à ce stade ; Jeanne de Coucy du bandeau ≠ les Coucy nobles de l'arbre AHL, aucun lien posé). François Anthoine (vers 1656 – 1716 Seigneulles) épouse Lucie Maginot le 21/07/1705 à Seigneulles ; père de Marie Anthoine (29/05/1706 Seigneulles). Source : arbre jacquesmarly (vérifié fiche par fiche §135)."],
+    pdoc=doc("anthoine","francois"))
+add("marguerite-rinard", 12, "raulet", "Marguerite Rinard",
+    "Décaïeule (mère de François Anthoine)",
+    "Morte en 1708 Rembercourt-aux-Pots (Meuse) · Épouse de Didier Anthoine",
+    facts=["Date portée « 31/08/1708 » lue comme décès 1708 (même prudence que pour Didier). François Anthoine (vers 1656 – 1716 Seigneulles) épouse Lucie Maginot le 21/07/1705 à Seigneulles ; père de Marie Anthoine (29/05/1706 Seigneulles). Source : arbre jacquesmarly (vérifié fiche par fiche §135)."],
+    pdoc=doc("anthoine","francois"))
+
 # ---------- Groupes (ordre d'affichage dans chaque rangée) ----------
 # (id groupe, génération, [membres]) ; couple = [père, mère]
 GROUPS = [
@@ -4154,6 +4232,13 @@ GROUPS = [
     ("g12-s134-9", 12, ["hubert-herbillon", "mengeotte-noel"]),
     ("g12-s134-10", 12, ["pere-inconnu-anne-brulefer", "mere-inconnue-anne-brulefer"]),
     ("g12-s134-11", 12, ["mengin-maginot", "anne-poyart"]),
+    ("g12-s135-1", 12, ["pere-inconnu-andre-revigny", "mere-inconnue-andre-revigny"]),
+    ("g12-s135-2", 12, ["pere-inconnu-nicolas-doxin", "mere-inconnue-nicolas-doxin"]),
+    ("g12-s135-3", 12, ["anthoine-collignon", "catherine-venard"]),
+    ("g12-s135-4", 12, ["jean-janvier-aine", "x-husson"]),
+    ("g12-s135-5", 12, ["pere-inconnu-nicolas-bigeard-1645", "mere-inconnue-nicolas-bigeard-1645"]),
+    ("g12-s135-6", 12, ["christophe-brichard-1620", "catherine-bazin"]),
+    ("g12-s135-7", 12, ["didier-anthoine", "marguerite-rinard"]),
 ]
 
 # Parenté : enfant -> [groupe des parents, père, mère]
@@ -4509,6 +4594,13 @@ PAR = {
     "jeanne-herbillon": ["g12-s134-9", "hubert-herbillon", "mengeotte-noel"],
     "anne-brulefer": ["g12-s134-10", "pere-inconnu-anne-brulefer", "mere-inconnue-anne-brulefer"],
     "lucie-maginot-1682": ["g12-s134-11", "mengin-maginot", "anne-poyart"],
+    "andre-revigny": ["g12-s135-1", "pere-inconnu-andre-revigny", "mere-inconnue-andre-revigny"],
+    "nicolas-doxin": ["g12-s135-2", "pere-inconnu-nicolas-doxin", "mere-inconnue-nicolas-doxin"],
+    "cristophe-collignon": ["g12-s135-3", "anthoine-collignon", "catherine-venard"],
+    "jean-janvier-1665": ["g12-s135-4", "jean-janvier-aine", "x-husson"],
+    "nicolas-bigeard-1645": ["g12-s135-5", "pere-inconnu-nicolas-bigeard-1645", "mere-inconnue-nicolas-bigeard-1645"],
+    "jacques-brichard-1652": ["g12-s135-6", "christophe-brichard-1620", "catherine-bazin"],
+    "francois-anthoine-1656": ["g12-s135-7", "didier-anthoine", "marguerite-rinard"],
 }
 
 byid = {p["id"]: p for p in P}
