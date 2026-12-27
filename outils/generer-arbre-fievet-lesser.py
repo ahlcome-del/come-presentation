@@ -3453,6 +3453,148 @@ add("mere-inconnue-chassaigne-gen12", 12, "jeandrot", "Mère inconnue de Ligier 
     pdoc=doc("chassaigne","ligier"),
     )
 
+# ---------- §131 : bandeaux amont génération 10 §§121-122 — génération 11 (Gandy/Fradet nommés, reste en souches) ----------
+add("pere-inconnu-jean-melinette-pere", 11, "desoudin", "Père inconnu",
+    "Endécaïeul (père de Jean Mélinette)",
+    "Père de Jean Mélinette · Identité inconnue (souche)",
+    facts=["Jean Mélinette (père) de Malancourt épouse Nicole Mauclair ; père de Jean Mélinette (possiblement 1700 Malancourt – possiblement 1759, ×Marie Charpentier 1724) — père et fils homonymes distingués ; sa fiche propre (occurrence 1) n'affiche pas de parents : souches des deux côtés, cartes « mention » insérées (aucune section Parents). Homonymie écartée avec l'occurrence par défaut = Jean fils 1700. Source : arbre jacquesmarly (vérifié fiche par fiche §131)."],
+    cls="mention",
+    pdoc=doc("melinette","jean",1))
+add("mere-inconnue-jean-melinette-pere", 11, "desoudin", "Mère inconnue",
+    "Endécaïeule (mère de Jean Mélinette)",
+    "Mère de Jean Mélinette · Dates inconnues (souche)",
+    facts=["Jean Mélinette (père) de Malancourt épouse Nicole Mauclair ; père de Jean Mélinette (possiblement 1700 Malancourt – possiblement 1759, ×Marie Charpentier 1724) — père et fils homonymes distingués ; sa fiche propre (occurrence 1) n'affiche pas de parents : souches des deux côtés, cartes « mention » insérées (aucune section Parents). Homonymie écartée avec l'occurrence par défaut = Jean fils 1700. Source : arbre jacquesmarly (vérifié fiche par fiche §131)."],
+    cls="mention",
+    pdoc=doc("melinette","jean",1))
+add("pere-inconnu-nicole-mauclair", 11, "desoudin", "Père inconnu",
+    "Endécaïeul (père de Nicole Mauclair)",
+    "Père de Nicole Mauclair · Identité inconnue (souche)",
+    facts=["Nicole Mauclair de Malancourt épouse Jean Mélinette ; mère de Jean Mélinette (1700) — sa fiche propre n'affiche pas de parents : souches des deux côtés, cartes « mention » insérées (aucune section Parents). Source : arbre jacquesmarly (vérifié fiche par fiche §131)."],
+    cls="mention",
+    pdoc=doc("mauclair","nicole"))
+add("mere-inconnue-nicole-mauclair", 11, "desoudin", "Mère inconnue",
+    "Endécaïeule (mère de Nicole Mauclair)",
+    "Mère de Nicole Mauclair · Dates inconnues (souche)",
+    facts=["Nicole Mauclair de Malancourt épouse Jean Mélinette ; mère de Jean Mélinette (1700) — sa fiche propre n'affiche pas de parents : souches des deux côtés, cartes « mention » insérées (aucune section Parents). Source : arbre jacquesmarly (vérifié fiche par fiche §131)."],
+    cls="mention",
+    pdoc=doc("mauclair","nicole"))
+add("pere-inconnu-francois-charpentier-malancourt", 11, "desoudin", "Père inconnu",
+    "Endécaïeul (père de François Charpentier)",
+    "Père de François Charpentier · Identité inconnue (souche)",
+    facts=["François Charpentier de Malancourt épouse Reine Pierson (morte avant 1724) ; père de Marie Charpentier (1700) — sa fiche propre n'affiche pas de parents : souches des deux côtés, cartes « mention » insérées (aucune section Parents). Piège documenté : les « Charpentier » de l'arbre AHL sont un nom de métier (Noël Charpentier), sans lien avec les Charpentier de Malancourt — aucun ancêtre commun prouvé. Source : arbre jacquesmarly (vérifié fiche par fiche §131)."],
+    cls="mention",
+    pdoc=doc("charpentier","francois"))
+add("mere-inconnue-francois-charpentier-malancourt", 11, "desoudin", "Mère inconnue",
+    "Endécaïeule (mère de François Charpentier)",
+    "Mère de François Charpentier · Dates inconnues (souche)",
+    facts=["François Charpentier de Malancourt épouse Reine Pierson (morte avant 1724) ; père de Marie Charpentier (1700) — sa fiche propre n'affiche pas de parents : souches des deux côtés, cartes « mention » insérées (aucune section Parents). Piège documenté : les « Charpentier » de l'arbre AHL sont un nom de métier (Noël Charpentier), sans lien avec les Charpentier de Malancourt — aucun ancêtre commun prouvé. Source : arbre jacquesmarly (vérifié fiche par fiche §131)."],
+    cls="mention",
+    pdoc=doc("charpentier","francois"))
+add("pere-inconnu-reine-pierson", 11, "desoudin", "Père inconnu",
+    "Endécaïeul (père de Reine Pierson)",
+    "Père de Reine Pierson · Identité inconnue (souche)",
+    facts=["Reine Pierson de Malancourt († avant 1724) épouse François Charpentier ; mère de Marie Charpentier (1700) — sa fiche propre n'affiche pas de parents : souches des deux côtés, cartes « mention » insérées (aucune section Parents). Piège documenté : Reine Pierson de Malancourt ≠ les Pierson du Bas-Rhin dans l'arbre AHL — aucun ancêtre commun prouvé. Source : arbre jacquesmarly (vérifié fiche par fiche §131)."],
+    cls="mention",
+    pdoc=doc("pierson","reine"))
+add("mere-inconnue-reine-pierson", 11, "desoudin", "Mère inconnue",
+    "Endécaïeule (mère de Reine Pierson)",
+    "Mère de Reine Pierson · Dates inconnues (souche)",
+    facts=["Reine Pierson de Malancourt († avant 1724) épouse François Charpentier ; mère de Marie Charpentier (1700) — sa fiche propre n'affiche pas de parents : souches des deux côtés, cartes « mention » insérées (aucune section Parents). Piège documenté : Reine Pierson de Malancourt ≠ les Pierson du Bas-Rhin dans l'arbre AHL — aucun ancêtre commun prouvé. Source : arbre jacquesmarly (vérifié fiche par fiche §131)."],
+    cls="mention",
+    pdoc=doc("pierson","reine"))
+add("pere-inconnu-etienne-chambaraud", 11, "gandy", "Père inconnu",
+    "Endécaïeul (père de Étienne Chambaraud)",
+    "Père de Étienne Chambaraud · Identité inconnue (souche)",
+    facts=["Étienne Chambaraud épouse Michelle Ratoury ; père de Gilbert Chambaraud (vers 1766 – avant 1798), noté maire sur l'acte de mariage de Gilbert avec Anne Marguerite Tanty en 1793 à Aubusson — sa fiche propre n'affiche pas de parents : souches des deux côtés, cartes « mention » insérées (aucune section Parents). Source : arbre jacquesmarly (vérifié fiche par fiche §131)."],
+    cls="mention",
+    pdoc=doc("chambaraud","etienne"))
+add("mere-inconnue-etienne-chambaraud", 11, "gandy", "Mère inconnue",
+    "Endécaïeule (mère de Étienne Chambaraud)",
+    "Mère de Étienne Chambaraud · Dates inconnues (souche)",
+    facts=["Étienne Chambaraud épouse Michelle Ratoury ; père de Gilbert Chambaraud (vers 1766 – avant 1798), noté maire sur l'acte de mariage de Gilbert avec Anne Marguerite Tanty en 1793 à Aubusson — sa fiche propre n'affiche pas de parents : souches des deux côtés, cartes « mention » insérées (aucune section Parents). Source : arbre jacquesmarly (vérifié fiche par fiche §131)."],
+    cls="mention",
+    pdoc=doc("chambaraud","etienne"))
+add("pere-inconnu-michelle-ratoury", 11, "gandy", "Père inconnu",
+    "Endécaïeul (père de Michelle Ratoury)",
+    "Père de Michelle Ratoury · Identité inconnue (souche)",
+    facts=["Michelle Ratoury épouse Étienne Chambaraud ; mère de Gilbert Chambaraud (vers 1766) — sa fiche propre n'affiche pas de parents : souches des deux côtés, cartes « mention » insérées (aucune section Parents). Source : arbre jacquesmarly (vérifié fiche par fiche §131)."],
+    cls="mention",
+    pdoc=doc("ratoury","michelle"))
+add("mere-inconnue-michelle-ratoury", 11, "gandy", "Mère inconnue",
+    "Endécaïeule (mère de Michelle Ratoury)",
+    "Mère de Michelle Ratoury · Dates inconnues (souche)",
+    facts=["Michelle Ratoury épouse Étienne Chambaraud ; mère de Gilbert Chambaraud (vers 1766) — sa fiche propre n'affiche pas de parents : souches des deux côtés, cartes « mention » insérées (aucune section Parents). Source : arbre jacquesmarly (vérifié fiche par fiche §131)."],
+    cls="mention",
+    pdoc=doc("ratoury","michelle"))
+add("pere-inconnu-michel-bacaud-pere", 11, "gandy", "Père inconnu",
+    "Endécaïeul (père de Michel Bacaud)",
+    "Père de Michel Bacaud · Identité inconnue (souche)",
+    facts=["Michel Bacaud (mort avant 1802, occurrence 1 ; défaut = fils Michel 1764 écarté) épouse Léonarde Lecour ; père de Michel Bacaud (01/11/1764 Aubusson, ×Marie Langlois puis Christine Mauricaud) et de Gabriel/Michel Bacaud — sa fiche propre n'affiche pas de parents : souches des deux côtés, cartes « mention » insérées (aucune section Parents). Source : arbre jacquesmarly (vérifié fiche par fiche §131)."],
+    cls="mention",
+    pdoc=doc("bacaud","michel",1))
+add("mere-inconnue-michel-bacaud-pere", 11, "gandy", "Mère inconnue",
+    "Endécaïeule (mère de Michel Bacaud)",
+    "Mère de Michel Bacaud · Dates inconnues (souche)",
+    facts=["Michel Bacaud (mort avant 1802, occurrence 1 ; défaut = fils Michel 1764 écarté) épouse Léonarde Lecour ; père de Michel Bacaud (01/11/1764 Aubusson, ×Marie Langlois puis Christine Mauricaud) et de Gabriel/Michel Bacaud — sa fiche propre n'affiche pas de parents : souches des deux côtés, cartes « mention » insérées (aucune section Parents). Source : arbre jacquesmarly (vérifié fiche par fiche §131)."],
+    cls="mention",
+    pdoc=doc("bacaud","michel",1))
+add("pere-inconnu-leonarde-lecour", 11, "gandy", "Père inconnu",
+    "Endécaïeul (père de Léonarde Lecour)",
+    "Père de Léonarde Lecour · Identité inconnue (souche)",
+    facts=["Léonarde Lecour (morte avant 1802) épouse Michel Bacaud père ; mère de Michel Bacaud (1764) — sa fiche propre n'affiche pas de parents : souches des deux côtés, cartes « mention » insérées (aucune section Parents). Source : arbre jacquesmarly (vérifié fiche par fiche §131)."],
+    cls="mention",
+    pdoc=doc("lecour","leonarde"))
+add("mere-inconnue-leonarde-lecour", 11, "gandy", "Mère inconnue",
+    "Endécaïeule (mère de Léonarde Lecour)",
+    "Mère de Léonarde Lecour · Dates inconnues (souche)",
+    facts=["Léonarde Lecour (morte avant 1802) épouse Michel Bacaud père ; mère de Michel Bacaud (1764) — sa fiche propre n'affiche pas de parents : souches des deux côtés, cartes « mention » insérées (aucune section Parents). Source : arbre jacquesmarly (vérifié fiche par fiche §131)."],
+    cls="mention",
+    pdoc=doc("lecour","leonarde"))
+add("pere-inconnu-georges-kualussek", 11, "gandy", "Père inconnu",
+    "Endécaïeul (père de Georges Kualussek)",
+    "Père de Georges Kualussek · Identité inconnue (souche)",
+    facts=["Georges Kualussek de Mollvreitz (Bohême) épouse Élisabeth Chorier ; père de François Kualussek — sa fiche propre n'affiche pas de parents : souches des deux côtés, cartes « mention » insérées (aucune section Parents). Source : arbre jacquesmarly (vérifié fiche par fiche §131)."],
+    cls="mention",
+    pdoc=doc("kualussek","georges"))
+add("mere-inconnue-georges-kualussek", 11, "gandy", "Mère inconnue",
+    "Endécaïeule (mère de Georges Kualussek)",
+    "Mère de Georges Kualussek · Dates inconnues (souche)",
+    facts=["Georges Kualussek de Mollvreitz (Bohême) épouse Élisabeth Chorier ; père de François Kualussek — sa fiche propre n'affiche pas de parents : souches des deux côtés, cartes « mention » insérées (aucune section Parents). Source : arbre jacquesmarly (vérifié fiche par fiche §131)."],
+    cls="mention",
+    pdoc=doc("kualussek","georges"))
+add("pere-inconnu-elisabeth-chorier", 11, "gandy", "Père inconnu",
+    "Endécaïeul (père de Élisabeth Chorier)",
+    "Père de Élisabeth Chorier · Identité inconnue (souche)",
+    facts=["Élisabeth Chorier de Mollvreitz (Bohême) épouse Georges Kualussek ; mère de François Kualussek — sa fiche propre n'affiche pas de parents : souches des deux côtés, cartes « mention » insérées (aucune section Parents). Source : arbre jacquesmarly (vérifié fiche par fiche §131)."],
+    cls="mention",
+    pdoc=doc("chorier","elisabeth"))
+add("mere-inconnue-elisabeth-chorier", 11, "gandy", "Mère inconnue",
+    "Endécaïeule (mère de Élisabeth Chorier)",
+    "Mère de Élisabeth Chorier · Dates inconnues (souche)",
+    facts=["Élisabeth Chorier de Mollvreitz (Bohême) épouse Georges Kualussek ; mère de François Kualussek — sa fiche propre n'affiche pas de parents : souches des deux côtés, cartes « mention » insérées (aucune section Parents). Source : arbre jacquesmarly (vérifié fiche par fiche §131)."],
+    cls="mention",
+    pdoc=doc("chorier","elisabeth"))
+add("leonard-gandy-1679", 11, "gandy", "Léonard Gandy",
+    "Endécaïeul (père de Pierre Gandy)",
+    "vers 1679 – 17/10/1729 Saint-Alpinien (Creuse) · Époux de Gabrielle Deshuillard",
+    facts=["Fiche propre de Pierre Gandy père (époux Anne Fradet), occurrence 2 (défaut = Pierre 1825 descendant, oc=1 = Pierre 1760 fils écartés) : section Parents lue §131. Pierre Gandy père épouse Anne Fradet ; père de Pierre Gandy (06/05/1760 Saint-Pardoux-le-Neuf – 06/06/1815 Aubusson, journalier). Trois Pierre Gandy homonymes distingués par générations/dates. Source : arbre jacquesmarly (vérifié fiche par fiche §131)."],
+    pdoc=doc("gandy","pierre",2))
+add("gabrielle-deshuillard", 11, "gandy", "Gabrielle Deshuillard",
+    "Endécaïeule (mère de Pierre Gandy)",
+    "vers 1691 – 24/04/1736 Saint-Alpinien · Épouse de Léonard Gandy",
+    facts=["Pierre Gandy père épouse Anne Fradet ; père de Pierre Gandy (06/05/1760 Saint-Pardoux-le-Neuf – 06/06/1815 Aubusson, journalier). Trois Pierre Gandy homonymes distingués par générations/dates. Source : arbre jacquesmarly (vérifié fiche par fiche §131)."],
+    pdoc=doc("gandy","pierre",2))
+add("annet-fradet", 11, "gandy", "Annet Fradet",
+    "Endécaïeul (père de Anne Fradet)",
+    "vers 1698 – 10/08/1765 Saint-Pardoux-le-Neuf (Creuse) · Époux de Martiale Baniard",
+    facts=["Fiche propre d'Anne Fradet (épouse Pierre Gandy père) : section Parents lue §131. Anne Fradet épouse Pierre Gandy père ; mère de Pierre Gandy (1760). Source : arbre jacquesmarly (vérifié fiche par fiche §131)."],
+    pdoc=doc("fradet","anne"))
+add("martiale-baniard", 11, "gandy", "Martiale Baniard",
+    "Endécaïeule (mère de Anne Fradet)",
+    "vers 1698 – 13/06/1748 Saint-Pardoux-le-Neuf · Épouse d'Annet Fradet",
+    facts=["Anne Fradet épouse Pierre Gandy père ; mère de Pierre Gandy (1760). Source : arbre jacquesmarly (vérifié fiche par fiche §131)."],
+    pdoc=doc("fradet","anne"))
+
 # ---------- Groupes (ordre d'affichage dans chaque rangée) ----------
 # (id groupe, génération, [membres]) ; couple = [père, mère]
 GROUPS = [
@@ -3778,6 +3920,18 @@ GROUPS = [
     ("g12-s130-5", 12, ["pere-inconnu-pelissier", "mere-inconnue-pelissier"]),
     ("g12-s130-6", 12, ["pere-inconnu-viser", "mere-inconnue-viser"]),
     ("g12-s130-7", 12, ["pere-inconnu-chassaigne", "mere-inconnue-chassaigne-gen12"]),
+    ("g11-s131-1", 11, ["pere-inconnu-jean-melinette-pere", "mere-inconnue-jean-melinette-pere"]),
+    ("g11-s131-2", 11, ["pere-inconnu-nicole-mauclair", "mere-inconnue-nicole-mauclair"]),
+    ("g11-s131-3", 11, ["pere-inconnu-francois-charpentier-malancourt", "mere-inconnue-francois-charpentier-malancourt"]),
+    ("g11-s131-4", 11, ["pere-inconnu-reine-pierson", "mere-inconnue-reine-pierson"]),
+    ("g11-s131-5", 11, ["pere-inconnu-etienne-chambaraud", "mere-inconnue-etienne-chambaraud"]),
+    ("g11-s131-6", 11, ["pere-inconnu-michelle-ratoury", "mere-inconnue-michelle-ratoury"]),
+    ("g11-s131-7", 11, ["pere-inconnu-michel-bacaud-pere", "mere-inconnue-michel-bacaud-pere"]),
+    ("g11-s131-8", 11, ["pere-inconnu-leonarde-lecour", "mere-inconnue-leonarde-lecour"]),
+    ("g11-s131-9", 11, ["pere-inconnu-georges-kualussek", "mere-inconnue-georges-kualussek"]),
+    ("g11-s131-10", 11, ["pere-inconnu-elisabeth-chorier", "mere-inconnue-elisabeth-chorier"]),
+    ("g11-s131-11", 11, ["leonard-gandy-1679", "gabrielle-deshuillard"]),
+    ("g11-s131-12", 11, ["annet-fradet", "martiale-baniard"]),
 ]
 
 # Parenté : enfant -> [groupe des parents, père, mère]
@@ -4103,6 +4257,18 @@ PAR = {
     "michel-pelissier-pere": ["g12-s130-5", "pere-inconnu-pelissier", "mere-inconnue-pelissier"],
     "halise-viser": ["g12-s130-6", "pere-inconnu-viser", "mere-inconnue-viser"],
     "ligier-chassaigne-1680": ["g12-s130-7", "pere-inconnu-chassaigne", "mere-inconnue-chassaigne-gen12"],
+    "jean-melinette-pere": ["g11-s131-1", "pere-inconnu-jean-melinette-pere", "mere-inconnue-jean-melinette-pere"],
+    "nicole-mauclair": ["g11-s131-2", "pere-inconnu-nicole-mauclair", "mere-inconnue-nicole-mauclair"],
+    "francois-charpentier-malancourt": ["g11-s131-3", "pere-inconnu-francois-charpentier-malancourt", "mere-inconnue-francois-charpentier-malancourt"],
+    "reine-pierson": ["g11-s131-4", "pere-inconnu-reine-pierson", "mere-inconnue-reine-pierson"],
+    "etienne-chambaraud": ["g11-s131-5", "pere-inconnu-etienne-chambaraud", "mere-inconnue-etienne-chambaraud"],
+    "michelle-ratoury": ["g11-s131-6", "pere-inconnu-michelle-ratoury", "mere-inconnue-michelle-ratoury"],
+    "michel-bacaud-pere": ["g11-s131-7", "pere-inconnu-michel-bacaud-pere", "mere-inconnue-michel-bacaud-pere"],
+    "leonarde-lecour": ["g11-s131-8", "pere-inconnu-leonarde-lecour", "mere-inconnue-leonarde-lecour"],
+    "georges-kualussek": ["g11-s131-9", "pere-inconnu-georges-kualussek", "mere-inconnue-georges-kualussek"],
+    "elisabeth-chorier": ["g11-s131-10", "pere-inconnu-elisabeth-chorier", "mere-inconnue-elisabeth-chorier"],
+    "pierre-gandy-pere": ["g11-s131-11", "leonard-gandy-1679", "gabrielle-deshuillard"],
+    "anne-fradet": ["g11-s131-12", "annet-fradet", "martiale-baniard"],
 }
 
 byid = {p["id"]: p for p in P}
