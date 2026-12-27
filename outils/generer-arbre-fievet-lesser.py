@@ -2618,6 +2618,119 @@ add("jeanne-genty", 10, "desoudin", "Jeanne Genty",
     facts=["Anne Ruet (possiblement 1690 Malancourt – avant 1754) épouse Nicolas Viard le 09/02/1719 à Malancourt ; mère de François Viard (possiblement 1730). Source : arbre jacquesmarly (vérifié fiche par fiche §120)."],
     pdoc=doc("ruet","anne"))
 
+# ---------- §121 : bandeaux §§117-120 vérifiés — Mélinette/Charpentier, Chambaraud, Thisse, Guyon, Raulet, Jolicor, Vazeilles/Chassaigne, Pelissier/Bonys ----------
+add("jean-melinette-pere", 10, "desoudin", "Jean Mélinette",
+    "Octaïeul (père de Jean Mélinette)",
+    "Malancourt (Meuse) · Époux de Nicole Mauclair · Dates inconnues (souche)",
+    facts=["Fiche propre de Jean Mélinette (possiblement 1700 Malancourt – possiblement 1759) : section Parents lue §121 — bandeau §117 vérifié. Homonyme de son père (même prénom Jean), non fusionné. Jean Mélinette (possiblement 1700 Malancourt – possiblement 1759) épouse Marie Charpentier le 17/01/1724 à Malancourt ; père d'Anne Mélinette (vers 1737). Source : arbre jacquesmarly (vérifié fiche par fiche §121)."],
+    pdoc=doc("melinette","jean"))
+add("nicole-mauclair", 10, "desoudin", "Nicole Mauclair",
+    "Octaïeule (mère de Jean Mélinette)",
+    "Malancourt (Meuse) · Épouse de Jean Mélinette · Dates inconnues (souche)",
+    facts=["Jean Mélinette (possiblement 1700 Malancourt – possiblement 1759) épouse Marie Charpentier le 17/01/1724 à Malancourt ; père d'Anne Mélinette (vers 1737). Source : arbre jacquesmarly (vérifié fiche par fiche §121)."],
+    pdoc=doc("melinette","jean"))
+add("francois-charpentier-malancourt", 10, "desoudin", "François Charpentier",
+    "Octaïeul (père de Marie Charpentier)",
+    "Malancourt (Meuse) · Époux de Reine Pierson · Dates inconnues (souche)",
+    facts=["Fiche propre de Marie Charpentier (possiblement 1700 Malancourt – possiblement 1759) : section Parents lue §121 — bandeau §117 vérifié. Marie Charpentier (possiblement 1700 Malancourt – possiblement 1759) épouse Jean Mélinette le 17/01/1724 à Malancourt ; mère d'Anne Mélinette (vers 1737). Source : arbre jacquesmarly (vérifié fiche par fiche §121)."],
+    pdoc=doc("charpentier","marie"))
+add("reine-pierson", 10, "desoudin", "Reine Pierson",
+    "Octaïeule (mère de Marie Charpentier)",
+    "Malancourt (Meuse) – avant 1724 · Épouse de François Charpentier",
+    facts=["Marie Charpentier (possiblement 1700 Malancourt – possiblement 1759) épouse Jean Mélinette le 17/01/1724 à Malancourt ; mère d'Anne Mélinette (vers 1737). Source : arbre jacquesmarly (vérifié fiche par fiche §121)."],
+    pdoc=doc("charpentier","marie"))
+add("etienne-chambaraud", 10, "gandy", "Étienne Chambaraud",
+    "Octaïeul (père de Gilbert Chambaraud)",
+    "Époux de Michelle Ratoury · Dates inconnues (souche)",
+    facts=["Fiche propre de Gilbert Chambaraud (vers 1766 – avant 1798, tapissier) : section Parents lue §121 — bandeau §117 vérifié. Gilbert Chambaraud (vers 1766 – avant 1798) épouse Antoinette Legros avant 1787 puis Anne Marguerite Tanty le 18/06/1793 à Aubusson ; père de Pierre Chambaraud (vers 1787). Source : arbre jacquesmarly (vérifié fiche par fiche §121)."],
+    pdoc=doc("chambaraud","gilbert"))
+add("michelle-ratoury", 10, "gandy", "Michelle Ratoury",
+    "Octaïeule (mère de Gilbert Chambaraud)",
+    "Épouse d'Étienne Chambaraud · Dates inconnues (souche)",
+    facts=["Gilbert Chambaraud (vers 1766 – avant 1798) épouse Antoinette Legros avant 1787 puis Anne Marguerite Tanty le 18/06/1793 à Aubusson ; père de Pierre Chambaraud (vers 1787). Source : arbre jacquesmarly (vérifié fiche par fiche §121)."],
+    pdoc=doc("chambaraud","gilbert"))
+add("jean-pierre-thisse", 11, "hutin", "Jean Pierre Thisse",
+    "Ennéaïeul (père de Marie Élisabeth Thisse)",
+    "Époux de Marie Élisabeth Pulchen · Dates inconnues (souche)",
+    facts=["Fiche propre de Marie Élisabeth Thisse (24/04/1712 Bermering – 10/01/1777 Racrange) : section Parents lue §121 — bandeau §118 vérifié. Marie Élisabeth Thisse (24/04/1712 Bermering – 10/01/1777 Racrange) épouse Philippe Veis le 15/07/1732 à Racrange ; mère de Christine Veis (vers 1746). Source : arbre jacquesmarly (vérifié fiche par fiche §121)."],
+    pdoc=doc("thisse","marie+elisabeth"))
+add("marie-elisabeth-pulchen", 11, "hutin", "Marie Élisabeth Pulchen",
+    "Ennéaïeule (mère de Marie Élisabeth Thisse)",
+    "Épouse de Jean Pierre Thisse · Dates inconnues (souche)",
+    facts=["Nom porté « Pulchen (Pilgen) » sur la fiche : alias Pilgen conservé. Marie Élisabeth Thisse (24/04/1712 Bermering – 10/01/1777 Racrange) épouse Philippe Veis le 15/07/1732 à Racrange ; mère de Christine Veis (vers 1746). Source : arbre jacquesmarly (vérifié fiche par fiche §121)."],
+    pdoc=doc("thisse","marie+elisabeth"))
+add("edmond-guyon", 11, "hutin", "Edmond Guyon",
+    "Ennéaïeul (père de Jean Denis Guyon)",
+    "Racrange et Achain (Moselle) · Époux d'Anne Bonnerose · Dates inconnues (souche)",
+    facts=["Fiche propre de Jean Denis Guyon (12/09/1702 Racrange – 07/04/1756 même lieu) : section Parents lue §121 — bandeau §118 vérifié. Jean Denis Guyon (12/09/1702 Racrange – 07/04/1756) épouse Anne Marie Château le 09/12/1724 à Racrange ; père de Jean Guyon (vers 1739). Source : arbre jacquesmarly (vérifié fiche par fiche §121)."],
+    pdoc=doc("guyon","jean+denis"))
+add("anne-bonnerose", 11, "hutin", "Anne Bonnerose",
+    "Ennéaïeule (mère de Jean Denis Guyon)",
+    "01/04/1679 Morhange (Moselle) · Épouse d'Edmond Guyon",
+    facts=["Jean Denis Guyon (12/09/1702 Racrange – 07/04/1756) épouse Anne Marie Château le 09/12/1724 à Racrange ; père de Jean Guyon (vers 1739). Source : arbre jacquesmarly (vérifié fiche par fiche §121)."],
+    pdoc=doc("guyon","jean+denis"))
+add("francois-raulet-1665", 11, "raulet", "François Raulet",
+    "Ennéaïeul (père de Jean Raulet)",
+    "vers 1665 – 06/09/1728 Courouvre (Meuse) · Époux de Marguerite Bisart",
+    facts=["Fiche propre de Jean Raulet « le buraliste » (19/04/1707 Courouvre – 23/08/1780 Longchamps-sur-Aire), occurrence 2 lue §121 : section Parents — bandeau §119 vérifié. Homonymes écartés : Jean Raulet 1764 (occurrence 0) et Jean Raulet v.1734 de Bar-le-Duc (occurrence 1) ; François v.1665 ≠ François 1734 (père/fils). Jean Raulet (19/04/1707 Courouvre – 23/08/1780 Longchamps-sur-Aire) épouse Marie Gervaise le 05/02/1731 à Longchamps-sur-Aire ; père de François Raulet (1734). Source : arbre jacquesmarly (vérifié fiche par fiche §121)."],
+    pdoc=doc("raulet","jean",2))
+add("marguerite-bisart", 11, "raulet", "Marguerite Bisart",
+    "Ennéaïeule (mère de Jean Raulet)",
+    "Épouse de François Raulet · Dates inconnues (souche)",
+    facts=["Jean Raulet (19/04/1707 Courouvre – 23/08/1780 Longchamps-sur-Aire) épouse Marie Gervaise le 05/02/1731 à Longchamps-sur-Aire ; père de François Raulet (1734). Source : arbre jacquesmarly (vérifié fiche par fiche §121)."],
+    pdoc=doc("raulet","jean",2))
+add("jean-jolicor-ancien", 11, "etienne", "Jean Jolicor",
+    "Ennéaïeul (père de François Jolicor)",
+    "avant 1705 · Époux de Jeanne Louvent",
+    facts=["Fiche propre de François Jolicor (possiblement 1690 – avant 1733 Saint-Mihiel) : section Parents lue §121 — bandeau §120 vérifié. Le bandeau amont (Jean Jolicor †<1665 × Jeanne Vyard ; François Louvent × Marie Hacquin) reste non vérifié, non intégré. François Jolicor (possiblement 1690 – avant 1733 Saint-Mihiel) épouse Jeanne Boulanger le 27/01/1705 à Neuville-en-Verdunois (Meuse) ; père de Lucie Jolicorps (vers 1710). Source : arbre jacquesmarly (vérifié fiche par fiche §121)."],
+    pdoc=doc("jolicor","francois"))
+add("jeanne-louvent", 11, "etienne", "Jeanne Louvent",
+    "Ennéaïeule (mère de François Jolicor)",
+    "Épouse de Jean Jolicor · Dates inconnues (souche)",
+    facts=["François Jolicor (possiblement 1690 – avant 1733 Saint-Mihiel) épouse Jeanne Boulanger le 27/01/1705 à Neuville-en-Verdunois (Meuse) ; père de Lucie Jolicorps (vers 1710). Source : arbre jacquesmarly (vérifié fiche par fiche §121)."],
+    pdoc=doc("jolicor","francois"))
+add("francois-vazeille", 11, "jeandrot", "François Vazeille",
+    "Ennéaïeul (père de Ligier Vazeilles)",
+    "avant 1736 · Époux de Marie Jaby",
+    facts=["Fiche propre de Ligier Vazeilles (vers 1710 – 01/06/1745 Bajouve), occurrence 1 lue §121 (l'occurrence 0 est son fils Ligier, né le 02/10/1742) : section Parents — bandeau §120 vérifié. Orthographe Vazeille (le père) conservée. Ligier Vazeilles (vers 1710 – 01/06/1745) épouse Marie Chassaigne le 17/11/1738 à Saint-Julien-Près-Herment ; père de Jeanne Vazeilles (03/03/1740). Source : arbre jacquesmarly (vérifié fiche par fiche §121)."],
+    pdoc=doc("vazeilles","ligier",1))
+add("marie-jaby", 11, "jeandrot", "Marie Jaby",
+    "Ennéaïeule (mère de Ligier Vazeilles)",
+    "vers 1680 · Épouse de François Vazeille",
+    facts=["Ligier Vazeilles (vers 1710 – 01/06/1745) épouse Marie Chassaigne le 17/11/1738 à Saint-Julien-Près-Herment ; père de Jeanne Vazeilles (03/03/1740). Source : arbre jacquesmarly (vérifié fiche par fiche §121)."],
+    pdoc=doc("vazeilles","ligier",1))
+add("ligier-chassaigne-1680", 11, "jeandrot", "Ligier Chassaigne",
+    "Ennéaïeul (père de Marie Chassaigne)",
+    "vers 1680 · Époux d'une inconnue · Dates incomplètes (souche)",
+    facts=["Fiche propre de Marie Chassaigne (vers 1710 – 19/03/1751 Saint-Julien-Puy-Lavèze) : section Parents lue §121 — la fiche donne le père Ligier et une mère « ? ? » non nommée. Marie Chassaigne (vers 1710 – 19/03/1751) épouse Ligier Vazeilles le 17/11/1738 à Saint-Julien-Près-Herment ; mère de Jeanne Vazeilles (1740). Opposition au mariage formulée par Antoinette Bru, levée par l'Official (acte de 1738). Source : arbre jacquesmarly (vérifié fiche par fiche §121)."],
+    pdoc=doc("chassaigne","marie"))
+add("mere-inconnue-chassaigne", 11, "jeandrot", "Mère inconnue de Marie Chassaigne",
+    "Ennéaïeule (mère de Marie Chassaigne)",
+    "Épouse de Ligier Chassaigne · Dates inconnues (souche)",
+    facts=["Marie Chassaigne (vers 1710 – 19/03/1751) épouse Ligier Vazeilles le 17/11/1738 à Saint-Julien-Près-Herment ; mère de Jeanne Vazeilles (1740). Opposition au mariage formulée par Antoinette Bru, levée par l'Official (acte de 1738). Source : arbre jacquesmarly (vérifié fiche par fiche §121)."],
+    cls="mention",
+    pdoc=doc("chassaigne","marie"))
+add("michel-pelissier-pere", 11, "jeandrot", "Michel Pelissier",
+    "Ennéaïeul (père de Jacques Pelissier)",
+    "avant 1765 · Époux d'Halise Viser",
+    facts=["Fiche propre de Jacques Pelissier (vers 1735, laboureur puis cultivateur) : section Parents lue §121 — bandeau §120 vérifié. Le Michel père (†<1765) ≠ Michel fils (21/07/1767 – 23/01/1776), son petit-fils. Jacques Pelissier (vers 1735) épouse Françoise Bonys le 05/02/1765 à Saint-Julien-Puy-Lavèze ; père d'Anne Pelissier (1770). Source : arbre jacquesmarly (vérifié fiche par fiche §121)."],
+    pdoc=doc("pelissier","jacques"))
+add("halise-viser", 11, "jeandrot", "Halise Viser",
+    "Ennéaïeule (mère de Jacques Pelissier)",
+    "Épouse de Michel Pelissier · Dates inconnues (souche)",
+    facts=["Jacques Pelissier (vers 1735) épouse Françoise Bonys le 05/02/1765 à Saint-Julien-Puy-Lavèze ; père d'Anne Pelissier (1770). Source : arbre jacquesmarly (vérifié fiche par fiche §121)."],
+    pdoc=doc("pelissier","jacques"))
+add("gilbert-boni", 11, "jeandrot", "Gilbert Boni",
+    "Ennéaïeul (père de Françoise Bonys)",
+    "vers 1710 · Époux de Marie Gendraud",
+    facts=["Fiche propre de Françoise Bonys (04/11/1747 Saint-Julien-Près-Herment) : section Parents lue §121. Orthographe Boni (le père) / Bonys (la fille) conservée. Françoise Bonys (04/11/1747 Saint-Julien-Près-Herment) épouse Jacques Pelissier le 05/02/1765 ; mère d'Anne Pelissier (1770). Source : arbre jacquesmarly (vérifié fiche par fiche §121)."],
+    pdoc=doc("bonys","francoise"))
+add("marie-gendraud-1708", 11, "jeandrot", "Marie Gendraud",
+    "Ennéaïeule (mère de Françoise Bonys)",
+    "vers 1708 – 24/03/1784 Saint-Julien-Puy-Lavèze · Épouse de Gilbert Boni",
+    facts=["Françoise Bonys (04/11/1747 Saint-Julien-Près-Herment) épouse Jacques Pelissier le 05/02/1765 ; mère d'Anne Pelissier (1770). Source : arbre jacquesmarly (vérifié fiche par fiche §121)."],
+    pdoc=doc("bonys","francoise"))
+
 # ---------- Groupes (ordre d'affichage dans chaque rangée) ----------
 # (id groupe, génération, [membres]) ; couple = [père, mère]
 GROUPS = [
@@ -2868,6 +2981,17 @@ GROUPS = [
     ("g10-s120-6", 10, ["pierre-poty", "marie-chassagne"]),
     ("g10-s120-7", 10, ["jacques-pelissier-1735", "francoise-bonys"]),
     ("g10-s120-8", 10, ["jacques-ruet", "jeanne-genty"]),
+    ("g10-s121-1", 10, ["jean-melinette-pere", "nicole-mauclair"]),
+    ("g10-s121-2", 10, ["francois-charpentier-malancourt", "reine-pierson"]),
+    ("g10-s121-3", 10, ["etienne-chambaraud", "michelle-ratoury"]),
+    ("g11-s121-4", 11, ["jean-pierre-thisse", "marie-elisabeth-pulchen"]),
+    ("g11-s121-5", 11, ["edmond-guyon", "anne-bonnerose"]),
+    ("g11-s121-6", 11, ["francois-raulet-1665", "marguerite-bisart"]),
+    ("g11-s121-7", 11, ["jean-jolicor-ancien", "jeanne-louvent"]),
+    ("g11-s121-8", 11, ["francois-vazeille", "marie-jaby"]),
+    ("g11-s121-9", 11, ["ligier-chassaigne-1680", "mere-inconnue-chassaigne"]),
+    ("g11-s121-10", 11, ["michel-pelissier-pere", "halise-viser"]),
+    ("g11-s121-11", 11, ["gilbert-boni", "marie-gendraud-1708"]),
 ]
 
 # Parenté : enfant -> [groupe des parents, père, mère]
@@ -3118,6 +3242,17 @@ PAR = {
     "jean-poty-1759": ["g10-s120-6", "pierre-poty", "marie-chassagne"],
     "anne-pelissier-1770": ["g10-s120-7", "jacques-pelissier-1735", "francoise-bonys"],
     "anne-ruet-1690": ["g10-s120-8", "jacques-ruet", "jeanne-genty"],
+    "jean-melinette-1700": ["g10-s121-1", "jean-melinette-pere", "nicole-mauclair"],
+    "marie-charpentier-1700": ["g10-s121-2", "francois-charpentier-malancourt", "reine-pierson"],
+    "gilbert-chambaraud-1766": ["g10-s121-3", "etienne-chambaraud", "michelle-ratoury"],
+    "marie-elisabeth-thisse": ["g11-s121-4", "jean-pierre-thisse", "marie-elisabeth-pulchen"],
+    "jean-denis-guyon-1702": ["g11-s121-5", "edmond-guyon", "anne-bonnerose"],
+    "jean-raulet-1707": ["g11-s121-6", "francois-raulet-1665", "marguerite-bisart"],
+    "francois-jolicor": ["g11-s121-7", "jean-jolicor-ancien", "jeanne-louvent"],
+    "ligier-vazeilles": ["g11-s121-8", "francois-vazeille", "marie-jaby"],
+    "marie-chassaigne": ["g11-s121-9", "ligier-chassaigne-1680", "mere-inconnue-chassaigne"],
+    "jacques-pelissier-1735": ["g11-s121-10", "michel-pelissier-pere", "halise-viser"],
+    "francoise-bonys": ["g11-s121-11", "gilbert-boni", "marie-gendraud-1708"],
 }
 
 byid = {p["id"]: p for p in P}
