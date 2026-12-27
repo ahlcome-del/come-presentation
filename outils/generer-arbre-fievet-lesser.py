@@ -3355,6 +3355,104 @@ add("mere-inconnue-gendraud", 12, "jeandrot", "Mère inconnue de Marie Gendraud"
     cls="mention",
     pdoc=doc("boni","gilbert"))
 
+# ---------- §130 : bandeaux amont §121 restants — génération 12 en souches mentionnées ----------
+add("pere-inconnu-thisse", 12, "hutin", "Père inconnu de Jean Pierre Thisse",
+    "Décaïeul (père de Jean Pierre Thisse)",
+    "Père de Jean Pierre Thisse · Identité inconnue (souche)",
+    facts=["Jean Pierre Thisse épouse Marie Élisabeth Pulchen ; père de Marie Élisabeth Thisse (24/04/1712 Bermering – 01/10/1777 Racrange) — sa fiche propre n'affiche ni dates ni parents : souches des deux côtés, cartes « mention » insérées (aucune section Parents). Source : arbre jacquesmarly (vérifié fiche par fiche §130)."],
+    cls="mention",
+    pdoc=doc("thisse","jean+pierre"),
+    )
+add("mere-inconnue-thisse", 12, "hutin", "Mère inconnue de Jean Pierre Thisse",
+    "Décaïeule (mère de Jean Pierre Thisse)",
+    "Mère de Jean Pierre Thisse · Dates inconnues (souche)",
+    facts=["Jean Pierre Thisse épouse Marie Élisabeth Pulchen ; père de Marie Élisabeth Thisse (24/04/1712 Bermering – 01/10/1777 Racrange) — sa fiche propre n'affiche ni dates ni parents : souches des deux côtés, cartes « mention » insérées (aucune section Parents). Source : arbre jacquesmarly (vérifié fiche par fiche §130)."],
+    cls="mention",
+    pdoc=doc("thisse","jean+pierre"),
+    )
+add("pere-inconnu-pulchen", 12, "hutin", "Père inconnu de Marie Élisabeth Pulchen",
+    "Décaïeul (père de Marie Élisabeth Pulchen)",
+    "Père de Marie Élisabeth Pulchen · Identité inconnue (souche)",
+    facts=["Marie Élisabeth Pulchen (graphie « Pulchen (Pilgen) » portée sur la fiche) épouse Jean Pierre Thisse ; mère de Marie Élisabeth Thisse (1712) — sa fiche propre est inaccessible aux relevés (§129-130 : trois échecs) : parents non lus, cartes « mention » insérées sans rien affirmer au-delà. Graphie double Pulchen/Pilgen conservée. Parents non lus sur la fiche inaccessible (aucune section Parents visible)."],
+    cls="mention",
+    )
+add("mere-inconnue-pulchen", 12, "hutin", "Mère inconnue de Marie Élisabeth Pulchen",
+    "Décaïeule (mère de Marie Élisabeth Pulchen)",
+    "Mère de Marie Élisabeth Pulchen · Dates inconnues (souche)",
+    facts=["Marie Élisabeth Pulchen (graphie « Pulchen (Pilgen) » portée sur la fiche) épouse Jean Pierre Thisse ; mère de Marie Élisabeth Thisse (1712) — sa fiche propre est inaccessible aux relevés (§129-130 : trois échecs) : parents non lus, cartes « mention » insérées sans rien affirmer au-delà. Graphie double Pulchen/Pilgen conservée. Parents non lus sur la fiche inaccessible (aucune section Parents visible)."],
+    cls="mention",
+    )
+add("pere-inconnu-vazeille", 12, "jeandrot", "Père inconnu de François Vazeille",
+    "Décaïeul (père de François Vazeille)",
+    "Père de François Vazeille · Identité inconnue (souche)",
+    facts=["François Vazeille (mort avant 1736) épouse Marie Jaby (vers 1680) ; père de Ligier Vazeilles (vers 1710 – 01/06/1745 Bajouve) — la fiche propre (occurrence 1 ; défaut = homonyme descendant né le 31/03/1757 écarté) n'affiche pas de parents : souches des deux côtés, cartes « mention » insérées (aucune section Parents). Source : arbre jacquesmarly (vérifié fiche par fiche §130)."],
+    cls="mention",
+    pdoc=doc("vazeille","francois",1),
+    )
+add("mere-inconnue-vazeille", 12, "jeandrot", "Mère inconnue de François Vazeille",
+    "Décaïeule (mère de François Vazeille)",
+    "Mère de François Vazeille · Dates inconnues (souche)",
+    facts=["François Vazeille (mort avant 1736) épouse Marie Jaby (vers 1680) ; père de Ligier Vazeilles (vers 1710 – 01/06/1745 Bajouve) — la fiche propre (occurrence 1 ; défaut = homonyme descendant né le 31/03/1757 écarté) n'affiche pas de parents : souches des deux côtés, cartes « mention » insérées (aucune section Parents). Source : arbre jacquesmarly (vérifié fiche par fiche §130)."],
+    cls="mention",
+    pdoc=doc("vazeille","francois",1),
+    )
+add("pere-inconnu-jaby", 12, "jeandrot", "Père inconnu de Marie Jaby",
+    "Décaïeul (père de Marie Jaby)",
+    "Père de Marie Jaby · Identité inconnue (souche)",
+    facts=["Marie Jaby (vers 1680) épouse François Vazeille (mort avant 1736) ; mère de Ligier Vazeilles (vers 1710) — sa fiche propre n'affiche pas de parents : souches des deux côtés, cartes « mention » insérées (aucune section Parents). Source : arbre jacquesmarly (vérifié fiche par fiche §130)."],
+    cls="mention",
+    pdoc=doc("jaby","marie"),
+    )
+add("mere-inconnue-jaby", 12, "jeandrot", "Mère inconnue de Marie Jaby",
+    "Décaïeule (mère de Marie Jaby)",
+    "Mère de Marie Jaby · Dates inconnues (souche)",
+    facts=["Marie Jaby (vers 1680) épouse François Vazeille (mort avant 1736) ; mère de Ligier Vazeilles (vers 1710) — sa fiche propre n'affiche pas de parents : souches des deux côtés, cartes « mention » insérées (aucune section Parents). Source : arbre jacquesmarly (vérifié fiche par fiche §130)."],
+    cls="mention",
+    pdoc=doc("jaby","marie"),
+    )
+add("pere-inconnu-pelissier", 12, "jeandrot", "Père inconnu de Michel Pelissier",
+    "Décaïeul (père de Michel Pelissier)",
+    "Père de Michel Pelissier · Identité inconnue (souche)",
+    facts=["Michel Pelissier (mort avant 1765) épouse Halise Viser ; père de Jacques Pelissier (vers 1735) — son arrière-fils Michel homonyme (1767-1776) écarté ; sa fiche propre n'affiche pas de parents : souches des deux côtés, cartes « mention » insérées (aucune section Parents). Source : arbre jacquesmarly (vérifié fiche par fiche §130)."],
+    cls="mention",
+    pdoc=doc("pelissier","michel",1),
+    )
+add("mere-inconnue-pelissier", 12, "jeandrot", "Mère inconnue de Michel Pelissier",
+    "Décaïeule (mère de Michel Pelissier)",
+    "Mère de Michel Pelissier · Dates inconnues (souche)",
+    facts=["Michel Pelissier (mort avant 1765) épouse Halise Viser ; père de Jacques Pelissier (vers 1735) — son arrière-fils Michel homonyme (1767-1776) écarté ; sa fiche propre n'affiche pas de parents : souches des deux côtés, cartes « mention » insérées (aucune section Parents). Source : arbre jacquesmarly (vérifié fiche par fiche §130)."],
+    cls="mention",
+    pdoc=doc("pelissier","michel",1),
+    )
+add("pere-inconnu-viser", 12, "jeandrot", "Père inconnu d'Halise Viser",
+    "Décaïeul (père de Halise Viser)",
+    "Père d'Halise Viser · Identité inconnue (souche)",
+    facts=["Halise Viser épouse Michel Pelissier (mort avant 1765) ; mère de Jacques Pelissier (vers 1735) — sa fiche propre n'affiche pas de parents : souches des deux côtés, cartes « mention » insérées (aucune section Parents lue). Source : arbre jacquesmarly (vérifié fiche par fiche §130)."],
+    cls="mention",
+    pdoc=doc("viser","halise"),
+    )
+add("mere-inconnue-viser", 12, "jeandrot", "Mère inconnue d'Halise Viser",
+    "Décaïeule (mère de Halise Viser)",
+    "Mère d'Halise Viser · Dates inconnues (souche)",
+    facts=["Halise Viser épouse Michel Pelissier (mort avant 1765) ; mère de Jacques Pelissier (vers 1735) — sa fiche propre n'affiche pas de parents : souches des deux côtés, cartes « mention » insérées (aucune section Parents lue). Source : arbre jacquesmarly (vérifié fiche par fiche §130)."],
+    cls="mention",
+    pdoc=doc("viser","halise"),
+    )
+add("pere-inconnu-chassaigne", 12, "jeandrot", "Père inconnu de Ligier Chassaigne",
+    "Décaïeul (père de Ligier Chassaigne)",
+    "Père de Ligier Chassaigne · Identité inconnue (souche)",
+    facts=["Ligier Chassaigne épouse la mère inconnue de Marie Chassaigne (déjà insérée §121 : « ? ? ») ; père de Marie Chassaigne — sa fiche propre n'affiche pas de parents (même verdict que la mère de Marie §121) : souches des deux côtés, cartes « mention » insérées (aucune section Parents). Source : arbre jacquesmarly (vérifié fiche par fiche §130)."],
+    cls="mention",
+    pdoc=doc("chassaigne","ligier"),
+    )
+add("mere-inconnue-chassaigne-gen12", 12, "jeandrot", "Mère inconnue de Ligier Chassaigne",
+    "Décaïeule (mère de Ligier Chassaigne)",
+    "Mère de Ligier Chassaigne · Dates inconnues (souche)",
+    facts=["Ligier Chassaigne épouse la mère inconnue de Marie Chassaigne (déjà insérée §121 : « ? ? ») ; père de Marie Chassaigne — sa fiche propre n'affiche pas de parents (même verdict que la mère de Marie §121) : souches des deux côtés, cartes « mention » insérées (aucune section Parents). Source : arbre jacquesmarly (vérifié fiche par fiche §130)."],
+    cls="mention",
+    pdoc=doc("chassaigne","ligier"),
+    )
+
 # ---------- Groupes (ordre d'affichage dans chaque rangée) ----------
 # (id groupe, génération, [membres]) ; couple = [père, mère]
 GROUPS = [
@@ -3673,6 +3771,13 @@ GROUPS = [
     ("g12-s129-6", 12, ["pere-inconnu-bisart", "mere-inconnue-bisart"]),
     ("g12-s129-7", 12, ["etienne-bony-1680", "catherine-ramade"]),
     ("g12-s129-8", 12, ["pere-inconnu-gendraud", "mere-inconnue-gendraud"]),
+    ("g12-s130-1", 12, ["pere-inconnu-thisse", "mere-inconnue-thisse"]),
+    ("g12-s130-2", 12, ["pere-inconnu-pulchen", "mere-inconnue-pulchen"]),
+    ("g12-s130-3", 12, ["pere-inconnu-vazeille", "mere-inconnue-vazeille"]),
+    ("g12-s130-4", 12, ["pere-inconnu-jaby", "mere-inconnue-jaby"]),
+    ("g12-s130-5", 12, ["pere-inconnu-pelissier", "mere-inconnue-pelissier"]),
+    ("g12-s130-6", 12, ["pere-inconnu-viser", "mere-inconnue-viser"]),
+    ("g12-s130-7", 12, ["pere-inconnu-chassaigne", "mere-inconnue-chassaigne-gen12"]),
 ]
 
 # Parenté : enfant -> [groupe des parents, père, mère]
@@ -3991,6 +4096,13 @@ PAR = {
     "marguerite-bisart": ["g12-s129-6", "pere-inconnu-bisart", "mere-inconnue-bisart"],
     "gilbert-boni": ["g12-s129-7", "etienne-bony-1680", "catherine-ramade"],
     "marie-gendraud-1708": ["g12-s129-8", "pere-inconnu-gendraud", "mere-inconnue-gendraud"],
+    "jean-pierre-thisse": ["g12-s130-1", "pere-inconnu-thisse", "mere-inconnue-thisse"],
+    "marie-elisabeth-pulchen": ["g12-s130-2", "pere-inconnu-pulchen", "mere-inconnue-pulchen"],
+    "francois-vazeille": ["g12-s130-3", "pere-inconnu-vazeille", "mere-inconnue-vazeille"],
+    "marie-jaby": ["g12-s130-4", "pere-inconnu-jaby", "mere-inconnue-jaby"],
+    "michel-pelissier-pere": ["g12-s130-5", "pere-inconnu-pelissier", "mere-inconnue-pelissier"],
+    "halise-viser": ["g12-s130-6", "pere-inconnu-viser", "mere-inconnue-viser"],
+    "ligier-chassaigne-1680": ["g12-s130-7", "pere-inconnu-chassaigne", "mere-inconnue-chassaigne-gen12"],
 }
 
 byid = {p["id"]: p for p in P}
