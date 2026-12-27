@@ -4586,6 +4586,164 @@ add("mere-inconnue-nicolas-arnould-1760", 8, "desoudin", "Mère inconnue",
     cls="mention",
     pdoc=doc("arnould","nicolas"))
 
+# ---------- §143 : branche ettel sans PAR (générations 9-11) — 13 souches ----------
+add("pere-inconnu-michel-koelle", 10, "ettel", "Père inconnu",
+    "Octaïeul (père de Michel Koellé)",
+    "Père de Michel Koellé · Identité inconnue (souche)",
+    facts=["Michel Koellé (vers 1730, dates minimales sans lieu) ; père de George Koellé — fiche minimale de la souche lue §103, sans parents portés : souches des deux côtés, cartes « mention » insérées (souche définitive, ne pas réinterroger). Source : arbre jacquesmarly (vérifié fiche par fiche §143)."],
+    cls="mention",
+    pdoc=doc("koelle","michel"))
+add("mere-inconnue-michel-koelle", 10, "ettel", "Mère inconnue",
+    "Octaïeule (mère de Michel Koellé)",
+    "Mère de Michel Koellé · Dates inconnues (souche)",
+    facts=["Michel Koellé (vers 1730, dates minimales sans lieu) ; père de George Koellé — fiche minimale de la souche lue §103, sans parents portés : souches des deux côtés, cartes « mention » insérées (souche définitive, ne pas réinterroger). Source : arbre jacquesmarly (vérifié fiche par fiche §143)."],
+    cls="mention",
+    pdoc=doc("koelle","michel"))
+add("pere-inconnu-salome-karcher", 10, "ettel", "Père inconnu",
+    "Octaïeul (père de Salomé Karcher)",
+    "Père de Salomé Karcher · Identité inconnue (souche)",
+    facts=["Salomé Karcher (vers 1730, dates minimales sans lieu) ; mère de George Koellé — fiche minimale de la souche lue §103, sans parents portés : souches des deux côtés, cartes « mention » insérées (souche définitive). Source : arbre jacquesmarly (vérifié fiche par fiche §143)."],
+    cls="mention",
+    pdoc=doc("karcher","salome"))
+add("mere-inconnue-salome-karcher", 10, "ettel", "Mère inconnue",
+    "Octaïeule (mère de Salomé Karcher)",
+    "Mère de Salomé Karcher · Dates inconnues (souche)",
+    facts=["Salomé Karcher (vers 1730, dates minimales sans lieu) ; mère de George Koellé — fiche minimale de la souche lue §103, sans parents portés : souches des deux côtés, cartes « mention » insérées (souche définitive). Source : arbre jacquesmarly (vérifié fiche par fiche §143)."],
+    cls="mention",
+    pdoc=doc("karcher","salome"))
+add("pere-inconnu-jean-philippe-flach", 10, "ettel", "Père inconnu",
+    "Octaïeul (père de Jean Philippe Flach)",
+    "Père de Jean Philippe Flach · Identité inconnue (souche)",
+    facts=["Jean Philippe Flach (vers 1730, dates minimales) ; père d'Anne Marguerite Flach — fiche minimale de la souche lue §103, sans parents portés : souches des deux côtés, cartes « mention » insérées (souche définitive). Source : arbre jacquesmarly (vérifié fiche par fiche §143)."],
+    cls="mention",
+    pdoc=doc("flach","jean+philippe"))
+add("mere-inconnue-jean-philippe-flach", 10, "ettel", "Mère inconnue",
+    "Octaïeule (mère de Jean Philippe Flach)",
+    "Mère de Jean Philippe Flach · Dates inconnues (souche)",
+    facts=["Jean Philippe Flach (vers 1730, dates minimales) ; père d'Anne Marguerite Flach — fiche minimale de la souche lue §103, sans parents portés : souches des deux côtés, cartes « mention » insérées (souche définitive). Source : arbre jacquesmarly (vérifié fiche par fiche §143)."],
+    cls="mention",
+    pdoc=doc("flach","jean+philippe"))
+add("pere-inconnu-anne-marie-haehnel", 10, "ettel", "Père inconnu",
+    "Octaïeul (père de Anne Marie Haehnel)",
+    "Père de Anne Marie Haehnel · Identité inconnue (souche)",
+    facts=["Anne Marie Haehnel (vers 1730, dates minimales) ; mère d'Anne Marguerite Flach — fiche minimale de la souche lue §103, sans parents portés : souches des deux côtés, cartes « mention » insérées (souche définitive). Source : arbre jacquesmarly (vérifié fiche par fiche §143)."],
+    cls="mention",
+    pdoc=doc("haehnel","anne+marie"))
+add("mere-inconnue-anne-marie-haehnel", 10, "ettel", "Mère inconnue",
+    "Octaïeule (mère de Anne Marie Haehnel)",
+    "Mère de Anne Marie Haehnel · Dates inconnues (souche)",
+    facts=["Anne Marie Haehnel (vers 1730, dates minimales) ; mère d'Anne Marguerite Flach — fiche minimale de la souche lue §103, sans parents portés : souches des deux côtés, cartes « mention » insérées (souche définitive). Source : arbre jacquesmarly (vérifié fiche par fiche §143)."],
+    cls="mention",
+    pdoc=doc("haehnel","anne+marie"))
+add("pere-inconnu-johannes-ettel", 11, "ettel", "Père inconnu",
+    "Endécaïeul (père de Johannes Ettel)",
+    "Père de Johannes Ettel · Identité inconnue (souche)",
+    facts=["Johannes Ettel (× Anna Elisabetha Keysser, import christian57 2021) ; père de Jean Michel Nicolas Ettel (1737 Dörrenbach) — sa fiche propre, lue §143, n'affiche ni dates ni parents : souches des deux côtés, cartes « mention » insérées (aucune section Parents). Source : arbre jacquesmarly (vérifié fiche par fiche §143)."],
+    cls="mention",
+    pdoc=doc("ettel","johannes"))
+add("mere-inconnue-johannes-ettel", 11, "ettel", "Mère inconnue",
+    "Endécaïeule (mère de Johannes Ettel)",
+    "Mère de Johannes Ettel · Dates inconnues (souche)",
+    facts=["Johannes Ettel (× Anna Elisabetha Keysser, import christian57 2021) ; père de Jean Michel Nicolas Ettel (1737 Dörrenbach) — sa fiche propre, lue §143, n'affiche ni dates ni parents : souches des deux côtés, cartes « mention » insérées (aucune section Parents). Source : arbre jacquesmarly (vérifié fiche par fiche §143)."],
+    cls="mention",
+    pdoc=doc("ettel","johannes"))
+add("pere-inconnu-anna-elisabeth-keysser", 11, "ettel", "Père inconnu",
+    "Endécaïeul (père de Anna Elisabetha Keysser)",
+    "Père de Anna Elisabetha Keysser · Identité inconnue (souche)",
+    facts=["Anna Elisabetha Keysser/Keyßer (× Johannes Ettel) ; mère de Jean Michel Nicolas Ettel (1737) — sa fiche propre, lue §143, n'affiche ni dates ni parents : souches des deux côtés, cartes « mention » insérées (aucune section Parents). Source : arbre jacquesmarly (vérifié fiche par fiche §143)."],
+    cls="mention",
+    pdoc=doc("keysser","anna+elisabetha"))
+add("mere-inconnue-anna-elisabeth-keysser", 11, "ettel", "Mère inconnue",
+    "Endécaïeule (mère de Anna Elisabetha Keysser)",
+    "Mère de Anna Elisabetha Keysser · Dates inconnues (souche)",
+    facts=["Anna Elisabetha Keysser/Keyßer (× Johannes Ettel) ; mère de Jean Michel Nicolas Ettel (1737) — sa fiche propre, lue §143, n'affiche ni dates ni parents : souches des deux côtés, cartes « mention » insérées (aucune section Parents). Source : arbre jacquesmarly (vérifié fiche par fiche §143)."],
+    cls="mention",
+    pdoc=doc("keysser","anna+elisabetha"))
+add("pere-inconnu-jean-martin-fried", 11, "ettel", "Père inconnu",
+    "Endécaïeul (père de Jean Martin Fried)",
+    "Père de Jean Martin Fried · Identité inconnue (souche)",
+    facts=["Jean Martin Fried (× Anne Catherine Silberg, import christian57 2021) ; père d'Anne Dorothée Fried (v.1737) — sa fiche propre, lue §143, n'affiche ni dates ni parents : souches des deux côtés, cartes « mention » insérées (aucune section Parents). Fried ≠ Freund de l'arbre Ahl (§103). Source : arbre jacquesmarly (vérifié fiche par fiche §143)."],
+    cls="mention",
+    pdoc=doc("fried","jean+martin"))
+add("mere-inconnue-jean-martin-fried", 11, "ettel", "Mère inconnue",
+    "Endécaïeule (mère de Jean Martin Fried)",
+    "Mère de Jean Martin Fried · Dates inconnues (souche)",
+    facts=["Jean Martin Fried (× Anne Catherine Silberg, import christian57 2021) ; père d'Anne Dorothée Fried (v.1737) — sa fiche propre, lue §143, n'affiche ni dates ni parents : souches des deux côtés, cartes « mention » insérées (aucune section Parents). Fried ≠ Freund de l'arbre Ahl (§103). Source : arbre jacquesmarly (vérifié fiche par fiche §143)."],
+    cls="mention",
+    pdoc=doc("fried","jean+martin"))
+add("pere-inconnu-anne-catherine-silberg", 11, "ettel", "Père inconnu",
+    "Endécaïeul (père de Anne Catherine Silberg)",
+    "Père de Anne Catherine Silberg · Identité inconnue (souche)",
+    facts=["Anne Catherine Silberg (× Jean Martin Fried) ; mère d'Anne Dorothée Fried (v.1737) — aucun parent porté sur les fiches lues (§103) : souches des deux côtés, cartes « mention » insérées. Source : arbre jacquesmarly (vérifié fiche par fiche §143)."],
+    cls="mention",
+    pdoc=doc("fried","jean+martin"))
+add("mere-inconnue-anne-catherine-silberg", 11, "ettel", "Mère inconnue",
+    "Endécaïeule (mère de Anne Catherine Silberg)",
+    "Mère de Anne Catherine Silberg · Dates inconnues (souche)",
+    facts=["Anne Catherine Silberg (× Jean Martin Fried) ; mère d'Anne Dorothée Fried (v.1737) — aucun parent porté sur les fiches lues (§103) : souches des deux côtés, cartes « mention » insérées. Source : arbre jacquesmarly (vérifié fiche par fiche §143)."],
+    cls="mention",
+    pdoc=doc("fried","jean+martin"))
+add("pere-inconnu-leonard-stauffert", 11, "ettel", "Père inconnu",
+    "Endécaïeul (père de Léonard Stauffert)",
+    "Père de Léonard Stauffert · Identité inconnue (souche)",
+    facts=["Léonard Stauffert (pêcheur à Strasbourg, × Marie Barbe Ziegler) ; père de Jean Daniel Stauffert (1750) — sa fiche propre, lue §143, n'affiche ni dates ni parents : souches des deux côtés, cartes « mention » insérées (aucune section Parents). Source : arbre jacquesmarly (vérifié fiche par fiche §143)."],
+    cls="mention",
+    pdoc=doc("stauffert","leonard"))
+add("mere-inconnue-leonard-stauffert", 11, "ettel", "Mère inconnue",
+    "Endécaïeule (mère de Léonard Stauffert)",
+    "Mère de Léonard Stauffert · Dates inconnues (souche)",
+    facts=["Léonard Stauffert (pêcheur à Strasbourg, × Marie Barbe Ziegler) ; père de Jean Daniel Stauffert (1750) — sa fiche propre, lue §143, n'affiche ni dates ni parents : souches des deux côtés, cartes « mention » insérées (aucune section Parents). Source : arbre jacquesmarly (vérifié fiche par fiche §143)."],
+    cls="mention",
+    pdoc=doc("stauffert","leonard"))
+add("pere-inconnu-marie-barbe-ziegler", 11, "ettel", "Père inconnu",
+    "Endécaïeul (père de Marie Barbe Ziegler)",
+    "Père de Marie Barbe Ziegler · Identité inconnue (souche)",
+    facts=["Marie Barbe Ziegler (× Léonard Stauffert) ; mère de Jean Daniel Stauffert (1750) — aucun parent porté sur les fiches lues (§103) : souches des deux côtés, cartes « mention » insérées. Source : arbre jacquesmarly (vérifié fiche par fiche §143)."],
+    cls="mention",
+    pdoc=doc("stauffert","leonard"))
+add("mere-inconnue-marie-barbe-ziegler", 11, "ettel", "Mère inconnue",
+    "Endécaïeule (mère de Marie Barbe Ziegler)",
+    "Mère de Marie Barbe Ziegler · Dates inconnues (souche)",
+    facts=["Marie Barbe Ziegler (× Léonard Stauffert) ; mère de Jean Daniel Stauffert (1750) — aucun parent porté sur les fiches lues (§103) : souches des deux côtés, cartes « mention » insérées. Source : arbre jacquesmarly (vérifié fiche par fiche §143)."],
+    cls="mention",
+    pdoc=doc("stauffert","leonard"))
+add("pere-inconnu-maria-salome-arnold", 11, "ettel", "Père inconnu",
+    "Endécaïeul (père de Maria Salomé Arnold)",
+    "Père de Maria Salomé Arnold · Identité inconnue (souche)",
+    facts=["Maria Salomé Arnold (bapt. 01/03/1721 Strasbourg Saint-Pierre-le-Vieux, × Georg Heinrich Menninger 1738) ; mère de Marie Salomé Menninger (1749) — sa fiche propre, lue §143, n'affiche pas de parents : souches des deux côtés, cartes « mention » insérées (aucune section Parents). Arnold ≠ Arnould des Malancourt/Combles (§103). Source : arbre jacquesmarly (vérifié fiche par fiche §143)."],
+    cls="mention",
+    pdoc=doc("arnold","maria+salome"))
+add("mere-inconnue-maria-salome-arnold", 11, "ettel", "Mère inconnue",
+    "Endécaïeule (mère de Maria Salomé Arnold)",
+    "Mère de Maria Salomé Arnold · Dates inconnues (souche)",
+    facts=["Maria Salomé Arnold (bapt. 01/03/1721 Strasbourg Saint-Pierre-le-Vieux, × Georg Heinrich Menninger 1738) ; mère de Marie Salomé Menninger (1749) — sa fiche propre, lue §143, n'affiche pas de parents : souches des deux côtés, cartes « mention » insérées (aucune section Parents). Arnold ≠ Arnould des Malancourt/Combles (§103). Source : arbre jacquesmarly (vérifié fiche par fiche §143)."],
+    cls="mention",
+    pdoc=doc("arnold","maria+salome"))
+add("pere-inconnu-johann-georg-menninger", 12, "ettel", "Père inconnu",
+    "Décaïeul (père de Johann Georg Menninger)",
+    "Père de Johann Georg Menninger · Identité inconnue (souche)",
+    facts=["Johann Georg Menninger (bapt. 05/09/1656 – †30/09/1715 Strasbourg Saint-Pierre-le-Vieux, pêcheur ; × Anna Margaretha Gerber) ; père de Georg Heinrich Menninger (1710) — sa fiche propre, lue §143, n'affiche pas de parents : souches des deux côtés, cartes « mention » insérées (aucune section Parents). Source : arbre jacquesmarly (vérifié fiche par fiche §143)."],
+    cls="mention",
+    pdoc=doc("menninger","johann+georg"))
+add("mere-inconnue-johann-georg-menninger", 12, "ettel", "Mère inconnue",
+    "Décaïeule (mère de Johann Georg Menninger)",
+    "Mère de Johann Georg Menninger · Dates inconnues (souche)",
+    facts=["Johann Georg Menninger (bapt. 05/09/1656 – †30/09/1715 Strasbourg Saint-Pierre-le-Vieux, pêcheur ; × Anna Margaretha Gerber) ; père de Georg Heinrich Menninger (1710) — sa fiche propre, lue §143, n'affiche pas de parents : souches des deux côtés, cartes « mention » insérées (aucune section Parents). Source : arbre jacquesmarly (vérifié fiche par fiche §143)."],
+    cls="mention",
+    pdoc=doc("menninger","johann+georg"))
+add("pere-inconnu-anna-margaretha-gerber", 12, "ettel", "Père inconnu",
+    "Décaïeul (père de Anna Margaretha Gerber)",
+    "Père de Anna Margaretha Gerber · Identité inconnue (souche)",
+    facts=["Anna Margaretha Gerber (v.1681 – 08/09/1749 Strasbourg ; × Johann Georg Menninger) ; mère de Georg Heinrich Menninger (1710) — aucun parent porté sur les fiches lues (§103) : souches des deux côtés, cartes « mention » insérées. Gerber de Strasbourg, souche distincte des Gerber du Val de Villé (arbre Ahl). Source : arbre jacquesmarly (vérifié fiche par fiche §143)."],
+    cls="mention",
+    pdoc=doc("menninger","johann+georg"))
+add("mere-inconnue-anna-margaretha-gerber", 12, "ettel", "Mère inconnue",
+    "Décaïeule (mère de Anna Margaretha Gerber)",
+    "Mère de Anna Margaretha Gerber · Dates inconnues (souche)",
+    facts=["Anna Margaretha Gerber (v.1681 – 08/09/1749 Strasbourg ; × Johann Georg Menninger) ; mère de Georg Heinrich Menninger (1710) — aucun parent porté sur les fiches lues (§103) : souches des deux côtés, cartes « mention » insérées. Gerber de Strasbourg, souche distincte des Gerber du Val de Villé (arbre Ahl). Source : arbre jacquesmarly (vérifié fiche par fiche §143)."],
+    cls="mention",
+    pdoc=doc("menninger","johann+georg"))
+
 # ---------- Groupes (ordre d'affichage dans chaque rangée) ----------
 # (id groupe, génération, [membres]) ; couple = [père, mère]
 GROUPS = [
@@ -5011,6 +5169,19 @@ GROUPS = [
     ("g8-s142-9", 8, ["pere-inconnu-francois-blandin", "mere-inconnue-francois-blandin"]),
     ("g8-s142-10", 8, ["pere-inconnu-marie-madeleine-drouet", "mere-inconnue-marie-madeleine-drouet"]),
     ("g8-s142-11", 8, ["pere-inconnu-nicolas-arnould-1760", "mere-inconnue-nicolas-arnould-1760"]),
+    ("g10-s143-1", 10, ["pere-inconnu-michel-koelle", "mere-inconnue-michel-koelle"]),
+    ("g10-s143-2", 10, ["pere-inconnu-salome-karcher", "mere-inconnue-salome-karcher"]),
+    ("g10-s143-3", 10, ["pere-inconnu-jean-philippe-flach", "mere-inconnue-jean-philippe-flach"]),
+    ("g10-s143-4", 10, ["pere-inconnu-anne-marie-haehnel", "mere-inconnue-anne-marie-haehnel"]),
+    ("g11-s143-5", 11, ["pere-inconnu-johannes-ettel", "mere-inconnue-johannes-ettel"]),
+    ("g11-s143-6", 11, ["pere-inconnu-anna-elisabeth-keysser", "mere-inconnue-anna-elisabeth-keysser"]),
+    ("g11-s143-7", 11, ["pere-inconnu-jean-martin-fried", "mere-inconnue-jean-martin-fried"]),
+    ("g11-s143-8", 11, ["pere-inconnu-anne-catherine-silberg", "mere-inconnue-anne-catherine-silberg"]),
+    ("g11-s143-9", 11, ["pere-inconnu-leonard-stauffert", "mere-inconnue-leonard-stauffert"]),
+    ("g11-s143-10", 11, ["pere-inconnu-marie-barbe-ziegler", "mere-inconnue-marie-barbe-ziegler"]),
+    ("g11-s143-11", 11, ["pere-inconnu-maria-salome-arnold", "mere-inconnue-maria-salome-arnold"]),
+    ("g12-s143-12", 12, ["pere-inconnu-johann-georg-menninger", "mere-inconnue-johann-georg-menninger"]),
+    ("g12-s143-13", 12, ["pere-inconnu-anna-margaretha-gerber", "mere-inconnue-anna-margaretha-gerber"]),
 ]
 
 # Parenté : enfant -> [groupe des parents, père, mère]
@@ -5436,6 +5607,19 @@ PAR = {
     "francois-blandin": ["g8-s142-9", "pere-inconnu-francois-blandin", "mere-inconnue-francois-blandin"],
     "marie-madeleine-drouet": ["g8-s142-10", "pere-inconnu-marie-madeleine-drouet", "mere-inconnue-marie-madeleine-drouet"],
     "nicolas-arnould-1760": ["g8-s142-11", "pere-inconnu-nicolas-arnould-1760", "mere-inconnue-nicolas-arnould-1760"],
+    "michel-koelle": ["g10-s143-1", "pere-inconnu-michel-koelle", "mere-inconnue-michel-koelle"],
+    "salome-karcher": ["g10-s143-2", "pere-inconnu-salome-karcher", "mere-inconnue-salome-karcher"],
+    "jean-philippe-flach": ["g10-s143-3", "pere-inconnu-jean-philippe-flach", "mere-inconnue-jean-philippe-flach"],
+    "anne-marie-haehnel": ["g10-s143-4", "pere-inconnu-anne-marie-haehnel", "mere-inconnue-anne-marie-haehnel"],
+    "johannes-ettel": ["g11-s143-5", "pere-inconnu-johannes-ettel", "mere-inconnue-johannes-ettel"],
+    "anna-elisabeth-keysser": ["g11-s143-6", "pere-inconnu-anna-elisabeth-keysser", "mere-inconnue-anna-elisabeth-keysser"],
+    "jean-martin-fried": ["g11-s143-7", "pere-inconnu-jean-martin-fried", "mere-inconnue-jean-martin-fried"],
+    "anne-catherine-silberg": ["g11-s143-8", "pere-inconnu-anne-catherine-silberg", "mere-inconnue-anne-catherine-silberg"],
+    "leonard-stauffert": ["g11-s143-9", "pere-inconnu-leonard-stauffert", "mere-inconnue-leonard-stauffert"],
+    "marie-barbe-ziegler": ["g11-s143-10", "pere-inconnu-marie-barbe-ziegler", "mere-inconnue-marie-barbe-ziegler"],
+    "maria-salome-arnold": ["g11-s143-11", "pere-inconnu-maria-salome-arnold", "mere-inconnue-maria-salome-arnold"],
+    "johann-georg-menninger": ["g12-s143-12", "pere-inconnu-johann-georg-menninger", "mere-inconnue-johann-georg-menninger"],
+    "anna-margaretha-gerber": ["g12-s143-13", "pere-inconnu-anna-margaretha-gerber", "mere-inconnue-anna-margaretha-gerber"],
 }
 
 byid = {p["id"]: p for p in P}
