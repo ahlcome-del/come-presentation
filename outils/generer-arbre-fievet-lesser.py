@@ -3679,6 +3679,126 @@ add("mere-inconnue-richard-dominique", 12, "raulet", "Mère inconnue de Dominiqu
     cls="mention",
     pdoc=doc("richard","dominique"))
 
+# ---------- §134 : amonts des épouses §124 — génération 12 ----------
+add("hilaire-colson-aine", 12, "raulet", "Hilaire Colson « l'Aîné »",
+    "Décaïeul (père de Ludivine Colson)",
+    "1625 – 1687 · Époux de Magdelaine Parisot",
+    facts=["Lecture du bandeau généalogique de la fiche de Ludivine Colson (30/01/1681 Longchamps-sur-Aire – 20/11/1743) : parents lus §134. Ludivine Colson (1681 – 1743) épouse François Gervaise le 28/01/1704 à Chaumont-sur-Aire ; mère de Marie Gervaise (1707). Source : arbre jacquesmarly (vérifié fiche par fiche §134)."],
+    pdoc=doc("colson","ludivine"))
+add("magdelaine-parisot", 12, "raulet", "Magdelaine Parisot",
+    "Décaïeule (mère de Ludivine Colson)",
+    "1651 – 1721 · Épouse d'Hilaire Colson",
+    facts=["Graphie « Magdelaine » conservée telle que portée. Ludivine Colson (1681 – 1743) épouse François Gervaise le 28/01/1704 à Chaumont-sur-Aire ; mère de Marie Gervaise (1707). Source : arbre jacquesmarly (vérifié fiche par fiche §134)."],
+    pdoc=doc("colson","ludivine"))
+add("pere-inconnu-marie-delafaim", 12, "raulet", "Père inconnu",
+    "Décaïeul (père de Marie Delafaim)",
+    "Père de Marie Delafaim · Identité inconnue (souche)",
+    facts=["Marie Delafaim (possiblement 1670) épouse André Revigny (mort avant 1723) ; mère de Claude Revigny (vers 1700 – 1770) — sa fiche propre n'affiche pas de parents : souches des deux côtés, cartes « mention » insérées (aucune section Parents). Source : arbre jacquesmarly (vérifié fiche par fiche §134)."],
+    cls="mention",
+    pdoc=doc("delafaim","marie"))
+add("mere-inconnue-marie-delafaim", 12, "raulet", "Mère inconnue",
+    "Décaïeule (mère de Marie Delafaim)",
+    "Mère de Marie Delafaim · Dates inconnues (souche)",
+    facts=["Marie Delafaim (possiblement 1670) épouse André Revigny (mort avant 1723) ; mère de Claude Revigny (vers 1700 – 1770) — sa fiche propre n'affiche pas de parents : souches des deux côtés, cartes « mention » insérées (aucune section Parents). Source : arbre jacquesmarly (vérifié fiche par fiche §134)."],
+    cls="mention",
+    pdoc=doc("delafaim","marie"))
+add("jacques-humblot-1640", 12, "raulet", "Jacques Humblot",
+    "Décaïeul (père de Marguerite Humblot)",
+    "vers 1640 Longchamps-sur-Aire – 31/12/1713 Longchamps-sur-Aire · Époux de Marie Psaume",
+    facts=["Fiche propre de Marguerite Humblot (baptisée le 18/04/1665 Longchamps-sur-Aire) : section Parents lue §134. Marguerite Humblot (1665 Longchamps-sur-Aire – avant 1725) est la mère (hors mariage, §124) de Catherine Humblot (23/02/1701 Longchamps-sur-Aire), épouse Pierre Langlois ; le père reste le « ? ? » déjà inséré §124. Source : arbre jacquesmarly (vérifié fiche par fiche §134)."],
+    pdoc=doc("humblot","marguerite"))
+add("marie-psaume", 12, "raulet", "Marie Psaume",
+    "Décaïeule (mère de Marguerite Humblot)",
+    "vers 1640 Longchamps-sur-Aire – 23/10/1709 Longchamps-sur-Aire · Épouse de Jacques Humblot",
+    facts=["Marguerite Humblot (1665 Longchamps-sur-Aire – avant 1725) est la mère (hors mariage, §124) de Catherine Humblot (23/02/1701 Longchamps-sur-Aire), épouse Pierre Langlois ; le père reste le « ? ? » déjà inséré §124. Source : arbre jacquesmarly (vérifié fiche par fiche §134)."],
+    pdoc=doc("humblot","marguerite"))
+add("pere-inconnu-nicolle-galhorgne", 12, "raulet", "Père inconnu",
+    "Décaïeul (père de Nicolle Galhorgne)",
+    "Père de Nicolle Galhorgne · Identité inconnue (souche)",
+    facts=["Nicolle Galhorgne épouse Nicolas Doxin ; mère de Jean Doxin (vers 1693 – 1776 Longchamps) — sa fiche propre n'affiche pas de parents : souches des deux côtés, cartes « mention » insérées (aucune section Parents). Source : arbre jacquesmarly (vérifié fiche par fiche §134)."],
+    cls="mention",
+    pdoc=doc("galhorgne","nicolle"))
+add("mere-inconnue-nicolle-galhorgne", 12, "raulet", "Mère inconnue",
+    "Décaïeule (mère de Nicolle Galhorgne)",
+    "Mère de Nicolle Galhorgne · Dates inconnues (souche)",
+    facts=["Nicolle Galhorgne épouse Nicolas Doxin ; mère de Jean Doxin (vers 1693 – 1776 Longchamps) — sa fiche propre n'affiche pas de parents : souches des deux côtés, cartes « mention » insérées (aucune section Parents). Source : arbre jacquesmarly (vérifié fiche par fiche §134)."],
+    cls="mention",
+    pdoc=doc("galhorgne","nicolle"))
+add("claude-cordier-1640", 12, "raulet", "Claude Cordier",
+    "Décaïeul (père de Barbe Cordier)",
+    "1640 Givrauval – avant 1695 Givrauval · Époux de Catherine Saintin",
+    facts=["Fiche propre de Barbe Cordier (occurrence 1 ; défaut = homonyme Barbe Cordier ×Jean Blandin vers 1690 écartée) : section Parents lue §134. Barbe Cordier épouse Cristophe Collignon le 26/06/1695 à Courouvre (fiançailles 03/06/1695) ; mère de Barbe Collignon (22/06/1701 Courouvre – 1775 Longchamps). Source : arbre jacquesmarly (vérifié fiche par fiche §134)."],
+    pdoc=doc("cordier","barbe",1))
+add("catherine-saintin", 12, "raulet", "Catherine Saintin",
+    "Décaïeule (mère de Barbe Cordier)",
+    "1640 Courouvre – 22/01/1699 Courouvre · Épouse de Claude Cordier",
+    facts=["Barbe Cordier épouse Cristophe Collignon le 26/06/1695 à Courouvre (fiançailles 03/06/1695) ; mère de Barbe Collignon (22/06/1701 Courouvre – 1775 Longchamps). Source : arbre jacquesmarly (vérifié fiche par fiche §134)."],
+    pdoc=doc("cordier","barbe",1))
+add("pere-inconnu-marie-richier", 12, "raulet", "Père inconnu",
+    "Décaïeul (père de Marie Richier)",
+    "Père de Marie Richier · Identité inconnue (souche)",
+    facts=["Marie Richier (vers 1657 – 29/11/1733 Belrain) épouse Jean Janvier le 28/11/1690 à Sorcy-Saint-Martin ; mère de Nicolas Janvier (15/06/1704 Longchamps-sur-Aire) — sa fiche propre n'affiche pas de parents : souches des deux côtés, cartes « mention » insérées (aucune section Parents). Source : arbre jacquesmarly (vérifié fiche par fiche §134)."],
+    cls="mention",
+    pdoc=doc("richier","marie"))
+add("mere-inconnue-marie-richier", 12, "raulet", "Mère inconnue",
+    "Décaïeule (mère de Marie Richier)",
+    "Mère de Marie Richier · Dates inconnues (souche)",
+    facts=["Marie Richier (vers 1657 – 29/11/1733 Belrain) épouse Jean Janvier le 28/11/1690 à Sorcy-Saint-Martin ; mère de Nicolas Janvier (15/06/1704 Longchamps-sur-Aire) — sa fiche propre n'affiche pas de parents : souches des deux côtés, cartes « mention » insérées (aucune section Parents). Source : arbre jacquesmarly (vérifié fiche par fiche §134)."],
+    cls="mention",
+    pdoc=doc("richier","marie"))
+add("jean-legrosdidier-1627", 12, "raulet", "Jean Legrosdidier",
+    "Décaïeul (père de Marie Legrosdidier)",
+    "1627 – 05/10/1702 Issoncourt (Meuse) · Époux de Catherine Leclerc",
+    facts=["Fiche propre de Marie Legrosdidier (vers 1664 – 01/02/1726 Issoncourt) : section Parents lue §134. Marie Legrosdidier (vers 1664 – 1726 Issoncourt) épouse Nicolas Bigeard en 1680 ; mère de Barbe Bigeard (04/07/1700 Issoncourt). Source : arbre jacquesmarly (vérifié fiche par fiche §134)."],
+    pdoc=doc("legrosdidier","marie"))
+add("catherine-leclerc", 12, "raulet", "Catherine Leclerc",
+    "Décaïeule (mère de Marie Legrosdidier)",
+    "1620 – 24/10/1716 Issoncourt · Épouse de Jean Legrosdidier",
+    facts=["Marie Legrosdidier (vers 1664 – 1726 Issoncourt) épouse Nicolas Bigeard en 1680 ; mère de Barbe Bigeard (04/07/1700 Issoncourt). Source : arbre jacquesmarly (vérifié fiche par fiche §134)."],
+    pdoc=doc("legrosdidier","marie"))
+add("francois-humbert-1641", 12, "raulet", "François Humbert",
+    "Décaïeul (père de Marguerite Humbert)",
+    "01/03/1641 Beauzée-sur-Aire – 17/06/1705 Rosnes (Meuse) · Époux de Barbe Marchal",
+    facts=["Fiche propre de Marguerite Humbert (baptisée le 23/08/1665 Rosnes) : section Parents lue §134. Marguerite Humbert (1665 Rosnes – 1721) épouse Noël Bardot le 19/01/1687 à Rosnes ; mère de Nicolas Bardot (15/06/1689 Rosnes – 1743). Source : arbre jacquesmarly (vérifié fiche par fiche §134)."],
+    pdoc=doc("humbert","marguerite"))
+add("barbe-marchal", 12, "raulet", "Barbe Marchal",
+    "Décaïeule (mère de Marguerite Humbert)",
+    "vers 1640 Rosnes – après le 23/11/1688 Rosnes · Épouse de François Humbert",
+    facts=["Piège documenté : Barbe Marchal de Rosnes (vers 1640) ≠ les Marchal de la ligne AHL (Michel Marchal 1702-1771, Hagondange/Talange) — aucun ancêtre commun prouvé. Marguerite Humbert (1665 Rosnes – 1721) épouse Noël Bardot le 19/01/1687 à Rosnes ; mère de Nicolas Bardot (15/06/1689 Rosnes – 1743). Source : arbre jacquesmarly (vérifié fiche par fiche §134)."],
+    pdoc=doc("humbert","marguerite"))
+add("hubert-herbillon", 12, "raulet", "Hubert Herbillon",
+    "Décaïeul (père de Jeanne Herbillon)",
+    "vers 1620 – 11/12/1705 Rosnes (Meuse) · Époux de Mengeotte Noël",
+    facts=["Fiche propre de Jeanne Herbillon (baptisée le 24/08/1667 Rosnes) : section Parents lue §134. Jeanne Herbillon (1667 Rosnes – 11/05/1738 Raival) épouse Jacques Brichard le 04/06/1691 à Rosnes ; mère de Lucie Brichard (04/04/1695 Rosnes). Source : arbre jacquesmarly (vérifié fiche par fiche §134)."],
+    pdoc=doc("herbillon","jeanne"))
+add("mengeotte-noel", 12, "raulet", "Mengeotte Noël",
+    "Décaïeule (mère de Jeanne Herbillon)",
+    "vers 1630 – 31/12/1712 Rosnes · Épouse d'Hubert Herbillon",
+    facts=["Prénom « Mengeotte » conservé tel que porté. Jeanne Herbillon (1667 Rosnes – 11/05/1738 Raival) épouse Jacques Brichard le 04/06/1691 à Rosnes ; mère de Lucie Brichard (04/04/1695 Rosnes). Source : arbre jacquesmarly (vérifié fiche par fiche §134)."],
+    pdoc=doc("herbillon","jeanne"))
+add("pere-inconnu-anne-brulefer", 12, "raulet", "Père inconnu",
+    "Décaïeul (père de Anne Brulefer)",
+    "Père de Anne Brulefer · Identité inconnue (souche)",
+    facts=["Anne Brulefer (27/12/1673 Érize-la-Brûlée – 04/12/1742 Érize-la-Brûlée) épouse Dominique Richard vers 1699 ; mère de Claude Richard (Seigneulles) — sa fiche propre n'affiche pas de parents : souches des deux côtés, cartes « mention » insérées (aucune section Parents). Source : arbre jacquesmarly (vérifié fiche par fiche §134)."],
+    cls="mention",
+    pdoc=doc("brulefer","anne"))
+add("mere-inconnue-anne-brulefer", 12, "raulet", "Mère inconnue",
+    "Décaïeule (mère de Anne Brulefer)",
+    "Mère de Anne Brulefer · Dates inconnues (souche)",
+    facts=["Anne Brulefer (27/12/1673 Érize-la-Brûlée – 04/12/1742 Érize-la-Brûlée) épouse Dominique Richard vers 1699 ; mère de Claude Richard (Seigneulles) — sa fiche propre n'affiche pas de parents : souches des deux côtés, cartes « mention » insérées (aucune section Parents). Source : arbre jacquesmarly (vérifié fiche par fiche §134)."],
+    cls="mention",
+    pdoc=doc("brulefer","anne"))
+add("mengin-maginot", 12, "raulet", "Mengin Maginot",
+    "Décaïeul (père de Lucie Maginot)",
+    "11/12/1643 Seigneulles (Meuse) – 20/09/1718 Seigneulles · Époux d'Anne Poyart",
+    facts=["Fiche propre de Lucie Maginot (baptisée le 15/10/1682 Seigneulles – 22/09/1715) : section Parents lue §134. Prénom « Mengin » conservé tel que porté. Lucie Maginot (1682 Seigneulles – 1715) épouse François Anthoine le 21/07/1705 à Seigneulles ; mère de Marie Anthoine (1706). Distincte de Catherine Maginot de Malancourt (§118) : aucun lien posé entre les deux familles Maginot à ce stade. Source : arbre jacquesmarly (vérifié fiche par fiche §134)."],
+    pdoc=doc("maginot","lucie"))
+add("anne-poyart", 12, "raulet", "Anne Poyart",
+    "Décaïeule (mère de Lucie Maginot)",
+    "24/05/1648 Bar-le-Duc – 07/06/1710 Seigneulles · Épouse de Mengin Maginot",
+    facts=["Lucie Maginot (1682 Seigneulles – 1715) épouse François Anthoine le 21/07/1705 à Seigneulles ; mère de Marie Anthoine (1706). Distincte de Catherine Maginot de Malancourt (§118) : aucun lien posé entre les deux familles Maginot à ce stade. Source : arbre jacquesmarly (vérifié fiche par fiche §134)."],
+    pdoc=doc("maginot","lucie"))
+
 # ---------- Groupes (ordre d'affichage dans chaque rangée) ----------
 # (id groupe, génération, [membres]) ; couple = [père, mère]
 GROUPS = [
@@ -4023,6 +4143,17 @@ GROUPS = [
     ("g12-s133-1", 12, ["francois-gervaise-pere", "marie-lemosle"]),
     ("g12-s133-2", 12, ["noel-bardot-pere", "gabrielle-estienne"]),
     ("g12-s133-3", 12, ["pere-inconnu-richard-dominique", "mere-inconnue-richard-dominique"]),
+    ("g12-s134-1", 12, ["hilaire-colson-aine", "magdelaine-parisot"]),
+    ("g12-s134-2", 12, ["pere-inconnu-marie-delafaim", "mere-inconnue-marie-delafaim"]),
+    ("g12-s134-3", 12, ["jacques-humblot-1640", "marie-psaume"]),
+    ("g12-s134-4", 12, ["pere-inconnu-nicolle-galhorgne", "mere-inconnue-nicolle-galhorgne"]),
+    ("g12-s134-5", 12, ["claude-cordier-1640", "catherine-saintin"]),
+    ("g12-s134-6", 12, ["pere-inconnu-marie-richier", "mere-inconnue-marie-richier"]),
+    ("g12-s134-7", 12, ["jean-legrosdidier-1627", "catherine-leclerc"]),
+    ("g12-s134-8", 12, ["francois-humbert-1641", "barbe-marchal"]),
+    ("g12-s134-9", 12, ["hubert-herbillon", "mengeotte-noel"]),
+    ("g12-s134-10", 12, ["pere-inconnu-anne-brulefer", "mere-inconnue-anne-brulefer"]),
+    ("g12-s134-11", 12, ["mengin-maginot", "anne-poyart"]),
 ]
 
 # Parenté : enfant -> [groupe des parents, père, mère]
@@ -4367,6 +4498,17 @@ PAR = {
     "francois-gervaise-1676": ["g12-s133-1", "francois-gervaise-pere", "marie-lemosle"],
     "noel-bardot-1664": ["g12-s133-2", "noel-bardot-pere", "gabrielle-estienne"],
     "dominique-richard": ["g12-s133-3", "pere-inconnu-richard-dominique", "mere-inconnue-richard-dominique"],
+    "ludivine-colson": ["g12-s134-1", "hilaire-colson-aine", "magdelaine-parisot"],
+    "marie-delafaim": ["g12-s134-2", "pere-inconnu-marie-delafaim", "mere-inconnue-marie-delafaim"],
+    "marguerite-humblot-1665": ["g12-s134-3", "jacques-humblot-1640", "marie-psaume"],
+    "nicolle-galhorgne": ["g12-s134-4", "pere-inconnu-nicolle-galhorgne", "mere-inconnue-nicolle-galhorgne"],
+    "barbe-cordier": ["g12-s134-5", "claude-cordier-1640", "catherine-saintin"],
+    "marie-richier": ["g12-s134-6", "pere-inconnu-marie-richier", "mere-inconnue-marie-richier"],
+    "marie-legrosdidier": ["g12-s134-7", "jean-legrosdidier-1627", "catherine-leclerc"],
+    "marguerite-humbert-1665": ["g12-s134-8", "francois-humbert-1641", "barbe-marchal"],
+    "jeanne-herbillon": ["g12-s134-9", "hubert-herbillon", "mengeotte-noel"],
+    "anne-brulefer": ["g12-s134-10", "pere-inconnu-anne-brulefer", "mere-inconnue-anne-brulefer"],
+    "lucie-maginot-1682": ["g12-s134-11", "mengin-maginot", "anne-poyart"],
 }
 
 byid = {p["id"]: p for p in P}
