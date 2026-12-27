@@ -1369,7 +1369,7 @@ add("louis-auguste-poulain", 7, "desoudin", "Louis Auguste Poulain",
 add("marie-marguerite-mansiaux", 7, "desoudin", "Marie Marguerite Mansiaux",
     "Pentisaïeule maternelle (maternelle de Lucie)",
     "vers 1772 Malancourt – 28/11/1863 Malancourt · Épouse de Louis Auguste Poulain",
-    facts=["Le bandeau la donne fille de Jean Manciaux (v.1723) × Reine Désoudin (v.1690-v.1751), avec une Marguerite Arnould (v.1727) dans les générations supérieures : indices non vérifiés, non intégrés (§106). Les Désoudin/Arnould de Malancourt de cet arbre pourraient donc être cousins des Poulain/Mansiaux : aucune identité établie. Lucie Poulain (v.1800 Malancourt, moulière), épouse Jean Baptiste Jouron le 19/06/1836 à Malancourt ; mère de Louise Sophie Jouron (1841). Source : arbre jacquesmarly (fiche de l'enfant, section Parents, vérifiée §106)."],
+    facts=["Sa fiche (section Parents, vérifiée §110) la donne fille de Jean Manciaux (v.1723) × Marguerite Arnould (v.1727) — le bandeau §106 nommait à tort Reine Désoudin (v.1690) comme mère, qui serait en fait la mère de Jean Manciaux (non vérifiée fiche par fiche). Les Désoudin/Arnould de Malancourt de cet arbre pourraient donc être cousins des Poulain/Mansiaux : aucune identité établie. Lucie Poulain (v.1800 Malancourt, moulière), épouse Jean Baptiste Jouron le 19/06/1836 à Malancourt ; mère de Louise Sophie Jouron (1841). Source : arbre jacquesmarly (fiche de l'enfant, section Parents, vérifiée §106)."],
     pdoc=doc("poulain","lucie"))
 add("jean-jouron-1749", 8, "desoudin", "Jean Jouron",
     "Hexaïeul maternel (paternel de Anne Marie Rose)",
@@ -1608,6 +1608,108 @@ add("marguerite-wacquant", 9, "desoudin", "Marguerite Wacquant",
     facts=["Même anomalie de dates que sur la carte de Jean Renouard (voir ci-dessus). Barbe Renouard (v.1740 Malancourt – avant 1797), épouse Jean Jouron ; mère d'Anne Marie Antoinette Rose Jouron (v.1780) et d'Antoine Jouron (v.1777). Source : arbre jacquesmarly (fiche de l'enfant, section Parents, vérifiée §109)."],
     pdoc=doc("renouard","barbe"))
 
+# ---------- §110 : bandeaux vérifiés fiche par fiche (Deforge, Poulain, Mansiaux, Bourbon, Liron, Didier, Arnould, Étienne-1710, Jonvot, Rouffanche-1812) ----------
+add("louis-deforge-1730", 8, "desoudin", "Louis Deforge",
+    "Hexaïeul maternel (paternel de Catherine)",
+    "vers 1730 Malancourt – avant 1797 · Époux de Marguerite Nicolas",
+    facts=["Sources familiales (Péridon) et table des mariages de Malancourt 1677-1892 (Cercle généalogique de la Meuse) sur la fiche de Catherine Deforge. Le bandeau donne Louis Deforge (v.1700) × Marie Gérard en génération supérieure : non vérifié fiche par fiche, non intégré (§110). Catherine Deforge (v.1777 Malancourt – avant 1836), épouse Antoine Jouron le 12/01/1797 à Malancourt ; mère de Jean Baptiste Jouron (v.1807). Source : arbre jacquesmarly (fiche de l'enfant, section Parents, vérifiée §110)."],
+    pdoc=doc("deforge","catherine"))
+add("marguerite-nicolas-1736", 8, "desoudin", "Marguerite Nicolas",
+    "Hexaïeule maternelle (maternelle de Catherine)",
+    "01/06/1736 Malancourt – vers 1797 · Épouse de Louis Deforge",
+    facts=["Catherine Deforge (v.1777 Malancourt – avant 1836), épouse Antoine Jouron le 12/01/1797 à Malancourt ; mère de Jean Baptiste Jouron (v.1807). Source : arbre jacquesmarly (fiche de l'enfant, section Parents, vérifiée §110)."],
+    pdoc=doc("deforge","catherine"))
+add("claude-poulain-1740", 8, "desoudin", "Claude Poulain",
+    "Hexaïeul paternel (paternel de Louis Auguste)",
+    "vers 1740 Malancourt · Époux de Marie Jeanne Pingard",
+    facts=["Sources familiales (Péridon) et table des mariages de Malancourt sur la fiche de Louis Auguste Poulain. Louis Auguste Poulain (v.1778 – 14/09/1854 Malancourt, maçon), épouse Marie Marguerite Mansiaux le 19/05/1799 à Malancourt ; père de Lucie Poulain (v.1800). Source : arbre jacquesmarly (fiche de l'enfant, section Parents, vérifiée §110)."],
+    pdoc=doc("poulain","louis+auguste"))
+add("marie-jeanne-pingard", 8, "desoudin", "Marie Jeanne Pingard",
+    "Hexaïeule paternelle (maternelle de Louis Auguste)",
+    "possiblement 1740 Malancourt · Épouse de Claude Poulain",
+    facts=["Louis Auguste Poulain (v.1778 – 14/09/1854 Malancourt, maçon), épouse Marie Marguerite Mansiaux le 19/05/1799 à Malancourt ; père de Lucie Poulain (v.1800). Source : arbre jacquesmarly (fiche de l'enfant, section Parents, vérifiée §110)."],
+    pdoc=doc("poulain","louis+auguste"))
+add("jean-manciaux-1723", 8, "desoudin", "Jean Manciaux",
+    "Hexaïeul maternel (paternel de Marie Marguerite)",
+    "vers 1723 Malancourt · Époux de Marguerite Arnould",
+    facts=["Sources familiales (Péridon) et table des mariages de Malancourt sur la fiche de Marie Marguerite Mansiaux. Le bandeau la donne fils de Jacques Manciaux (v.1702) × Reine Désoudin (v.1690-v.1751) : non vérifié fiche par fiche, non intégré (§110). Marie Marguerite Mansiaux (v.1772 Malancourt – 28/11/1863), épouse Louis Auguste Poulain le 19/05/1799 à Malancourt ; mère de Lucie Poulain (v.1800). Source : arbre jacquesmarly (fiche de l'enfant, section Parents, vérifiée §110)."],
+    pdoc=doc("mansiaux","marie+marguerite"))
+add("marguerite-arnould-1727", 8, "desoudin", "Marguerite Arnould",
+    "Hexaïeule maternelle (maternelle de Marie Marguerite)",
+    "vers 1727 Malancourt · Épouse de Jean Manciaux",
+    facts=["À ne pas confondre avec les autres branches Arnould de Malancourt (Jean Arnould × Marie Anne Didier, §107/§110) : ici, l'épouse de Jean Manciaux. Sa propre filiation (le bandeau donne Martin Arnould v.1700 × ? ) reste à vérifier sur sa fiche (§110). Marie Marguerite Mansiaux (v.1772 Malancourt – 28/11/1863), épouse Louis Auguste Poulain le 19/05/1799 à Malancourt ; mère de Lucie Poulain (v.1800). Source : arbre jacquesmarly (fiche de l'enfant, section Parents, vérifiée §110)."],
+    pdoc=doc("mansiaux","marie+marguerite"))
+add("thomas-bourbon", 9, "gandy", "Thomas Bourbon",
+    "Ennéaïeul paternel (paternel de François)",
+    "Aubusson (Creuse) · – 08/09/1806 · Époux de Louise Breton",
+    facts=["Transcription des actes d'Aubusson 1792-1855 (gendep23) sur la fiche de François Bourbon : père « Thomas BOURBON, 08/09/1806 Aubusson » (date de décès présumée, seule date portée). François Bourbon (20/02/1790 Aubusson – 18/02/1858, maçon puis marchand et tapissier), épouse Marie Liron le 12/01/1812 à Aubusson ; père de Marie Bourbon (1820). Source : arbre jacquesmarly (fiche de l'enfant, section Parents, vérifiée §110)."],
+    pdoc=doc("bourbon","francois"))
+add("louise-breton", 9, "gandy", "Louise Breton",
+    "Ennéaïeule paternelle (maternelle de François)",
+    "Épouse de Thomas Bourbon · Dates inconnues (souche)",
+    facts=["François Bourbon (20/02/1790 Aubusson – 18/02/1858, maçon puis marchand et tapissier), épouse Marie Liron le 12/01/1812 à Aubusson ; père de Marie Bourbon (1820). Source : arbre jacquesmarly (fiche de l'enfant, section Parents, vérifiée §110)."],
+    pdoc=doc("bourbon","francois"))
+add("gabriel-liron-1760", 9, "gandy", "Gabriel Liron",
+    "Ennéaïeul maternel (paternel de Marie)",
+    "vers 1760 · Époux de Catherine Charrière",
+    facts=["Transcription des actes d'Aubusson (gendep23) sur la fiche de Marie Liron. Le bandeau donne Silvain Liron (†1806) en génération supérieure : non vérifié fiche par fiche, non intégré (§110). Marie Liron (12/04/1788 Aubusson, tapissière puis ouvrière en tapisserie), épouse François Bourbon le 12/01/1812 à Aubusson ; mère de Marie Bourbon (1820). Source : arbre jacquesmarly (fiche de l'enfant, section Parents, vérifiée §110)."],
+    pdoc=doc("liron","marie"))
+add("catherine-charriere", 9, "gandy", "Catherine Charrière",
+    "Ennéaïeule maternelle (maternelle de Marie)",
+    "Épouse de Gabriel Liron · Dates inconnues (souche)",
+    facts=["Marie Liron (12/04/1788 Aubusson, tapissière puis ouvrière en tapisserie), épouse François Bourbon le 12/01/1812 à Aubusson ; mère de Marie Bourbon (1820). Source : arbre jacquesmarly (fiche de l'enfant, section Parents, vérifiée §110)."],
+    pdoc=doc("liron","marie"))
+add("henry-didier", 8, "etienne", "Henry Didier",
+    "Hexaïeul maternel (paternel de Marie Anne)",
+    "Malancourt · – avant 1809 · Époux de Marie Françoise Bracquemart",
+    facts=["Fiche de Marie Anne Didier (mariage du 26/07/1809 à Malancourt avec Jean Arnould) : parents sans autres dates affichées. Marie Anne Didier épouse Jean Arnould le 26/07/1809 à Malancourt ; mère d'Anne Marie Louise Arnould. Source : arbre jacquesmarly (fiche de l'enfant, section Parents, vérifiée §110)."],
+    pdoc=doc("didier","marie+anne"))
+add("marie-francoise-bracquemart", 8, "etienne", "Marie Françoise Bracquemart",
+    "Hexaïeule maternelle (maternelle de Marie Anne)",
+    "Pévy (Marne) · Épouse d'Henry Didier · Dates inconnues (souche)",
+    facts=["Marie Anne Didier épouse Jean Arnould le 26/07/1809 à Malancourt ; mère d'Anne Marie Louise Arnould. Source : arbre jacquesmarly (fiche de l'enfant, section Parents, vérifiée §110)."],
+    pdoc=doc("didier","marie+anne"))
+add("pierre-arnould-malancourt", 8, "etienne", "Pierre Arnould",
+    "Hexaïeul paternel (paternel de Jean)",
+    "Malancourt · Époux de Marie Jeanne Jouron · Dates inconnues (souche)",
+    facts=["Fiche occurrence 1 de Jean Arnould (l'occurrence 0 est un Jean Arnould ancien, × Jeanne d'Harancy, †<1719 : homonyme écarté, §110). Le bandeau donne Pierre fils de Nicolas Arnould (<1719) × Marguerite Saintjevin : non vérifié fiche par fiche, non intégré (§110). Jean Arnould épouse Marie Anne Didier le 26/07/1809 à Malancourt ; père d'Anne Marie Louise Arnould (épouse de Jean François Blandin). Source : arbre jacquesmarly (fiche de l'enfant, section Parents, vérifiée §110)."],
+    pdoc=doc("arnould","jean",1))
+add("marie-jeanne-jouron", 8, "etienne", "Marie Jeanne Jouron",
+    "Hexaïeule paternelle (maternelle de Jean)",
+    "Malancourt – avant 1809 · Épouse de Pierre Arnould",
+    facts=["Une Jouron de Malancourt : son rattachement exact à la branche Jouron de cet arbre (Jean Jouron v.1749) n'est pas établi (§110). Jean Arnould épouse Marie Anne Didier le 26/07/1809 à Malancourt ; père d'Anne Marie Louise Arnould (épouse de Jean François Blandin). Source : arbre jacquesmarly (fiche de l'enfant, section Parents, vérifiée §110)."],
+    pdoc=doc("arnould","jean",1))
+add("francois-etienne-1680", 10, "etienne", "François Étienne",
+    "Octaïeul paternel (paternel de Nicolas)",
+    "vers 1680 – vers 1729 · Époux de Marie Bonmarin",
+    facts=["Sources familiales (Jean Marie Péridon). Fiche occurrence 1 de Nicolas Étienne : l'occurrence 0 est son petit-fils Nicolas Étienne (1780-1815, × Anne Marie Bliard), homonyme écarté (§110). Nicolas Étienne (v.1710 Saint-Mihiel), épouse Christienne Debuisson le 18/01/1729 à Saint-Mihiel ; père d'Antoine Étienne (v.1740). Source : arbre jacquesmarly (fiche de l'enfant, section Parents, vérifiée §110)."],
+    pdoc=doc("etienne","nicolas",1))
+add("marie-bonmarin", 10, "etienne", "Marie Bonmarin",
+    "Octaïeule paternelle (maternelle de Nicolas)",
+    "vers 1680 – avant 1729 · Épouse de François Étienne",
+    facts=["Nicolas Étienne (v.1710 Saint-Mihiel), épouse Christienne Debuisson le 18/01/1729 à Saint-Mihiel ; père d'Antoine Étienne (v.1740). Source : arbre jacquesmarly (fiche de l'enfant, section Parents, vérifiée §110)."],
+    pdoc=doc("etienne","nicolas",1))
+add("nicolas-jonvot", 10, "etienne", "Nicolas Jonvot",
+    "Octaïeul paternel (paternel de Jean)",
+    "Saint-Mihiel · Époux de Barbe Husson · Dates inconnues (souche)",
+    facts=["Sources familiales (Péridon) sur la fiche de Jean Jonvot. Jean Jonvot (poss. 1710 Saint-Mihiel – avant 1762) épouse Nicole Colliaux le 19/01/1723 puis Lucie Jolicorps le 18/05/1733 à Saint-Mihiel ; père de Marie Françoise Jonveaux (v.1740). Source : arbre jacquesmarly (fiche de l'enfant, section Parents, vérifiée §110)."],
+    pdoc=doc("jonvot","jean"))
+add("barbe-husson", 10, "etienne", "Barbe Husson",
+    "Octaïeule paternelle (maternelle de Jean)",
+    "Épouse de Nicolas Jonvot · Dates inconnues (souche)",
+    facts=["Jean Jonvot (poss. 1710 Saint-Mihiel – avant 1762) épouse Nicole Colliaux le 19/01/1723 puis Lucie Jolicorps le 18/05/1733 à Saint-Mihiel ; père de Marie Françoise Jonveaux (v.1740). Source : arbre jacquesmarly (fiche de l'enfant, section Parents, vérifiée §110)."],
+    pdoc=doc("jonvot","jean"))
+add("leonard-rouffanche-1770", 7, "rouffanche", "Léonard Rouffanche",
+    "Pentisaïeul paternel (paternel de Martial)",
+    "14/04/1770 Les Grattes (Oradour-sur-Glane) – 01/03/1831 · Époux de Marguerite Roby",
+    facts=["Registres d'état civil d'Oradour-sur-Glane et Javerdat (AD87) sur la fiche de Martial Rouffanche (occurrence 5, Sosa 26). Les occurrences 0 à 4 du prénom Martial sont des homonymes (1857, 1868, 1883, 1802, 1790) : non fusionnés (§110). Martial Rouffanche (12/07/1812 Les Grattes, Oradour-sur-Glane – 26/09/1870, cultivateur) épouse Marie Maneix le 08/01/1840 à Javerdat puis Marie Nougier le 25/01/1853 à Javerdat ; père de Marie Rouffanche (1854) de la branche Nougier. Source : arbre jacquesmarly (fiche de l'enfant, section Parents, vérifiée §110)."],
+    pdoc=doc("rouffanche","martial",5))
+add("marguerite-roby", 7, "rouffanche", "Marguerite Roby",
+    "Pentisaïeule paternelle (maternelle de Martial)",
+    "vers 1779 Oradour-sur-Glane – 09/08/1844 · Épouse de Léonard Rouffanche",
+    facts=["Martial Rouffanche (12/07/1812 Les Grattes, Oradour-sur-Glane – 26/09/1870, cultivateur) épouse Marie Maneix le 08/01/1840 à Javerdat puis Marie Nougier le 25/01/1853 à Javerdat ; père de Marie Rouffanche (1854) de la branche Nougier. Source : arbre jacquesmarly (fiche de l'enfant, section Parents, vérifiée §110)."],
+    pdoc=doc("rouffanche","martial",5))
+
 # ---------- Groupes (ordre d'affichage dans chaque rangée) ----------
 # (id groupe, génération, [membres]) ; couple = [père, mère]
 GROUPS = [
@@ -1759,6 +1861,16 @@ GROUPS = [
     ("g9-s109-5", 9, ["jean-jonvot", "lucie-jolicorps"]),
     ("g9-s109-6", 9, ["jacques-jouron-1695", "barbe-perottin"]),
     ("g9-s109-7", 9, ["jean-renouard-1730", "marguerite-wacquant"]),
+    ("g8-s110-1", 8, ["louis-deforge-1730", "marguerite-nicolas-1736"]),
+    ("g8-s110-2", 8, ["claude-poulain-1740", "marie-jeanne-pingard"]),
+    ("g8-s110-3", 8, ["jean-manciaux-1723", "marguerite-arnould-1727"]),
+    ("g9-s110-4", 9, ["thomas-bourbon", "louise-breton"]),
+    ("g9-s110-5", 9, ["gabriel-liron-1760", "catherine-charriere"]),
+    ("g8-s110-6", 8, ["henry-didier", "marie-francoise-bracquemart"]),
+    ("g8-s110-7", 8, ["pierre-arnould-malancourt", "marie-jeanne-jouron"]),
+    ("g10-s110-8", 10, ["francois-etienne-1680", "marie-bonmarin"]),
+    ("g10-s110-9", 10, ["nicolas-jonvot", "barbe-husson"]),
+    ("g7-s110-10", 7, ["leonard-rouffanche-1770", "marguerite-roby"]),
 ]
 
 # Parenté : enfant -> [groupe des parents, père, mère]
@@ -1910,6 +2022,16 @@ PAR = {
     "marie-francoise-jonveaux": ["g9-s109-5", "jean-jonvot", "lucie-jolicorps"],
     "jean-jouron-1749": ["g9-s109-6", "jacques-jouron-1695", "barbe-perottin"],
     "barbe-renouard": ["g9-s109-7", "jean-renouard-1730", "marguerite-wacquant"],
+    "catherine-deforge": ["g8-s110-1", "louis-deforge-1730", "marguerite-nicolas-1736"],
+    "louis-auguste-poulain": ["g8-s110-2", "claude-poulain-1740", "marie-jeanne-pingard"],
+    "marie-marguerite-mansiaux": ["g8-s110-3", "jean-manciaux-1723", "marguerite-arnould-1727"],
+    "francois-bourbon-1790": ["g9-s110-4", "thomas-bourbon", "louise-breton"],
+    "marie-liron": ["g9-s110-5", "gabriel-liron-1760", "catherine-charriere"],
+    "marie-anne-didier": ["g8-s110-6", "henry-didier", "marie-francoise-bracquemart"],
+    "jean-arnould-malancourt": ["g8-s110-7", "pierre-arnould-malancourt", "marie-jeanne-jouron"],
+    "nicolas-etienne-1710": ["g10-s110-8", "francois-etienne-1680", "marie-bonmarin"],
+    "jean-jonvot": ["g10-s110-9", "nicolas-jonvot", "barbe-husson"],
+    "martial-rouffanche": ["g7-s110-10", "leonard-rouffanche-1770", "marguerite-roby"],
 }
 
 byid = {p["id"]: p for p in P}

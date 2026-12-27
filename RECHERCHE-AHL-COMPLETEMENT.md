@@ -3476,3 +3476,32 @@ Croisement Python avec l'AHL v110 : **Raulin, Bardin, Freytag, Baumann, Debuisso
 - Audits Chromium headless (file://, CDP) : **296 personnes, 148 groupes, 294 traits SVG, 0 chevauchement, 0 erreur console, 0 exception** ; modale testée sur Jean Baumann (gén. 13, conjointe inconnue et fils Jean Adam affichés, navigation OK) ; recherche « Baumann » = 7 résultats, « Saint-Mihiel » = 8 résultats.
 
 **Restes ouverts après §109** : bandeaux restants à vérifier fiche par fiche (Françoise Claude = négatif clos §109 ; Gérard Leconte/Claudine Bardin-2 — parents de Gérard Leconte, fiche à retrouver par occurrence ; Jean Adam Baumann-2 clos §109 ; Nicolas Étienne v.1710 × Debuisson-2 et Jonvot × Jolicorps-2 ; Jean Jouron v.1749 × Barbe Renouard-2 clos §109 (fratrie d'Antoine confirmée, PAR non posé) ; Louis Deforge × Marguerite Nicolas ; Claude Poulain × Pingard ; Jean Manciaux × Reine Désoudin ; Thomas Bourbon × Bretone ; Gabriel Liron × Charrière ; Henry Didier ; Pierre Arnould × Saintjevin) ; Pierre Gendreau (1813) par occurrence ≥ 2 ; Martial Rouffanche (1812) par occurrence ≥ 2 ; bonnes occurrences Catherine Remy / Jean Petit (v.1672) / Françoise Étienne de Bar-le-Duc ; Augustin Gablion (échecs techniques répétés) ; parents réels de Mathias Leibrock (acte Romanswiller 1790) ; acte Malancourt 1839 (Thérèse Blandin) ; et toujours : parents de Michel Fievet (actes Valenciennes 1956 / Lille n°156), père de Jean Rouffanche, père de Marie Jeanne Collin, père de François Antoine Schaeffer AHL (1767). Aucun ajout à l'arbre AHL sans jonction prouvée par actes, personne par personne.
+
+## §110 — Arbre séparé Fievet/Lesser : 10 couples vérifiés, dont les parents de Martial Rouffanche (1812) (296 → 316 personnes) (27/12/2026)
+
+**10 couples ajoutés (20 cartes)** : 296 → **316 personnes**, 148 → **158 groupes**, 147 → **157 liens PAR** ; toujours 13 générations. L'arbre AHL n'est pas modifié (673 personnes, diff nul en `arbre-genealogique-AHL.html`).
+
+### 1) Couples intégrés (§110)
+
+- **Catherine Deforge ← Louis Deforge (v.1730–<1797) × Marguerite Nicolas (1736–v.1797)** ; **Louis Auguste Poulain ← Claude Poulain (v.1740) × Marie Jeanne Pingard** ; **Marie Marguerite Mansiaux ← Jean Manciaux (v.1723) × Marguerite Arnould (v.1727)** — génération 8 (Hexaïeul·e). **Correction §110** : le bandeau §106 donnait Reine Désoudin comme mère de Marie Marguerite ; sa fiche (section Parents) donne **Marguerite Arnould** — Reine Désoudin (v.1690) serait la mère de Jean Manciaux, non vérifiée fiche par fiche. La carte de Marie Marguerite est mise à jour en conséquence.
+- **François Bourbon ← Thomas Bourbon (†1806 Aubusson) × Louise Breton** et **Marie Liron ← Gabriel Liron (v.1760) × Catherine Charrière** — génération 9 (Ennéaïeul·e) ; sources : transcription des actes d'Aubusson (gendep23).
+- **Marie Anne Didier ← Henry Didier (†<1809 Malancourt) × Marie Françoise Bracquemart (Pévy, Marne)** et **Jean Arnould ← Pierre Arnould × Marie Jeanne Jouron (†<1809)** — génération 8.
+- **Nicolas Étienne (v.1710) ← François Étienne (v.1680–v.1729) × Marie Bonmarin (v.1680–<1729)** et **Jean Jonvot ← Nicolas Jonvot × Barbe Husson** (sans dates) — génération 10 (Octaïeul·e).
+- **Martial Rouffanche (1812) ← Léonard Rouffanche (1770–1831 Les Grattes) × Marguerite Roby (v.1779–1844)** — génération 7 (Pentisaïeul·e) : fiche **occurrence 5** (Sosa 26) enfin lue, après écart des occurrences 0 à 4 (1857, 1868, 1883, 1802, 1790 — homonymes). Sa fiche donne aussi ses deux mariages : Marie Maneix (1840, †1849) puis Marie Nougier (25/01/1853 Javerdat). **Le point « parents de Martial Rouffanche (1812) » est clos.**
+
+### 2) Homonymies écartées (§110)
+
+- **Jean Arnould** : occurrence 0 = Jean ancien (†<1719, × Jeanne d'Harancy, père de Martin v.1700) ≠ le nôtre (× Marie Anne Didier en 1809, occurrence 1). Le Jean ancien est d'ailleurs l'arrière-grand-père présumé de Marguerite Arnould (1727) via Martin — chaîne de bandeau non vérifiée fiche par fiche, non intégrée.
+- **Nicolas Étienne** : occurrence 0 = Nicolas (1780-1815, petit-fils) ≠ Nicolas (v.1710, occurrence 1).
+- **Martial Rouffanche ×5** : seul l'occurrence 5 (1812-1870) est le nôtre ; les quatre autres (dont le « cousin 1868 » du §106) restent exclus.
+
+### 3) Croisement FL × AHL (§110) — 0 jonction
+
+Croisement Python avec l'AHL v110 : **Deforge, Pingard, Manciaux, Breton, Charrière, Bracquemart, Bonmarin, Husson, Bourbon, Liron, Roby = 0 occurrence** chacun. **Conclusion §110 : 0 jonction FL → AHL.**
+
+### 4) Vérification
+
+- Générateur : assertions vertes (générations 1-13, un groupe = un enfant, connexité complète depuis les deux racines) ; insertion atomique en une passe + `py_compile`.
+- Audits Chromium headless (file://, CDP) : **316 personnes, 158 groupes, 314 traits SVG, 0 chevauchement, 0 erreur console, 0 exception** ; modale testée sur Léonard Rouffanche (gén. 7, conjointe Marguerite Roby et fils Martial affichés, navigation OK) ; recherche « Rouffanche » = 14 résultats, « Malancourt » = 51 résultats.
+
+**Restes ouverts après §110** : bandeaux de génération supérieure des couples §110 (Louis Deforge v.1700 × Marie Gérard ; parents de Claude Poulain ; Jacques Manciaux × Reine Désoudin et parents propres de Marguerite Arnould (1727) ; parents de Thomas Bourbon et de Gabriel Liron (Silvain ?) ; parents de Henry Didier (Jacques Didier ?) et de Marie Françoise Bracquemart ; Pierre Arnould ← Nicolas Arnould × Marguerite Saintjevin, et Marie Jeanne Jouron ← Jean Médard Jouron ; parents de François Étienne (1680) et de Nicolas Jonvot ; parents de Léonard Rouffanche (1770)) ; parents de Gérard Leconte (fiche illisible ×3 : leconte/deconte/lecompte — retenter par occurrence `oc`) ; Pierre Gendreau (1813) par occurrence ≥ 2 (`gendrau` en échec) ; bonnes occurrences Catherine Remy / Jean Petit (v.1672) / Françoise Étienne de Bar-le-Duc ; Augustin Gablion (échecs techniques répétés) ; parents réels de Mathias Leibrock (acte Romanswiller 1790) ; acte Malancourt 1839 (Thérèse Blandin) ; et toujours : parents de Michel Fievet (actes Valenciennes 1956 / Lille n°156), père de Jean Rouffanche, père de Marie Jeanne Collin, père de François Antoine Schaeffer AHL (1767). Aucun ajout à l'arbre AHL sans jonction prouvée par actes, personne par personne.
