@@ -4189,3 +4189,19 @@ Poursuite de la consigne « toutes les branches vers la gen.25 » : la branche J
 **Échecs/espacements.** Mathias Laurain chez jeff25260 : fetch en échec cette session — à retenter (ou via pmalau, arbre de Talange citant le mariage Laurain/Baillot de 1780).
 
 **Suite branche Jessel.** Fiche de Nicolas Jessel 1679 (parents en gen.13 ?), puis Maria Lebinger ; en parallèle Claude Collin (gen.12, parents en gen.13 via jstm1944), Jean Chéry/Pierre Hurquienne (gen.12-13, jeff25260), Mathias Laurain. Rappel §166 : plafond documentaire des registres (~1670-1690) pour les branches paysannes.
+
+## §168 — AHL v121 : parents de Marguerite Reeb ; plafond documentaire des branches paysannes (723 pers.)
+
+- Marguerite Reeb (gen.11) ← **Nicolas Vigneron × Catherine Gangloff** (sans dates ; pfeiffer27, fiche de Marguerite Reeb — le père y est porté sous le nom Vigneron, Sosa 1458) — creux rangée 12 (26455–27303, enfant à 25232). Fait Caspar Linhardt enrichi du mariage du 16/11/1700 à Schalbach (fiche pfeiffer27 de Caspar).
+
+**Contrôles.** Audit structurel : 0 groupe malformé, 0 erreur console (407 groupes) ; géométrie offset : **0 chevauchement** sur 723 noeuds ; SVG : 1431 → 1435 paths (+4) ; capture visionnée (couple Vigneron rangée 12 entre les Muller et les Balliet). PAR : 395 → 396.
+
+**Souches vérifiées cette session (fiche propre lue, aucun parent porté) — ne pas réinterroger sur le même arbre :**
+- Jessel : Nicolas Jösel Jessel 1679 — fiche propre non localisée en `oc=0..3` chez titi6748 (1794, sans dates × Duscher, °1697 fils, °1870) et aucun parent en flash chez ses fils : **souche probable gen.12**. Maria Lebinger : aucun parent (gen.12). Anna Maria Guilmet : aucun parent (gen.11). Barbara Marco : aucun parent (gen.10). Marie Madeleine Marco : aucun parent (gen.9).
+- Collin : Claude Collin × Anne Dontenwill — fiche `oc=1` chez jstm1944 sans parents pour Claude (gen.12 ; mariage v.1680 confirmé) ni pour Anne (gen.12). L'homonyme Claude × Bertrand écarté.
+- Talange (jeff25260) : Jean Chéry 1686 (`oc=1`) sans parents (gen.11) ; Pierre Hurquienne sans parents (gen.12) ; Anne Devezon sans parents (gen.12). Le Jean Chéry °1637 de Failly est la génération des grands-parents (Colignon × Petijean), pas le père.
+- Linhardt : Caspar sans parents (gen.11). Laurain : Mathias — parents « ? ? » chez pmalau (gen.10, souche). Engelmann : Jean Michel sans parents chez pfeiffer27 (gen.11, §166).
+
+**Conséquence pour l'objectif gen.25.** Ces branches paysannes (Alsace Bossue, Val de Villé, Talange) atteignent leur **plafond documentaire en gen.11–12** (~1650–1690, début des registres) : la gen.25 n'existe pas dans les sources généalogiques en ligne pour elles. Seules les lignées déjà reliées aux archives médiévales/nobles (ligne directe, gen.25–33) peuvent l'atteindre. La poursuite continue donc branche par branche **jusqu'à la souche vérifiée**, en documentant chaque plafond — c'est le maximum atteignable sans actes primaires exceptionnels.
+
+**Suite.** Inventaire des racines restantes (gen.8–12) puis sondage fiche par fiche des branches non encore plafonnées : Joanna Muller, Jean Charf, Anne Baumgart, Anne Madeleine Sisson, Marguerite Veler, épouses Burr gen.8, Gerber, Laniau/Schaeffer/Wendling, Kehrer/Lentz…
