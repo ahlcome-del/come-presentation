@@ -3151,3 +3151,28 @@ Suite à la consigne de poursuivre sur les branches non encore cherchées (Talan
 - **Côté Fievet** : Michel Fievet (père de Sabrina) est † le 13/01/2021 à **Bruay-sur-l'Escaut (Nord)** (avis La Voix du Nord / Libra Memoria, épouse « Nicole Fievet-Leroy ») — famille du Nord comme la lignée Dufour d'Annoeullin, mais **aucun lien établi** ; jacquesmarly ne donne aucun parent de Michel Fievet.
 
 **Conclusion inchangée** : sur ~45 patronymes distinctifs de l'arbre Ahl comparés personne par personne à l'arbre jacquesmarly (12 295 personnes), **aucun ancêtre commun**. Les écarts géographiques persistent (Meuse/Barrois et Nord côté Lesser-Fievet ; Alsace Bossue, Moselle de Talange et Nord médiéval côté Ahl). Aucun ajout à l'arbre.
+
+## 100. « Fais le 1 puis 2 » — parents de Michel Fievet (1) et origine des Baillot de Talange (2) (27/12/2026)
+
+### 1) Michel Fievet : identité prouvée, parents toujours inconnus
+
+- **Identité confirmée INSEE/MatchID** : **°02/06/1956 à Valenciennes (59)**, **†13/01/2021 à Lille (59), acte de décès n°156** (permalien MatchID `PctQkLESw__O`). Épouse Nicole Leroy (Mme Nicole Fievet-Leroy), enfants Sabrina (× Thomas Lesser) et Céline (× Stéphane Rynders), petits-enfants Hector, Armance, Léandre ; inhumé à Bruay-sur-l'Escaut, caveau familial, église Sainte-Pharaïlde. Ancien de Vallourec Anzin/Saint-Saulve, conseiller municipal de Bruay-sur-l'Escaut.
+- **Pas né à Bruay-sur-l'Escaut** : la liste INSEE 1956 de Bruay-sur-l'Escaut (34 naissances, lue en entier) ne contient aucun Michel Fievet. « Famille bruaysienne » (La Voix du Nord) = origine familiale/résidence, pas le lieu de naissance.
+- **Parents non nommés** ni dans l'avis de décès, ni dans l'arbre jacquesmarly (fiche Michel Fievet sans dates ni parents affichés).
+- **Candidats de Bruay-sur-l'Escaut non rattachés** : Charles Émile 1925-1995 (épouse possible Alice Angele Nathalie °28/06/1924 Fresnes-sur-Escaut †20/09/2010 Bruay-sur-l'Escaut), Charles Palmyre 1901-1986 (ép. Murcia/Moity selon MyHeritage), Georges 1899-1974. **Aucune source ne les relie à Michel.**
+- **Prochaine voie (seule susceptible de trancher)** : acte de décès de Lille du 13/01/2021 n°156 (gratuit, libre pour tous, mentionne la filiation) ou acte de naissance de Valenciennes du 02/06/1956.
+
+### 2) Origine des Baillot de Talange : trouvé (arbre jeff25260, à confirmer par actes)
+
+Arbre **jeff25260** (Jean-François Giry ; « pour 20 %, extraites des archives numérisées » ; notes « info : extrait cercle généalogique du pays messin ») :
+
+- **François Baillot (1688-1749)** : °16/09/1688 à **Maizières-lès-Metz**, †17/08/1749 à Talange, « maître d'école, régent » ; ×05/05/1711 à Talange Madeleine François. **Parents : Jean Baillot × Anne Huguet.**
+- **Madeleine François** : °02/03/1682 à Talange, †21/03/1744 à Talange ; parents Jacques François (1654-1704) × Marguerite Beausillon (1650-1707).
+- **Claude Baillot** (père) : °23/02/1720 à Talange, †19/05/1782 à Talange (date exacte de notre carte), « tailleur d'habit » ; ×21/11/1747 à Talange Marguerite Chéry, puis ×09/02/1768 à Talange Françoise Metsigner (†1789). Notre carte le dit « greffier » d'après son acte de décès : écart de profession à reverifier sur l'acte (le tailleur/greffier peuvent se cumuler, ou confusion d'acte).
+- **Marguerite Chéry** : °20/08/1719 à Maizières-lès-Metz, †12/10/1767 à Talange ; parents Jean Chéry (1686-1759) × Marguerite Hurquienne (1680-1728).
+- **Au-dessus** (même arbre) : **Jean Baillot (1651-1693)** ×22/11/1671 à Maizières-lès-Metz Anne Huguet (1653-1719), fils de Henry Baillot (†1696) × Catherine François (1613-1693) ; famille de Talange dès les années 1670. Parents d'Anne Huguet : Nicolas Huguet × Anne/Agnès Florentin.
+- **Fratries** : François × Madeleine ont 7 enfants (1712-1724) dont Claude (°1720) ; Claude × Marguerite Chéry ont 7 enfants (1748-1759) dont Claude (°1755, notre lignée).
+- **Séparé et non fusionné** : la famille Baillot de Peltre (arbre jofly : Étienne Baillot ?1666-1735 × Dominique Henry ; François 1698-1755 × Anne Vidémont) est une **homonymie distincte**, non raccordée à celle de Talange.
+- **Registres** : Talange, paroissial **AD57 9NUM/5E458 (1693-1793)** — en ligne depuis juin 2019 (lot des 28 communes) [2](https://www.rfgenealogie.com/infos/moselle-les-registres-paroissiaux-de-28-communes-supplementaires-en-ligne) ; livre des familles *Les familles de Talange de 1659 à 1896* (Kilbertus & Festor). Les actes 1711 (mariage François × Madeleine) et 1688 (naissance de François, à Maizières-lès-Metz) sont donc vérifiables en ligne pour confirmer la chaîne **Henry → Jean* → François → Claude** avant de l'inscrire dans l'arbre (aucun ajout fait ici, conformément à la règle « personne par personne sur actes »).
+
+**Conclusion §100** : étape 1 — identité de Michel Fievet établie (°02/06/1956 Valenciennes, †13/01/2021 Lille n°156), parents inconnus, acte de Lille/Valenciennes à demander ; étape 2 — les Baillot de Talange remontent à **Henry Baillot (†1696) × Catherine François**, via Jean (1651-1693) × Anne Huguet puis François (1688-1749, né à Maizières-lès-Metz) × Madeleine François : à confirmer par les registres en ligne (5E458 et Maizières) avant inscription.
