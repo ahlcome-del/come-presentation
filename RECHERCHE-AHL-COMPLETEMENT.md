@@ -4205,3 +4205,13 @@ Poursuite de la consigne « toutes les branches vers la gen.25 » : la branche J
 **Conséquence pour l'objectif gen.25.** Ces branches paysannes (Alsace Bossue, Val de Villé, Talange) atteignent leur **plafond documentaire en gen.11–12** (~1650–1690, début des registres) : la gen.25 n'existe pas dans les sources généalogiques en ligne pour elles. Seules les lignées déjà reliées aux archives médiévales/nobles (ligne directe, gen.25–33) peuvent l'atteindre. La poursuite continue donc branche par branche **jusqu'à la souche vérifiée**, en documentant chaque plafond — c'est le maximum atteignable sans actes primaires exceptionnels.
 
 **Suite.** Inventaire des racines restantes (gen.8–12) puis sondage fiche par fiche des branches non encore plafonnées : Joanna Muller, Jean Charf, Anne Baumgart, Anne Madeleine Sisson, Marguerite Veler, épouses Burr gen.8, Gerber, Laniau/Schaeffer/Wendling, Kehrer/Lentz…
+
+## §169 — AHL v122 : parents de François Valentin (725 pers.)
+
+- François Valentin (gen.9) ← **Nicolas Valentin** (porté « Nicolas Ou Pierre Valentin ») **18/09/1714 Talange – 10/06/1755 Talange × Barbe Hocquart †29/09/1783 Talange** (jeff25260, fiche de François `oc=2` ; les `oc=0` °1783 Norroy et `oc=1` °1660 Hagondange sont deux autres branches Valentin, écartées) — creux rangée 10 (11836–12459, enfant à 11788). L'épouse Marguerite y est portée « Lorrain » (02/06/1746 Talange) = notre Marguerite Laurain.
+
+**Contrôles.** Audit structurel : 0 groupe malformé, 0 erreur console (408 groupes) ; géométrie offset : **0 chevauchement** sur 725 noeuds ; SVG : 1435 → 1439 paths (+4) ; capture visionnée (couple Valentin rangée 10 entre les Laurain et les Forfer). PAR : 396 → 397.
+
+**Souches/échecs de la fournée.** Eve Catherine Jung (gen.9, épouse Burr) : aucun parent sur sa fiche rhochstrasser (**souche**). Anna Maria Buchholtzer : fiche pfeiffer27 toujours inaccessible (3ᵉ échec espacé) — à tenter via un autre arbre (dracos60 cite la fratrie Buchholtzer). Madeleine Weidmann : fetch pascal67320 en échec — retenter via papychristian (actes de Berg).
+
+**Suite.** Maillon Valentin gen.11 : Pierre Valentin †1750 × Anne Lambert (flash de la fiche François `oc=2`) — fiche propre à lire (jeff25260 `valentin/pierre`). Puis Jean Pierre Louis (jstm1944), Christophe Masseran, Eve Marguerite Scheurer, et les racines gen.8 restantes (Wetterhold, Mathieu, Pierson, Noël/Guérin…).
