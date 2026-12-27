@@ -2170,6 +2170,198 @@ add("madeleine-varin-malancourt", 10, "desoudin", "Madeleine Varin",
     facts=["Nicolas Viard (v.1690 Malancourt) épouse Anne Ruet le 09/02/1719 à Malancourt ; père de François Viard (v.1730). Source : arbre jacquesmarly (vérifié fiche par fiche §116)."],
     pdoc=doc("viard","nicolas"))
 
+# ---------- §117 : ratissage génération 8 + bandeaux §116 (Jouron 1680, Regnauld, Perottin, Labbé, Lahausse, Tarrier, Maureau) ----------
+add("jean-melinette-1700", 9, "desoudin", "Jean Mélinette",
+    "Ennéaïeul (père de Anne Mélinette)",
+    "vers 1700 Malancourt – vers 1759 Malancourt · Époux de Marie Charpentier",
+    facts=["Fiche propre d'Anne Mélinette (v.1737, épouse de François Désoudin le 08/01/1759) : section Parents lue §117. Le bandeau donne Jean fils d'un Jean Mélinette × Nicole Mauclair : non intégré (§118). Anne Mélinette (v.1737 Malancourt – 30/10/1792 Malancourt) épouse François Désoudin le 08/01/1759 à Malancourt. Source : arbre jacquesmarly (vérifié fiche par fiche §117)."],
+    pdoc=doc("melinette","anne"))
+add("marie-charpentier-1700", 9, "desoudin", "Marie Charpentier",
+    "Ennéaïeule (mère de Anne Mélinette)",
+    "vers 1700 Malancourt – vers 1759 Malancourt · Épouse de Jean Mélinette",
+    facts=["Le bandeau la donne fille de François Charpentier × Reine Pierson (†<1724) : non intégré (§118). Anne avait une sœur, Marie Méllinette (bandeau). Anne Mélinette (v.1737 Malancourt – 30/10/1792 Malancourt) épouse François Désoudin le 08/01/1759 à Malancourt. Source : arbre jacquesmarly (vérifié fiche par fiche §117)."],
+    pdoc=doc("melinette","anne"))
+add("michel-bacaud-1764", 9, "gandy", "Michel Bacaud",
+    "Ennéaïeul (père de François Bacaud)",
+    "01/11/1764 Aubusson (Creuse) · Époux de Marie Langlois",
+    facts=["Fiche propre de François Bacaud (cordonnier, 23/03/1788 Aubusson) : section Parents lue §117. François Bacaud (23/03/1788 Aubusson, cordonnier) épouse Marie Tabard le 13/12/1809 à Aubusson ; père d'Anne Bacaud (1824). Source : arbre jacquesmarly (vérifié fiche par fiche §117)."],
+    pdoc=doc("bacaud","francois"))
+add("marie-langlois", 9, "gandy", "Marie Langlois",
+    "Ennéaïeule (mère de François Bacaud)",
+    "avant 1802 · Épouse de Michel Bacaud · Dates incomplètes (souche)",
+    facts=["François Bacaud (23/03/1788 Aubusson, cordonnier) épouse Marie Tabard le 13/12/1809 à Aubusson ; père d'Anne Bacaud (1824). Source : arbre jacquesmarly (vérifié fiche par fiche §117)."],
+    pdoc=doc("bacaud","francois"))
+add("leonard-tabard", 9, "gandy", "Léonard Tabard",
+    "Ennéaïeul (père de Marie Tabard)",
+    "Aubusson (Creuse) – 24/02/1785 Aubusson · Époux d'Antoinette Nadalon",
+    facts=["Fiche propre de Marie Tabard (v.1785) : section Parents lue §117. Naissance « vers 1785 » l'année du décès du père (24/02/1785) : enfant posthume possible, dates approximatives conservées telles quelles. Marie Tabard (v.1785 Aubusson) épouse François Bacaud le 13/12/1809 à Aubusson ; mère d'Anne Bacaud (1824). Source : arbre jacquesmarly (vérifié fiche par fiche §117)."],
+    pdoc=doc("tabard","marie"))
+add("antoinette-nadalon", 9, "gandy", "Antoinette Nadalon",
+    "Ennéaïeule (mère de Marie Tabard)",
+    "Épouse de Léonard Tabard · Dates inconnues (souche)",
+    facts=["Marie Tabard (v.1785 Aubusson) épouse François Bacaud le 13/12/1809 à Aubusson ; mère d'Anne Bacaud (1824). Source : arbre jacquesmarly (vérifié fiche par fiche §117)."],
+    pdoc=doc("tabard","marie"))
+add("francois-rousseau-lachaussee", 9, "malet", "François Rousseau",
+    "Ennéaïeul (père de Geneviève Rousseau)",
+    "Lachaussée-de-Picquigny (Somme) · Époux de Marie Françoise Horville · Dates inconnues (souche)",
+    facts=["Fiche propre de Geneviève Rousseau (29/08/1702 Lachaussée) : section Parents lue §117 (registre AD80, film 1741396). Geneviève Rousseau (29/08/1702 Lachaussée-de-Picquigny – 02/07/1766 même lieu) épouse Claude Mallet le 24/02/1732. Source : arbre jacquesmarly (vérifié fiche par fiche §117)."],
+    pdoc=doc("rousseau","genevieve"))
+add("marie-francoise-horville", 9, "malet", "Marie Françoise Horville",
+    "Ennéaïeule (mère de Geneviève Rousseau)",
+    "vers 1681 Lachaussée-de-Picquigny – 07/10/1713 Lachaussée-de-Picquigny · Épouse de François Rousseau",
+    facts=["Geneviève Rousseau (29/08/1702 Lachaussée-de-Picquigny – 02/07/1766 même lieu) épouse Claude Mallet le 24/02/1732. Source : arbre jacquesmarly (vérifié fiche par fiche §117)."],
+    pdoc=doc("rousseau","genevieve"))
+add("jean-verdier-1755", 9, "jeandrot", "Jean Verdier",
+    "Ennéaïeul (père de Jeanne Verdier)",
+    "10/08/1755 Bourg-Lastic (Puy-de-Dôme) – 31/07/1830 Bourg-Lastic · Époux de Marie Tronche",
+    facts=["Fiche propre de Jeanne Verdier (v.1781, épouse de Mathieu Prunevielle) : section Parents lue §117 (registre AD63, Bourg-Lastic). Jeanne Verdier (v.1781 – 23/02/1815 Bourg-Lastic) épouse Mathieu Prunevielle le 17/02/1806 à Bourg-Lastic ; mère de Marie Prunevielle (1809). Source : arbre jacquesmarly (vérifié fiche par fiche §117)."],
+    pdoc=doc("verdier","jeanne"))
+add("marie-tronche", 9, "jeandrot", "Marie Tronche",
+    "Ennéaïeule (mère de Jeanne Verdier)",
+    "vers 30/10/1757 Bourg-Lastic – 08/04/1816 Bourg-Lastic · Épouse de Jean Verdier",
+    facts=["Jeanne Verdier (v.1781 – 23/02/1815 Bourg-Lastic) épouse Mathieu Prunevielle le 17/02/1806 à Bourg-Lastic ; mère de Marie Prunevielle (1809). Source : arbre jacquesmarly (vérifié fiche par fiche §117)."],
+    pdoc=doc("verdier","jeanne"))
+add("francois-kualussek", 9, "gandy", "François Kualussek",
+    "Ennéaïeul (père de Marie Kalousset)",
+    "Aubusson (Creuse) · Époux d'Anne Marguerite Tanty · Dates inconnues (souche)",
+    facts=["Fiche propre de Marie Kalousset (24/03/1799 Aubusson, tailleuse) : section Parents lue §117. Patronyme du père écrit Kualussek sur la fiche ; celui de la fille varie selon les actes (voir la note de sa carte). Marie Kalousset (24/03/1799 Aubusson – 17/03/1864 Aubusson, tailleuse d'habit) épouse Léger Gandy le 23/02/1819 ; orthographes Kallosseck (1825), Kalossek (1833) et KALOSSECK (1841) sur les actes de ses enfants. Source : arbre jacquesmarly (vérifié fiche par fiche §117)."],
+    pdoc=doc("kalousset","marie"))
+add("anne-marguerite-tanty", 9, "gandy", "Anne Marguerite Tanty",
+    "Ennéaïeule (mère de Marie Kalousset)",
+    "vers 1766 Aubusson (Creuse) · Épouse de François Kualussek",
+    facts=["Marie Kalousset (24/03/1799 Aubusson – 17/03/1864 Aubusson, tailleuse d'habit) épouse Léger Gandy le 23/02/1819 ; orthographes Kallosseck (1825), Kalossek (1833) et KALOSSECK (1841) sur les actes de ses enfants. Source : arbre jacquesmarly (vérifié fiche par fiche §117)."],
+    pdoc=doc("kalousset","marie"))
+add("gilbert-chambaraud-1766", 9, "gandy", "Gilbert Chambaraud",
+    "Ennéaïeul (père de Pierre Chambaraud)",
+    "vers 1766 – avant 1798 · Époux d'Antoinette Legros",
+    facts=["Fiche propre de Pierre Chambaraud (v.1787, maçon) : section Parents lue §117. Le bandeau donne Gilbert fils d'Étienne Chambaraud × Michelle Ratoury : non intégré (§118). Pierre Chambaraud (v.1787 Aubusson – avant 1868, maçon puis cantonnier) épouse Marie Baron le 24/11/1808 à Aubusson ; père de Jean Chambaraud (1824). Source : arbre jacquesmarly (vérifié fiche par fiche §117)."],
+    pdoc=doc("chambaraud","pierre"))
+add("antoinette-legros", 9, "gandy", "Antoinette Legros",
+    "Ennéaïeule (mère de Pierre Chambaraud)",
+    "avant 1793 · Épouse de Gilbert Chambaraud · Dates incomplètes (souche)",
+    facts=["Pierre Chambaraud (v.1787 Aubusson – avant 1868, maçon puis cantonnier) épouse Marie Baron le 24/11/1808 à Aubusson ; père de Jean Chambaraud (1824). Source : arbre jacquesmarly (vérifié fiche par fiche §117)."],
+    pdoc=doc("chambaraud","pierre"))
+add("pierre-gandy-1760", 9, "gandy", "Pierre Gandy",
+    "Ennéaïeul (père de Léger Gandy)",
+    "06/05/1760 Saint-Pardoux-le-Neuf – 06/06/1815 Aubusson (Creuse) · Époux de Marie Anne Crepiat",
+    facts=["Fiche propre de Léger Gandy (24/03/1800 Moutier-Rozeille, occurrence 1 ; tapissier) : section Parents lue §117. À ne pas confondre avec Léger Gandy (06/06/1842, occurrence 0), fils de François Léger Gandy (1823), son neveu. Léger Gandy (24/03/1800 Moutier-Rozeille, tapissier) épouse Marie Kalousset le 23/02/1819 à Aubusson, puis Marie Bonhomme en 1865 ; père de François Léger Gandy (1823). Source : arbre jacquesmarly (vérifié fiche par fiche §117)."],
+    pdoc=doc("gandy","leger",1))
+add("marie-anne-crepiat", 9, "gandy", "Marie Anne Crepiat",
+    "Ennéaïeule (mère de Léger Gandy)",
+    "vers 1761 Felletin (Creuse) – 22/12/1840 Aubusson (Creuse) · Épouse de Pierre Gandy",
+    facts=["Léger Gandy (24/03/1800 Moutier-Rozeille, tapissier) épouse Marie Kalousset le 23/02/1819 à Aubusson, puis Marie Bonhomme en 1865 ; père de François Léger Gandy (1823). Source : arbre jacquesmarly (vérifié fiche par fiche §117)."],
+    pdoc=doc("gandy","leger",1))
+add("pierre-mallet-avant1670", 9, "malet", "Pierre Mallet",
+    "Ennéaïeul (père de Claude Mallet)",
+    "avant 1670 Lachaussée-de-Picquigny – avant 1720 Lachaussée-de-Picquigny · Époux de Marie Lefebure",
+    facts=["Fiche propre de Claude Mallet (laboureur, 03/03/1699 Lachaussée) : section Parents lue §117 (registre AD80, film 1741396). Claude Mallet (03/03/1699 Lachaussée-de-Picquigny – 06/01/1768 même lieu, laboureur) épouse Marguerite Saguier en 1720, puis Geneviève Rousseau le 24/02/1732. Source : arbre jacquesmarly (vérifié fiche par fiche §117)."],
+    pdoc=doc("mallet","claude"))
+add("marie-lefebure", 9, "malet", "Marie Lefebure",
+    "Ennéaïeule (mère de Claude Mallet)",
+    "vers 1675 – 31/05/1728 Lachaussée-de-Picquigny · Épouse de Pierre Mallet",
+    facts=["Claude Mallet (03/03/1699 Lachaussée-de-Picquigny – 06/01/1768 même lieu, laboureur) épouse Marguerite Saguier en 1720, puis Geneviève Rousseau le 24/02/1732. Source : arbre jacquesmarly (vérifié fiche par fiche §117)."],
+    pdoc=doc("mallet","claude"))
+add("antoine-prunevielle-1745", 9, "jeandrot", "Antoine Prunevielle",
+    "Ennéaïeul (père de Mathieu Prunevielle)",
+    "vers 1745 – 14/04/1817 Bosjean (Saint-Sulpice, Puy-de-Dôme) · Époux de Marguerite Many",
+    facts=["Fiche propre de Mathieu Prunevielle (v.1777) : section Parents lue §117 (registre AD63, Bourg-Lastic). Mathieu Prunevielle (v.1777, cultivateur à Bosjean) épouse Jeanne Verdier le 17/02/1806 à Bourg-Lastic, puis Catherine Prunevielle en 1818 ; père de Marie Prunevielle (1809). Source : arbre jacquesmarly (vérifié fiche par fiche §117)."],
+    pdoc=doc("prunevielle","mathieu"))
+add("marguerite-many", 9, "jeandrot", "Marguerite Many",
+    "Ennéaïeule (mère de Mathieu Prunevielle)",
+    "avant 1806 · Épouse d'Antoine Prunevielle · Dates incomplètes (souche)",
+    facts=["Mathieu Prunevielle (v.1777, cultivateur à Bosjean) épouse Jeanne Verdier le 17/02/1806 à Bourg-Lastic, puis Catherine Prunevielle en 1818 ; père de Marie Prunevielle (1809). Source : arbre jacquesmarly (vérifié fiche par fiche §117)."],
+    pdoc=doc("prunevielle","mathieu"))
+add("claude-baron-1809", 9, "gandy", "Claude Baron",
+    "Ennéaïeul (père de Marie Baron)",
+    "avant 13/04/1809 Aubusson (Creuse) · Cultivateur métayer · Époux de Catherine Michonnet",
+    facts=["Fiche propre de Claude Baron (baron/claude) : section liée lue §117. La fiche de sa fille Marie affiche « 13/04/1809 » comme sa naissance : c'est sa date de décès (13/04/1809 à Aubusson), erreur d'affichage Geneanet démasquée §117 — le couple est valide. Marie Baron (v.1791 Aubusson – avant 1868, journalière) épouse Pierre Chambaraud le 24/11/1808 à Aubusson ; mère de Jean Chambaraud (1824). Source : arbre jacquesmarly (vérifié fiche par fiche §117)."],
+    pdoc=doc("baron","marie"))
+add("catherine-michonnet", 9, "gandy", "Catherine Michonnet",
+    "Ennéaïeule (mère de Marie Baron)",
+    "Épouse de Claude Baron · Dates inconnues (souche)",
+    facts=["Marie Baron (v.1791 Aubusson – avant 1868, journalière) épouse Pierre Chambaraud le 24/11/1808 à Aubusson ; mère de Jean Chambaraud (1824). Source : arbre jacquesmarly (vérifié fiche par fiche §117)."],
+    pdoc=doc("baron","marie"))
+add("jean-baron", 10, "gandy", "Jean Baron",
+    "Octaïeul (père de Claude Baron)",
+    "Aubusson (Creuse) · Époux de ? ? · Dates inconnues (souche)",
+    facts=["Fiche propre de Claude Baron (†13/04/1809, cultivateur métayer au Marche Dieu, Aubusson) : section Parents lue §117 — père Jean Baron, mère non nommée sur la fiche. Claude Baron (cultivateur métayer au Marche Dieu, †13/04/1809 Aubusson) épouse Catherine Michonnet ; père de Marie Baron (v.1791). Source : arbre jacquesmarly (vérifié fiche par fiche §117)."],
+    pdoc=doc("baron","claude"))
+add("mere-inconnue-baron", 10, "gandy", "Mère inconnue de Claude Baron",
+    "Octaïeule (mère de Claude Baron)",
+    "Épouse de Jean Baron · Dates inconnues (souche)",
+    facts=["Mère non nommée sur la fiche de Claude Baron (§117) : personne fictive de structure, comme la mère inconnue de Louis Houllier (§115). Claude Baron (cultivateur métayer au Marche Dieu, †13/04/1809 Aubusson) épouse Catherine Michonnet ; père de Marie Baron (v.1791). Source : arbre jacquesmarly (vérifié fiche par fiche §117)."],
+    pdoc=doc("baron","claude"))
+add("jean-jouron-1680", 10, "etienne", "Jean Jouron",
+    "Octaïeul (père de Jacques Jouron)",
+    "vers 1680 Malancourt – 1736 · Époux de Nicole Regnauld",
+    facts=["Fiche propre de Jean Jouron (v.1680–1736, occurrence 1) : section enfants lue §117. L'occurrence 0 est Jean Jouron (v.1749), fils de Jacques (v.1695) : homonymes distingués. Jacques Jouron (v.1715 Malancourt – v.1768 Malancourt) épouse Marguerite Regnauld ; père de Jacques Jouron (1743). Personne distincte de Jacques Jouron (v.1695) : les deux lignes Jouron de Malancourt ne sont pas fusionnées (§116). Source : arbre jacquesmarly (vérifié fiche par fiche §117)."],
+    pdoc=doc("jouron","jean",1))
+add("nicole-regnauld", 10, "etienne", "Nicole Regnauld",
+    "Octaïeule (mère de Jacques Jouron)",
+    "vers 1695 Malancourt – vers 1718 · Épouse de Jean Jouron",
+    facts=["Jacques Jouron (v.1715 Malancourt – v.1768 Malancourt) épouse Marguerite Regnauld ; père de Jacques Jouron (1743). Personne distincte de Jacques Jouron (v.1695) : les deux lignes Jouron de Malancourt ne sont pas fusionnées (§116). Source : arbre jacquesmarly (vérifié fiche par fiche §117)."],
+    pdoc=doc("jouron","jean",1))
+add("jean-regnauld-1695", 10, "etienne", "Jean Regnauld",
+    "Octaïeul (père de Marguerite Regnauld)",
+    "vers 1695 Malancourt – vers 1740 · Époux d'Anne Guillaume",
+    facts=["Fiche propre de Jean Regnauld (v.1695–v.1740) : section Marriages lue §117. La fiche compte aussi une union avec Anne Caillard (sans enfant relevé) ; Marguerite est portée sous l'union avec Anne Guillaume. Marguerite Regnauld (v.1720 Malancourt – v.1768 Malancourt) épouse Jacques Jouron (v.1715) ; mère de Jacques Jouron (1743). Source : arbre jacquesmarly (vérifié fiche par fiche §117)."],
+    pdoc=doc("regnauld","jean"))
+add("anne-guillaume", 10, "etienne", "Anne Guillaume",
+    "Octaïeule (mère de Marguerite Regnauld)",
+    "vers 1695 – vers 1740 · Épouse de Jean Regnauld",
+    facts=["Marguerite Regnauld (v.1720 Malancourt – v.1768 Malancourt) épouse Jacques Jouron (v.1715) ; mère de Jacques Jouron (1743). Source : arbre jacquesmarly (vérifié fiche par fiche §117)."],
+    pdoc=doc("regnauld","jean"))
+add("martin-perottin-1690", 10, "desoudin", "Martin Perottin",
+    "Octaïeul (père de Barbe Perottin)",
+    "vers 1690 Malancourt – vers 1745 Malancourt · Époux de Marie Caillard",
+    facts=["Fiche propre de Barbe Perottin (v.1718) : section Parents lue §117 (sources Péridon). Barbe Perottin (v.1718 Malancourt – avant 1772) épouse Jacques Jouron (v.1695) le 18/01/1742 à Malancourt, puis Jean Médard Jouron en 1752 ; mère de Jean Jouron (v.1749). Source : arbre jacquesmarly (vérifié fiche par fiche §117)."],
+    pdoc=doc("perottin","barbe"))
+add("marie-caillard", 10, "desoudin", "Marie Caillard",
+    "Octaïeule (mère de Barbe Perottin)",
+    "vers 1690 – avant 1747 Malancourt · Épouse de Martin Perottin",
+    facts=["Homonymie Caillard : une Anne Caillard, autre épouse de Jean Regnauld (§117, couple 14), n'est pas confondue avec Marie Caillard. Barbe Perottin (v.1718 Malancourt – avant 1772) épouse Jacques Jouron (v.1695) le 18/01/1742 à Malancourt, puis Jean Médard Jouron en 1752 ; mère de Jean Jouron (v.1749). Source : arbre jacquesmarly (vérifié fiche par fiche §117)."],
+    pdoc=doc("perottin","barbe"))
+add("nicolas-labbe-avant1758", 10, "etienne", "Nicolas Labbé",
+    "Octaïeul (père de Nicolas Labbé)",
+    "Malancourt – avant 1758 · Époux de Jeanne Harmand · Dates inconnues (souche)",
+    facts=["Fiche propre de Nicolas Labbé (v.1710) : section Parents lue §117. Père et fils homonymes distingués : le père (†<1758), le fils (v.1710, ×1745 Anne Lahausse). Nicolas Labbé (v.1710 Malancourt) épouse Anne Lahausse le 23/02/1745 à Malancourt ; père de Marie Labbé (v.1740). Source : arbre jacquesmarly (vérifié fiche par fiche §117)."],
+    pdoc=doc("labbe","nicolas"))
+add("jeanne-harmand", 10, "etienne", "Jeanne Harmand",
+    "Octaïeule (mère de Nicolas Labbé)",
+    "Malancourt · Épouse de Nicolas Labbé · Dates inconnues (souche)",
+    facts=["Nicolas Labbé (v.1710 Malancourt) épouse Anne Lahausse le 23/02/1745 à Malancourt ; père de Marie Labbé (v.1740). Source : arbre jacquesmarly (vérifié fiche par fiche §117)."],
+    pdoc=doc("labbe","nicolas"))
+add("pierre-lahausse-avant1745", 10, "etienne", "Pierre Lahausse",
+    "Octaïeul (père de Anne Lahausse)",
+    "Malancourt – avant 1745 · Époux d'Hélène Mauchausse · Dates inconnues (souche)",
+    facts=["Fiche propre de Pierre Lahausse : section enfants lue §117 — Anne (v.1710) portée comme son enfant avec Hélène Mauchausse. Anne Lahausse (v.1710 Malancourt) épouse Nicolas Labbé le 23/02/1745 ; mère de Marie Labbé (v.1740). Source : arbre jacquesmarly (vérifié fiche par fiche §117)."],
+    pdoc=doc("lahausse","pierre"))
+add("helene-mauchausse", 10, "etienne", "Hélène Mauchausse",
+    "Octaïeule (mère de Anne Lahausse)",
+    "Malancourt – avant 1745 · Épouse de Pierre Lahausse · Dates inconnues (souche)",
+    facts=["Anne Lahausse (v.1710 Malancourt) épouse Nicolas Labbé le 23/02/1745 ; mère de Marie Labbé (v.1740). Source : arbre jacquesmarly (vérifié fiche par fiche §117)."],
+    pdoc=doc("lahausse","pierre"))
+add("antoine-tarrier-1710", 10, "jeandrot", "Antoine Tarrier",
+    "Octaïeul (père de François Tarrier)",
+    "vers 1710 – · Métayer · Époux de Marguerite Dutrone",
+    facts=["Fiche propre d'Antoine Tarrier (v.1710, occurrence 1) : section Marriages lue §117. À ne pas confondre avec Antoine Tarrier (v.1750) × Marie Girie, homonyme d'une génération plus bas. La fiche liste aussi Étienne Tarrier (1798) sous la première union alors que Marguerite Dutrone est †<1773 : incohérence Geneanet conservée, enfant non intégré. François Tarrier (v.1746 – 20/06/1796 Vallière, Creuse) épouse Marie Maureau ; père de Marie Tarrier (v.1775). Source : arbre jacquesmarly (vérifié fiche par fiche §117)."],
+    pdoc=doc("tarrier","antoine",1))
+add("marguerite-dutrone", 10, "jeandrot", "Marguerite Dutrone",
+    "Octaïeule (mère de François Tarrier)",
+    "vers 1710 – avant 1773 · Épouse d'Antoine Tarrier",
+    facts=["Antoine Tarrier veuf se remarie le 20/08/1764 avec Marie Verier (Monteil Rébillon, Saint-Médard). François Tarrier (v.1746 – 20/06/1796 Vallière, Creuse) épouse Marie Maureau ; père de Marie Tarrier (v.1775). Source : arbre jacquesmarly (vérifié fiche par fiche §117)."],
+    pdoc=doc("tarrier","antoine",1))
+add("michel-maureau", 10, "jeandrot", "Michel Maureau",
+    "Octaïeul (père de Marie Maureau)",
+    "Époux de Marie Verrier · Dates inconnues (souche)",
+    facts=["Fiche propre de Michel Maureau : section enfants lue §117 — Marie (v.1751–1813) portée comme son enfant avec Marie Verrier. Marie Maureau (v.1751 – 29/01/1813 Plagne, Saint-Médard) épouse François Tarrier ; mère de Marie Tarrier (v.1775). Source : arbre jacquesmarly (vérifié fiche par fiche §117)."],
+    pdoc=doc("maureau","michel"))
+add("marie-verrier", 10, "jeandrot", "Marie Verrier",
+    "Octaïeule (mère de Marie Maureau)",
+    "Épouse de Michel Maureau · Dates inconnues (souche)",
+    facts=["Orthographe Verrier ici, Verier pour la seconde épouse d'Antoine Tarrier (§117, couple 18) : identité éventuelle non prouvée, personnes gardées distinctes. Marie Maureau (v.1751 – 29/01/1813 Plagne, Saint-Médard) épouse François Tarrier ; mère de Marie Tarrier (v.1775). Source : arbre jacquesmarly (vérifié fiche par fiche §117)."],
+    pdoc=doc("maureau","michel"))
+
 # ---------- Groupes (ordre d'affichage dans chaque rangée) ----------
 # (id groupe, génération, [membres]) ; couple = [père, mère]
 GROUPS = [
@@ -2376,6 +2568,25 @@ GROUPS = [
     ("g9-s116-6", 9, ["nicolas-labbe-1710", "anne-lahausse-1710"]),
     ("g9-s116-7", 9, ["nicolas-viard-1690", "anne-ruet-1690"]),
     ("g10-s116-8", 10, ["pierre-viard-malancourt", "madeleine-varin-malancourt"]),
+    ("g9-s117-1", 9, ["jean-melinette-1700", "marie-charpentier-1700"]),
+    ("g9-s117-2", 9, ["michel-bacaud-1764", "marie-langlois"]),
+    ("g9-s117-3", 9, ["leonard-tabard", "antoinette-nadalon"]),
+    ("g9-s117-4", 9, ["francois-rousseau-lachaussee", "marie-francoise-horville"]),
+    ("g9-s117-5", 9, ["jean-verdier-1755", "marie-tronche"]),
+    ("g9-s117-6", 9, ["francois-kualussek", "anne-marguerite-tanty"]),
+    ("g9-s117-7", 9, ["gilbert-chambaraud-1766", "antoinette-legros"]),
+    ("g9-s117-8", 9, ["pierre-gandy-1760", "marie-anne-crepiat"]),
+    ("g9-s117-9", 9, ["pierre-mallet-avant1670", "marie-lefebure"]),
+    ("g9-s117-10", 9, ["antoine-prunevielle-1745", "marguerite-many"]),
+    ("g9-s117-11", 9, ["claude-baron-1809", "catherine-michonnet"]),
+    ("g10-s117-12", 10, ["jean-baron", "mere-inconnue-baron"]),
+    ("g10-s117-13", 10, ["jean-jouron-1680", "nicole-regnauld"]),
+    ("g10-s117-14", 10, ["jean-regnauld-1695", "anne-guillaume"]),
+    ("g10-s117-15", 10, ["martin-perottin-1690", "marie-caillard"]),
+    ("g10-s117-16", 10, ["nicolas-labbe-avant1758", "jeanne-harmand"]),
+    ("g10-s117-17", 10, ["pierre-lahausse-avant1745", "helene-mauchausse"]),
+    ("g10-s117-18", 10, ["antoine-tarrier-1710", "marguerite-dutrone"]),
+    ("g10-s117-19", 10, ["michel-maureau", "marie-verrier"]),
 ]
 
 # Parenté : enfant -> [groupe des parents, père, mère]
@@ -2582,6 +2793,25 @@ PAR = {
     "marie-labbe": ["g9-s116-6", "nicolas-labbe-1710", "anne-lahausse-1710"],
     "francois-viard-1730": ["g9-s116-7", "nicolas-viard-1690", "anne-ruet-1690"],
     "nicolas-viard-1690": ["g10-s116-8", "pierre-viard-malancourt", "madeleine-varin-malancourt"],
+    "anne-melinette": ["g9-s117-1", "jean-melinette-1700", "marie-charpentier-1700"],
+    "francois-bacaud-1788": ["g9-s117-2", "michel-bacaud-1764", "marie-langlois"],
+    "marie-tabard": ["g9-s117-3", "leonard-tabard", "antoinette-nadalon"],
+    "genevieve-rousseau": ["g9-s117-4", "francois-rousseau-lachaussee", "marie-francoise-horville"],
+    "jeanne-verdier": ["g9-s117-5", "jean-verdier-1755", "marie-tronche"],
+    "marie-kalousset": ["g9-s117-6", "francois-kualussek", "anne-marguerite-tanty"],
+    "pierre-chambaraud-1787": ["g9-s117-7", "gilbert-chambaraud-1766", "antoinette-legros"],
+    "leger-gandy-1800": ["g9-s117-8", "pierre-gandy-1760", "marie-anne-crepiat"],
+    "claude-mallet-1699": ["g9-s117-9", "pierre-mallet-avant1670", "marie-lefebure"],
+    "mathieu-prunevielle": ["g9-s117-10", "antoine-prunevielle-1745", "marguerite-many"],
+    "marie-baron": ["g9-s117-11", "claude-baron-1809", "catherine-michonnet"],
+    "claude-baron-1809": ["g10-s117-12", "jean-baron", "mere-inconnue-baron"],
+    "jacques-jouron-1715": ["g10-s117-13", "jean-jouron-1680", "nicole-regnauld"],
+    "marguerite-regnauld-1720": ["g10-s117-14", "jean-regnauld-1695", "anne-guillaume"],
+    "barbe-perottin": ["g10-s117-15", "martin-perottin-1690", "marie-caillard"],
+    "nicolas-labbe-1710": ["g10-s117-16", "nicolas-labbe-avant1758", "jeanne-harmand"],
+    "anne-lahausse-1710": ["g10-s117-17", "pierre-lahausse-avant1745", "helene-mauchausse"],
+    "francois-tarrier-1746": ["g10-s117-18", "antoine-tarrier-1710", "marguerite-dutrone"],
+    "marie-maureau-1751": ["g10-s117-19", "michel-maureau", "marie-verrier"],
 }
 
 byid = {p["id"]: p for p in P}
