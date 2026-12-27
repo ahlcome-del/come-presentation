@@ -4253,3 +4253,16 @@ Retour utilisateur après v124 (« toujours le problème, regarde l'image ») : 
 **Non corrigé (structurel, bande distincte par lignée grâce au volet 1) :** André Zimmermann +574, Anne Marie Gall +804, Bartholomé Ulrich +942, Marie-Barbe Witz +1172 — les couples parents gen.12 sont jointifs (460 px entre milieux) alors que les enfants gen.11 sont des couples de conjoints (229 px) : centrage parfait impossible des deux côtés à la fois. Les rails étagés rendent chaque filiation suivable malgré le décalage.
 
 Audits : 729 nœuds, 410 groupes, **0 chevauchement**, 1449 paths, 0 erreur JS. Captures `cap125-zimm2.png` (bande gen.11→12 zone Zimmermann/Martin : rails bleu/violet séparés à des niveaux distincts) et `cap125-origas2.png` (bande gen.12→13) visionnées.
+
+## §173 — AHL v126 : étagement des rails limité à la zone plaignante (retour arrière partiel de v125)
+
+Retour utilisateur sur capture du segment Baillot/Chéry/Valentin/gen.11–12 : « t'as tout cassé et mélangé ». L'étagement global des `sideBus` (v125) rendait la vue d'ensemble illisible : faisceaux de rails parallèles sur toute la largeur, là où les décalages sont longs (Pierre Valentin +1848, Marguerite Hurquienne +1154, Marie Forfert −1354, Joseph Jessel +5484…). Aucune donnée n'était cassée (729 nœuds, 0 chevauchement, liens corrects), mais le rendu global était une régression — assumé et corrigé ici sans attendre.
+
+**v126 (rollback ciblé, pas de recul complet) :**
+1. **Étagement limité à la zone Origas/Zimmermann** : bandes gen.11→12 et 12→13, x ∈ [4400, 9400] uniquement (coloration d'intervalles conservée là, niveaux 0,15/0,50/0,85 en bande 11, 0,15/0,85 en bande 12).
+2. **Partout ailleurs, un seul niveau** (frac forcé 0,62 pour les raccords génériques) : retour à l'aspect « un rail propre » d'avant v125. Le segment Baillot a des positions et un rendu identiques à v124. Les rails longs hors zone (Collin, Jessel) passent à 0,62 pour ne pas recoïncider avec le niveau 0,50 de la zone.
+3. **Conservés de v125** : recentrages CX rangée 11 (Biegel +12, Kieffer +162, Kientz +392, Origas +328, Anna Maria Martin +558) et le `sideBus` manquant de Joseph Gall (seul enfant flottant de l'arbre).
+
+Audits : 729 nœuds, 410 groupes, 0 chevauchement, 1449 paths, `floats []`. Captures `cap126-baillot.png` (rail unique restauré) et `cap126-zimm.png` (rails bleu/violet étagés dans la zone) visionnées.
+
+**Reste du même type (décalages longs, non traités faute de place locale sans cascade rangées 9–10) :** segment Baillot gen.11 (Valentin +1848, Hurquienne +1154, Forfert −1354), Joseph Jessel +5484, Wetzstein/Collin (gén.11, +8500/+6300 hors zone). Leur traitement propre demande un reflow rangées 9–12 du segment gauche — à faire en lot dédié, pas en rustine.

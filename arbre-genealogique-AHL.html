@@ -634,7 +634,7 @@
 <body>
 <header id="siteHeader">
 <h1>Arbre généalogique — Branche paternelle AHL</h1>
-<p class="subtitle">729 personnes · 33 générations · v125</p><p style="font-size:.82rem;margin-top:4px">Lignes des nobles (gén. 25-32) : <span style="color:#7d3c98;font-weight:bold">━ Brabant</span> · <span style="color:#935116;font-weight:bold">━ Souabe/Byzance</span> · <span style="color:#2471a3;font-weight:bold">━ Bourgogne</span> · <span style="color:#b03a2e;font-weight:bold">━ Dreux/Capet</span> · <span style="color:#b9770e;font-weight:bold">━ Glymes</span> · <span style="color:#117a65;font-weight:bold">━ Raulet</span> · <span style="color:#229954;font-weight:bold">━ Juppleu/Bolland</span> · <span style="color:#7d6608;font-weight:bold">━ Herbais</span> · <span style="color:#76448a;font-weight:bold">━ Pamele</span> · <span style="color:#707b7c;font-weight:bold">━ Walhain</span></p>
+<p class="subtitle">729 personnes · 33 générations · v126</p><p style="font-size:.82rem;margin-top:4px">Lignes des nobles (gén. 25-32) : <span style="color:#7d3c98;font-weight:bold">━ Brabant</span> · <span style="color:#935116;font-weight:bold">━ Souabe/Byzance</span> · <span style="color:#2471a3;font-weight:bold">━ Bourgogne</span> · <span style="color:#b03a2e;font-weight:bold">━ Dreux/Capet</span> · <span style="color:#b9770e;font-weight:bold">━ Glymes</span> · <span style="color:#117a65;font-weight:bold">━ Raulet</span> · <span style="color:#229954;font-weight:bold">━ Juppleu/Bolland</span> · <span style="color:#7d6608;font-weight:bold">━ Herbais</span> · <span style="color:#76448a;font-weight:bold">━ Pamele</span> · <span style="color:#707b7c;font-weight:bold">━ Walhain</span></p>
 <div class="legend legend-light" id="legend">
 <span class="legend-item"><span class="swatch swatch-root"></span> ★ Moi</span>
 <span class="legend-item"><span class="swatch swatch-found"></span> Trouvée en ligne</span>
@@ -2267,7 +2267,8 @@
         return { ids: j.ids, stemX: j.stemX, frac: j.frac, col: col, ps: ps, r: r, bd: bd, x1: Math.min(...xs), x2: Math.max(...xs), autoFrac: undefined };
       });
       const byBand = {};
-      jobs.forEach(jb => { if (jb.frac && jb.frac !== 0.5) return; (byBand[jb.r] = byBand[jb.r] || []).push(jb); });
+      jobs.forEach(jb => { if (jb.frac && jb.frac !== 0.5) return; if (!((jb.r === 11 || jb.r === 12) && jb.x1 >= 4400 && jb.x2 <= 9400)) return; (byBand[jb.r] = byBand[jb.r] || []).push(jb); }); // v126 : etagement limite a la zone Origas/Zimmermann
+      jobs.forEach(jb => { if (jb.autoFrac === undefined && (!jb.frac || jb.frac === 0.5)) jb.autoFrac = 0.62; }); // v126 : hors zone, un seul niveau (aspect pre-v125)
       Object.keys(byBand).forEach(rk => {
         const list = byBand[rk].sort((a, b) => a.x1 - b.x1);
         const lastX2 = [];
