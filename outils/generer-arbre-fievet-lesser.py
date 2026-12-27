@@ -5735,6 +5735,104 @@ add("mere-inconnue-marguerite-thuillier-boisbergue", 13, "malet", "Mère inconnu
     cls="mention",
     pdoc=doc("thuillier","marguerite"))
 
+# ---------- §151 : génération 12 (§149) génération 13 — 8 souches ----------
+add("pere-inconnu-louis-crimont", 13, "malet", "Père inconnu",
+    "Undécaïeul (père de Louis Crimont)",
+    "Père de Louis Crimont · Identité inconnue (souche)",
+    facts=["Fiche propre de Louis Crimont lue §151 : aucune section Parents affichée (union avec Jeanne Decamps, †<1693 ; enfants Jean en 1671 et Pierre porté « CRIMON » en 1673 — graphie source) : souches des deux côtés, cartes « mention » insérées. Source : arbre jacquesmarly (vérifié fiche par fiche §151)."],
+    cls="mention",
+    pdoc=doc("crimont","louis"))
+add("mere-inconnue-louis-crimont", 13, "malet", "Mère inconnue",
+    "Undécaïeule (mère de Louis Crimont)",
+    "Mère de Louis Crimont · Dates inconnues (souche)",
+    facts=["Fiche propre de Louis Crimont lue §151 : aucune section Parents affichée (union avec Jeanne Decamps, †<1693 ; enfants Jean en 1671 et Pierre porté « CRIMON » en 1673 — graphie source) : souches des deux côtés, cartes « mention » insérées. Source : arbre jacquesmarly (vérifié fiche par fiche §151)."],
+    cls="mention",
+    pdoc=doc("crimont","louis"))
+add("pere-inconnu-jeanne-decamps-crimont", 13, "malet", "Père inconnu",
+    "Undécaïeul (père de Jeanne Decamps)",
+    "Père de Jeanne Decamps · Identité inconnue (souche)",
+    facts=["Fiche propre oc=1 de Jeanne Decamps lue §151 (défaut = homonyme †<1697 × Gérard Gosset ?1629-1709, enfants Claude 1669 et François ?1678-1724 : écartée) : aucune section Parents affichée (union avec Louis Crimont, †<1693) : souches des deux côtés, cartes « mention » insérées. Source : arbre jacquesmarly (vérifié fiche par fiche §151)."],
+    cls="mention",
+    pdoc=doc("decamps","jeanne",1))
+add("mere-inconnue-jeanne-decamps-crimont", 13, "malet", "Mère inconnue",
+    "Undécaïeule (mère de Jeanne Decamps)",
+    "Mère de Jeanne Decamps · Dates inconnues (souche)",
+    facts=["Fiche propre oc=1 de Jeanne Decamps lue §151 (défaut = homonyme †<1697 × Gérard Gosset ?1629-1709, enfants Claude 1669 et François ?1678-1724 : écartée) : aucune section Parents affichée (union avec Louis Crimont, †<1693) : souches des deux côtés, cartes « mention » insérées. Source : arbre jacquesmarly (vérifié fiche par fiche §151)."],
+    cls="mention",
+    pdoc=doc("decamps","jeanne",1))
+add("pere-inconnu-vincent-dubois-1640", 13, "malet", "Père inconnu",
+    "Undécaïeul (père de Vincent Dubois)",
+    "Père de Vincent Dubois · Identité inconnue (souche)",
+    facts=["Fiche propre de Vincent Dubois lue §151 : aucune section Parents affichée (union avec Marie Delattre ; décès 20/04/1693 Courcelles sourcé au registre AD80) : souches des deux côtés, cartes « mention » insérées. Source : arbre jacquesmarly (vérifié fiche par fiche §151)."],
+    cls="mention",
+    pdoc=doc("dubois","vincent"))
+add("mere-inconnue-vincent-dubois-1640", 13, "malet", "Mère inconnue",
+    "Undécaïeule (mère de Vincent Dubois)",
+    "Mère de Vincent Dubois · Dates inconnues (souche)",
+    facts=["Fiche propre de Vincent Dubois lue §151 : aucune section Parents affichée (union avec Marie Delattre ; décès 20/04/1693 Courcelles sourcé au registre AD80) : souches des deux côtés, cartes « mention » insérées. Source : arbre jacquesmarly (vérifié fiche par fiche §151)."],
+    cls="mention",
+    pdoc=doc("dubois","vincent"))
+add("pere-inconnu-marie-delattre-dubois", 13, "malet", "Père inconnu",
+    "Undécaïeul (père de Marie Delattre)",
+    "Père de Marie Delattre · Identité inconnue (souche)",
+    facts=["Fiche propre de Marie Delattre lue §151 : aucune section Parents affichée (union avec Vincent Dubois ; marraine en 1668) : souches des deux côtés, cartes « mention » insérées. Source : arbre jacquesmarly (vérifié fiche par fiche §151)."],
+    cls="mention",
+    pdoc=doc("delattre","marie"))
+add("mere-inconnue-marie-delattre-dubois", 13, "malet", "Mère inconnue",
+    "Undécaïeule (mère de Marie Delattre)",
+    "Mère de Marie Delattre · Dates inconnues (souche)",
+    facts=["Fiche propre de Marie Delattre lue §151 : aucune section Parents affichée (union avec Vincent Dubois ; marraine en 1668) : souches des deux côtés, cartes « mention » insérées. Source : arbre jacquesmarly (vérifié fiche par fiche §151)."],
+    cls="mention",
+    pdoc=doc("delattre","marie"))
+add("pere-inconnu-anthoine-boulanger-1640", 13, "malet", "Père inconnu",
+    "Undécaïeul (père de Anthoine Boulanger)",
+    "Père de Anthoine Boulanger · Identité inconnue (souche)",
+    facts=["Fiche propre d'Anthoine Boulanger lue §151 : aucune section Parents affichée (union avec Marie Petit ; parrain 1679/1680, « de la mariée, son père » en 1699) : souches des deux côtés, cartes « mention » insérées. Source : arbre jacquesmarly (vérifié fiche par fiche §151)."],
+    cls="mention",
+    pdoc=doc("boulanger","anthoine"))
+add("mere-inconnue-anthoine-boulanger-1640", 13, "malet", "Mère inconnue",
+    "Undécaïeule (mère de Anthoine Boulanger)",
+    "Mère de Anthoine Boulanger · Dates inconnues (souche)",
+    facts=["Fiche propre d'Anthoine Boulanger lue §151 : aucune section Parents affichée (union avec Marie Petit ; parrain 1679/1680, « de la mariée, son père » en 1699) : souches des deux côtés, cartes « mention » insérées. Source : arbre jacquesmarly (vérifié fiche par fiche §151)."],
+    cls="mention",
+    pdoc=doc("boulanger","anthoine"))
+add("pere-inconnu-marie-petit-boulanger", 13, "malet", "Père inconnu",
+    "Undécaïeul (père de Marie Petit)",
+    "Père de Marie Petit · Identité inconnue (souche)",
+    facts=["Fiche propre oc=1 de Marie Petit lue §151 (défaut = homonyme 1704-1714, fille de Geoffroy Petit × Jacqueline Henry : écartée) : aucune section Parents affichée (union avec Anthoine Boulanger ; marraine 1682/1683) : souches des deux côtés, cartes « mention » insérées. Source : arbre jacquesmarly (vérifié fiche par fiche §151)."],
+    cls="mention",
+    pdoc=doc("petit","marie",1))
+add("mere-inconnue-marie-petit-boulanger", 13, "malet", "Mère inconnue",
+    "Undécaïeule (mère de Marie Petit)",
+    "Mère de Marie Petit · Dates inconnues (souche)",
+    facts=["Fiche propre oc=1 de Marie Petit lue §151 (défaut = homonyme 1704-1714, fille de Geoffroy Petit × Jacqueline Henry : écartée) : aucune section Parents affichée (union avec Anthoine Boulanger ; marraine 1682/1683) : souches des deux côtés, cartes « mention » insérées. Source : arbre jacquesmarly (vérifié fiche par fiche §151)."],
+    cls="mention",
+    pdoc=doc("petit","marie",1))
+add("pere-inconnu-adrien-robaut-1620", 13, "malet", "Père inconnu",
+    "Undécaïeul (père de Adrien Robaut)",
+    "Père de Adrien Robaut · Identité inconnue (souche)",
+    facts=["Fiche propre d'Adrien Robaut lue §151 : aucune section Parents affichée (union avec Marie ??ROHAUT ; « du marié, son père » au mariage de Pierre Rohaut en 1701 ; enfants portés Louis ca1650, Pierre ca1653 et Françoise ca1688, cette dernière incompatible avec sa naissance ca1620 — anomalie conservée) : souches des deux côtés, cartes « mention » insérées. Source : arbre jacquesmarly (vérifié fiche par fiche §151)."],
+    cls="mention",
+    pdoc=doc("robaut","adrien"))
+add("mere-inconnue-adrien-robaut-1620", 13, "malet", "Mère inconnue",
+    "Undécaïeule (mère de Adrien Robaut)",
+    "Mère de Adrien Robaut · Dates inconnues (souche)",
+    facts=["Fiche propre d'Adrien Robaut lue §151 : aucune section Parents affichée (union avec Marie ??ROHAUT ; « du marié, son père » au mariage de Pierre Rohaut en 1701 ; enfants portés Louis ca1650, Pierre ca1653 et Françoise ca1688, cette dernière incompatible avec sa naissance ca1620 — anomalie conservée) : souches des deux côtés, cartes « mention » insérées. Source : arbre jacquesmarly (vérifié fiche par fiche §151)."],
+    cls="mention",
+    pdoc=doc("robaut","adrien"))
+add("pere-inconnu-marie-rohaut-louis", 13, "malet", "Père inconnu",
+    "Undécaïeul (père de Marie ??Robaut)",
+    "Père de Marie ??Robaut · Identité inconnue (souche)",
+    facts=["Fiche propre de Marie ??ROHAUT lue §151 via la variante rohaut&p=marie (robaut&p=marie = carte fautive ca1680 × Charles Leroy : écartée) : aucune section Parents affichée (union avec Adrien Robaut ; décès 30/03/1702 Courcelles sourcé au registre AD80) : souches des deux côtés, cartes « mention » insérées. Source : arbre jacquesmarly (vérifié fiche par fiche §151)."],
+    cls="mention",
+    pdoc=doc("rohaut","marie"))
+add("mere-inconnue-marie-rohaut-louis", 13, "malet", "Mère inconnue",
+    "Undécaïeule (mère de Marie ??Robaut)",
+    "Mère de Marie ??Robaut · Dates inconnues (souche)",
+    facts=["Fiche propre de Marie ??ROHAUT lue §151 via la variante rohaut&p=marie (robaut&p=marie = carte fautive ca1680 × Charles Leroy : écartée) : aucune section Parents affichée (union avec Adrien Robaut ; décès 30/03/1702 Courcelles sourcé au registre AD80) : souches des deux côtés, cartes « mention » insérées. Source : arbre jacquesmarly (vérifié fiche par fiche §151)."],
+    cls="mention",
+    pdoc=doc("rohaut","marie"))
+
 # ---------- Groupes (ordre d'affichage dans chaque rangée) ----------
 # (id groupe, génération, [membres]) ; couple = [père, mère]
 GROUPS = [
@@ -6262,6 +6360,14 @@ GROUPS = [
     ("g13-s150-5", 13, ["pere-inconnu-louise-dupontrone-du-corroy", "mere-inconnue-louise-dupontrone-du-corroy"]),
     ("g13-s150-6", 13, ["pere-inconnu-louis-boisbergue", "mere-inconnue-louis-boisbergue"]),
     ("g13-s150-7", 13, ["pere-inconnu-marguerite-thuillier-boisbergue", "mere-inconnue-marguerite-thuillier-boisbergue"]),
+    ("g13-s151-1", 13, ["pere-inconnu-louis-crimont", "mere-inconnue-louis-crimont"]),
+    ("g13-s151-2", 13, ["pere-inconnu-jeanne-decamps-crimont", "mere-inconnue-jeanne-decamps-crimont"]),
+    ("g13-s151-3", 13, ["pere-inconnu-vincent-dubois-1640", "mere-inconnue-vincent-dubois-1640"]),
+    ("g13-s151-4", 13, ["pere-inconnu-marie-delattre-dubois", "mere-inconnue-marie-delattre-dubois"]),
+    ("g13-s151-5", 13, ["pere-inconnu-anthoine-boulanger-1640", "mere-inconnue-anthoine-boulanger-1640"]),
+    ("g13-s151-6", 13, ["pere-inconnu-marie-petit-boulanger", "mere-inconnue-marie-petit-boulanger"]),
+    ("g13-s151-7", 13, ["pere-inconnu-adrien-robaut-1620", "mere-inconnue-adrien-robaut-1620"]),
+    ("g13-s151-8", 13, ["pere-inconnu-marie-rohaut-louis", "mere-inconnue-marie-rohaut-louis"]),
 ]
 
 # Parenté : enfant -> [groupe des parents, père, mère]
@@ -6789,6 +6895,14 @@ PAR = {
     "louise-dupontrone-du-corroy": ["g13-s150-5", "pere-inconnu-louise-dupontrone-du-corroy", "mere-inconnue-louise-dupontrone-du-corroy"],
     "louis-boisbergue": ["g13-s150-6", "pere-inconnu-louis-boisbergue", "mere-inconnue-louis-boisbergue"],
     "marguerite-thuillier-boisbergue": ["g13-s150-7", "pere-inconnu-marguerite-thuillier-boisbergue", "mere-inconnue-marguerite-thuillier-boisbergue"],
+    "louis-crimont": ["g13-s151-1", "pere-inconnu-louis-crimont", "mere-inconnue-louis-crimont"],
+    "jeanne-decamps-crimont": ["g13-s151-2", "pere-inconnu-jeanne-decamps-crimont", "mere-inconnue-jeanne-decamps-crimont"],
+    "vincent-dubois-1640": ["g13-s151-3", "pere-inconnu-vincent-dubois-1640", "mere-inconnue-vincent-dubois-1640"],
+    "marie-delattre-dubois": ["g13-s151-4", "pere-inconnu-marie-delattre-dubois", "mere-inconnue-marie-delattre-dubois"],
+    "anthoine-boulanger-1640": ["g13-s151-5", "pere-inconnu-anthoine-boulanger-1640", "mere-inconnue-anthoine-boulanger-1640"],
+    "marie-petit-boulanger": ["g13-s151-6", "pere-inconnu-marie-petit-boulanger", "mere-inconnue-marie-petit-boulanger"],
+    "adrien-robaut-1620": ["g13-s151-7", "pere-inconnu-adrien-robaut-1620", "mere-inconnue-adrien-robaut-1620"],
+    "marie-rohaut-louis": ["g13-s151-8", "pere-inconnu-marie-rohaut-louis", "mere-inconnue-marie-rohaut-louis"],
 }
 
 byid = {p["id"]: p for p in P}
