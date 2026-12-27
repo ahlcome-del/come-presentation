@@ -2088,6 +2088,88 @@ add("marie-boyer-1743", 8, "rouffanche", "Marie Boyer",
     facts=["Pierre Nougier (05/05/1786 Javerdat – 21/05/1844 Lascaux, laboureur) épouse Françoise Terlaud le 15/09/1807 à Saint-Junien ; père de Léonard Nougier (v.1817). Source : arbre jacquesmarly (vérifié fiche par fiche §115)."],
     pdoc=doc("nougier","pierre"))
 
+# ---------- §116 : Dupontroné/Patte résolus, Tarrier, Jouron ×2 + Labbé, Viard (chaîne) ----------
+add("nicolas-dupontrone-1777", 7, "malet", "Nicolas Dupontroné",
+    "Pentisaïeul (père de Eugène Nicolas Dupontroné)",
+    "18/07/1777 Belloy-sur-Somme · Époux de Marie Honorine Parfaite Dubois",
+    facts=["Fiche propre d'Eugène Nicolas Dupontroné (tisseur, 29/06/1827 Belloy) : section Parents lue §116 (registres AD80, films 1761679/1740921). Orthographe Dupontroné (fiche) / Dupontroncé (nos cartes §108) conservée. Retrouve §116 sous « dupontrone » sans c, après quatre échecs. Eugène Nicolas Dupontroné (29/06/1827 Belloy-sur-Somme, tisseur) épouse Victoire Aglaé Trophine Patte le 26/04/1847 à Courcelles-sous-Moyencourt ; père de Sylvie Victoire Aglaé Dupontroné (1849). Source : arbre jacquesmarly (vérifié fiche par fiche §116)."],
+    pdoc=doc("dupontrone","eugene+nicolas"))
+add("marie-honorine-dubois-1790", 7, "malet", "Marie Honorine Parfaite Dubois",
+    "Pentisaïeule (mère de Eugène Nicolas Dupontroné)",
+    "22/02/1790 Belloy-sur-Somme · Épouse de Nicolas Dupontroné",
+    facts=["Eugène Nicolas Dupontroné (29/06/1827 Belloy-sur-Somme, tisseur) épouse Victoire Aglaé Trophine Patte le 26/04/1847 à Courcelles-sous-Moyencourt ; père de Sylvie Victoire Aglaé Dupontroné (1849). Source : arbre jacquesmarly (vérifié fiche par fiche §116)."],
+    pdoc=doc("dupontrone","eugene+nicolas"))
+add("pierre-leonard-patte-1784", 7, "malet", "Pierre Léonard Patte",
+    "Pentisaïeul (père de Victoire Aglaé Trophine Patte)",
+    "10/04/1784 Courcelles-sous-Moyencourt – avant 1866 Courcelles-sous-Moyencourt · Époux de Marie Anne Cécile Crimont",
+    facts=["Fiche propre de Victoire Aglaé Trophine Patte (tisseuse, 18/12/1826) : section Parents lue §116 (registre AD80 1793-1836, film 1740920). Retrouvée sous son nom complet à trois prénoms, après échecs sous « victoire » seul. Victoire Aglaé Trophine Patte (18/12/1826 Courcelles-sous-Moyencourt – 07/07/1866 Belloy-sur-Somme, tisseuse/journalière) épouse Eugène Nicolas Dupontroné le 26/04/1847 ; mère de Sylvie Victoire Aglaé Dupontroné (1849). Source : arbre jacquesmarly (vérifié fiche par fiche §116)."],
+    pdoc=doc("patte","victoire+aglae+trophine"))
+add("marie-anne-cecile-crimont-1792", 7, "malet", "Marie Anne Cécile Crimont",
+    "Pentisaïeule (mère de Victoire Aglaé Trophine Patte)",
+    "24/02/1792 Courcelles-sous-Moyencourt – avant 1866 Belloy-sur-Somme · Épouse de Pierre Léonard Patte",
+    facts=["Victoire Aglaé Trophine Patte (18/12/1826 Courcelles-sous-Moyencourt – 07/07/1866 Belloy-sur-Somme, tisseuse/journalière) épouse Eugène Nicolas Dupontroné le 26/04/1847 ; mère de Sylvie Victoire Aglaé Dupontroné (1849). Source : arbre jacquesmarly (vérifié fiche par fiche §116)."],
+    pdoc=doc("patte","victoire+aglae+trophine"))
+add("francois-tarrier-1746", 9, "jeandrot", "François Tarrier",
+    "Ennéaïeul (père de Marie Tarrier)",
+    "vers 1746 – 20/06/1796 Vallière (Creuse) · Époux de Marie Maureau",
+    facts=["Fiche propre de Marie Tarrier (occurrence 1 ; l'occurrence 0 est sa sœur Marie, 1792, épouse Mondon) : section Parents lue §116. Le bandeau donne François fils d'Antoine Tarrier (v.1710) × Marguerite Dutrone : non vérifié fiche par fiche, non intégré (§116). Marie Tarrier (v.1775, servante/ménagère à Plagne, Saint-Médard), non mariée, mère naturelle de Marguerite Tarrier (1810) ; tante (contrat du 14/02/1837) qui l'institue héritière. Source : arbre jacquesmarly (vérifié fiche par fiche §116)."],
+    pdoc=doc("tarrier","marie",1))
+add("marie-maureau-1751", 9, "jeandrot", "Marie Maureau",
+    "Ennéaïeule (mère de Marie Tarrier)",
+    "vers 1751 – 29/01/1813 Plagne (Saint-Médard) · Épouse de François Tarrier",
+    facts=["Le bandeau la donne fille de Michel Maureau × Marie Verrier : non vérifié fiche par fiche, non intégré (§116). Marie Tarrier (v.1775, servante/ménagère à Plagne, Saint-Médard), non mariée, mère naturelle de Marguerite Tarrier (1810) ; tante (contrat du 14/02/1837) qui l'institue héritière. Source : arbre jacquesmarly (vérifié fiche par fiche §116)."],
+    pdoc=doc("tarrier","marie",1))
+add("jacques-jouron-1715", 9, "etienne", "Jacques Jouron",
+    "Ennéaïeul (père de Jacques Jouron)",
+    "vers 1715 Malancourt – vers 1768 Malancourt · Époux de Marguerite Regnauld",
+    facts=["Fiche propre de Jacques Jouron (14/07/1743, occurrence 2) : section Parents lue §116. Le bandeau donne Jacques (v.1715) fils de Jean Jouron (v.1680–1736) × Nicole Regnauld : non vérifié fiche par fiche, non intégré (§117). À ne pas confondre avec Jacques Jouron (v.1695), son contemporain malancourtois (§116, couple 5). Jacques Jouron (14/07/1743 Malancourt – avant 1802) épouse Marie Labbé le 11/01/1768, puis Marguerite Foureaux en 1787 ; père de Jacques Jouron (1768). Source : arbre jacquesmarly (vérifié fiche par fiche §116)."],
+    pdoc=doc("jouron","jacques",2))
+add("marguerite-regnauld-1720", 9, "etienne", "Marguerite Regnauld",
+    "Ennéaïeule (mère de Jacques Jouron)",
+    "vers 1720 Malancourt – vers 1768 Malancourt · Épouse de Jacques Jouron",
+    facts=["Le bandeau la donne fille de Jean Regnauld (v.1695) × Anne Guillaume : non vérifié fiche par fiche, non intégré (§116). Orthographe Regnauld (un seul t) conservée. Jacques Jouron (14/07/1743 Malancourt – avant 1802) épouse Marie Labbé le 11/01/1768, puis Marguerite Foureaux en 1787 ; père de Jacques Jouron (1768). Source : arbre jacquesmarly (vérifié fiche par fiche §116)."],
+    pdoc=doc("jouron","jacques",2))
+add("pierre-jouron-1675", 10, "desoudin", "Pierre Jouron",
+    "Octaïeul (père de Jacques Jouron)",
+    "vers 1675 Malancourt – vers 1745 Malancourt · Charpentier · Époux d'Anne Aymée",
+    facts=["Fiche propre de Jacques Jouron (v.1695, occurrence 1 ; mariages 18/01/1742 avec Barbe Perottin) : section Parents lue §116. Dates « possibly » de la souche conservées telles quelles. Jacques Jouron (v.1695 Malancourt – avant 1772, charpentier) épouse Barbe Perottin le 18/01/1742 à Malancourt ; père de Jean Jouron (v.1749). Fixture distincte de Jacques Jouron (v.1715) : les deux lignes Jouron de Malancourt ne sont pas fusionnées (§116). Source : arbre jacquesmarly (vérifié fiche par fiche §116)."],
+    pdoc=doc("jouron","jacques",1))
+add("anne-aymee-1675", 10, "desoudin", "Anne Aymée",
+    "Octaïeule (mère de Jacques Jouron)",
+    "vers 1675 Malancourt – vers 1745 Malancourt · Épouse de Pierre Jouron",
+    facts=["Jacques Jouron (v.1695 Malancourt – avant 1772, charpentier) épouse Barbe Perottin le 18/01/1742 à Malancourt ; père de Jean Jouron (v.1749). Fixture distincte de Jacques Jouron (v.1715) : les deux lignes Jouron de Malancourt ne sont pas fusionnées (§116). Source : arbre jacquesmarly (vérifié fiche par fiche §116)."],
+    pdoc=doc("jouron","jacques",1))
+add("nicolas-labbe-1710", 9, "etienne", "Nicolas Labbé",
+    "Ennéaïeul (père de Marie Labbé)",
+    "vers 1710 Malancourt · Époux d'Anne Lahausse · Dates incomplètes (souche)",
+    facts=["Fiche propre de Marie Labbé : section Parents lue §116. Le bandeau donne Nicolas fils d'un Nicolas Labbé (†<1758) × Jeanne Harmand : non vérifié fiche par fiche, non intégré (§116). Marie Labbé (v.1740 Malancourt – avant 1787) épouse Jacques Jouron le 11/01/1768 à Malancourt ; mère de Jacques Jouron (1768). Source : arbre jacquesmarly (vérifié fiche par fiche §116)."],
+    pdoc=doc("labbe","marie"))
+add("anne-lahausse-1710", 9, "etienne", "Anne Lahausse",
+    "Ennéaïeule (mère de Marie Labbé)",
+    "vers 1710 Malancourt · Épouse de Nicolas Labbé · Dates incomplètes (souche)",
+    facts=["Le bandeau la donne fille de Pierre Lahausse (†<1745) × Hélène Mauchausse : non vérifié fiche par fiche, non intégré (§116). Marie Labbé (v.1740 Malancourt – avant 1787) épouse Jacques Jouron le 11/01/1768 à Malancourt ; mère de Jacques Jouron (1768). Source : arbre jacquesmarly (vérifié fiche par fiche §116)."],
+    pdoc=doc("labbe","marie"))
+add("nicolas-viard-1690", 9, "desoudin", "Nicolas Viard",
+    "Ennéaïeul (père de François Viard)",
+    "vers 1690 Malancourt · Époux d'Anne Ruet (mariés le 09/02/1719 à Malancourt) · Dates incomplètes (souche)",
+    facts=["Fiche propre de Nicolas Viard : liste François (v.1730) parmi ses enfants, et la fiche d'Hélène Viard le donne comme père de François, époux d'Elisabeth Mathias (§115) : chaîne lue §116. Ses parents Pierre Viard × Madeleine Varin sont intégrés au même paragraphe (§116, couple 8). François Viard (v.1730 Malancourt – avant 1797) épouse Elisabeth Mathias ; père d'Hélène Viard (v.1765). Source : arbre jacquesmarly (vérifié fiche par fiche §116)."],
+    pdoc=doc("viard","nicolas"))
+add("anne-ruet-1690", 9, "desoudin", "Anne Ruet",
+    "Ennéaïeule (mère de François Viard)",
+    "vers 1690 Malancourt – avant 1754 Malancourt · Épouse de Nicolas Viard",
+    facts=["François Viard (v.1730 Malancourt – avant 1797) épouse Elisabeth Mathias ; père d'Hélène Viard (v.1765). Source : arbre jacquesmarly (vérifié fiche par fiche §116)."],
+    pdoc=doc("viard","nicolas"))
+add("pierre-viard-malancourt", 10, "desoudin", "Pierre Viard",
+    "Octaïeul (père de Nicolas Viard)",
+    "Malancourt · Époux de Madeleine Varin · Dates inconnues (souche)",
+    facts=["Fiche propre de Nicolas Viard (v.1690) : section Parents lue §116 (sources Péridon, table des mariages de Savonnières AD55). Nicolas Viard (v.1690 Malancourt) épouse Anne Ruet le 09/02/1719 à Malancourt ; père de François Viard (v.1730). Source : arbre jacquesmarly (vérifié fiche par fiche §116)."],
+    pdoc=doc("viard","nicolas"))
+add("madeleine-varin-malancourt", 10, "desoudin", "Madeleine Varin",
+    "Octaïeule (mère de Nicolas Viard)",
+    "Malancourt – avant 1719 · Épouse de Pierre Viard",
+    facts=["Nicolas Viard (v.1690 Malancourt) épouse Anne Ruet le 09/02/1719 à Malancourt ; père de François Viard (v.1730). Source : arbre jacquesmarly (vérifié fiche par fiche §116)."],
+    pdoc=doc("viard","nicolas"))
+
 # ---------- Groupes (ordre d'affichage dans chaque rangée) ----------
 # (id groupe, génération, [membres]) ; couple = [père, mère]
 GROUPS = [
@@ -2286,6 +2368,14 @@ GROUPS = [
     ("g8-s115-8", 8, ["francois-viard-1730", "elisabeth-mathias-1730"]),
     ("g8-s115-9", 8, ["anthoine-roufanche", "marguerite-grand"]),
     ("g8-s115-10", 8, ["pierre-nougier-pere", "marie-boyer-1743"]),
+    ("g7-s116-1", 7, ["nicolas-dupontrone-1777", "marie-honorine-dubois-1790"]),
+    ("g7-s116-2", 7, ["pierre-leonard-patte-1784", "marie-anne-cecile-crimont-1792"]),
+    ("g9-s116-3", 9, ["francois-tarrier-1746", "marie-maureau-1751"]),
+    ("g9-s116-4", 9, ["jacques-jouron-1715", "marguerite-regnauld-1720"]),
+    ("g10-s116-5", 10, ["pierre-jouron-1675", "anne-aymee-1675"]),
+    ("g9-s116-6", 9, ["nicolas-labbe-1710", "anne-lahausse-1710"]),
+    ("g9-s116-7", 9, ["nicolas-viard-1690", "anne-ruet-1690"]),
+    ("g10-s116-8", 10, ["pierre-viard-malancourt", "madeleine-varin-malancourt"]),
 ]
 
 # Parenté : enfant -> [groupe des parents, père, mère]
@@ -2484,6 +2574,14 @@ PAR = {
     "helene-viard": ["g8-s115-8", "francois-viard-1730", "elisabeth-mathias-1730"],
     "leonard-rouffanche-1770": ["g8-s115-9", "anthoine-roufanche", "marguerite-grand"],
     "pierre-nougier": ["g8-s115-10", "pierre-nougier-pere", "marie-boyer-1743"],
+    "eugene-nicolas-dupontrone": ["g7-s116-1", "nicolas-dupontrone-1777", "marie-honorine-dubois-1790"],
+    "victoire-aglae-patte": ["g7-s116-2", "pierre-leonard-patte-1784", "marie-anne-cecile-crimont-1792"],
+    "marie-tarrier-1775": ["g9-s116-3", "francois-tarrier-1746", "marie-maureau-1751"],
+    "jacques-jouron-1743": ["g9-s116-4", "jacques-jouron-1715", "marguerite-regnauld-1720"],
+    "jacques-jouron-1695": ["g10-s116-5", "pierre-jouron-1675", "anne-aymee-1675"],
+    "marie-labbe": ["g9-s116-6", "nicolas-labbe-1710", "anne-lahausse-1710"],
+    "francois-viard-1730": ["g9-s116-7", "nicolas-viard-1690", "anne-ruet-1690"],
+    "nicolas-viard-1690": ["g10-s116-8", "pierre-viard-malancourt", "madeleine-varin-malancourt"],
 }
 
 byid = {p["id"]: p for p in P}
