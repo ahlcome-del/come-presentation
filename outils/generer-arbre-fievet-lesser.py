@@ -1145,6 +1145,78 @@ add("catherine-remy", 11, "petit", "Catherine Remy",
     facts=["Le bandeau de la fiche de Claude la donne fille de Claude Remy × Anne Chambredieu — non vérifié fiche par fiche, donc non intégré (§104). Claude Petit (tisserand, † avant 1770), père de Nicolas Petit (1739) et Jean Étienne Petit (v.1731) ; Haironville, berceau de la souche Petit de Bar-le-Duc dans cet arbre. Source : arbre jacquesmarly (fiche de l'enfant, section Parents, vérifiée §104)."],
     pdoc=doc("petit","claude"), cls="found")
 
+# ---------- §105 : parents vérifiés fiche par fiche (dont épouses des générations 5-10) ----------
+add("jean-jacques-lecompte", 11, "petit", "Jean Jacques Lecompte",
+    "Ennéaïeul paternel (paternel de Gérard)",
+    "Époux d'Anne Martel · Dates inconnues (souche)",
+    facts=["Le patronyme s'écrit aussi Lecompte/Leconte ou Deconte dans la souche ; le bandeau de la fiche de Gérard le donne fils de Gérard Leconte — non vérifié fiche par fiche, donc non intégré (§105). Gérard Lecomte (1724-1804 Bar-le-Duc) épouse Anne Gruyer le 07/01/1749 à Notre-Dame de Bar-le-Duc ; il est « père de l'épouse » au mariage de sa fille Anne avec Antoine Joggerts en 1777. Dates complétées d'après des publications Heredis (jmv37230) citées par la souche. Source : arbre jacquesmarly (fiche de l'enfant, section Parents, vérifiée §105)."],
+    pdoc=doc("lecomte","gerard"))
+add("anne-martel", 11, "petit", "Anne Martel",
+    "Ennéaïeule paternelle (maternelle de Gérard)",
+    "20/01/1679 Combles-en-Barrois · Épouse de Jean Jacques Lecompte",
+    facts=["Mère de Gérard (né en 1724, à 45 ans — âge tardif mais compatible avec la souche) ; le bandeau la donne fille de Pierre Martel (1641-1725) — non vérifié fiche par fiche, donc non intégré (§105). Gérard Lecomte (1724-1804 Bar-le-Duc) épouse Anne Gruyer le 07/01/1749 à Notre-Dame de Bar-le-Duc ; il est « père de l'épouse » au mariage de sa fille Anne avec Antoine Joggerts en 1777. Dates complétées d'après des publications Heredis (jmv37230) citées par la souche. Source : arbre jacquesmarly (fiche de l'enfant, section Parents, vérifiée §105)."],
+    pdoc=doc("lecomte","gerard"))
+add("nicolas-gruyer", 11, "petit", "Nicolas Gruyer",
+    "Ennéaïeul paternel (paternel de Anne)",
+    "† avant 1749 · Époux de Marguerite Baudin",
+    facts=["Dates inconnues dans la souche ; le bandeau de la fiche d'Anne le donne fils de Simon Gruyer × Anne Goujat — non vérifié fiche par fiche, donc non intégré (§105). Anne Gruyer, née le 14/02/1726 à Longeville-en-Barrois, épouse Gérard Lecomte le 07/01/1749 à Bar-le-Duc ; dates complétées d'après des publications Heredis (benoitrapenne, jmv37230). Source : arbre jacquesmarly (fiche de l'enfant, section Parents, vérifiée §105)."],
+    pdoc=doc("gruyer","anne"))
+add("marguerite-baudin", 11, "petit", "Marguerite Baudin",
+    "Ennéaïeule paternelle (maternelle de Anne)",
+    "Épouse de Nicolas Gruyer · Dates inconnues (souche)",
+    facts=["Le bandeau la donne fille de Jean Baudin (Jacob Baudin × Marie Blaquemin) — non vérifié fiche par fiche, donc non intégré (§105). Un Pierre Baudin est témoin au mariage d'Anne en 1749. Anne Gruyer, née le 14/02/1726 à Longeville-en-Barrois, épouse Gérard Lecomte le 07/01/1749 à Bar-le-Duc ; dates complétées d'après des publications Heredis (benoitrapenne, jmv37230). Source : arbre jacquesmarly (fiche de l'enfant, section Parents, vérifiée §105)."],
+    pdoc=doc("gruyer","anne"))
+add("francois-claudin", 12, "collin", "François Claudin",
+    "Décaïeul maternel (paternel de Claudette)",
+    "Époux de Jeanne Toussine · Dates inconnues (souche)",
+    facts=["Claudette Claudin (v.1700-), épouse Pierre Collin le 31/01/1730 à Bar-le-Duc (témoins : Louis Claudin v.1700, probable frère ; Jean Guéry) ; mère d'André Collin (1734). Source : arbre jacquesmarly (fiche de l'enfant, section Parents, vérifiée §105)."],
+    pdoc=doc("claudin","claudette"))
+add("jeanne-toussine", 12, "collin", "Jeanne Toussine",
+    "Décaïeule maternelle (maternelle de Claudette)",
+    "Épouse de François Claudin · Dates inconnues (souche)",
+    facts=["Le patronyme s'écrit Toussine/Toussaint selon les actes — Toussaint présent dans l'arbre AHL (Anna-Maria Toussaint, gén.12) : homonymie de nom sans aucune identité établie (§105). Claudette Claudin (v.1700-), épouse Pierre Collin le 31/01/1730 à Bar-le-Duc (témoins : Louis Claudin v.1700, probable frère ; Jean Guéry) ; mère d'André Collin (1734). Source : arbre jacquesmarly (fiche de l'enfant, section Parents, vérifiée §105)."],
+    pdoc=doc("claudin","claudette"))
+add("nicolas-mercier-1691", 11, "collin", "Nicolas Mercier",
+    "Ennéaïeul maternel (paternel de Marguerite)",
+    "23/04/1691 Bar-le-Duc · Époux d'Agnès Sergent",
+    facts=["À ne pas confondre avec son fils homonyme Nicolas Mercier (v.1730), « frère de la fille » et témoin au mariage de Marguerite en 1764 ; le bandeau donne le père fils de Nicolas Mercier (v.1660) × Marie Nachot — non vérifié, non intégré (§105). Marguerite Mercier (v.1740-), épouse André Collin le 25/09/1764 à Bar-le-Duc ; mère d'André (1765) et Jean Baptiste Collin (1769). Source : arbre jacquesmarly (fiche de l'enfant, section Parents, vérifiée §105)."],
+    pdoc=doc("mercier","marguerite"))
+add("agnes-sergent", 11, "collin", "Agnès Sergent",
+    "Ennéaïeule maternelle (maternelle de Marguerite)",
+    "Épouse de Nicolas Mercier · Dates inconnues (souche)",
+    facts=["Marguerite Mercier (v.1740-), épouse André Collin le 25/09/1764 à Bar-le-Duc ; mère d'André (1765) et Jean Baptiste Collin (1769). Source : arbre jacquesmarly (fiche de l'enfant, section Parents, vérifiée §105)."],
+    pdoc=doc("mercier","marguerite"))
+add("jacques-jouron-1768", 7, "etienne", "Jacques Jouron",
+    "Pentisaïeul maternel (paternel de Anne)",
+    "19/09/1768 Malancourt – 12/04/1814 Malancourt · Époux d'Élisabeth Désoudin",
+    facts=["Anne Jouron (08/07/1803 Malancourt, couturière), épouse Denis Étienne le 08/05/1832 à Malancourt ; fiche sourcée par les recherches familiales Jean Marie Péridon et le dépouillement Malancourt 1692-1902 (Meuse-Archives). Source : arbre jacquesmarly (fiche de l'enfant, section Parents, vérifiée §105)."],
+    pdoc=doc("jouron","anne"))
+add("elisabeth-desoudin-1768", 7, "etienne", "Élisabeth Désoudin",
+    "Pentisaïeule maternelle (maternelle de Anne)",
+    "05/03/1768 Malancourt · Épouse de Jacques Jouron",
+    facts=["Second couplage Jouron × Désoudin à Malancourt dans cette génération (avec Jean Désoudin × Anne Marie Rose Jouron, gén.7) : les deux couples sont contemporains et du même village — parenté précise entre les conjoints non établie, aucune fusion. Anne Jouron (08/07/1803 Malancourt, couturière), épouse Denis Étienne le 08/05/1832 à Malancourt ; fiche sourcée par les recherches familiales Jean Marie Péridon et le dépouillement Malancourt 1692-1902 (Meuse-Archives). Source : arbre jacquesmarly (fiche de l'enfant, section Parents, vérifiée §105)."],
+    pdoc=doc("jouron","anne"))
+add("nicolas-arnould-1760", 7, "desoudin", "Nicolas Arnould",
+    "Pentisaïeul maternel (paternel de Marie Louise)",
+    "vers 1760 Paris – 27/01/1822 Malancourt · Époux d'Hélène Viard",
+    facts=["Parisien installé à Malancourt ; son cousin germain Nicolas Viard (v.1795) est témoin au mariage de sa fille en 1830. Les « Arnould » de l'arbre AHL sont des prénoms médiévaux (Arnould IV de Walhain, v.1200), pas ce patronyme : aucune jonction FL × AHL (§105). Marie Louise Arnould (12/05/1804 Paris, couturière), épouse Nicolas Désoudin le 25/05/1830 à Malancourt ; née à Paris pendant la présence parisienne de ses parents, élevée à Malancourt. Sources familiales Péridon et dépouillement Malancourt. Source : arbre jacquesmarly (fiche de l'enfant, section Parents, vérifiée §105)."],
+    pdoc=doc("arnould","marie+louise"))
+add("helene-viard", 7, "desoudin", "Hélène Viard",
+    "Pentisaïeule maternelle (maternelle de Marie Louise)",
+    "vers 1765 Malancourt – vers 1830 · Épouse de Nicolas Arnould",
+    facts=["Originaire de Malancourt (Viard de Malancourt) ; son cousin Jean Nicolas Rambon est « petit cousin du côté maternel » de la mariée en 1830. Marie Louise Arnould (12/05/1804 Paris, couturière), épouse Nicolas Désoudin le 25/05/1830 à Malancourt ; née à Paris pendant la présence parisienne de ses parents, élevée à Malancourt. Sources familiales Péridon et dépouillement Malancourt. Source : arbre jacquesmarly (fiche de l'enfant, section Parents, vérifiée §105)."],
+    pdoc=doc("arnould","marie+louise"))
+add("jean-pallaudeau", 7, "jeandrot", "Jean Pallaudeau",
+    "Pentisaïeul maternel (paternel de Marie)",
+    "12/08/1808 Saint-Médard (Creuse) – 24/05/1882 Empeau, Saint-Médard · Époux de Marguerite Tarrier",
+    facts=["Déclarant de la naissance de sa fille Marie en 1838, « son père » ; Pierre Guillon, maire, est témoin de l'acte. Marie Pallaudeau (17/09/1838 Plagne, Saint-Médard, couturière), épouse François Gendraud le 26/10/1871 à Saint-Médard (contrat le 25/10/1871 à Aubusson) ; mère de Marie Louise Jeandrot (1874). Source : arbre jacquesmarly (fiche de l'enfant, section Parents, vérifiée §105)."],
+    pdoc=doc("pallaudeau","marie"))
+add("marguerite-tarrier", 7, "jeandrot", "Marguerite Tarrier",
+    "Pentisaïeule maternelle (maternelle de Marie)",
+    "16/03/1810 Plagne, Saint-Médard – 01/07/1840 Empeaux, Saint-Médard · Épouse de Jean Pallaudeau",
+    facts=["Décédée alors que sa fille Marie a deux ans ; Marie vit ensuite « chez sa grand-mère et non chez son père » (recensement 1866, Saint-Médard) — grand-mère maternelle ou paternelle non précisée par la souche. Marie Pallaudeau (17/09/1838 Plagne, Saint-Médard, couturière), épouse François Gendraud le 26/10/1871 à Saint-Médard (contrat le 25/10/1871 à Aubusson) ; mère de Marie Louise Jeandrot (1874). Source : arbre jacquesmarly (fiche de l'enfant, section Parents, vérifiée §105)."],
+    pdoc=doc("pallaudeau","marie"))
+
 # ---------- Groupes (ordre d'affichage dans chaque rangée) ----------
 # (id groupe, génération, [membres]) ; couple = [père, mère]
 GROUPS = [
@@ -1251,6 +1323,13 @@ GROUPS = [
     ("g10-s104-19", 10, ["claude-prancher-1713", "marie-marson"]),
     ("g10-s104-20", 10, ["nicolas-seroux", "anne-chenu"]),
     ("g11-s104-21", 11, ["jean-petit-1672", "catherine-remy"]),
+    ("g11-s105-1", 11, ["jean-jacques-lecompte", "anne-martel"]),
+    ("g11-s105-2", 11, ["nicolas-gruyer", "marguerite-baudin"]),
+    ("g12-s105-3", 12, ["francois-claudin", "jeanne-toussine"]),
+    ("g11-s105-4", 11, ["nicolas-mercier-1691", "agnes-sergent"]),
+    ("g7-s105-5", 7, ["jacques-jouron-1768", "elisabeth-desoudin-1768"]),
+    ("g7-s105-6", 7, ["nicolas-arnould-1760", "helene-viard"]),
+    ("g7-s105-7", 7, ["jean-pallaudeau", "marguerite-tarrier"]),
 ]
 
 # Parenté : enfant -> [groupe des parents, père, mère]
@@ -1357,6 +1436,13 @@ PAR = {
     "marguerite-francher": ["g10-s104-19", "claude-prancher-1713", "marie-marson"],
     "marie-anne-seroux": ["g10-s104-20", "nicolas-seroux", "anne-chenu"],
     "claude-petit": ["g11-s104-21", "jean-petit-1672", "catherine-remy"],
+    "gerard-lecomte": ["g11-s105-1", "jean-jacques-lecompte", "anne-martel"],
+    "anne-gruyer": ["g11-s105-2", "nicolas-gruyer", "marguerite-baudin"],
+    "claudette-claudin": ["g12-s105-3", "francois-claudin", "jeanne-toussine"],
+    "marguerite-mercier": ["g11-s105-4", "nicolas-mercier-1691", "agnes-sergent"],
+    "anne-jouron": ["g7-s105-5", "jacques-jouron-1768", "elisabeth-desoudin-1768"],
+    "marie-louise-arnould": ["g7-s105-6", "nicolas-arnould-1760", "helene-viard"],
+    "marie-pallaudeau": ["g7-s105-7", "jean-pallaudeau", "marguerite-tarrier"],
 }
 
 byid = {p["id"]: p for p in P}

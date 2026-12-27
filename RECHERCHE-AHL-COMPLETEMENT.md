@@ -3292,3 +3292,50 @@ Les bandeaux d'ancêtres des fiches lues (§104) proposent des générations sup
 - Audits Chromium headless (file://, CDP) : **206 personnes, 103 groupes, 204 traits SVG, 0 chevauchement, 0 erreur console, 0 exception** ; modale testée sur Claude Jean Hutin (Père : Antoine Huttin / Mère : Marguerite Grosdidier affichés) et Michel Koellé ; recherche « Grosdidier » = 2 résultats.
 
 **Restes ouverts après §104** : parents des couples de génération 10 encore minimaux/célibataires de fiche (Claude Bouvier × Anne Bajolos, Joseph Joggerts × Anne Marie Tangeneckert, Gérard Lecomte × Anne Gruyer, Johannes Ettel × Anna Elisabetha Keysser, Jean Martin Fried × Anne Catherine Silberg, Léonard Stauffert × Marie Barbe Ziegler, Maria Salomé Arnold, Françoise Étienne de Bar-le-Duc, Marguerite Mercier, Claudette Claudin) ; parents des épouses de générations 5-7 (Anne Jouron, Marie Louise Arnould, Marie Pallaudeau, Anne Bacaud et conjoint, etc.) ; vérification fiche par fiche des bandeaux du §2 ; parents d'Augustin Gablion et d'Anne Élisabeth Klein ; et toujours : parents de Michel Fievet (actes Valenciennes 1956 / Lille n°156), père de Jean Rouffanche, père de Marie Jeanne Collin, parents de Joséphine Émilie Depont. Aucun ajout à l'arbre AHL sans jonction prouvée par actes, personne par personne.
+
+## §105 — Arbre séparé Fievet/Lesser : épouses des générations 5-10 et couple Lecomte/Gruyer (206 → 220 personnes, 7 couples vérifiés fiche par fiche) (27/12/2026)
+
+Continuation du §104, consigne maintenue : **toujours garder le croisement avec l'arbre AHL en tête** — chaque nouveau patronyme est croisé avec `/tmp/arbre110.json` (AHL v110, 673 personnes) avant intégration, et aucune jonction FL → AHL n'est déclarée sans preuve par actes, personne par personne. **7 couples ajoutés (14 cartes)** : 206 → **220 personnes**, 103 → **110 groupes**, 102 → **109 liens PAR**, toujours 12 générations. L'arbre AHL n'est pas modifié (voir §2).
+
+### 1) Couples intégrés, par enfant (§105)
+
+- **Gérard Lecomte ← Jean Jacques Lecompte × Anne Martel** (Anne Martel °20/01/1679 Combles-en-Barrois) ; le patronyme s'écrit aussi Lecompte/Leconte/Deconte dans la souche.
+- **Anne Gruyer ← Nicolas Gruyer († avant 1749) × Marguerite Baudin** (sans dates dans la souche ; un Pierre Baudin est témoin au mariage d'Anne en 1749).
+- **Claudette Claudin ← François Claudin × Jeanne Toussine** (sans dates) — orthographe « Toussine » de la fiche.
+- **Marguerite Mercier ← Nicolas Mercier (23/04/1691 Bar-le-Duc) × Agnès Sergent** (sans dates) — à ne pas confondre avec le fils homonyme Nicolas Mercier (v.1730), « frère de la fille » et témoin au mariage de Marguerite en 1764.
+- **Anne Jouron ← Jacques Jouron (19/09/1768 Malancourt – 12/04/1814) × Élisabeth Désoudin (05/03/1768 Malancourt)** — second couplage Jouron × Désoudin à Malancourt dans cette génération (avec Jean Désoudin × Anne Marie Rose Jouron, gén.7) : parenté précise entre les conjoints non établie, aucune fusion.
+- **Marie Louise Arnould ← Nicolas Arnould (v.1760 Paris – 27/01/1822 Malancourt) × Hélène Viard (v.1765 Malancourt – v.1830)** — née à Paris (12/05/1804) pendant la présence parisienne de ses parents, élevée à Malancourt.
+- **Marie Pallaudeau ← Jean Pallaudeau (12/08/1808 Saint-Médard – 24/05/1882) × Marguerite Tarrier (16/03/1810 Plagne – 01/07/1840)** — Marie, couturière, épouse François Gendraud en 1871 ; orpheline de mère à deux ans, elle vit ensuite « chez sa grand-mère » (recensement 1866, côté non précisé par la souche).
+
+Dates complétées sur les cartes existantes d'après les fiches lues : Gérard Lecomte (20/07/1724 – 16/04/1804 Bar-le-Duc, ×07/01/1749 Notre-Dame de Bar-le-Duc, publications Heredis jmv37230) ; Anne Gruyer (14/02/1726 Longeville-en-Barrois – 31/07/1799 Bar-le-Duc, publications benoitrapenne/jmv37230) ; Claudette Claudin (v.1700-, ×31/01/1730 Bar-le-Duc Pierre Collin, témoins Louis Claudin v.1700 — probable frère, non confirmé — et Jean Guéry) ; Marguerite Mercier (v.1740-, ×25/09/1764 André Collin) ; Anne Jouron (08/07/1803 – 23/05/1878 Malancourt, couturière) et Marie Louise Arnould (12/05/1804 Paris – 20/06/1863 Malancourt, couturière), fiches sourcées par les recherches familiales Jean Marie Péridon et le dépouillement Malancourt 1692-1902 ; Marie Pallaudeau (17/09/1838 Plagne – 02/06/1920 Savigny-sur-Ardres), actes d'état civil de Saint-Médard cités par la souche.
+
+### 2) Croisement FL × AHL (§105) — 0 jonction
+
+Croisement Python des nouveaux patronymes (§105) avec l'arbre AHL v110 (`/tmp/arbre110.json`, noms + faits normalisés, accents retirés) : **Lecompte/Lecomte, Martel, Gruyer, Baudin, Claudin, Toussine, Mercier, Sergent, Jouron, Viard, Pallaudeau, Tarrier, Bouvier, Bajolos, Joggerts, Tangeneckert = 0 occurrence dans l'AHL**. Seul « Arnould » ressort (6 occurrences), mais ce sont des **prénoms médiévaux** (Arnould IV de Walhain, v.1200 ; Marie de Lummen fille d'Arnould d'Audenaerde) — pas le patronyme des Arnould de Malancourt : aucune identité, aucune jonction. De même, Jeanne **Toussine** (Barrois, v.1700) ≠ Anna-Maria **Toussaint** de l'arbre AHL (gén.12) : homonymie de nom sans aucune identité établie. **Conclusion §105 : 0 jonction FL → AHL ; arbre AHL inchangé (673 personnes).**
+
+### 3) Sondes négatives §105 (fiches lues, aucun parent nommé — ne pas réinterroger aux mêmes URLs)
+
+- `n=bouvier&p=claude` : parents affichés « X BOUVIER × ? ? » (inutilisables) ; `n=bajolos&p=anne` : aucune section Parents.
+- `n=joggerts&p=joseph` et `n=tangeneckert&p=anne+marie` : aucun parent affiché des deux côtés.
+- `n=ettel&p=johannes` et `n=keysser&p=anna+elisabetha` (fiches minimales importées christian57 le 18/10/2021) : aucun parent.
+- `n=fried&p=jean+martin` et `n=silberg&p=anne+catherine` (même import christian57) : aucun parent.
+- `n=stauffert&p=leonard` : aucun parent affiché (l'épouse, Marie Barbe Ziegler, reste à lire seule).
+- `n=arnold&p=maria+salome` (°01/03/1721 Strasbourg Saint-Pierre-le-Vieux, ×16/07/1738 Georg Heinrich Menninger) : aucun parent affiché. Arnold de Strasbourg ≠ Arnould de Malancourt.
+- `n=etienne&p=francoise` : la fiche servie est une **homonyme** (ca 1710-, marraine le 24/08/1743 à Liffol-le-Petit, **aucun n° Sosa**) — identité avec la Françoise Étienne de Bar-le-Duc de notre arbre **non présumée**, aucun parent intégré.
+
+### 4) Bandeaux non intégrés (indices seulement, fiches à vérifier)
+
+Bandeaux des fiches lues au §105, portés en prudence sur les cartes des enfants, **non intégrés** faute de lecture fiche par fiche : Gérard Leconte/Claudine Bardin (parents de Jean Jacques Lecompte), Pierre Martel (1641-1725) et Jeanne Hurat, Paul Martel (<1615-1696), André Martel (1591-<1646), Anne Jeanne Claude, Françoise Claude (générations Martel) ; Simon Gruyer × Anne Goujat (parents de Nicolas Gruyer) ; Jean Baudin / Jacob Baudin × Marie Blaquemin, Philippine Sorin (1662-), Pierre Sorin (v.1615-1672), Marie Chevallier (générations Baudin) ; Nicolas Mercier (v.1660) × Marie Nachot (parents de Nicolas Mercier 1691).
+
+### 5) Anomalies de source relevées (§105)
+
+- Anne Martel (°1679) mère de Gérard Lecomte né en 1724 : maternité à 45 ans — âge tardif mais compatible avec la souche ; porté sur la carte avec prudence.
+- Second couplage Jouron × Désoudin à Malancourt (voir §1) : deux couples contemporains du même village, parenté précise non établie.
+- Marie Pallaudeau élevée « chez sa grand-mère » après le décès de sa mère Marguerite Tarrier (1840) : côté maternel/paternel non précisé par la souche (recensement 1866).
+
+### 6) Vérification
+
+- Générateur : assertions vertes (générations, un groupe = un enfant, connexité complète depuis les deux racines) ; insertion atomique en une passe + `py_compile`.
+- Audits Chromium headless (file://, CDP) : **220 personnes, 110 groupes, 218 traits SVG, 0 chevauchement, 0 erreur console, 0 exception** ; modale testée sur Jean Jacques Lecompte (conjointe Anne Martel et enfant Gérard affichés, navigation modale vers Gérard OK) ; recherche « Baudin » = 2 résultats, « Malancourt » = 21 résultats.
+
+**Restes ouverts après §105** : fiche de Marie Barbe Ziegler seule (épouse de Léonard Stauffert) ; parents des épouses de générations 5-7 restantes (Anne Bacaud et conjoint, etc.) ; vérification fiche par fiche des bandeaux des §§104-105 ; seconde tentative sur Augustin Gablion par variante d'URL ; identité à établir de la Françoise Étienne de Bar-le-Duc (la fiche homonyme de Liffol-le-Petit écartée) ; parents d'Anne Élisabeth Klein (vrai négatif §104) ; et toujours : parents de Michel Fievet (actes Valenciennes 1956 / Lille n°156), père de Jean Rouffanche, père de Marie Jeanne Collin, père de François Antoine Schaeffer AHL (1767), acte Malancourt 1839 (Blandin). Aucun ajout à l'arbre AHL sans jonction prouvée par actes, personne par personne.
