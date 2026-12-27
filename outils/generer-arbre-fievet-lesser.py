@@ -2362,6 +2362,118 @@ add("marie-verrier", 10, "jeandrot", "Marie Verrier",
     facts=["Orthographe Verrier ici, Verier pour la seconde épouse d'Antoine Tarrier (§117, couple 18) : identité éventuelle non prouvée, personnes gardées distinctes. Marie Maureau (v.1751 – 29/01/1813 Plagne, Saint-Médard) épouse François Tarrier ; mère de Marie Tarrier (v.1775). Source : arbre jacquesmarly (vérifié fiche par fiche §117)."],
     pdoc=doc("maureau","michel"))
 
+# ---------- §118 : génération 9 ettel/hutin/petit/guery — Huttin, Grosdidier, Veis, Guyon, Desjardin, Garaudel, Maginot, Guéry, Hodot, Michaux, Derosne ----------
+add("francois-huttin-1712", 10, "hutin", "François Huttin",
+    "Octaïeul (père de Antoine Huttin)",
+    "21/03/1712 Beauvée (Meuse) · Époux de Marie Roussel",
+    facts=["Fiche propre d'Antoine Huttin (fouleur de bas, 25/04/1740 Broussey-en-Blois) : section Parents lue §118 (registres AD55). Antoine Huttin (25/04/1740 Broussey-en-Blois – 14/12/1791 Naives-en-Blois, fouleur de bas) épouse Marguerite Grosdidier le 08/05/1764, puis Élisabeth Didellot en 1778 ; père de Claude Jean Hutin (1766). Source : arbre jacquesmarly (vérifié fiche par fiche §118)."],
+    pdoc=doc("huttin","antoine"))
+add("marie-roussel-1719", 10, "hutin", "Marie Roussel",
+    "Octaïeule (mère de Antoine Huttin)",
+    "14/12/1719 Broussey-en-Blois (Meuse) · Épouse de François Huttin",
+    facts=["Antoine Huttin (25/04/1740 Broussey-en-Blois – 14/12/1791 Naives-en-Blois, fouleur de bas) épouse Marguerite Grosdidier le 08/05/1764, puis Élisabeth Didellot en 1778 ; père de Claude Jean Hutin (1766). Source : arbre jacquesmarly (vérifié fiche par fiche §118)."],
+    pdoc=doc("huttin","antoine"))
+add("joseph-grosdidier-1697", 10, "hutin", "Joseph Grosdidier",
+    "Octaïeul (père de Marguerite Grosdidier)",
+    "16/03/1697 – 27/11/1755 Naives-en-Blois (Meuse) · Époux de Marguerite Dufour",
+    facts=["Fiche propre de Marguerite Grosdidier (20/07/1738 Naives) : section Parents lue §118 (registres AD55). Homonymie Dufour écartée §118 : l'AHL connaît une Judith Dufour de Fénétrange (XVIIe siècle), sans rapport avec Marguerite Dufour de Naives-en-Blois (1700–1763) — aucun ancêtre commun prouvé. Marguerite Grosdidier (20/07/1738 Naives-en-Blois – 07/10/1777 Naives-en-Blois) épouse Antoine Huttin le 08/05/1764 ; mère de Claude Jean Hutin (1766). Source : arbre jacquesmarly (vérifié fiche par fiche §118)."],
+    pdoc=doc("grosdidier","marguerite"))
+add("marguerite-dufour-1700", 10, "hutin", "Marguerite Dufour",
+    "Octaïeule (mère de Marguerite Grosdidier)",
+    "11/09/1700 Naives-en-Blois – 19/07/1763 Naives-en-Blois · Épouse de Joseph Grosdidier",
+    facts=["Marguerite Grosdidier (20/07/1738 Naives-en-Blois – 07/10/1777 Naives-en-Blois) épouse Antoine Huttin le 08/05/1764 ; mère de Claude Jean Hutin (1766). Source : arbre jacquesmarly (vérifié fiche par fiche §118)."],
+    pdoc=doc("grosdidier","marguerite"))
+add("philippe-veis", 10, "hutin", "Philippe Veis",
+    "Octaïeul (père de Christine Veis)",
+    "Racrange (Moselle) – avant 1766 · Époux de Marie Élisabeth Thisse · Dates incomplètes (souche)",
+    facts=["Fiche propre de Christine Veis (v.1746 Bermering) : section Parents lue §118. Christine Veis (v.1746 Bermering – 03/11/1788 Racrange) épouse Jean Guyon le 15/07/1766 à Racrange ; mère de Jean Pierre Guion (1780). Source : arbre jacquesmarly (vérifié fiche par fiche §118)."],
+    pdoc=doc("veis","christine"))
+add("marie-elisabeth-thisse", 10, "hutin", "Marie Élisabeth Thisse",
+    "Octaïeule (mère de Christine Veis)",
+    "24/04/1712 Bermering (Moselle) – 10/01/1777 Racrange (Moselle) · Épouse de Philippe Veis",
+    facts=["Le bandeau la donne fille de Jean Pierre Thisse × Marie Élisabeth Pulchen : non intégré (§119). Christine Veis (v.1746 Bermering – 03/11/1788 Racrange) épouse Jean Guyon le 15/07/1766 à Racrange ; mère de Jean Pierre Guion (1780). Source : arbre jacquesmarly (vérifié fiche par fiche §118)."],
+    pdoc=doc("veis","christine"))
+add("jean-denis-guyon-1702", 10, "hutin", "Jean Denis Guyon",
+    "Octaïeul (père de Jean Guyon)",
+    "12/09/1702 Racrange (Moselle) – 07/04/1756 Racrange · Époux d'Anne Marie Château",
+    facts=["Fiche propre de Jean Guyon (v.1739, occurrence 1 ; laboureur) : section Parents lue §118. L'occurrence 0 est un Jean Guyon (v.1710) sans liens avec lui : homonymes distingués. Jean Guyon (v.1739 – 02/03/1794 Racrange, laboureur) épouse Élisabeth Noël en 1759, puis Christine Veis le 15/07/1766 ; père de Jean Pierre Guion (1780). Source : arbre jacquesmarly (vérifié fiche par fiche §118)."],
+    pdoc=doc("guyon","jean",1))
+add("anne-marie-chateau", 10, "hutin", "Anne Marie Château",
+    "Octaïeule (mère de Jean Guyon)",
+    "22/07/1701 Bermering (Moselle) – 27/10/1776 Racrange · Épouse de Jean Denis Guyon",
+    facts=["Jean Guyon (v.1739 – 02/03/1794 Racrange, laboureur) épouse Élisabeth Noël en 1759, puis Christine Veis le 15/07/1766 ; père de Jean Pierre Guion (1780). Source : arbre jacquesmarly (vérifié fiche par fiche §118)."],
+    pdoc=doc("guyon","jean",1))
+add("alexis-desjardin", 10, "hutin", "Aléxis Desjardin",
+    "Octaïeul (père de Marie Jeanne Desjardin)",
+    "Époux de Thérèse Morize · Dates inconnues (souche)",
+    facts=["Fiche propre de Marie Jeanne Desjardin : section Parents lue §118. Patronyme aussi écrit Dejardins sur la fiche. Marie Jeanne Desjardin épouse Louis Miny (maître sculpteur, puis peintre) ; mère de Jeanne Thérèse Mini (1773). Source : arbre jacquesmarly (vérifié fiche par fiche §118)."],
+    pdoc=doc("desjardin","marie+jeanne"))
+add("therese-morize", 10, "hutin", "Thérèse Morize",
+    "Octaïeule (mère de Marie Jeanne Desjardin)",
+    "Après 1773 · Épouse d'Aléxis Desjardin · Dates incomplètes (souche)",
+    facts=["Nom aussi écrit Maurice ou Morice sur la fiche ; prénoms Anne Thérèse entre parenthèses sur la source. Marie Jeanne Desjardin épouse Louis Miny (maître sculpteur, puis peintre) ; mère de Jeanne Thérèse Mini (1773). Source : arbre jacquesmarly (vérifié fiche par fiche §118)."],
+    pdoc=doc("desjardin","marie+jeanne"))
+add("remi-garaudel", 10, "petit", "Rémi Garaudel",
+    "Octaïeul (père de Hiacinte Garaudel)",
+    "vers 1700 Bar-le-Duc (Meuse) · Époux de Jeanne Maupas · Dates incomplètes (souche)",
+    facts=["Fiche propre d'Hiacinte Garaudel (23/01/1733 Bar-le-Duc) : section Parents lue §118 (registre AD55, Notre-Dame de Bar-le-Duc). Hiacinte Garaudel (23/01/1733 Bar-le-Duc) épouse Catherine Maginot le 09/01/1753 à Bar-le-Duc ; père de Claude Garaudel (1761). Source : arbre jacquesmarly (vérifié fiche par fiche §118)."],
+    pdoc=doc("garaudel","hiacinte"))
+add("jeanne-maupas", 10, "petit", "Jeanne Maupas",
+    "Octaïeule (mère de Hiacinte Garaudel)",
+    "vers 1700 · Épouse de Rémi Garaudel · Dates incomplètes (souche)",
+    facts=["Hiacinte Garaudel (23/01/1733 Bar-le-Duc) épouse Catherine Maginot le 09/01/1753 à Bar-le-Duc ; père de Claude Garaudel (1761). Source : arbre jacquesmarly (vérifié fiche par fiche §118)."],
+    pdoc=doc("garaudel","hiacinte"))
+add("jean-maginot-1693", 10, "petit", "Jean Maginot",
+    "Octaïeul (père de Catherine Maginot)",
+    "06/11/1693 Bar-le-Duc (Notre-Dame) – 22/01/1757 Bar-le-Duc · Époux de Marguerite Pichancourt",
+    facts=["Fiche propre de Catherine Maginot (27/09/1732 Bar-le-Duc, occurrence 1) : section Parents lue §118. L'occurrence 0 est une Catherine Maginot (v.1850) × Lang : homonyme écartée. Catherine Maginot (27/09/1732 Bar-le-Duc) épouse Hiacinte Garaudel le 09/01/1753 ; mère de Claude Garaudel (1761). Source : arbre jacquesmarly (vérifié fiche par fiche §118)."],
+    pdoc=doc("maginot","catherine",1))
+add("marguerite-pichancourt", 10, "petit", "Marguerite Pichancourt",
+    "Octaïeule (mère de Catherine Maginot)",
+    "10/10/1700 Bar-le-Duc – 30/07/1762 Bar-le-Duc · Épouse de Jean Maginot",
+    facts=["Catherine Maginot (27/09/1732 Bar-le-Duc) épouse Hiacinte Garaudel le 09/01/1753 ; mère de Claude Garaudel (1761). Source : arbre jacquesmarly (vérifié fiche par fiche §118)."],
+    pdoc=doc("maginot","catherine",1))
+add("pierre-guery-1726", 10, "guery", "Pierre Guéry",
+    "Octaïeul (père de Pierre Guéry)",
+    "30/08/1726 Combles-en-Barrois (Meuse) – 04/02/1803 Combles-en-Barrois · Époux de Barbe Élisabeth Thirion",
+    facts=["Fiche propre de Pierre Guéry (le jeune, 06/06/1753 Combles-en-Barrois) : section Parents lue §118 (registres AD55). Père et fils homonymes distingués par leurs dates. Pierre Guéry (06/06/1753 Combles-en-Barrois – 30/12/1809 même lieu, milicien bûcheron) épouse Catherine Hodot le 31/10/1780 (dispense de consanguinité du 4e degré le 16/10/1780) ; père de Pierre Martin Guéry (1781). Source : arbre jacquesmarly (vérifié fiche par fiche §118)."],
+    pdoc=doc("guery","pierre"))
+add("barbe-elisabeth-thirion", 10, "guery", "Barbe Élisabeth Thirion",
+    "Octaïeule (mère de Pierre Guéry)",
+    "07/02/1726 Combles-en-Barrois – 06/01/1796 Combles-en-Barrois · Épouse de Pierre Guéry",
+    facts=["Thirion des deux côtés du mariage de 1780 : Barbe Élisabeth Thirion (mère de Pierre) et Marie Anne Thirion (mère de Catherine Hodot, §118 couple 9), probablement sœurs. Pierre Guéry (06/06/1753 Combles-en-Barrois – 30/12/1809 même lieu, milicien bûcheron) épouse Catherine Hodot le 31/10/1780 (dispense de consanguinité du 4e degré le 16/10/1780) ; père de Pierre Martin Guéry (1781). Source : arbre jacquesmarly (vérifié fiche par fiche §118)."],
+    pdoc=doc("guery","pierre"))
+add("claude-hodot-1730", 10, "guery", "Claude Hodot",
+    "Octaïeul (père de Catherine Hodot)",
+    "28/12/1730 Combles-en-Barrois – 29/10/1801 Combles-en-Barrois · Époux de Marie Anne Thirion",
+    facts=["Fiche propre de Catherine Hodot (25/11/1753 Combles-en-Barrois) : section Parents lue §118 (registres AD55). Catherine Hodot (25/11/1753 Combles-en-Barrois – 26/12/1813 même lieu) épouse Pierre Guéry le 31/10/1780 (dispense de consanguinité du 4e degré) ; mère de Pierre Martin Guéry (1781). Source : arbre jacquesmarly (vérifié fiche par fiche §118)."],
+    pdoc=doc("hodot","catherine"))
+add("marie-anne-thirion", 10, "guery", "Marie Anne Thirion",
+    "Octaïeule (mère de Catherine Hodot)",
+    "14/03/1734 Combles-en-Barrois – 15/12/1800 Combles-en-Barrois · Épouse de Claude Hodot",
+    facts=["Homonymie Thirion écartée §118 : l'AHL connaît une Christine Thirion (épouse Walherr, †1743, côté alsacien), sans rapport avec les Thirion de Combles-en-Barrois. Catherine Hodot (25/11/1753 Combles-en-Barrois – 26/12/1813 même lieu) épouse Pierre Guéry le 31/10/1780 (dispense de consanguinité du 4e degré) ; mère de Pierre Martin Guéry (1781). Source : arbre jacquesmarly (vérifié fiche par fiche §118)."],
+    pdoc=doc("hodot","catherine"))
+add("joseph-michaux", 10, "guery", "Joseph Michaux",
+    "Octaïeul (père de François Michaux)",
+    "vers 1699 Laimont (Meuse) – 20/02/1755 Combles-en-Barrois · Époux de Marie Anne Arnould",
+    facts=["Fiche propre de François Michaux (07/05/1737 Combles-en-Barrois, laboureur) : section Parents lue §118 (registres AD55). La fiche donne le même jour de décès (20/02/1755) pour les deux époux : conservé tel quel. Arnould de Combles ≠ Arnould de Malancourt, et « Arnould d'Audenaerde » de l'AHL est un seigneur brabançon : aucun lien. François Michaux (07/05/1737 Combles-en-Barrois – 10/08/1819 même lieu, laboureur) épouse Marie Anne Drappier en 1763, puis Thérèse Derosne en 1764 ; père de Marie Anne Michaux (1777). Source : arbre jacquesmarly (vérifié fiche par fiche §118)."],
+    pdoc=doc("michaux","francois"))
+add("marie-anne-arnould", 10, "guery", "Marie Anne Arnould",
+    "Octaïeule (mère de François Michaux)",
+    "vers 1700 Combles-en-Barrois – 20/02/1755 Combles-en-Barrois · Épouse de Joseph Michaux",
+    facts=["François Michaux (07/05/1737 Combles-en-Barrois – 10/08/1819 même lieu, laboureur) épouse Marie Anne Drappier en 1763, puis Thérèse Derosne en 1764 ; père de Marie Anne Michaux (1777). Source : arbre jacquesmarly (vérifié fiche par fiche §118)."],
+    pdoc=doc("michaux","francois"))
+add("francois-derosne-1702", 10, "guery", "François Derosne",
+    "Octaïeul (père de Thérèse Derosne)",
+    "22/05/1702 Combles-en-Barrois – 28/12/1755 Combles-en-Barrois · Époux d'Anne Jussy",
+    facts=["Fiche propre de Thérèse Derosne (18/04/1742 Combles-en-Barrois) : section Parents lue §118 (registres AD55). Thérèse Derosne (18/04/1742 Combles-en-Barrois – 09/09/1818 même lieu) épouse François Michaux le 25/06/1764 ; mère de Marie Anne Michaux (1777). Source : arbre jacquesmarly (vérifié fiche par fiche §118)."],
+    pdoc=doc("derosne","therese"))
+add("anne-jussy", 10, "guery", "Anne Jussy",
+    "Octaïeule (mère de Thérèse Derosne)",
+    "02/02/1705 Combles-en-Barrois – 05/10/1792 Combles-en-Barrois · Épouse de François Derosne",
+    facts=["Thérèse Derosne (18/04/1742 Combles-en-Barrois – 09/09/1818 même lieu) épouse François Michaux le 25/06/1764 ; mère de Marie Anne Michaux (1777). Source : arbre jacquesmarly (vérifié fiche par fiche §118)."],
+    pdoc=doc("derosne","therese"))
+
 # ---------- Groupes (ordre d'affichage dans chaque rangée) ----------
 # (id groupe, génération, [membres]) ; couple = [père, mère]
 GROUPS = [
@@ -2587,6 +2699,17 @@ GROUPS = [
     ("g10-s117-17", 10, ["pierre-lahausse-avant1745", "helene-mauchausse"]),
     ("g10-s117-18", 10, ["antoine-tarrier-1710", "marguerite-dutrone"]),
     ("g10-s117-19", 10, ["michel-maureau", "marie-verrier"]),
+    ("g10-s118-1", 10, ["francois-huttin-1712", "marie-roussel-1719"]),
+    ("g10-s118-2", 10, ["joseph-grosdidier-1697", "marguerite-dufour-1700"]),
+    ("g10-s118-3", 10, ["philippe-veis", "marie-elisabeth-thisse"]),
+    ("g10-s118-4", 10, ["jean-denis-guyon-1702", "anne-marie-chateau"]),
+    ("g10-s118-5", 10, ["alexis-desjardin", "therese-morize"]),
+    ("g10-s118-6", 10, ["remi-garaudel", "jeanne-maupas"]),
+    ("g10-s118-7", 10, ["jean-maginot-1693", "marguerite-pichancourt"]),
+    ("g10-s118-8", 10, ["pierre-guery-1726", "barbe-elisabeth-thirion"]),
+    ("g10-s118-9", 10, ["claude-hodot-1730", "marie-anne-thirion"]),
+    ("g10-s118-10", 10, ["joseph-michaux", "marie-anne-arnould"]),
+    ("g10-s118-11", 10, ["francois-derosne-1702", "anne-jussy"]),
 ]
 
 # Parenté : enfant -> [groupe des parents, père, mère]
@@ -2812,6 +2935,17 @@ PAR = {
     "anne-lahausse-1710": ["g10-s117-17", "pierre-lahausse-avant1745", "helene-mauchausse"],
     "francois-tarrier-1746": ["g10-s117-18", "antoine-tarrier-1710", "marguerite-dutrone"],
     "marie-maureau-1751": ["g10-s117-19", "michel-maureau", "marie-verrier"],
+    "antoine-huttin": ["g10-s118-1", "francois-huttin-1712", "marie-roussel-1719"],
+    "marguerite-grosdidier": ["g10-s118-2", "joseph-grosdidier-1697", "marguerite-dufour-1700"],
+    "christine-veis": ["g10-s118-3", "philippe-veis", "marie-elisabeth-thisse"],
+    "jean-guyon": ["g10-s118-4", "jean-denis-guyon-1702", "anne-marie-chateau"],
+    "marie-jeanne-desjardin": ["g10-s118-5", "alexis-desjardin", "therese-morize"],
+    "hiacinte-garaudel": ["g10-s118-6", "remi-garaudel", "jeanne-maupas"],
+    "catherine-maginot": ["g10-s118-7", "jean-maginot-1693", "marguerite-pichancourt"],
+    "pierre-guery-1753": ["g10-s118-8", "pierre-guery-1726", "barbe-elisabeth-thirion"],
+    "catherine-hodot": ["g10-s118-9", "claude-hodot-1730", "marie-anne-thirion"],
+    "francois-michaux": ["g10-s118-10", "joseph-michaux", "marie-anne-arnould"],
+    "therese-derosne": ["g10-s118-11", "francois-derosne-1702", "anne-jussy"],
 }
 
 byid = {p["id"]: p for p in P}
