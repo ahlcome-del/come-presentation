@@ -4076,3 +4076,17 @@ Reprise de l'arbre AHL (consigne du 27/12 : ajouter « pleins de personnes » en
 **Contrôles.** Audit structurel Chromium : 0 groupe malformé, 0 erreur console ; géométrie offset : **0 chevauchement** intra-génération sur 679 noeuds, gaps de 14 px exacts en queue de rangée 13 (38051 après anne-schwartz 37822+215) ; connecteurs SVG : 1331 → 1347 paths (+16 pour 4 enfants rattachés) ; captures visionnées (queue de rangée 13, raccord Forfert). Le premier essai v111 (pins absolus décalés de la normalisation, chevauchements détectés) a été restauré depuis le backup v110 avant réécriture ancrée — aucun état intermédiaire commité.
 
 **Reste côté AHL.** 305 racines sur 679 cartes. Cibles suivantes déjà repérées (parents nommés dans les cartes ou fiches connues, à vérifier fiche par fiche) : Susanne Marguerite Kurtz ← Mickael Kurtz × Anne Marguerite Hoffmann (fact le dit « non intégré » au v110 — à sourcer) ; Christian Lutz ← Georges Lutz × Anne Marie Fricker ; Christine Schirmann ← Jean Schirmann (père seul) ; André Sins ← Nicolas Sins × Catherine ; Heitz/Dintinger/Metzger/Mantz (pères partiels déjà en `det`) ; puis les racines gen.10-12 des arbres romer/titimary/pf1969/jstm1944/dmw/ewitz. Fournées courtes, audit + captures à chaque fois.
+
+## §159 — AHL v112 : parents Heitz, Lutz, Schirmann intégrés (685 pers., 33 gén.)
+
+Trois couples de génération 13 en queue de rangée 13 (après le couple Specht de v111), fiches lues directement :
+
+- Jean Heitz (1655) ← **Jean Heitz v.1630 Steinbourg × Eve N.N. †1669** (mixte ; arbre pfeiffer27, fiche de Jean Heitz 1655 — mariage avec Eve Lutz le 05/11/1685 à Lupstein confirmé).
+- Christian Lutz (1678–1753) ← **Georges Lutz × Anne Marie Fricker** (nommés, sans dates relevées sur la fiche ; pfeiffer27, fiche de Christian Lutz — dates de Christian confirmées).
+- Christine Schirmann (v.1680) ← **Jean Schirmann × « ? ? »** (mixte, père seul nommé ; pfeiffer27, fiche de Christine Schirmann).
+
+**Souches confirmées au passage (aucun parent sur la fiche propre, rien à intégrer)** : Jean Kieffer 1662 (ddbus91), Thomas Biegel ca1650 (jstm1944), David Eulert †1729 (romer oc=1 — le défaut est l'homonyme 1726–1798, fils de Johann Joseph). Jean Michel Ulrich (pf1969) : pas de bloc Parents sur la fiche — la ligne d'ancêtres du menu suggère Bartholomé × Anne Schwob, non retenue faute de bloc fiche (à re-sonder si une fiche Bartholomé lisible apparaît).
+
+**Contrôles.** Audit structurel Chromium : 0 groupe malformé, 0 erreur console ; géométrie offset : **0 chevauchement** sur 685 noeuds ; SVG : 1347 → 1359 paths (+12 pour 3 enfants) ; capture queue de rangée 13 visionnée (Specht → Heitz → Lutz → Schirmann lisibles). Largeur d'arbre : +~340 px (queue de rangée), zoom d'ajustement quasi inchangé.
+
+**Reste côté AHL.** 302 racines sur 685 cartes. Cibles nommées restantes : Susanne Marguerite Kurtz ← Mickael Kurtz × Anne Marguerite Hoffmann (xam57 et dmw en échec à ce jour) ; André Sins ← Nicolas Sins × Catherine (dahlem en échec) ; Nicolas Dintinger ← Mathias (romer en échec) ; Viox Metzger ← Peter Metzger × Barbara ; Ottilia Mantz ← Carl Mantz ; Anne Marie Muller ← Jean Muller × Gertrude Strauch (gen.11, parents gen.12) ; puis les racines gen.10-11 des arbres connus. Fournées courtes, audit + captures à chaque fois.
