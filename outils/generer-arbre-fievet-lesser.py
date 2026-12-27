@@ -1710,6 +1710,18 @@ add("marguerite-roby", 7, "rouffanche", "Marguerite Roby",
     facts=["Martial Rouffanche (12/07/1812 Les Grattes, Oradour-sur-Glane – 26/09/1870, cultivateur) épouse Marie Maneix le 08/01/1840 à Javerdat puis Marie Nougier le 25/01/1853 à Javerdat ; père de Marie Rouffanche (1854) de la branche Nougier. Source : arbre jacquesmarly (fiche de l'enfant, section Parents, vérifiée §110)."],
     pdoc=doc("rouffanche","martial",5))
 
+# ---------- §111 : Deforge-2 (Louis v.1700 × Marie Gérard) ----------
+add("louis-deforge-1700", 9, "desoudin", "Louis Deforge",
+    "Ennéaïeul paternel (paternel de Louis)",
+    "vers 1700 Malancourt – avant 1757 · Époux de Marie Gérard",
+    facts=["Sources familiales (Péridon) et table des mariages de Malancourt sur la fiche de Louis Deforge (v.1730). Le bandeau donne Jean Deforge × Marguerite Didier et Jean Gérard × Jeanne Millet en génération supérieure : non vérifiés fiche par fiche, non intégrés (§111). Louis Deforge (v.1730 Malancourt – avant 1797), épouse Marguerite Nicolas le 10/05/1757 à Malancourt ; père de Catherine Deforge (v.1777). Source : arbre jacquesmarly (fiche de l'enfant, section Parents, vérifiée §111)."],
+    pdoc=doc("deforge","louis"))
+add("marie-gerard", 9, "desoudin", "Marie Gérard",
+    "Ennéaïeule paternelle (maternelle de Louis)",
+    "Malancourt – avant 1757 · Épouse de Louis Deforge",
+    facts=["Louis Deforge (v.1730 Malancourt – avant 1797), épouse Marguerite Nicolas le 10/05/1757 à Malancourt ; père de Catherine Deforge (v.1777). Source : arbre jacquesmarly (fiche de l'enfant, section Parents, vérifiée §111)."],
+    pdoc=doc("deforge","louis"))
+
 # ---------- Groupes (ordre d'affichage dans chaque rangée) ----------
 # (id groupe, génération, [membres]) ; couple = [père, mère]
 GROUPS = [
@@ -1871,6 +1883,7 @@ GROUPS = [
     ("g10-s110-8", 10, ["francois-etienne-1680", "marie-bonmarin"]),
     ("g10-s110-9", 10, ["nicolas-jonvot", "barbe-husson"]),
     ("g7-s110-10", 7, ["leonard-rouffanche-1770", "marguerite-roby"]),
+    ("g9-s111-1", 9, ["louis-deforge-1700", "marie-gerard"]),
 ]
 
 # Parenté : enfant -> [groupe des parents, père, mère]
@@ -2032,6 +2045,7 @@ PAR = {
     "nicolas-etienne-1710": ["g10-s110-8", "francois-etienne-1680", "marie-bonmarin"],
     "jean-jonvot": ["g10-s110-9", "nicolas-jonvot", "barbe-husson"],
     "martial-rouffanche": ["g7-s110-10", "leonard-rouffanche-1770", "marguerite-roby"],
+    "louis-deforge-1730": ["g9-s111-1", "louis-deforge-1700", "marie-gerard"],
 }
 
 byid = {p["id"]: p for p in P}

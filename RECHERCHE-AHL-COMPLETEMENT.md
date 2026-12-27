@@ -3505,3 +3505,27 @@ Croisement Python avec l'AHL v110 : **Deforge, Pingard, Manciaux, Breton, Charri
 - Audits Chromium headless (file://, CDP) : **316 personnes, 158 groupes, 314 traits SVG, 0 chevauchement, 0 erreur console, 0 exception** ; modale testée sur Léonard Rouffanche (gén. 7, conjointe Marguerite Roby et fils Martial affichés, navigation OK) ; recherche « Rouffanche » = 14 résultats, « Malancourt » = 51 résultats.
 
 **Restes ouverts après §110** : bandeaux de génération supérieure des couples §110 (Louis Deforge v.1700 × Marie Gérard ; parents de Claude Poulain ; Jacques Manciaux × Reine Désoudin et parents propres de Marguerite Arnould (1727) ; parents de Thomas Bourbon et de Gabriel Liron (Silvain ?) ; parents de Henry Didier (Jacques Didier ?) et de Marie Françoise Bracquemart ; Pierre Arnould ← Nicolas Arnould × Marguerite Saintjevin, et Marie Jeanne Jouron ← Jean Médard Jouron ; parents de François Étienne (1680) et de Nicolas Jonvot ; parents de Léonard Rouffanche (1770)) ; parents de Gérard Leconte (fiche illisible ×3 : leconte/deconte/lecompte — retenter par occurrence `oc`) ; Pierre Gendreau (1813) par occurrence ≥ 2 (`gendrau` en échec) ; bonnes occurrences Catherine Remy / Jean Petit (v.1672) / Françoise Étienne de Bar-le-Duc ; Augustin Gablion (échecs techniques répétés) ; parents réels de Mathias Leibrock (acte Romanswiller 1790) ; acte Malancourt 1839 (Thérèse Blandin) ; et toujours : parents de Michel Fievet (actes Valenciennes 1956 / Lille n°156), père de Jean Rouffanche, père de Marie Jeanne Collin, père de François Antoine Schaeffer AHL (1767). Aucun ajout à l'arbre AHL sans jonction prouvée par actes, personne par personne.
+
+## §111 — Arbre séparé Fievet/Lesser : Deforge-2, et homonymie Marie Gérard signalée (316 → 318 personnes, 1 couple) (27/12/2026)
+
+**1 couple ajouté (2 cartes)** : 296… correction : 316 → **318 personnes**, 158 → **159 groupes**, 157 → **158 liens PAR** ; toujours 13 générations. L'arbre AHL n'est pas modifié (673 personnes, diff nul en `arbre-genealogique-AHL.html`).
+
+### 1) Couple intégré (§111)
+
+- **Louis Deforge (v.1730) ← Louis Deforge (v.1700–<1757 Malancourt) × Marie Gérard (†<1757)** — génération 9 (Ennéaïeul·e) ; fiche de Louis Deforge (v.1730, × Marguerite Nicolas le 10/05/1757 à Malancourt), sources familiales Péridon et table des mariages de Malancourt. Le bandeau donne Jean Deforge × Marguerite Didier et Jean Gérard × Jeanne Millet en génération supérieure : non vérifiés fiche par fiche, non intégrés.
+
+### 2) Négatif et homonymie (§111)
+
+- **Claude Poulain (v.1740)** : fiche lue (× Marie Jeanne Pingard, père de Louis Auguste) — **aucun parent affiché** : négatif souche.
+- **Deux Marie Gérard dans les deux arbres** : l'AHL connaît une « Marie Schmitt, née Gérard » (épouse de Vincent Schmitt, mère de Jean Jacques Schmitt °1676, Alsace) ; la nôtre est de **Malancourt** (épouse de Louis Deforge v.1700, mère d'un Louis °v.1730) — générations et conjoints différents : **homonymes distinctes, aucune identité, 0 jonction**. À ne pas fusionner.
+
+### 3) Croisement FL × AHL (§111) — 0 jonction
+
+Croisement Python avec l'AHL v110 : « Gérard » = 4 occurrences, toutes pour la Marie Gérard Schmitt ci-dessus (prénom/patronyme d'une autre personne) ; aucun autre nouveau patronyme §111. **Conclusion §111 : 0 jonction FL → AHL.**
+
+### 4) Vérification
+
+- Générateur : assertions vertes (générations 1-13, un groupe = un enfant, connexité complète depuis les deux racines) ; insertion atomique + `py_compile`.
+- Audits Chromium headless (file://, CDP) : **318 personnes, 159 groupes, 316 traits SVG, 0 chevauchement, 0 erreur console, 0 exception** ; modale testée sur Louis Deforge (v.1700) (gén. 9, conjointe Marie Gérard et fils Louis affichés, navigation OK) ; recherche « Deforge » = 6 résultats, « Malancourt » = 53 résultats.
+
+**Restes ouverts après §111** : bandeaux de génération supérieure restants (Jean Deforge × Marguerite Didier ; Jean Gérard × Jeanne Millet ; parents de Marguerite Nicolas (1736) ; Jacques Manciaux × Reine Désoudin et parents propres de Marguerite Arnould (1727) ; parents de Thomas Bourbon et de Gabriel Liron (Silvain ?) ; parents de Henry Didier (Jacques Didier ?) et de Marie Françoise Bracquemart ; Pierre Arnould ← Nicolas Arnould × Marguerite Saintjevin et Marie Jeanne Jouron ← Jean Médard Jouron ; parents de François Étienne (1680) et de Nicolas Jonvot ; parents de Léonard Rouffanche (1770)) ; parents de Gérard Leconte (fiche illisible ×3 — retenter par `oc`) ; Pierre Gendreau (1813) par occurrence ≥ 2 ; bonnes occurrences Catherine Remy / Jean Petit (v.1672) / Françoise Étienne de Bar-le-Duc ; Augustin Gablion (échecs techniques répétés) ; parents réels de Mathias Leibrock (acte Romanswiller 1790) ; acte Malancourt 1839 (Thérèse Blandin) ; et toujours : parents de Michel Fievet (actes Valenciennes 1956 / Lille n°156), père de Jean Rouffanche, père de Marie Jeanne Collin, père de François Antoine Schaeffer AHL (1767). Aucun ajout à l'arbre AHL sans jonction prouvée par actes, personne par personne.
