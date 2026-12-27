@@ -4133,3 +4133,17 @@ Retour utilisateur : les couples ajoutés en **queue de rangée** (v111-v115) s'
 Relocalisations : rangée 13 — Klein centré sur son enfant (creux 8719-11852), Toussaint (1571-2730), Specht (19125-20668), Heitz (22148-22943), Lutz (23387-24011), Schirmann+Kurtz (26009-27140) ; rangée 12 — Baillot+François (9435-11987, décalages ~115 px des enfants), Muller (25997-27303) ; rangée 9 — Schneider (21380-22157) ; rangée 10 — Koenigsaecker (23777-25010) ; rangée 15 — Metzger+Mantz (creux 8033-19716, centrés entre les deux enfants). Les `sideBus` existants sont conservés tels quels (tiges recalculées par `stemX`).
 
 **Contrôles.** Audit structurel : 0 groupe malformé, 0 erreur console ; géométrie offset : **0 chevauchement** sur 701 noeuds ; SVG : 1391 paths inchangés (raccords préservés) ; captures visionnées : droite des rangées 12-13 rendue au bloc Leyenberger/Jung seul, Baillot/François en creux rangée 12 avec raccords courts, Schirmann/Kurtz en creux rangée 13. Aucune carte ajoutée/retirée : 701 personnes, 385 PAR. **Règle retenue pour la suite : tout nouvel ajout passe par un creux interne au plus près de l'enfant, jamais en queue de rangée.**
+
+## §164 — AHL v117 : développement de la zone gauche (Grossmann, Wetzstein, Burr) (707 pers.)
+
+Nouvelle consigne : développer la partie gauche de l'arbre entourée sur la capture (branches Ahl/Burr, Jessel, Mohrbach, Baillot — générations 5 à 11). 86 racines gen.8-11 inventoriées ; sources retrouvées au journal (`rhochstrasser`/`edelweiss` pour Burr, `pascal67320` pour Grossmann/Wetzstein, `lillou571` pour Marchal). Trois couples intégrés, **tous en creux ou bord de rangée près de l'enfant** (règle §163) :
+
+- Johann Paulus Grossmann (gen.11) ← **Johann Conrad Grossmann (Weyer) × Margaretha Meyer** (nommés sans dates ; pascal67320, Centre de généalogie d'Alsace Bossue) — placé au **bord gauche** de la rangée 12 (enfant à 632 px, décalage ~400).
+- Johann Martin Wetzstein (gen.11) ← **Johannes Wetzstein (Wohnbach→Hirschland) × Maria Barbara N. v.1651–1720** (mixte ; pascal67320) — creux rangée 12 (9435-10724).
+- Jean Nicolas Burr (gen.8, 15/08/1783–1866) ← **Jean Nicolas Burr 01/11/1758–25/02/1816 × Maria Barbara Ott 05/04/1762–03/03/1829** (rhochstrasser ; homonymes père/fils 1758/1783 distingués sur les cartes) — creux rangée 9 (3196-4006, décalage ~150).
+
+**Souches confirmées au passage** : Stephan Burr 1678 (rhochstrasser, aucun parent), Michel Marchal 1702 (lillou571 oc=1, aucun parent), Jean Dominique Jacquemin (jstm1944, aucun parent).
+
+**Contrôles.** Audit structurel : 0 groupe malformé, 0 erreur console ; géométrie offset : **0 chevauchement** sur 707 noeuds ; SVG : 1391 → 1403 paths (+12 pour 3 enfants) ; capture bord gauche rangée 12 visionnée (couple Grossmann en tête de rangée, avant Johann Jacob Bieber). Racines après v117 : 305 sur 707 cartes (388 PAR).
+
+**Reste zone gauche.** Marie Valentin (lillou571), Joanna Muller, Jean Charf, Anne Baumgart, Jean Michel Engelmann, Anne Madeleine Sisson, Anne Marguerite Wagner, Marguerite Veler, les épouses Burr gen.8 (Freund, Dormeyer, Maenling), puis gen.9-10 (Gerber, Laniau, Schaeffer, Wendling, Valentin, Jessel, Kehrer, Lentz…) — même méthode : fiche par fiche, creux près de l'enfant.
