@@ -5216,6 +5216,133 @@ add("jeanne-lecointe", 11, "malet", "Jeanne Lecointe",
     facts=["Fiche propre oc=2 lue §147 (oc=0 François †1724 × Charlotte Bachimont, oc=1 le fils bapt. 1720 : homonymes écartés) : section Parents (AD80 film 1740920). François Gosset (v.1679, bapt. 20/06/1679 – 03/10/1760 Courcelles) × Louise Catherine Bachimont 01/02/1717. Source : arbre jacquesmarly (vérifié fiche par fiche §147)."],
     pdoc=doc("gosset","francois",2))
 
+# ---------- §148 : génération 11 (§146) génération 12 — 3 couples nommés, 1 mixte, 1 placeholders, 6 souches ----------
+add("???dup-dupontrone", 12, "malet", "???Dup Dupontroné",
+    "Décaïeul (père de Baltazar Dupontroné)",
+    "v.1600 · nom porté tel quel dans la fiche source (souche)",
+    facts=["Fiche propre de Baltazar Dupontroné lue §148 : section Parents à placeholders (« ???Dup DUPONTRONÉ » v.1600 × « ? ? ») — reprise telle quelle, cartes « mention ». Baltazar (<1645) × Françoise Belettre ; « du marié, son père » au mariage de Nicolas Dupontroné en 1701 et d'Augustin en 1705. Source : arbre jacquesmarly (vérifié fiche par fiche §148)."],
+    cls="mention",
+    pdoc=doc("dupontrone","baltazar"))
+add("mere-inconnue-baltazar-dupontrone", 12, "malet", "Mère inconnue",
+    "Décaïeule (mère de Baltazar Dupontroné)",
+    "Mère de Baltazar Dupontroné · « ? ? » dans la fiche source (souche)",
+    facts=["Fiche propre de Baltazar Dupontroné lue §148 : section Parents à placeholders (« ???Dup DUPONTRONÉ » v.1600 × « ? ? ») — reprise telle quelle, cartes « mention ». Baltazar (<1645) × Françoise Belettre ; « du marié, son père » au mariage de Nicolas Dupontroné en 1701 et d'Augustin en 1705. Source : arbre jacquesmarly (vérifié fiche par fiche §148)."],
+    cls="mention",
+    pdoc=doc("dupontrone","baltazar"))
+add("pere-inconnu-francoise-belettre", 12, "malet", "Père inconnu",
+    "Décaïeul (père de Françoise Belettre)",
+    "Père de Françoise Belettre · Identité inconnue (souche)",
+    facts=["Fiche propre de Françoise Belettre lue §148 : aucune section Parents affichée (fiche réduite à son union avec Baltazar Dupontroné) : souches des deux côtés, cartes « mention » insérées. Françoise Belettre (<1645) × Baltazar Dupontroné ; mère de Jacque Dupontroné (§146). Source : arbre jacquesmarly (vérifié fiche par fiche §148)."],
+    cls="mention",
+    pdoc=doc("belettre","francoise"))
+add("mere-inconnue-francoise-belettre", 12, "malet", "Mère inconnue",
+    "Décaïeule (mère de Françoise Belettre)",
+    "Mère de Françoise Belettre · Dates inconnues (souche)",
+    facts=["Fiche propre de Françoise Belettre lue §148 : aucune section Parents affichée (fiche réduite à son union avec Baltazar Dupontroné) : souches des deux côtés, cartes « mention » insérées. Françoise Belettre (<1645) × Baltazar Dupontroné ; mère de Jacque Dupontroné (§146). Source : arbre jacquesmarly (vérifié fiche par fiche §148)."],
+    cls="mention",
+    pdoc=doc("belettre","francoise"))
+add("palquier-dupontrone", 12, "malet", "Palquier Dupontroné",
+    "Décaïeul (père de Adrien Dupontroné)",
+    "?1628 – 16/10/1696 Belloy-sur-Somme",
+    facts=["Fiche propre oc=4 lue §148 (« Adrien DUPONTRONÉ palquier » ; oc=0 = v.1706 × Marie Boistel, oc=1 = v.1722 × Agnès Boitel, oc=2 = « lagravie » vide, oc=3 = °1750 : homonymes écartés) : section Parents. Adrien (<1675) × Marguerite Ambeza ; informant du décès de son père Palquier en 1696 ; « de la mariée, son frère » au mariage de Françoise Boucher en 1701. Source : arbre jacquesmarly (vérifié fiche par fiche §148)."],
+    pdoc=doc("dupontrone","adrien",4))
+add("marie-depont-rene", 12, "malet", "Marie Depont rené",
+    "Décaïeule (mère de Adrien Dupontroné)",
+    "†<1701",
+    facts=["Fiche propre oc=4 lue §148 (« Adrien DUPONTRONÉ palquier » ; oc=0 = v.1706 × Marie Boistel, oc=1 = v.1722 × Agnès Boitel, oc=2 = « lagravie » vide, oc=3 = °1750 : homonymes écartés) : section Parents. Adrien (<1675) × Marguerite Ambeza ; informant du décès de son père Palquier en 1696 ; « de la mariée, son frère » au mariage de Françoise Boucher en 1701. Source : arbre jacquesmarly (vérifié fiche par fiche §148)."],
+    pdoc=doc("dupontrone","adrien",4))
+add("pere-inconnu-marguerite-ambeza", 12, "malet", "Père inconnu",
+    "Décaïeul (père de Marguerite Ambeza)",
+    "Père de Marguerite Ambeza · Identité inconnue (souche)",
+    facts=["Fiche propre de Marguerite Ambeza lue §148 : aucune section Parents affichée (union avec Adrien Dupontroné, enfants 1693-1701) : souches des deux côtés, cartes « mention » insérées. Source : arbre jacquesmarly (vérifié fiche par fiche §148)."],
+    cls="mention",
+    pdoc=doc("ambeza","marguerite"))
+add("mere-inconnue-marguerite-ambeza", 12, "malet", "Mère inconnue",
+    "Décaïeule (mère de Marguerite Ambeza)",
+    "Mère de Marguerite Ambeza · Dates inconnues (souche)",
+    facts=["Fiche propre de Marguerite Ambeza lue §148 : aucune section Parents affichée (union avec Adrien Dupontroné, enfants 1693-1701) : souches des deux côtés, cartes « mention » insérées. Source : arbre jacquesmarly (vérifié fiche par fiche §148)."],
+    cls="mention",
+    pdoc=doc("ambeza","marguerite"))
+add("pere-inconnu-charle-trencart", 12, "malet", "Père inconnu",
+    "Décaïeul (père de Charle Trencart)",
+    "Père de Charle Trencart · Identité inconnue (souche)",
+    facts=["Fiche propre de Charle Trencart lue §148 : aucune section Parents affichée (union avec Catherine Mortier ; décès 17/04/1705 et inhumation 18/05/1705 à Belloy, Nicolas Mortier « son beau frère » présent) : souches des deux côtés, cartes « mention » insérées. Source : arbre jacquesmarly (vérifié fiche par fiche §148)."],
+    cls="mention",
+    pdoc=doc("trencart","charle"))
+add("mere-inconnue-charle-trencart", 12, "malet", "Mère inconnue",
+    "Décaïeule (mère de Charle Trencart)",
+    "Mère de Charle Trencart · Dates inconnues (souche)",
+    facts=["Fiche propre de Charle Trencart lue §148 : aucune section Parents affichée (union avec Catherine Mortier ; décès 17/04/1705 et inhumation 18/05/1705 à Belloy, Nicolas Mortier « son beau frère » présent) : souches des deux côtés, cartes « mention » insérées. Source : arbre jacquesmarly (vérifié fiche par fiche §148)."],
+    cls="mention",
+    pdoc=doc("trencart","charle"))
+add("anthonin-mortier", 12, "malet", "Anthonin Mortier",
+    "Décaïeul (père de Catherine Mortier)",
+    "<1650",
+    facts=["Fiche propre oc=1 de Catherine Mortier lue §148 (défaut = homonyme <1735 écartée) : section Parents — père nommé, mère « ? ? » reprise en carte « mention ». Catherine (<1670) × Charle Trencart ; mère de Claude Trencart (1699). Source : arbre jacquesmarly (vérifié fiche par fiche §148)."],
+    pdoc=doc("mortier","catherine",1))
+add("mere-inconnue-catherine-mortier", 12, "malet", "Mère inconnue",
+    "Décaïeule (mère de Catherine Mortier)",
+    "Mère de Catherine Mortier · « ? ? » dans la fiche source (souche)",
+    facts=["Fiche propre oc=1 de Catherine Mortier lue §148 (défaut = homonyme <1735 écartée) : section Parents — père nommé, mère « ? ? » reprise en carte « mention ». Catherine (<1670) × Charle Trencart ; mère de Claude Trencart (1699). Source : arbre jacquesmarly (vérifié fiche par fiche §148)."],
+    cls="mention",
+    pdoc=doc("mortier","catherine",1))
+add("francois-du-corroy-1637", 12, "malet", "François Du Corroy",
+    "Décaïeul (père de Pierre Du Corroy)",
+    "?1637 – 07/12/1692 Belloy-sur-Somme",
+    facts=["Fiche propre de Pierre Du Corroy lue §148 : aucune section Parents affichée, mais le bandeau de sa fiche donne ses parents — François Du Corroy (?1637 – 1692) × Louise Dupontroné (<1660), frère Anthoine — couple porté tel quel, provenance « bandeau » signalée. Pierre (<1665) × Marguerite Mortier ; père de Marguerite Du Corroy (1692). Source : arbre jacquesmarly (vérifié fiche par fiche §148)."],
+    pdoc=doc("du+corroy","pierre"))
+add("louise-dupontrone-du-corroy", 12, "malet", "Louise Dupontrone",
+    "Décaïeule (mère de Pierre Du Corroy)",
+    "<1660 · patronyme porté au bandeau de la fiche source",
+    facts=["Fiche propre de Pierre Du Corroy lue §148 : aucune section Parents affichée, mais le bandeau de sa fiche donne ses parents — François Du Corroy (?1637 – 1692) × Louise Dupontroné (<1660), frère Anthoine — couple porté tel quel, provenance « bandeau » signalée. Pierre (<1665) × Marguerite Mortier ; père de Marguerite Du Corroy (1692). Source : arbre jacquesmarly (vérifié fiche par fiche §148)."],
+    pdoc=doc("du+corroy","pierre"))
+add("pere-inconnu-marguerite-mortier-du-corroy", 12, "malet", "Père inconnu",
+    "Décaïeul (père de Marguerite Mortier)",
+    "Père de Marguerite Mortier · Identité inconnue (souche)",
+    facts=["Fiche propre oc=2 de Marguerite Mortier lue §148 (défaut = homonyme <1675 × Jean Baptiste Dupontrone 1705, fille de François Mortier × Marguerite Maniable ; oc=1 = <1625 × Marin Dupontroné 1644 : écartées) : aucune section Parents affichée : souches des deux côtés, cartes « mention » insérées. Marguerite (<1670) × Pierre Du Corroy ; mère de Marguerite Du Corroy (1692). ≠ Catherine Mortier (§146). Source : arbre jacquesmarly (vérifié fiche par fiche §148)."],
+    cls="mention",
+    pdoc=doc("mortier","marguerite",2))
+add("mere-inconnue-marguerite-mortier-du-corroy", 12, "malet", "Mère inconnue",
+    "Décaïeule (mère de Marguerite Mortier)",
+    "Mère de Marguerite Mortier · Dates inconnues (souche)",
+    facts=["Fiche propre oc=2 de Marguerite Mortier lue §148 (défaut = homonyme <1675 × Jean Baptiste Dupontrone 1705, fille de François Mortier × Marguerite Maniable ; oc=1 = <1625 × Marin Dupontroné 1644 : écartées) : aucune section Parents affichée : souches des deux côtés, cartes « mention » insérées. Marguerite (<1670) × Pierre Du Corroy ; mère de Marguerite Du Corroy (1692). ≠ Catherine Mortier (§146). Source : arbre jacquesmarly (vérifié fiche par fiche §148)."],
+    cls="mention",
+    pdoc=doc("mortier","marguerite",2))
+add("louis-boisbergue", 12, "malet", "Louis Boisbergue",
+    "Décaïeul (père de Jacques Boisbergue)",
+    "†<1699",
+    facts=["Fiche propre de Jacques Boisbergue lue §148 : section Parents (Louis Boisbergue †<1699 × Marguerite Thuillier ?1649-1699). ANOMALIE conservée : mère portée née ?1649 pour un fils ca1660, et la fiche le montre témoin à la naissance de sa mère en 1649 (« son fils ») — la source signale elle-même l'incohérence ; parents portés tels quels, acte primaire Belloy souhaitable. Jacques (ca1660) × Marguerite Corbin ; père d'Adrien Boisbergue (1700). Source : arbre jacquesmarly (vérifié fiche par fiche §148)."],
+    pdoc=doc("boisbergue","jacques"))
+add("marguerite-thuillier-boisbergue", 12, "malet", "Marguerite Thuillier",
+    "Décaïeule (mère de Jacques Boisbergue)",
+    "?1649 – 25/11/1699 Belloy-sur-Somme",
+    facts=["Fiche propre de Jacques Boisbergue lue §148 : section Parents (Louis Boisbergue †<1699 × Marguerite Thuillier ?1649-1699). ANOMALIE conservée : mère portée née ?1649 pour un fils ca1660, et la fiche le montre témoin à la naissance de sa mère en 1649 (« son fils ») — la source signale elle-même l'incohérence ; parents portés tels quels, acte primaire Belloy souhaitable. Jacques (ca1660) × Marguerite Corbin ; père d'Adrien Boisbergue (1700). Source : arbre jacquesmarly (vérifié fiche par fiche §148)."],
+    pdoc=doc("boisbergue","jacques"))
+add("pere-inconnu-marguerite-corbin", 12, "malet", "Père inconnu",
+    "Décaïeul (père de Marguerite Corbin)",
+    "Père de Marguerite Corbin · Identité inconnue (souche)",
+    facts=["Fiche propre de Marguerite Corbin lue §148 : aucune section Parents affichée (union avec Jacques Boisbergue, enfants 1694-1700) : souches des deux côtés, cartes « mention » insérées. Source : arbre jacquesmarly (vérifié fiche par fiche §148)."],
+    cls="mention",
+    pdoc=doc("corbin","marguerite"))
+add("mere-inconnue-marguerite-corbin", 12, "malet", "Mère inconnue",
+    "Décaïeule (mère de Marguerite Corbin)",
+    "Mère de Marguerite Corbin · Dates inconnues (souche)",
+    facts=["Fiche propre de Marguerite Corbin lue §148 : aucune section Parents affichée (union avec Jacques Boisbergue, enfants 1694-1700) : souches des deux côtés, cartes « mention » insérées. Source : arbre jacquesmarly (vérifié fiche par fiche §148)."],
+    cls="mention",
+    pdoc=doc("corbin","marguerite"))
+add("pere-inconnu-xxxxx-carat", 12, "malet", "Père inconnu",
+    "Décaïeul (père de Xxxxxx Carat)",
+    "Père de Xxxxxx Carat · Identité inconnue (souche)",
+    facts=["Fiche propre de Xxxxxx Carat lue §148 : aucune section Parents affichée (union « ? ? », enfants Marie et Jean Carat) : souches des deux côtés, cartes « mention » insérées — ascendance au-dessus du placeholder §146 close faute d'élément nouveau. Source : arbre jacquesmarly (vérifié fiche par fiche §148)."],
+    cls="mention",
+    pdoc=doc("carat","xxxxxx"))
+add("mere-inconnue-xxxxx-carat", 12, "malet", "Mère inconnue",
+    "Décaïeule (mère de Xxxxxx Carat)",
+    "Mère de Xxxxxx Carat · Dates inconnues (souche)",
+    facts=["Fiche propre de Xxxxxx Carat lue §148 : aucune section Parents affichée (union « ? ? », enfants Marie et Jean Carat) : souches des deux côtés, cartes « mention » insérées — ascendance au-dessus du placeholder §146 close faute d'élément nouveau. Source : arbre jacquesmarly (vérifié fiche par fiche §148)."],
+    cls="mention",
+    pdoc=doc("carat","xxxxxx"))
+
 # ---------- Groupes (ordre d'affichage dans chaque rangée) ----------
 # (id groupe, génération, [membres]) ; couple = [père, mère]
 GROUPS = [
@@ -5699,6 +5826,17 @@ GROUPS = [
     ("g11-s147-11", 11, ["firmin-bachimont-1643", "jacqueline-petit-bachimont"]),
     ("g11-s147-12", 11, ["francois-morel-1665", "francoise-decamps"]),
     ("g11-s147-13", 11, ["firmin-gosset", "jeanne-lecointe"]),
+    ("g12-s148-1", 12, ["???dup-dupontrone", "mere-inconnue-baltazar-dupontrone"]),
+    ("g12-s148-2", 12, ["pere-inconnu-francoise-belettre", "mere-inconnue-francoise-belettre"]),
+    ("g12-s148-3", 12, ["palquier-dupontrone", "marie-depont-rene"]),
+    ("g12-s148-4", 12, ["pere-inconnu-marguerite-ambeza", "mere-inconnue-marguerite-ambeza"]),
+    ("g12-s148-5", 12, ["pere-inconnu-charle-trencart", "mere-inconnue-charle-trencart"]),
+    ("g12-s148-6", 12, ["anthonin-mortier", "mere-inconnue-catherine-mortier"]),
+    ("g12-s148-7", 12, ["francois-du-corroy-1637", "louise-dupontrone-du-corroy"]),
+    ("g12-s148-8", 12, ["pere-inconnu-marguerite-mortier-du-corroy", "mere-inconnue-marguerite-mortier-du-corroy"]),
+    ("g12-s148-9", 12, ["louis-boisbergue", "marguerite-thuillier-boisbergue"]),
+    ("g12-s148-10", 12, ["pere-inconnu-marguerite-corbin", "mere-inconnue-marguerite-corbin"]),
+    ("g12-s148-11", 12, ["pere-inconnu-xxxxx-carat", "mere-inconnue-xxxxx-carat"]),
 ]
 
 # Parenté : enfant -> [groupe des parents, père, mère]
@@ -6182,6 +6320,17 @@ PAR = {
     "joseph-bachimont-1688": ["g11-s147-11", "firmin-bachimont-1643", "jacqueline-petit-bachimont"],
     "marie-morel": ["g11-s147-12", "francois-morel-1665", "francoise-decamps"],
     "francois-gosset-1679": ["g11-s147-13", "firmin-gosset", "jeanne-lecointe"],
+    "baltazar-dupontrone": ["g12-s148-1", "???dup-dupontrone", "mere-inconnue-baltazar-dupontrone"],
+    "francoise-belettre": ["g12-s148-2", "pere-inconnu-francoise-belettre", "mere-inconnue-francoise-belettre"],
+    "adrien-dupontrone-avant1675": ["g12-s148-3", "palquier-dupontrone", "marie-depont-rene"],
+    "marguerite-ambeza": ["g12-s148-4", "pere-inconnu-marguerite-ambeza", "mere-inconnue-marguerite-ambeza"],
+    "charle-trencart": ["g12-s148-5", "pere-inconnu-charle-trencart", "mere-inconnue-charle-trencart"],
+    "catherine-mortier-trencart": ["g12-s148-6", "anthonin-mortier", "mere-inconnue-catherine-mortier"],
+    "pierre-du-corroy": ["g12-s148-7", "francois-du-corroy-1637", "louise-dupontrone-du-corroy"],
+    "marguerite-mortier-du-corroy": ["g12-s148-8", "pere-inconnu-marguerite-mortier-du-corroy", "mere-inconnue-marguerite-mortier-du-corroy"],
+    "jacques-boisbergue-1660": ["g12-s148-9", "louis-boisbergue", "marguerite-thuillier-boisbergue"],
+    "marguerite-corbin": ["g12-s148-10", "pere-inconnu-marguerite-corbin", "mere-inconnue-marguerite-corbin"],
+    "xxxxx-carat": ["g12-s148-11", "pere-inconnu-xxxxx-carat", "mere-inconnue-xxxxx-carat"],
 }
 
 byid = {p["id"]: p for p in P}
