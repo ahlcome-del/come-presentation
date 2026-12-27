@@ -2999,6 +2999,72 @@ add("mere-inconnue-dufour-1700", 11, "hutin", "Mère inconnue de Marguerite Dufo
     cls="mention",
     pdoc=doc("dufour","marguerite"))
 
+# ---------- §126 : parents des couples génération 10 hutin/petit (§118) ----------
+add("pere-inconnu-desjardin", 11, "hutin", "Père inconnu d'Aléxis Desjardin",
+    "Endécaïeul (père de Aléxis Desjardin)",
+    "Père d'Aléxis Desjardin · Identité inconnue (souche)",
+    facts=["Aléxis Desjardin (aussi écrit Dejardins) épouse Thérèse Morize ; père de Marie Jeanne Desjardin (épouse Louis Miny, née vers 1750 ; mère de Jeanne Thérèse Mini, 1773) — sa fiche propre n'affiche aucun parent : souches des deux côtés, cartes « mention » insérées (aucune section Parents). Source : arbre jacquesmarly (vérifié fiche par fiche §126)."],
+    cls="mention",
+    pdoc=doc("desjardin","alexis"))
+add("mere-inconnue-desjardin", 11, "hutin", "Mère inconnue d'Aléxis Desjardin",
+    "Endécaïeule (mère de Aléxis Desjardin)",
+    "Mère d'Aléxis Desjardin · Dates inconnues (souche)",
+    facts=["Aléxis Desjardin (aussi écrit Dejardins) épouse Thérèse Morize ; père de Marie Jeanne Desjardin (épouse Louis Miny, née vers 1750 ; mère de Jeanne Thérèse Mini, 1773) — sa fiche propre n'affiche aucun parent : souches des deux côtés, cartes « mention » insérées (aucune section Parents). Source : arbre jacquesmarly (vérifié fiche par fiche §126)."],
+    cls="mention",
+    pdoc=doc("desjardin","alexis"))
+add("pere-inconnu-morize", 11, "hutin", "Père inconnu de Thérèse Morize",
+    "Endécaïeul (père de Thérèse Morize)",
+    "Père de Thérèse (Anne Thérèse) Morize · Identité inconnue (souche)",
+    facts=["Thérèse (Anne Thérèse) Morize, aussi écrite Maurice ou Morice sur les fiches, épouse Aléxis Desjardin ; mère de Marie Jeanne Desjardin (épouse Louis Miny, vers 1750) — sa fiche propre n'affiche aucun parent : souches des deux côtés, cartes « mention » insérées (aucune section Parents). Source : arbre jacquesmarly (vérifié fiche par fiche §126)."],
+    cls="mention",
+    pdoc=doc("morize","therese"))
+add("mere-inconnue-morize", 11, "hutin", "Mère inconnue de Thérèse Morize",
+    "Endécaïeule (mère de Thérèse Morize)",
+    "Mère de Thérèse (Anne Thérèse) Morize · Dates inconnues (souche)",
+    facts=["Thérèse (Anne Thérèse) Morize, aussi écrite Maurice ou Morice sur les fiches, épouse Aléxis Desjardin ; mère de Marie Jeanne Desjardin (épouse Louis Miny, vers 1750) — sa fiche propre n'affiche aucun parent : souches des deux côtés, cartes « mention » insérées (aucune section Parents). Source : arbre jacquesmarly (vérifié fiche par fiche §126)."],
+    cls="mention",
+    pdoc=doc("morize","therese"))
+add("didier-garaudel", 11, "petit", "Didier Garaudel",
+    "Endécaïeul (père de Rémi Garaudel)",
+    "Avant 1732 · Époux d'Anne Maillot",
+    facts=["Fiche propre de Rémi Garaudel (vers 1700 Bar-le-Duc) : section Parents lue §126. Rémi Garaudel (vers 1700 Bar-le-Duc) épouse Jeanne Maupas le 29/04/1732 à Bar-le-Duc (Notre-Dame) ; père d'Hiacinte Garaudel (23/01/1733). Source : arbre jacquesmarly (vérifié fiche par fiche §126)."],
+    pdoc=doc("garaudel","remi"))
+add("anne-maillot", 11, "petit", "Anne Maillot",
+    "Endécaïeule (mère de Rémi Garaudel)",
+    "Avant 1732 · Épouse de Didier Garaudel",
+    facts=["Rémi Garaudel (vers 1700 Bar-le-Duc) épouse Jeanne Maupas le 29/04/1732 à Bar-le-Duc (Notre-Dame) ; père d'Hiacinte Garaudel (23/01/1733). Source : arbre jacquesmarly (vérifié fiche par fiche §126)."],
+    pdoc=doc("garaudel","remi"))
+add("hyacinthe-maupas", 11, "petit", "Hyacinthe Maupas",
+    "Endécaïeul (père de Jeanne Maupas)",
+    "Époux de Marie Jacquot · Dates inconnues (souche)",
+    facts=["Fiche propre de Jeanne Maupas (vers 1700) : section Parents lue §126. Jeanne Maupas (vers 1700) épouse Rémi Garaudel le 29/04/1732 à Bar-le-Duc ; mère d'Hiacinte Garaudel (1733). Source : arbre jacquesmarly (vérifié fiche par fiche §126)."],
+    pdoc=doc("maupas","jeanne"))
+add("marie-jacquot", 11, "petit", "Marie Jacquot",
+    "Endécaïeule (mère de Jeanne Maupas)",
+    "Avant 1732 · Épouse d'Hyacinthe Maupas",
+    facts=["Homonymie signalée : Marie Jacquot de Bar-le-Duc ≠ les Jacquot AHL du Bas-Rhin (cross AHL du patronyme = 7 occurrences, aucune de Bar-le-Duc, aucun ancêtre commun prouvé — aucun lien posé). Jeanne Maupas (vers 1700) épouse Rémi Garaudel le 29/04/1732 à Bar-le-Duc ; mère d'Hiacinte Garaudel (1733). Source : arbre jacquesmarly (vérifié fiche par fiche §126)."],
+    pdoc=doc("maupas","jeanne"))
+add("jean-maginot-1665", 11, "petit", "Jean Maginot",
+    "Endécaïeul (père de Jean Maginot (1693))",
+    "20/05/1665 – 01/02/1714 Bar-le-Duc · Époux de Jeanne Legendre",
+    facts=["Fiche propre de Jean Maginot (06/11/1693 Bar-le-Duc Notre-Dame – 22/01/1757), occurrence 1 (celle de l'arbre, épouse Marguerite Pichancourt en 1723) : section Parents lue §126 — le défaut sans occurrence (≠1825 × Marguerite Collin, père d'une Catherine v.1850) est un homonyme postérieur écarté. Père et fils homonymes distingués par leurs dates. Jean Maginot (1693 – 1757) épouse Marguerite Pichancourt le 26/01/1723 à Bar-le-Duc puis Lucie Anthoine le 12/02/1737 à Seigneulles ; père de Catherine Maginot (27/09/1732) de la première union — le second mariage n'est pas intégré : il est mentionné en texte, sans doublon. Source : arbre jacquesmarly (vérifié fiche par fiche §126)."],
+    pdoc=doc("maginot","jean",1))
+add("jeanne-legendre", 11, "petit", "Jeanne Legendre",
+    "Endécaïeule (mère de Jean Maginot (1693))",
+    "vers 1659 – 04/07/1737 Bar-le-Duc · Épouse de Jean Maginot",
+    facts=["Jean Maginot (1693 – 1757) épouse Marguerite Pichancourt le 26/01/1723 à Bar-le-Duc puis Lucie Anthoine le 12/02/1737 à Seigneulles ; père de Catherine Maginot (27/09/1732) de la première union — le second mariage n'est pas intégré : il est mentionné en texte, sans doublon. Source : arbre jacquesmarly (vérifié fiche par fiche §126)."],
+    pdoc=doc("maginot","jean",1))
+add("jean-pichancourt-1660", 11, "petit", "Jean Pichancourt",
+    "Endécaïeul (père de Marguerite Pichancourt)",
+    "10/01/1660 Bar-le-Duc Notre-Dame – 23/02/1706 Bar-le-Duc · Époux d'Anne Briel",
+    facts=["Fiche propre de Marguerite Pichancourt (10/10/1700 – 30/07/1762 Bar-le-Duc) : section Parents lue §126. Marguerite Pichancourt (1700 – 1762) épouse Jean Maginot le 26/01/1723 à Bar-le-Duc ; mère de Catherine Maginot (1732). Source : arbre jacquesmarly (vérifié fiche par fiche §126)."],
+    pdoc=doc("pichancourt","marguerite"))
+add("anne-briel", 11, "petit", "Anne Briel",
+    "Endécaïeule (mère de Marguerite Pichancourt)",
+    "21/03/1671 – 27/10/1742 Bar-le-Duc · Épouse de Jean Pichancourt",
+    facts=["Marguerite Pichancourt (1700 – 1762) épouse Jean Maginot le 26/01/1723 à Bar-le-Duc ; mère de Catherine Maginot (1732). Source : arbre jacquesmarly (vérifié fiche par fiche §126)."],
+    pdoc=doc("pichancourt","marguerite"))
+
 # ---------- Groupes (ordre d'affichage dans chaque rangée) ----------
 # (id groupe, génération, [membres]) ; couple = [père, mère]
 GROUPS = [
@@ -3285,6 +3351,12 @@ GROUPS = [
     ("g11-s125-2", 11, ["germain-roussel", "marie-collignon-1719"]),
     ("g11-s125-3", 11, ["pere-inconnu-grosdidier-1697", "mere-inconnue-grosdidier-1697"]),
     ("g11-s125-4", 11, ["pere-inconnu-dufour-1700", "mere-inconnue-dufour-1700"]),
+    ("g11-s126-1", 11, ["pere-inconnu-desjardin", "mere-inconnue-desjardin"]),
+    ("g11-s126-2", 11, ["pere-inconnu-morize", "mere-inconnue-morize"]),
+    ("g11-s126-3", 11, ["didier-garaudel", "anne-maillot"]),
+    ("g11-s126-4", 11, ["hyacinthe-maupas", "marie-jacquot"]),
+    ("g11-s126-5", 11, ["jean-maginot-1665", "jeanne-legendre"]),
+    ("g11-s126-6", 11, ["jean-pichancourt-1660", "anne-briel"]),
 ]
 
 # Parenté : enfant -> [groupe des parents, père, mère]
@@ -3571,6 +3643,12 @@ PAR = {
     "marie-roussel-1719": ["g11-s125-2", "germain-roussel", "marie-collignon-1719"],
     "joseph-grosdidier-1697": ["g11-s125-3", "pere-inconnu-grosdidier-1697", "mere-inconnue-grosdidier-1697"],
     "marguerite-dufour-1700": ["g11-s125-4", "pere-inconnu-dufour-1700", "mere-inconnue-dufour-1700"],
+    "alexis-desjardin": ["g11-s126-1", "pere-inconnu-desjardin", "mere-inconnue-desjardin"],
+    "therese-morize": ["g11-s126-2", "pere-inconnu-morize", "mere-inconnue-morize"],
+    "remi-garaudel": ["g11-s126-3", "didier-garaudel", "anne-maillot"],
+    "jeanne-maupas": ["g11-s126-4", "hyacinthe-maupas", "marie-jacquot"],
+    "jean-maginot-1693": ["g11-s126-5", "jean-maginot-1665", "jeanne-legendre"],
+    "marguerite-pichancourt": ["g11-s126-6", "jean-pichancourt-1660", "anne-briel"],
 }
 
 byid = {p["id"]: p for p in P}
