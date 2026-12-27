@@ -1419,6 +1419,68 @@ add("genevieve-rousseau", 8, "malet", "Geneviève Rousseau",
     facts=["Jean François Malet (v.1737 Lachaussée-de-Picquigny, cabaretier puis laboureur – 17/08/1793 La Chaussée-Tirancourt), épouse Marie Anne Louise Vieille ; père notamment de Jean-Claude Malet (1787) et Charles François Malet (v.1775), les deux lignées Malet de cet arbre. La Vieille de Molliens-Vidame (Somme) n'a aucun rapport avec Lydie Vieille de l'arbre AHL (§106). Source : arbre jacquesmarly (fiche de l'enfant, section Parents, vérifiée §106)."],
     pdoc=doc("malet","jean+francois"))
 
+# ---------- §107 : derniers conjoints des générations 6-7 (Blandin/Arnould vérifiés par fiche) ----------
+add("charles-messner", 8, "schaeffer", "Charles Messner",
+    "Hexaïeul maternel (paternel de Élisabeth)",
+    "† avant 1823 · Époux de Catherine Mertz · Dates inconnues (souche)",
+    facts=["Décédé avant le mariage de sa fille en 1823 (Romanswiller). Élisabeth Messner (29/01/1804 Romanswiller), épouse Mathias Leibrock le 14/08/1823 à Romanswiller (registres AD Bas-Rhin, site Gérard Savin) ; mère d'Élisabeth Leibrock (1837). Source : arbre jacquesmarly (fiche de l'enfant, section Parents, vérifiée §107)."],
+    pdoc=doc("messner","elisabeth"))
+add("catherine-mertz", 8, "schaeffer", "Catherine Mertz",
+    "Hexaïeule maternelle (maternelle de Élisabeth)",
+    "† avant 1823 · Épouse de Charles Messner · Dates inconnues (souche)",
+    facts=["Les quatre mentions « Mertz » de l'arbre AHL désignent Robert Mertz, propriétaire de l'arbre Geneanet « romer » cité en source — aucun rapport avec cette Catherine Mertz de Romanswiller (§107). Élisabeth Messner (29/01/1804 Romanswiller), épouse Mathias Leibrock le 14/08/1823 à Romanswiller (registres AD Bas-Rhin, site Gérard Savin) ; mère d'Élisabeth Leibrock (1837). Source : arbre jacquesmarly (fiche de l'enfant, section Parents, vérifiée §107)."],
+    pdoc=doc("messner","elisabeth"))
+add("jean-georges-schaefer-aine", 8, "schaeffer", "Jean Georges Schaefer",
+    "Hexaïeul paternel (paternel de Jean Georges)",
+    "Époux de Barbe Graf · Dates inconnues (souche)",
+    facts=["Homonyme de son fils (1802-1841) : deux Jean Georges Schaefer se succèdent. Schaefer (sans second « f ») de Wasselonne/Cosswiller ≠ Schaeffer de l'arbre AHL : aucune jonction (§107). Jean Georges Schaefer (17/06/1802 Wasselonne, garçon laboureur puis journalier – 01/11/1841 Cosswiller), épouse Anne Marie Hackmeyer le 27/12/1832 à Cosswiller (registres AD Bas-Rhin). Source : arbre jacquesmarly (fiche de l'enfant, section Parents, vérifiée §107)."],
+    pdoc=doc("schaefer","jean+georges"))
+add("barbe-graf-1775", 8, "schaeffer", "Barbe Graf",
+    "Hexaïeule paternelle (maternelle de Jean Georges)",
+    "vers 1775 Neuvillers-sur-Fave (Vosges) · Épouse de Jean Georges Schaefer",
+    facts=["La fiche affiche « X Graf × ? ? » comme ses parents : inutilisables, non intégrés. Un George Graf (v.1796) est informant au décès de son fils en 1841 (probable frère, non confirmé). Jean Georges Schaefer (17/06/1802 Wasselonne, garçon laboureur puis journalier – 01/11/1841 Cosswiller), épouse Anne Marie Hackmeyer le 27/12/1832 à Cosswiller (registres AD Bas-Rhin). Source : arbre jacquesmarly (fiche de l'enfant, section Parents, vérifiée §107)."],
+    pdoc=doc("schaefer","jean+georges"))
+add("mathieu-prunevielle", 8, "jeandrot", "Mathieu Prunevielle",
+    "Hexaïeul maternel (paternel de Marie)",
+    "vers 1777 · Époux de Jeanne Verdier",
+    facts=["Déclarant « son père » à la naissance de sa fille Marie en 1809 (Bosjean, Saint-Sulpice). Marie Prunevielle (21/06/1809 Bosjean – 03/11/1891 Faix), épouse Pierre Gendreau le 20/11/1839 à Bourg-Lastic ; mère de François Gendraud (1846). Source : arbre jacquesmarly (fiche de l'enfant, section Parents, vérifiée §107)."],
+    pdoc=doc("prunevielle","marie"))
+add("jeanne-verdier", 8, "jeandrot", "Jeanne Verdier",
+    "Hexaïeule maternelle (maternelle de Marie)",
+    "vers 1781 – 23/02/1815 Bourg-Lastic · Épouse de Mathieu Prunevielle",
+    facts=["Marie Prunevielle (21/06/1809 Bosjean – 03/11/1891 Faix), épouse Pierre Gendreau le 20/11/1839 à Bourg-Lastic ; mère de François Gendraud (1846). Source : arbre jacquesmarly (fiche de l'enfant, section Parents, vérifiée §107)."],
+    pdoc=doc("prunevielle","marie"))
+add("francois-blandin", 7, "etienne", "François Blandin",
+    "Pentisaïeul paternel (paternel de Jean François)",
+    "Époux de Marie Madeleine Drouet · Dates inconnues (souche)",
+    facts=["La fiche de son fils Jean François (mariage du 03/08/1836 à Malancourt) confirme le couple Blandin × Arnould de Thérèse (§107) ; l'acte de naissance de Thérèse à Malancourt (1839) reste à lire pour verrouiller la filiation complète. Jean François Blandin, épouse Anne Marie Louise Arnould le 03/08/1836 à Malancourt ; père de Thérèse Léontine Antoinette Blandin (28/10/1839). Source : arbre jacquesmarly (fiche de l'enfant, section Parents, vérifiée §107)."],
+    pdoc=doc("blandin","jean+francois"))
+add("marie-madeleine-drouet", 7, "etienne", "Marie Madeleine Drouet",
+    "Pentisaïeule paternelle (maternelle de Jean François)",
+    "Épouse de François Blandin · Dates inconnues (souche)",
+    facts=["Jean François Blandin, épouse Anne Marie Louise Arnould le 03/08/1836 à Malancourt ; père de Thérèse Léontine Antoinette Blandin (28/10/1839). Source : arbre jacquesmarly (fiche de l'enfant, section Parents, vérifiée §107)."],
+    pdoc=doc("blandin","jean+francois"))
+add("jean-arnould-malancourt", 7, "etienne", "Jean Arnould",
+    "Pentisaïeul maternel (paternel de Anne Marie Louise)",
+    "Époux de Marie Anne Didier · Dates inconnues (souche)",
+    facts=["À ne pas confondre avec Nicolas Arnould (v.1760 Paris – 1822 Malancourt, §105) : Jean (père d'Anne Marie Louise) et Nicolas (père de Marie Louise Arnould, épouse Désoudin) sont deux Arnould de Malancourt de la même génération — parenté entre eux non établie, aucune fusion. Le bandeau de la fiche d'Anne Marie Louise montre Pierre Arnould × Marguerite Saintjevin et une Marie Jeanne Jouron (†<1809) dans les générations supérieures : indices non vérifiés, non intégrés (§107). Anne Marie Louise Arnould, épouse Jean François Blandin le 03/08/1836 à Malancourt ; mère de Thérèse Léontine Antoinette Blandin (1839). Source : arbre jacquesmarly (fiche de l'enfant, section Parents, vérifiée §107)."],
+    pdoc=doc("arnould","anne+marie+louise"))
+add("marie-anne-didier", 7, "etienne", "Marie Anne Didier",
+    "Pentisaïeule maternelle (maternelle de Anne Marie Louise)",
+    "Épouse de Jean Arnould · Dates inconnues (souche)",
+    facts=["Le bandeau la donne fille d'Henry Didier (†<1809) : non vérifié fiche par fiche, donc non intégré (§107). Anne Marie Louise Arnould, épouse Jean François Blandin le 03/08/1836 à Malancourt ; mère de Thérèse Léontine Antoinette Blandin (1839). Source : arbre jacquesmarly (fiche de l'enfant, section Parents, vérifiée §107)."],
+    pdoc=doc("arnould","anne+marie+louise"))
+add("jean-vieille", 8, "malet", "Jean Vieille",
+    "Hexaïeul maternel (paternel de Marie Anne Louise)",
+    "Époux de X Lefèvre · Dates inconnues (souche)",
+    facts=["La Vieille de Molliens-Vidame (Somme) n'a aucun rapport avec Lydie Vieille de l'arbre AHL (§§106-107). Marie Anne Louise Vieille (baptisée le 27/03/1754 à Molliens-Vidame, fileuse – 18/11/1832 Lachaussée), épouse Jean François Malet ; mère de Charles François et Jean-Claude Malet. Identité reconstruite par la souche à partir du seul baptême trouvé à l'époque, avec des âges divergents selon les actes (52 ans au mariage d'un fils, 79 ans au décès) : prudence maintenue. Source : arbre jacquesmarly (fiche de l'enfant, section Parents, vérifiée §107)."],
+    pdoc=doc("vieille","marie+anne+louise"))
+add("mere-inconnue-vieille", 8, "malet", "Mère inconnue de Marie Anne Louise Vieille",
+    "Hexaïeule maternelle (maternelle de Marie Anne Louise)",
+    "Née Lefèvre (prénom inconnu dans la souche) · Épouse de Jean Vieille",
+    facts=["La fiche affiche « X Lefèvre » comme mère : patronyme connu, prénom non donné — carte d'attente, à remplacer si un acte la nomme. Marie Anne Louise Vieille (baptisée le 27/03/1754 à Molliens-Vidame, fileuse – 18/11/1832 Lachaussée), épouse Jean François Malet ; mère de Charles François et Jean-Claude Malet. Identité reconstruite par la souche à partir du seul baptême trouvé à l'époque, avec des âges divergents selon les actes (52 ans au mariage d'un fils, 79 ans au décès) : prudence maintenue. Source : arbre jacquesmarly (fiche de l'enfant, section Parents, vérifiée §107)."],
+    pdoc=doc("vieille","marie+anne+louise"))
+
 # ---------- Groupes (ordre d'affichage dans chaque rangée) ----------
 # (id groupe, génération, [membres]) ; couple = [père, mère]
 GROUPS = [
@@ -1552,6 +1614,12 @@ GROUPS = [
     ("g8-s106-18", 8, ["francois-bourbon-1790", "marie-liron"]),
     ("g8-s106-19", 8, ["pierre-chambaraud-1787", "marie-baron"]),
     ("g8-s106-20", 8, ["claude-mallet-1699", "genevieve-rousseau"]),
+    ("g8-s107-1", 8, ["charles-messner", "catherine-mertz"]),
+    ("g8-s107-2", 8, ["jean-georges-schaefer-aine", "barbe-graf-1775"]),
+    ("g8-s107-3", 8, ["mathieu-prunevielle", "jeanne-verdier"]),
+    ("g7-s107-4", 7, ["francois-blandin", "marie-madeleine-drouet"]),
+    ("g7-s107-5", 7, ["jean-arnould-malancourt", "marie-anne-didier"]),
+    ("g8-s107-6", 8, ["jean-vieille", "mere-inconnue-vieille"]),
 ]
 
 # Parenté : enfant -> [groupe des parents, père, mère]
@@ -1685,6 +1753,12 @@ PAR = {
     "marie-bourbon": ["g8-s106-18", "francois-bourbon-1790", "marie-liron"],
     "jean-chambaraud": ["g8-s106-19", "pierre-chambaraud-1787", "marie-baron"],
     "jean-francois-malet": ["g8-s106-20", "claude-mallet-1699", "genevieve-rousseau"],
+    "elisabeth-messner": ["g8-s107-1", "charles-messner", "catherine-mertz"],
+    "jean-georges-schaefer-pere": ["g8-s107-2", "jean-georges-schaefer-aine", "barbe-graf-1775"],
+    "marie-prunevielle": ["g8-s107-3", "mathieu-prunevielle", "jeanne-verdier"],
+    "jean-francois-blandin": ["g7-s107-4", "francois-blandin", "marie-madeleine-drouet"],
+    "anne-marie-louise-arnould": ["g7-s107-5", "jean-arnould-malancourt", "marie-anne-didier"],
+    "marie-anne-vieille": ["g8-s107-6", "jean-vieille", "mere-inconnue-vieille"],
 }
 
 byid = {p["id"]: p for p in P}

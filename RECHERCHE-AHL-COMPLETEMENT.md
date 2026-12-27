@@ -3385,3 +3385,37 @@ Croisement Python des nouveaux patronxymes avec l'AHL v110 : **Bacaud, Tabard, L
 - Audits Chromium headless (file://, CDP) : **260 personnes, 130 groupes, 258 traits SVG, 0 chevauchement, 0 erreur console, 0 exception** ; modale testée sur Pierre Martel (conjointe Françoise Claude et enfant Anne Martel affichés) ; recherche « Martel » = 6 résultats, « Aubusson » = 18 résultats.
 
 **Restes ouverts après §106** : conjoints des générations 5-7 restants (Jean-Claude Bossus, Marie Louise Boullenger, Mathias Leibrock, Élisabeth Messner, Jean Georges Schaefer, Barbe Graf, Pierre Gendreau, Marie Prunevielle, Marie Anne Louise Vieille — parents de l'épouse Malet —, Jean François Blandin et Anne Marie Louise Arnould (gén.6, parents de Thérèse Blandin déjà intégrés par index Ancestry, fiche père à retenter), Françoise Meyer (gén.10), Honoré Demougin, Sylvie Dupont) ; parents de Martial Rouffanche (1812) par autre occurrence ; bonnes occurrences des fiches Catherine Remy et Jean Petit (v.1672) ; Augustin Gablion par la variante « Gabilion » ; identité de la Françoise Étienne de Bar-le-Duc (bonne occurrence) ; bandeaux du §106 non vérifiés fiche par fiche (Jean Deconte, Claude Bardin × Marie Raulin, lignée Paul Martel, Jean Adam Baumann, Debuisson, Jonvot, Perottin, Renouard × Wacquant, Deforge × Nicolas, Poulain × Pingard, Mansiaux × Désoudin/Arnould, Bourbon × Bretone, Liron × Charrière) ; et toujours : parents de Michel Fievet (actes Valenciennes 1956 / Lille n°156), père de Jean Rouffanche, père de Marie Jeanne Collin, père de François Antoine Schaeffer AHL (1767), acte Malancourt 1839 (Blandin). Aucun ajout à l'arbre AHL sans jonction prouvée par actes, personne par personne.
+
+## §107 — Arbre séparé Fievet/Lesser : derniers conjoints des générations 6-7 ; Blandin confirmé par fiche (260 → 272 personnes, 6 couples) (27/12/2026)
+
+**6 couples ajoutés (12 cartes)** : 260 → **272 personnes**, 130 → **136 groupes**, 129 → **135 liens PAR**, toujours 12 générations. L'arbre AHL n'est pas modifié (673 personnes, diff nul) — voir le croisement au §3.
+
+### 1) Couples intégrés (§107)
+
+- **Élisabeth Messner ← Charles Messner († avant 1823) × Catherine Mertz († avant 1823)** — Romanswiller, registres AD Bas-Rhin (site Gérard Savin).
+- **Jean Georges Schaefer (1802-1841) ← Jean Georges Schaefer (père, homonyme) × Barbe Graf (v.1775 Neuvillers-sur-Fave)** — Wasselonne/Cosswiller, registres AD Bas-Rhin.
+- **Marie Prunevielle ← Mathieu Prunevielle (v.1777) × Jeanne Verdier (v.1781 – 1815 Bourg-Lastic)** — Puy-de-Dôme.
+- **Jean François Blandin ← François Blandin × Marie Madeleine Drouet** — la fiche du fils (mariage le 03/08/1836 à Malancourt, enfants Victor v.1837 et Thérèse 1839) **confirme par fiche le couple Blandin × Arnould** intégré au §103 sur index Ancestry ; reste l'acte de naissance de Thérèse (Malancourt, 1839) à lire pour verrouiller.
+- **Anne Marie Louise Arnould (épouse Blandin) ← Jean Arnould × Marie Anne Didier** (sans dates) — à ne pas confondre avec Marie Louise Arnould (1804, épouse Désoudin, fille de Nicolas Arnould × Hélène Viard, §105) : deux Arnould de Malancourt de la même génération, parenté entre Jean et Nicolas non établie.
+- **Marie Anne Louise Vieille ← Jean Vieille × « X Lefèvre »** — père nommé, mère en carte d'attente « Mère inconnue » (patronyme Lefèvre connu, prénom non donné par la souche) ; identité de Marie Anne Louise reconstruite par la souche (baptême de Molliens-Vidame 1754, « seul naissance trouvée à cette époque »), âges divergents selon les actes.
+
+### 2) Sondes négatives et anomalies (§107)
+
+- **Mathias Leibrock** : la fiche affiche comme parents Jean Jacques Leibrock (°1820) × Madeleine Lovenguth (°1819) — **chronologiquement impossibles** pour un homme né en 1790 : anomalie de source, **non intégrés**. Parents réels inconnus (acte de naissance de Romanswiller, 1790, à lire hors sandbox — AD67 bloqué).
+- **Marie-Louise Boullenger** (v.1746 – 1789 La Chaussée-Tirancourt, épouse de Jean-Claude Servais Bossus) : **aucune section Parents** — négatif souche (frère Martin Boullenger v.1739, informant au décès).
+- **Françoise Meyer** (épouse de Léonard Leser, † avant 1778, fiche minimale Heredis monk) : **aucune section Parents** — négatif souche.
+- **Barbe Graf** : parents affichés « X Graf × ? ? » — inutilisables, non intégrés.
+- **Jean-Claude Servais Bossus** (v.1734 Houffalize – 1784 Lachaussée) : fiche **Failed ×2** (`n=bossus` et `n=bochus`) — échec technique, parents inconnus.
+- **Pierre Gendreau (°1813)** : occurrences servies = Pierre Gendraud °1783 (× Marie Verny) et °1785 (fils d'Antoine Gendraud × Magdeleine Ondet) — homonymes écartés, notre Pierre reste introuvé (oc ≥ 2 à tenter).
+- **Honoré Demougin** et **Sylvie Dupont** : fiches **Failed ×2** chacun (variantes Demangin/Dupontrone incluses) — échecs techniques, parents inconnus.
+
+### 3) Croisement FL × AHL (§107) — 0 jonction
+
+Croisement Python avec l'AHL v110 : **Messner, Prunevielle, Verdier, Drouet, Didier, Lefèvre, Lovenguth, Hackmeyer, Boullenger, Bossus/Bochus, Gendraud, Demougin/Demangin, Dupont = 0 occurrence**. Les 4 mentions « Mertz » de l'AHL désignent **Robert Mertz**, propriétaire de l'arbre Geneanet « romer » cité en source sur les fiches Eulert/Dintinger — un nom de chercheur, pas un lien de parenté avec Catherine Mertz de Romanswiller. Schaefer (Cosswiller) ≠ Schaeffer AHL, Vieille (Molliens-Vidame) ≠ Lydie Vieille AHL : pièges confirmés sur fiches. **Conclusion §107 : 0 jonction FL → AHL.**
+
+### 4) Vérification
+
+- Générateur : assertions vertes (générations, un groupe = un enfant, connexité complète depuis les deux racines) ; insertion atomique en une passe + `py_compile`.
+- Audits Chromium headless (file://, CDP) : **272 personnes, 136 groupes, 270 traits SVG, 0 chevauchement, 0 erreur console, 0 exception** ; modale testée sur Jean Arnould (conjointe Marie Anne Didier et enfant Anne Marie Louise affichés, navigation modale OK) ; recherche « Romanswiller » = 5 résultats, « Malancourt » = 37 résultats.
+
+**Restes ouverts après §107** : parents de Jean-Claude Servais Bossus (fiche à retenter) ; Pierre Gendreau (1813) par occurrence ≥ 2 ; Honoré Demougin et Sylvie Dupont (fiches inaccessibles, variantes à retenter) ; parents réels de Mathias Leibrock (acte Romanswiller 1790) ; Augustin Gablion par la variante « Gabilion » ; bonnes occurrences des fiches Catherine Remy, Jean Petit (v.1672) et Françoise Étienne de Bar-le-Duc ; bandeaux des §§106-107 non vérifiés fiche par fiche (Deconte, Bardin × Raulin, lignée Paul Martel, Jean Adam Baumann, Debuisson, Jonvot, Perottin, Renouard × Wacquant, Deforge × Nicolas, Poulain × Pingard, Mansiaux × Désoudin/Arnould, Bourbon × Bretone, Liron × Charrière, Didier, Saintjevin/Jouron des Arnould) ; acte Malancourt 1839 (Thérèse Blandin) ; et toujours : parents de Michel Fievet (actes Valenciennes 1956 / Lille n°156), père de Jean Rouffanche, père de Marie Jeanne Collin, père de François Antoine Schaeffer AHL (1767). Aucun ajout à l'arbre AHL sans jonction prouvée par actes, personne par personne.
