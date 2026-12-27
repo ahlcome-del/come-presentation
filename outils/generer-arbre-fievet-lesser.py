@@ -4077,6 +4077,88 @@ add("marguerite-arnould-1678", 12, "guery", "Marguerite Arnould de Combles",
     facts=["Jeanne Demange (1708 – 1742 Combles) épouse Sébastien Thirion le 26/05/1733 ; mère de Marie Anne Thirion (1734). Source : arbre jacquesmarly (vérifié fiche par fiche §138)."],
     pdoc=doc("demange","jeanne"))
 
+# ---------- §139 : amonts §127 (II) — Michaux/Barnabé, Arnould/Porson, Derosne/Cousin, Jussy/Huvat, génération 12 ----------
+add("pierre-michaux-1645", 12, "guery", "Pierre Michaux",
+    "Décaïeul (père de Jean Michaux)",
+    "08/04/1645 Laimont (Meuse) · Époux de Nicole Maillard",
+    facts=["Fiche propre de Jean Michaux (03/03/1667 Laimont – 14/12/1722 Laimont, occurrence 1 ; × Marie Barnabé 21/11/1684) : section Parents lue §139. Le bandeau de la fiche nomme aussi un grand-père paternel Nicolas Michaux (1620) et un grand-père maternel François Maillard (1610-1672) — génération 13, non insérés. Jean Michaux (1667 – 1722 Laimont) épouse Marie Barnabé le 21/11/1684 ; père de Joseph Michaux (v.1699). Source : arbre jacquesmarly (vérifié fiche par fiche §139)."],
+    pdoc=doc("michaux","jean",1))
+add("nicole-maillard", 12, "guery", "Nicole Maillard",
+    "Décaïeule (mère de Jean Michaux)",
+    "vers 1649 · Épouse de Pierre Michaux",
+    facts=["Jean Michaux (1667 – 1722 Laimont) épouse Marie Barnabé le 21/11/1684 ; père de Joseph Michaux (v.1699). Source : arbre jacquesmarly (vérifié fiche par fiche §139)."],
+    pdoc=doc("michaux","jean",1))
+add("nicolas-barnabe-1637", 12, "guery", "Nicolas Barnabé",
+    "Décaïeul (père de Marie Barnabé)",
+    "16/11/1637 Laimont – 26/01/1682 Laimont · Époux de Claudine Barnabé",
+    facts=["Fiche propre de Marie Barnabé (30/04/1664 Laimont – 21/01/1748 Combles, × Jean Michaux 1684) : section Parents lue §139. Les deux parents portent le même patronyme Barnabé : cousinage éventuel non établi sans acte, aucun lien posé au-delà de la filiation nominale. Le bandeau nomme un grand-père paternel Girard Barnabé (v.1604) — génération 13, non inséré. Marie Barnabé (1664 – 1748 Combles) épouse Jean Michaux le 21/11/1684 ; mère de Joseph Michaux (v.1699). Source : arbre jacquesmarly (vérifié fiche par fiche §139)."],
+    pdoc=doc("barnabe","marie"))
+add("claudine-barnabe", 12, "guery", "Claudine Barnabé",
+    "Décaïeule (mère de Marie Barnabé)",
+    "vers 1646 – 05/04/1681 Laimont · Épouse de Nicolas Barnabé",
+    facts=["Marie Barnabé (1664 – 1748 Combles) épouse Jean Michaux le 21/11/1684 ; mère de Joseph Michaux (v.1699). Source : arbre jacquesmarly (vérifié fiche par fiche §139)."],
+    pdoc=doc("barnabe","marie"))
+add("claude-arnould-1623", 12, "guery", "Claude Arnould de Combles",
+    "Décaïeul (père de Nicolas Arnould 1654)",
+    "vers 1623 Combles – 06/05/1662 Combles · Époux de Lucie Derosne",
+    facts=["Fiche propre de Nicolas Arnould (13/10/1654 Combles – 24/01/1723 Combles, occurrence 4 isolée après écart des homonymes 1684/1713/1760/1834 ; × Anne Porson 14/05/1675) : section Parents lue §139. L'acte de 1681 qualifie Jean Arnould (1658, déjà inséré §138 comme père d'Anne Arnould) de « son frère » : fratrie documentée, aucun second lien posé. Le témoin Claude Arnould « frère au Nicolas » de l'acte de 1675 est un homonyme frère du père (décédé en 1662) : prudence notée. Nicolas Arnould (1654 – 1723 Combles) épouse Anne Porson le 14/05/1675 ; père de Marie Anne Arnould (v.1700). Source : arbre jacquesmarly (vérifié fiche par fiche §139)."],
+    pdoc=doc("arnould","nicolas",4))
+add("lucie-derosne", 12, "guery", "Lucie Derosne",
+    "Décaïeule (mère de Nicolas Arnould 1654)",
+    "1611 – 19/05/1708 Bar-le-Duc · Épouse de Claude Arnould",
+    facts=["Réseau Derosne de Combles (§139 : Claude Derosne 1665, Margueritte Derosne) : parenté précise avec Lucie Derosne non établie, aucun lien posé. Nicolas Arnould (1654 – 1723 Combles) épouse Anne Porson le 14/05/1675 ; père de Marie Anne Arnould (v.1700). Source : arbre jacquesmarly (vérifié fiche par fiche §139)."],
+    pdoc=doc("arnould","nicolas",4))
+add("claude-porson-1631", 12, "guery", "Claude Porson",
+    "Décaïeul (père de Anne Porson)",
+    "vers 1631 Combles – 07/09/1696 Combles · Époux de Françoise Robinot",
+    facts=["Fiche propre d'Anne Porson (vers 1650 Combles – 05/02/1730 Combles, × Nicolas Arnould 1675) : section Parents lue §139. Anne Porson (v.1650 – 1730 Combles) épouse Nicolas Arnould le 14/05/1675 ; mère de Marie Anne Arnould (v.1700). Source : arbre jacquesmarly (vérifié fiche par fiche §139)."],
+    pdoc=doc("porson","anne"))
+add("francoise-robinot", 12, "guery", "Françoise Robinot",
+    "Décaïeule (mère de Anne Porson)",
+    "04/11/1632 Bar-le-Duc – 03/10/1685 Combles · Épouse de Claude Porson",
+    facts=["Anne Porson (v.1650 – 1730 Combles) épouse Nicolas Arnould le 14/05/1675 ; mère de Marie Anne Arnould (v.1700). Source : arbre jacquesmarly (vérifié fiche par fiche §139)."],
+    pdoc=doc("porson","anne"))
+add("claude-derosne-pere", 12, "guery", "Claude Derosne père",
+    "Décaïeul (père de Claude Derosne 1665)",
+    "avant 1627 – 10/08/1679 Combles · Époux de Catherine Milot",
+    facts=["Fiche propre de Claude Derosne (08/09/1665 Combles – 19/01/1703 Combles, × Barbe Cousin 20/02/1691) : section Parents lue §139. Homonymes père (avant 1627) et fils (1665) distingués des autres Claude Derosne/Derone de Combles. Claude Derosne (1665 – 1703 Combles) épouse Barbe Cousin le 20/02/1691 ; père de François Derosne (1702). Source : arbre jacquesmarly (vérifié fiche par fiche §139)."],
+    pdoc=doc("derosne","claude"))
+add("catherine-milot", 12, "guery", "Catherine Milot",
+    "Décaïeule (mère de Claude Derosne 1665)",
+    "avant 1632 – 29/03/1692 Combles · Épouse de Claude Derosne père",
+    facts=["Claude Derosne (1665 – 1703 Combles) épouse Barbe Cousin le 20/02/1691 ; père de François Derosne (1702). Source : arbre jacquesmarly (vérifié fiche par fiche §139)."],
+    pdoc=doc("derosne","claude"))
+add("antoine-cousin-1653", 12, "guery", "Antoine Cousin",
+    "Décaïeul (père de Barbe Cousin)",
+    "avant 1653 – 26/04/1688 Combles · Époux de Jeanne Martel",
+    facts=["Fiche propre de Barbe Cousin (21/12/1669 Combles – 09/08/1722 Combles, × Claude Derosne 1691) : section Parents lue §139. Patronyme Cousin réel ici, mais les 9 occurrences « cousin » de l'arbre AHL restent le mot de parenté : aucun ancêtre commun prouvé. Barbe Cousin (1669 – 1722 Combles) épouse Claude Derosne le 20/02/1691 ; mère de François Derosne (1702). Source : arbre jacquesmarly (vérifié fiche par fiche §139)."],
+    pdoc=doc("cousin","barbe"))
+add("jeanne-martel-cousin", 12, "guery", "Jeanne Martel (épouse Cousin)",
+    "Décaïeule (mère de Barbe Cousin)",
+    "avant 1653 – après 1667 · Épouse d'Antoine Cousin",
+    facts=["Quatrième Martel de Combles relevée (§138-139 : Françoise ×Louis Guéry, Marguerite ×Laurent Claude, Jeanne ×Claude Thirion, Jeanne ×Antoine Cousin) : parentés éventuelles entre elles non établies, aucun lien posé. Barbe Cousin (1669 – 1722 Combles) épouse Claude Derosne le 20/02/1691 ; mère de François Derosne (1702). Source : arbre jacquesmarly (vérifié fiche par fiche §139)."],
+    pdoc=doc("cousin","barbe"))
+add("jean-jussy", 12, "guery", "Jean Jussy",
+    "Décaïeul (père de Claude Jussy)",
+    "Dates inconnues (souche nominale) · Époux de Claudine",
+    facts=["Fiche propre de Claude Jussy (vers 1654 – 29/02/1728 Combles, × Marguerite Marie Huvat 05/07/1689) : section Parents lue §139, sans dates pour les deux parents. Jean Jussy est qualifié « père » aux témoins de l'acte de mariage de 1689. Claude Jussy (v.1654 – 1728 Combles) épouse Marguerite Marie Huvat le 05/07/1689 ; père d'Anne Jussy (1705). Source : arbre jacquesmarly (vérifié fiche par fiche §139)."],
+    pdoc=doc("jussy","claude"))
+add("claudine-cl", 12, "guery", "Claudine « CL… »",
+    "Décaïeule (mère de Claude Jussy)",
+    "Dates inconnues · Épouse de Jean Jussy",
+    facts=["Le nom de famille de la mère est tronqué « CL… » sur la fiche-source : porté tel quel, sans reconstitution. Claude Jussy (v.1654 – 1728 Combles) épouse Marguerite Marie Huvat le 05/07/1689 ; père d'Anne Jussy (1705). Source : arbre jacquesmarly (vérifié fiche par fiche §139)."],
+    pdoc=doc("jussy","claude"))
+add("claude-huvat", 12, "guery", "Claude Huvat",
+    "Décaïeul (père de Marguerite Marie Huvat)",
+    "Dates inconnues (souche nominale) · Époux de Margueritte Derosne",
+    facts=["Fiche propre de Marguerite Marie Huvat (30/12/1680 Combles, × Claude Jussy 05/07/1689) : section Parents lue §139, sans dates pour les deux parents. Claude Huvat est qualifié « père » aux témoins de l'acte de mariage de 1689. Marguerite Marie Huvat (née 1680 Combles) épouse Claude Jussy le 05/07/1689 ; mère d'Anne Jussy (1705). Source : arbre jacquesmarly (vérifié fiche par fiche §139)."],
+    pdoc=doc("huvat","marguerite+marie"))
+add("margueritte-derosne", 12, "guery", "Margueritte Derosne",
+    "Décaïeule (mère de Marguerite Marie Huvat)",
+    "Dates inconnues · Épouse de Claude Huvat",
+    facts=["Graphie « Margueritte » portée par la fiche-source, conservée telle quelle. ANOMALIE conservée : naissance 1680 et mariage 1689 donnent une épouse de 8 ans (signalée par Geneanet, déjà relevée §127) — date de naissance ou de mariage à confirmer sur l'acte ; filiation nominale conservée. Marguerite Marie Huvat (née 1680 Combles) épouse Claude Jussy le 05/07/1689 ; mère d'Anne Jussy (1705). Source : arbre jacquesmarly (vérifié fiche par fiche §139)."],
+    pdoc=doc("huvat","marguerite+marie"))
+
 # ---------- Groupes (ordre d'affichage dans chaque rangée) ----------
 # (id groupe, génération, [membres]) ; couple = [père, mère]
 GROUPS = [
@@ -4457,6 +4539,14 @@ GROUPS = [
     ("g12-s138-6", 12, ["laurent-claude-1643", "marguerite-martel"]),
     ("g12-s138-7", 12, ["claude-thirion-1663", "jeanne-martel"]),
     ("g12-s138-8", 12, ["francois-demange-1673", "marguerite-arnould-1678"]),
+    ("g12-s139-1", 12, ["pierre-michaux-1645", "nicole-maillard"]),
+    ("g12-s139-2", 12, ["nicolas-barnabe-1637", "claudine-barnabe"]),
+    ("g12-s139-3", 12, ["claude-arnould-1623", "lucie-derosne"]),
+    ("g12-s139-4", 12, ["claude-porson-1631", "francoise-robinot"]),
+    ("g12-s139-5", 12, ["claude-derosne-pere", "catherine-milot"]),
+    ("g12-s139-6", 12, ["antoine-cousin-1653", "jeanne-martel-cousin"]),
+    ("g12-s139-7", 12, ["jean-jussy", "claudine-cl"]),
+    ("g12-s139-8", 12, ["claude-huvat", "margueritte-derosne"]),
 ]
 
 # Parenté : enfant -> [groupe des parents, père, mère]
@@ -4837,6 +4927,14 @@ PAR = {
     "lucie-claude": ["g12-s138-6", "laurent-claude-1643", "marguerite-martel"],
     "sebastien-thirion": ["g12-s138-7", "claude-thirion-1663", "jeanne-martel"],
     "jeanne-demange-1708": ["g12-s138-8", "francois-demange-1673", "marguerite-arnould-1678"],
+    "jean-michaux-1667": ["g12-s139-1", "pierre-michaux-1645", "nicole-maillard"],
+    "marie-barnabe": ["g12-s139-2", "nicolas-barnabe-1637", "claudine-barnabe"],
+    "nicolas-arnould-1654": ["g12-s139-3", "claude-arnould-1623", "lucie-derosne"],
+    "anne-porson": ["g12-s139-4", "claude-porson-1631", "francoise-robinot"],
+    "claude-derosne-1665": ["g12-s139-5", "claude-derosne-pere", "catherine-milot"],
+    "barbe-cousin-1669": ["g12-s139-6", "antoine-cousin-1653", "jeanne-martel-cousin"],
+    "claude-jussy": ["g12-s139-7", "jean-jussy", "claudine-cl"],
+    "marguerite-marie-huvat": ["g12-s139-8", "claude-huvat", "margueritte-derosne"],
 }
 
 byid = {p["id"]: p for p in P}
