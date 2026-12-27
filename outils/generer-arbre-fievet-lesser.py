@@ -2474,6 +2474,68 @@ add("anne-jussy", 10, "guery", "Anne Jussy",
     facts=["Thérèse Derosne (18/04/1742 Combles-en-Barrois – 09/09/1818 même lieu) épouse François Michaux le 25/06/1764 ; mère de Marie Anne Michaux (1777). Source : arbre jacquesmarly (vérifié fiche par fiche §118)."],
     pdoc=doc("derosne","therese"))
 
+# ---------- §119 : génération 9 branche raulet — Raulet/Revigny, Dauxin/Janvier, Bardot/Richard ----------
+add("jean-raulet-1707", 10, "raulet", "Jean Raulet",
+    "Octaïeul (père de François Raulet)",
+    "19/04/1707 Courouvre (Meuse) – 23/08/1780 Longchamps-sur-Aire (Meuse) · Époux de Marie Gervaise",
+    facts=["Fiche propre de François Raulet (manoeuvre, 28/08/1734 Courouvre) : section Parents lue §119 (registres AD55). Raulet de Longchamps-sur-Aire ≠ Raulet de Jodoigne (nobles de l'arbre AHL) : piège clos (§§112-115). François Raulet (28/08/1734 Courouvre – avant 1798, manoeuvre) épouse Marie Revigny le 21/06/1764 à Longchamps-sur-Aire ; père de Jean Raulet (1764). Source : arbre jacquesmarly (vérifié fiche par fiche §119)."],
+    pdoc=doc("raulet","francois"))
+add("marie-gervaise", 10, "raulet", "Marie Gervaise",
+    "Octaïeule (mère de François Raulet)",
+    "22/05/1707 Longchamps-sur-Aire – 15/09/1785 Longchamps-sur-Aire · Épouse de Jean Raulet",
+    facts=["François Raulet (28/08/1734 Courouvre – avant 1798, manoeuvre) épouse Marie Revigny le 21/06/1764 à Longchamps-sur-Aire ; père de Jean Raulet (1764). Source : arbre jacquesmarly (vérifié fiche par fiche §119)."],
+    pdoc=doc("raulet","francois"))
+add("claude-revigny", 10, "raulet", "Claude Revigny",
+    "Octaïeul (père de Marie Revigny)",
+    "vers 1700 – 02/12/1770 Longchamps-sur-Aire · Époux de Catherine Humblot",
+    facts=["Fiche propre de Marie Revigny (24/01/1734 Longchamps-sur-Aire) : section Parents lue §119 (registres AD55). Marie Revigny (24/01/1734 Longchamps-sur-Aire – 31/01/1808 même lieu) épouse François Raulet le 21/06/1764 ; mère de Jean Raulet (1764). Source : arbre jacquesmarly (vérifié fiche par fiche §119)."],
+    pdoc=doc("revigny","marie"))
+add("catherine-humblot", 10, "raulet", "Catherine Humblot",
+    "Octaïeule (mère de Marie Revigny)",
+    "23/02/1701 Longchamps-sur-Aire – 13/04/1769 Longchamps-sur-Aire · Épouse de Claude Revigny",
+    facts=["Marie Revigny (24/01/1734 Longchamps-sur-Aire – 31/01/1808 même lieu) épouse François Raulet le 21/06/1764 ; mère de Jean Raulet (1764). Source : arbre jacquesmarly (vérifié fiche par fiche §119)."],
+    pdoc=doc("revigny","marie"))
+add("jean-doxin", 10, "raulet", "Jean Doxin",
+    "Octaïeul (père de Nicolas Dauxin)",
+    "vers 1693 – 16/01/1776 Longchamps-sur-Aire · Époux de Barbe Collignon",
+    facts=["Fiche propre de Nicolas Dauxin (tisserand, 01/10/1729 Courouvre) : section Parents lue §119 (registres AD55). Orthographe Doxin (le père) / Dauxin (le fils) conservée. Nicolas Dauxin (01/10/1729 Courouvre – 06/02/1800 Longchamps-sur-Aire, tisserand) épouse Lucie Janvier le 05/06/1753 ; père de Jeanne Dauxin (1771). Source : arbre jacquesmarly (vérifié fiche par fiche §119)."],
+    pdoc=doc("dauxin","nicolas"))
+add("barbe-collignon", 10, "raulet", "Barbe Collignon",
+    "Octaïeule (mère de Nicolas Dauxin)",
+    "22/06/1701 Courouvre – 22/06/1775 Longchamps-sur-Aire · Épouse de Jean Doxin",
+    facts=["Nicolas Dauxin (01/10/1729 Courouvre – 06/02/1800 Longchamps-sur-Aire, tisserand) épouse Lucie Janvier le 05/06/1753 ; père de Jeanne Dauxin (1771). Source : arbre jacquesmarly (vérifié fiche par fiche §119)."],
+    pdoc=doc("dauxin","nicolas"))
+add("nicolas-janvier-1704", 10, "raulet", "Nicolas Janvier",
+    "Octaïeul (père de Lucie Janvier)",
+    "15/06/1704 Longchamps-sur-Aire – 27/09/1763 Pierrefitte-sur-Aire (Meuse) · Époux de Barbe Bigeard",
+    facts=["Fiche propre de Lucie Janvier (16/01/1728 Issoncourt) : section Parents lue §119 (registres AD55). Incohérence de source conservée : l'acte de naissance note le prénom du père « François », la fiche (section Parents) donne Nicolas — identité Nicolas retenue. Lucie Janvier (16/01/1728 Issoncourt – 23/03/1785 Longchamps-sur-Aire) épouse Nicolas Dauxin le 05/06/1753 ; mère de Jeanne Dauxin (1771). Source : arbre jacquesmarly (vérifié fiche par fiche §119)."],
+    pdoc=doc("janvier","lucie"))
+add("barbe-bigeard", 10, "raulet", "Barbe Bigeard",
+    "Octaïeule (mère de Lucie Janvier)",
+    "04/07/1700 Issoncourt (Meuse) – 30/07/1732 Mondrecourt (Meuse) · Épouse de Nicolas Janvier",
+    facts=["Lucie Janvier (16/01/1728 Issoncourt – 23/03/1785 Longchamps-sur-Aire) épouse Nicolas Dauxin le 05/06/1753 ; mère de Jeanne Dauxin (1771). Source : arbre jacquesmarly (vérifié fiche par fiche §119)."],
+    pdoc=doc("janvier","lucie"))
+add("nicolas-bardot-1689", 10, "raulet", "Nicolas Bardot",
+    "Octaïeul (père de Christophe Bardot)",
+    "15/06/1689 Rosnes (Meuse) – 18/04/1743 Rosnes · Époux de Lucie Brichard",
+    facts=["Fiche propre de Christophe Bardot (02/01/1727 Rosnes) : section Parents lue §119 (registres AD55). Christophe Bardot (02/01/1727 Rosnes – 21/11/1783 Rosnes) épouse Anne Richard le 21/06/1757 à Seigneulles ; père de Marguerite Bardot (1777). Source : arbre jacquesmarly (vérifié fiche par fiche §119)."],
+    pdoc=doc("bardot","christophe"))
+add("lucie-brichard", 10, "raulet", "Lucie Brichard",
+    "Octaïeule (mère de Christophe Bardot)",
+    "04/04/1695 Rosnes – 06/12/1754 Rosnes · Épouse de Nicolas Bardot",
+    facts=["Christophe Bardot (02/01/1727 Rosnes – 21/11/1783 Rosnes) épouse Anne Richard le 21/06/1757 à Seigneulles ; père de Marguerite Bardot (1777). Source : arbre jacquesmarly (vérifié fiche par fiche §119)."],
+    pdoc=doc("bardot","christophe"))
+add("claude-richard-seigneulles", 10, "raulet", "Claude Richard",
+    "Octaïeul (père de Anne Richard)",
+    "Seigneulles (Meuse) · Époux d'Anne Antoine · Dates inconnues (souche)",
+    facts=["Fiche propre d'Anne Richard (28/11/1733 Seigneulles) : section Parents lue §119 (registres AD55). Richard de Seigneulles : aucune jonction avec les Richard patronymiques écartés au cross §112. Anne Richard (28/11/1733 Seigneulles – 14/05/1814 Rosnes) épouse Christophe Bardot le 21/06/1757 à Seigneulles ; mère de Marguerite Bardot (1777). Source : arbre jacquesmarly (vérifié fiche par fiche §119)."],
+    pdoc=doc("richard","anne"))
+add("anne-antoine-1708", 10, "raulet", "Anne Antoine",
+    "Octaïeule (mère de Anne Richard)",
+    "05/03/1708 Seigneulles (Meuse) · Épouse de Claude Richard · Dates incomplètes (souche)",
+    facts=["Anne Richard (28/11/1733 Seigneulles – 14/05/1814 Rosnes) épouse Christophe Bardot le 21/06/1757 à Seigneulles ; mère de Marguerite Bardot (1777). Source : arbre jacquesmarly (vérifié fiche par fiche §119)."],
+    pdoc=doc("richard","anne"))
+
 # ---------- Groupes (ordre d'affichage dans chaque rangée) ----------
 # (id groupe, génération, [membres]) ; couple = [père, mère]
 GROUPS = [
@@ -2710,6 +2772,12 @@ GROUPS = [
     ("g10-s118-9", 10, ["claude-hodot-1730", "marie-anne-thirion"]),
     ("g10-s118-10", 10, ["joseph-michaux", "marie-anne-arnould"]),
     ("g10-s118-11", 10, ["francois-derosne-1702", "anne-jussy"]),
+    ("g10-s119-1", 10, ["jean-raulet-1707", "marie-gervaise"]),
+    ("g10-s119-2", 10, ["claude-revigny", "catherine-humblot"]),
+    ("g10-s119-3", 10, ["jean-doxin", "barbe-collignon"]),
+    ("g10-s119-4", 10, ["nicolas-janvier-1704", "barbe-bigeard"]),
+    ("g10-s119-5", 10, ["nicolas-bardot-1689", "lucie-brichard"]),
+    ("g10-s119-6", 10, ["claude-richard-seigneulles", "anne-antoine-1708"]),
 ]
 
 # Parenté : enfant -> [groupe des parents, père, mère]
@@ -2946,6 +3014,12 @@ PAR = {
     "catherine-hodot": ["g10-s118-9", "claude-hodot-1730", "marie-anne-thirion"],
     "francois-michaux": ["g10-s118-10", "joseph-michaux", "marie-anne-arnould"],
     "therese-derosne": ["g10-s118-11", "francois-derosne-1702", "anne-jussy"],
+    "francois-raulet-1734": ["g10-s119-1", "jean-raulet-1707", "marie-gervaise"],
+    "marie-revigny": ["g10-s119-2", "claude-revigny", "catherine-humblot"],
+    "nicolas-dauxin-1729": ["g10-s119-3", "jean-doxin", "barbe-collignon"],
+    "lucie-janvier": ["g10-s119-4", "nicolas-janvier-1704", "barbe-bigeard"],
+    "christophe-bardot": ["g10-s119-5", "nicolas-bardot-1689", "lucie-brichard"],
+    "anne-richard": ["g10-s119-6", "claude-richard-seigneulles", "anne-antoine-1708"],
 }
 
 byid = {p["id"]: p for p in P}
