@@ -642,7 +642,7 @@
 <body>
 <header id="siteHeader">
 <h1>Arbre généalogique — Branche paternelle AHL</h1>
-<p class="subtitle">739 personnes · 33 générations · v134</p><p style="font-size:.82rem;margin-top:4px">Lignes des nobles (gén. 25-32) : <span style="color:#7d3c98;font-weight:bold">━ Brabant</span> · <span style="color:#935116;font-weight:bold">━ Souabe/Byzance</span> · <span style="color:#2471a3;font-weight:bold">━ Bourgogne</span> · <span style="color:#b03a2e;font-weight:bold">━ Dreux/Capet</span> · <span style="color:#b9770e;font-weight:bold">━ Glymes</span> · <span style="color:#117a65;font-weight:bold">━ Raulet</span> · <span style="color:#229954;font-weight:bold">━ Juppleu/Bolland</span> · <span style="color:#7d6608;font-weight:bold">━ Herbais</span> · <span style="color:#76448a;font-weight:bold">━ Pamele</span> · <span style="color:#707b7c;font-weight:bold">━ Walhain</span></p>
+<p class="subtitle">739 personnes · 33 générations · v135</p><p style="font-size:.82rem;margin-top:4px">Lignes des nobles (gén. 25-32) : <span style="color:#7d3c98;font-weight:bold">━ Brabant</span> · <span style="color:#935116;font-weight:bold">━ Souabe/Byzance</span> · <span style="color:#2471a3;font-weight:bold">━ Bourgogne</span> · <span style="color:#b03a2e;font-weight:bold">━ Dreux/Capet</span> · <span style="color:#b9770e;font-weight:bold">━ Glymes</span> · <span style="color:#117a65;font-weight:bold">━ Raulet</span> · <span style="color:#229954;font-weight:bold">━ Juppleu/Bolland</span> · <span style="color:#7d6608;font-weight:bold">━ Herbais</span> · <span style="color:#76448a;font-weight:bold">━ Pamele</span> · <span style="color:#707b7c;font-weight:bold">━ Walhain</span></p>
 <div class="legend legend-light" id="legend">
 <span class="legend-item"><span class="swatch swatch-root"></span> ★ Moi</span>
 <span class="legend-item"><span class="swatch swatch-found"></span> Trouvée en ligne</span>
@@ -2978,7 +2978,7 @@
   if (document.fonts && document.fonts.ready) document.fonts.ready.then(fitAll);
   fitAll();
 
-  /* ===== v134 : outils annexes (bloc autonome dans l'IIFE principale) =====
+  /* ===== v135 : outils annexes (bloc autonome dans l'IIFE principale) =====
      Mini-carte de repérage, isolement de lignée, visite guidée, carte des lieux,
      frise historique, exports GEDCOM/CSV/PDF, QR code, liens d'archives dans
      la fiche personne. Chaque fonction est isolée par safe130() : si l'une
@@ -3085,7 +3085,7 @@
       else repli();
     }
     function pageUrl130() { return location.href.split('#')[0].split('?')[0]; }
-    function versionedUrl130() { return pageUrl130() + '?v=130'; }
+    function versionedUrl130() { return pageUrl130() + '?v=135'; }
     function download130(nom, contenu, type) {
       var b = new Blob([contenu], { type: type || 'text/plain;charset=utf-8' });
       var u = URL.createObjectURL(b); var a = document.createElement('a');
@@ -3182,7 +3182,7 @@
         }
         f.chil.push(ch); ch._fam = f.id;
       });
-      var L = ['0 HEAD', '1 SOUR ArbreAHL', '2 VERS v134', '1 GEDC', '2 VERS 5.5.1', '2 FORM LINEAGE-LINKED', '1 CHAR UTF-8'];
+      var L = ['0 HEAD', '1 SOUR ArbreAHL', '2 VERS v135', '1 GEDC', '2 VERS 5.5.1', '2 FORM LINEAGE-LINKED', '1 CHAR UTF-8'];
       pers.forEach(function (p) {
         L.push('0 ' + p._x + ' INDI');
         if (p.name) L.push('1 NAME ' + p.name.replace(/\//g, ' '));
@@ -3224,7 +3224,7 @@
       var html = '<!doctype html><html lang="fr"><head><meta charset="utf-8"><title>Arbre AHL — ' + esc130(label) + '</title>'
         + '<style>body{font-family:Georgia,serif;margin:24px;color:#222}h1{font-size:20px}table{border-collapse:collapse;width:100%;font-size:12px}td,th{border-bottom:1px solid #ccc;padding:4px 6px;text-align:left}@media print{button{display:none}}</style></head><body>'
         + '<h1>Arbre généalogique AHL — ' + esc130(label) + '</h1>'
-        + '<p>' + pers.length + ' personnes · généré le ' + new Date().toLocaleDateString('fr-FR') + ' depuis ' + esc130(pageUrl130()) + ' (v134)</p>'
+        + '<p>' + pers.length + ' personnes · généré le ' + new Date().toLocaleDateString('fr-FR') + ' depuis ' + esc130(pageUrl130()) + ' (v135)</p>'
         + '<button onclick="window.print()">Imprimer / enregistrer en PDF</button>'
         + '<table><thead><tr><th>Gén.</th><th>Nom</th><th>Dates</th><th>Lieux</th><th>Profession / qualité</th></tr></thead><tbody>' + rows + '</tbody></table></body></html>';
       var w = window.open('', '_blank'); if (!w) return;
@@ -3289,7 +3289,7 @@
       }
       return pts;
     }
-    /* v134 : liens gardes deduits de la geometrie REELLE du dessin —
+    /* v135 : liens gardes deduits de la geometrie REELLE du dessin —
        mar (bord droit du pere -> bord gauche de la mere, a mi-hauteur),
        anc verticale (centre du couple -> bas de l'enfant), stub vertical
        enfant -> bus horizontal au niveau busY -> descente verticale au
@@ -3511,8 +3511,8 @@
     function ouvrirQR130() {
       var d = document.createElement('div'); d.className = 'ahl130-qr';
       var u = versionedUrl130();
-      var h = document.createElement('h3'); h.textContent = 'QR code de cette page (v134)'; d.appendChild(h);
-      var img = document.createElement('img'); img.alt = 'QR code vers l’arbre AHL v134'; img.width = 240; img.height = 240;
+      var h = document.createElement('h3'); h.textContent = 'QR code de cette page (v135)'; d.appendChild(h);
+      var img = document.createElement('img'); img.alt = 'QR code vers l’arbre AHL v135'; img.width = 240; img.height = 240;
       img.src = 'https://api.qrserver.com/v1/create-qr-code/?size=240x240&margin=10&data=' + encodeURIComponent(u);
       d.appendChild(img);
       var errq = document.createElement('p'); errq.className = 'ahl130-qr-note'; errq.hidden = true;
@@ -3523,13 +3523,13 @@
       var b = document.createElement('button'); b.type = 'button'; b.className = 'ahl130-btn'; b.textContent = 'Copier le lien';
       b.addEventListener('click', function () { copyText130(u, b); }); d.appendChild(b);
       var p2 = document.createElement('p'); p2.className = 'ahl130-qr-note';
-      p2.textContent = 'À scanner : le lien porte le paramètre ?v=130, qui empêche le navigateur de resservir une ancienne version gardée en cache.';
+      p2.textContent = 'À scanner : le lien porte le paramètre ?v=135, qui empêche le navigateur de resservir une ancienne version gardée en cache.';
       d.appendChild(p2);
       ouvrirModal130(d);
     }
     function ouvrirLieux130() {
       var wrap = document.createElement('div'); wrap.className = 'ahl130-lieux';
-      var h = document.createElement('h3'); h.textContent = 'Carte des lieux — interactive (v134)'; wrap.appendChild(h);
+      var h = document.createElement('h3'); h.textContent = 'Carte des lieux — interactive (v135)'; wrap.appendChild(h);
       var donnees = lieuxDetail133();
       var intro = document.createElement('p');
       intro.textContent = donnees.length + ' lieux recensés dans les fiches. La carte (schématique) et la liste sont liées : cliquez un lieu ou un marqueur pour voir le détail par rôle, les lieux proches, et surligner ses personnes dans l’arbre.';
@@ -3651,6 +3651,7 @@
       });
       var btnsEl = droite.querySelector('.ahl134-carte-btns'), wrapEl = droite.querySelector('.ahl134-carte-wrap');
       if (btnsEl && wrapEl) { droite.insertBefore(btnsEl, detail); droite.insertBefore(wrapEl, detail); }
+      if (typeof ajouterControlesMig135 === 'function') ajouterControlesMig135(droite, detail, carte);
       var cap = document.createElement('p'); cap.className = 'ahl130-lieux-cap';
       cap.textContent = 'Carte schématique dessinée dans la page (positions approximatives des communes et lieux-dits) : elle ne dépend d’aucun service externe et reste affichée hors-ligne. Le lien OpenStreetMap du détail ouvre la vraie carte pour chaque lieu.';
       droite.appendChild(cap);
@@ -3771,7 +3772,7 @@
       var bNot = document.createElement('button'); bNot.type = 'button'; bNot.textContent = 'Copier la notice';
       bNot.addEventListener('click', function () { copyText130(notice130(id), bNot); });
       row.appendChild(bCopy); row.appendChild(bLin); row.appendChild(bCenter); row.appendChild(bEv); row.appendChild(bLig); var bGed = document.createElement('button'); bGed.type = 'button'; bGed.textContent = 'GEDCOM de la descendance';
-      bGed.addEventListener('click', function () { download130('branche-' + id + '-v134.ged', gedcomDescendance133(id), 'text/plain;charset=utf-8'); toast130('GEDCOM de branche téléchargé'); });
+      bGed.addEventListener('click', function () { download130('branche-' + id + '-v135.ged', gedcomDescendance133(id), 'text/plain;charset=utf-8'); toast130('GEDCOM de branche téléchargé'); });
       row.appendChild(bNot); row.appendChild(bGed); box.appendChild(row);
       var ha = document.createElement('h4'); ha.textContent = 'Rechercher cette personne ailleurs'; box.appendChild(ha);
       var ul = document.createElement('ul'); ul.className = 'ahl130-archives';
@@ -3785,12 +3786,13 @@
       try { blocHomonymes130(box, id); } catch (e) {}
       try { blocChemins133(box, id); } catch (e) {}
       try { blocDescendance133(box, id); } catch (e) {}
+      try { blocLigneVie135(box, id); } catch (e) {}
       try { blocSuivi133(box, id); } catch (e) {}
       ppBody.appendChild(box);
     }
 
     /* ---------- barre d’outils ---------- */
-    /* ===== v134 : éventail, statistiques, racines, alertes, contexte,
+    /* ===== v135 : éventail, statistiques, racines, alertes, contexte,
        homonymes, lignée/notice texte, anniversaires, raccourcis ===== */
     var persCache132 = null, byIdCache132 = null;
     function pers132() { if (!persCache132) persCache132 = personnes130(); return persCache132; }
@@ -3863,7 +3865,7 @@
       if (p.birthYear || p.deathYear) t += ' (' + (p.birthYear || '?') + (p.deathYear ? '–' + p.deathYear : '') + ')';
       if (p.birthPlace) t += ', né à ' + p.birthPlace;
       if (p.deathPlace) t += ', † à ' + p.deathPlace;
-      t += ' — arbre généalogique AHL v134 : ' + pageUrl130() + '#' + id;
+      t += ' — arbre généalogique AHL v135 : ' + pageUrl130() + '#' + id;
       return t;
     }
     var CONTEXTE132 = [
@@ -4115,7 +4117,7 @@
       var htmlDoc = '<!DOCTYPE html><html lang="fr"><head><meta charset="utf-8"><title>' + esc130(titre) + '</title>'
         + '<style>body{font-family:Georgia,serif;margin:20px;color:#222}h1{font-size:19px}.ev-scroll{overflow:auto}.ev{position:relative;width:' + Ltot + 'px;height:' + Htot + 'px}.ev svg{position:absolute;left:0;top:0}.ev-col{position:absolute;top:0;width:' + COLW + 'px;height:100%}.ev-box{position:absolute;left:0;width:' + COLW + 'px;height:' + HB + 'px;box-sizing:border-box;display:flex;flex-direction:column;justify-content:center;border:1px solid #b8ab93;border-radius:8px;padding:5px 8px;background:#fff8ec;font-size:12px;line-height:1.2;overflow:hidden}.ev-inconnu{border-style:dashed;color:#a39a89;font-style:italic;align-items:center;text-align:center}.ev-dates{color:#665f55}.ev-lieux{color:#665f55;font-size:11px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}button{font:inherit;padding:.4rem .8rem;border-radius:999px;border:1px solid #b8ab93;background:#fff8ec;cursor:pointer}@media print{button{display:none}body{margin:8px}.ev-scroll{overflow:visible}}@page{size:landscape;margin:8mm}</style></head><body>'
         + '<h1>' + esc130(titre) + '</h1>'
-        + '<p>' + (PROF + 1) + ' générations (racine + ' + PROF + ' générations d’ascendants) · généré le ' + new Date().toLocaleDateString('fr-FR') + ' depuis l’arbre généalogique AHL v134.</p>'
+        + '<p>' + (PROF + 1) + ' générations (racine + ' + PROF + ' générations d’ascendants) · généré le ' + new Date().toLocaleDateString('fr-FR') + ' depuis l’arbre généalogique AHL v135.</p>'
         + '<p><button onclick="window.print()">Imprimer / enregistrer en PDF</button></p>'
         + '<div class="ev-scroll"><div class="ev"><svg width="' + Ltot + '" height="' + Htot + '" viewBox="0 0 ' + Ltot + ' ' + Htot + '">' + lignesSvg + '</svg>' + colsHtml + '</div></div>'
         + '<script>window.addEventListener("load",function(){var b=document.querySelector(".ev-box");if(b)b.scrollIntoView({block:"center"});});<\/script></body></html>';
@@ -4174,6 +4176,8 @@
         ['m', 'Afficher / masquer la mini-carte'],
         ['←', 'Fiche précédente (panneau ouvert)'],
         ['c', 'Centrer la carte sur la fiche ouverte'],
+        ['←↑→↓', 'Explorer l’arbre de carte en carte (panneau fermé)'],
+        ['Entrée', 'Ouvrir la fiche de la carte courante (panneau fermé)'],
         ['double-clic', 'Centrer sur la carte cliquée'],
         ['Échap', 'Fermer modale / frise, arrêter la visite']
       ];
@@ -4202,7 +4206,7 @@
       });
     }
 
-    /* ===== v134 : suivi de recherche, descendance, chemins multiples, parenté, index des patronymes, curseur temporel, GEDCOM de branche, surbrillance, lieux interactifs ===== */
+    /* ===== v135 : suivi de recherche, descendance, chemins multiples, parenté, index des patronymes, curseur temporel, GEDCOM de branche, surbrillance, lieux interactifs ===== */
     var STATUTS133 = { todo: 'À chercher', doing: 'En cours', done: 'Vérifié', dead: 'Impasse' };
     var SUIVI_KEY133 = 'ahl133-suivi-v1';
     function suiviMap133() { try { return JSON.parse(localStorage.getItem(SUIVI_KEY133) || '{}') || {}; } catch (e) { return {}; } }
@@ -4216,7 +4220,7 @@
       return cur;
     }
     function suiviExport133() {
-      return JSON.stringify({ application: 'Arbre généalogique AHL', version: 'v134', exporteLe: new Date().toISOString(), suivi: suiviMap133() }, null, 2);
+      return JSON.stringify({ application: 'Arbre généalogique AHL', version: 'v135', exporteLe: new Date().toISOString(), suivi: suiviMap133() }, null, 2);
     }
     function suiviImport133(texte) {
       var obj = JSON.parse(texte), src = (obj && obj.suivi) || obj || {}, m = suiviMap133(), n = 0;
@@ -4267,7 +4271,7 @@
       }
       var row = document.createElement('div'); row.className = 'ahl130-actions';
       var bExp = document.createElement('button'); bExp.type = 'button'; bExp.className = 'ahl130-btn'; bExp.textContent = 'Exporter le suivi (JSON)';
-      bExp.addEventListener('click', function () { download130('suivi-recherche-AHL-v134.json', suiviExport133(), 'application/json;charset=utf-8'); toast130('Suivi exporté en JSON'); });
+      bExp.addEventListener('click', function () { download130('suivi-recherche-AHL-v135.json', suiviExport133(), 'application/json;charset=utf-8'); toast130('Suivi exporté en JSON'); });
       var bImp = document.createElement('button'); bImp.type = 'button'; bImp.className = 'ahl130-btn'; bImp.textContent = 'Importer un suivi…';
       var fileInp = document.createElement('input'); fileInp.type = 'file'; fileInp.accept = '.json,application/json'; fileInp.hidden = true;
       bImp.addEventListener('click', function () { fileInp.click(); });
@@ -4419,7 +4423,7 @@
       function calculer() {
         var a = map[ia.value.trim()], b = map[ib.value.trim()];
         if (!a || !b) { res.textContent = 'Choisissez les deux personnes dans la liste proposée.'; return; }
-        res.textContent = parente133(a, b).texte;
+        var pr135 = parente133(a, b); res.textContent = pr135.texte; if (typeof afficherBoutonChemin135 === 'function') afficherBoutonChemin135(a, b, pr135);
       }
       btn.addEventListener('click', calculer);
       [ia, ib].forEach(function (inp) { inp.addEventListener('keydown', function (e) { if (e.key === 'Enter') calculer(); }); });
@@ -4508,6 +4512,7 @@
     }
     var chipLieu133 = null, tempsBar133 = null;
     function effacerSurlignage133() {
+      try { fermerChemin135(); } catch (e) {}
       document.querySelectorAll('#stage .node.ahl133-hl').forEach(function (n) { n.classList.remove('ahl133-hl'); });
       var st = document.getElementById('stage'); if (st) st.classList.remove('ahl133-dimmed');
       if (chipLieu133) { chipLieu133.remove(); chipLieu133 = null; }
@@ -4600,7 +4605,7 @@
       var famDe = {}, cfam = 0;
       Object.keys(couples).forEach(function (k) { cfam++; couples[k].id = 'F' + cfam; couples[k].enfants.forEach(function (e) { famDe[e] = 'F' + cfam; }); });
       function pl(v) { return String(v || '').replace(/\s*\n\s*/g, ' ').trim(); }
-      var lignes = ['0 HEAD', '1 SOUR ArbreAHL', '2 VERS v134', '1 GEDC', '2 VERS 5.5.1', '2 FORM LINEAL', '1 CHAR UTF-8'];
+      var lignes = ['0 HEAD', '1 SOUR ArbreAHL', '2 VERS v135', '1 GEDC', '2 VERS 5.5.1', '2 FORM LINEAL', '1 CHAR UTF-8'];
       pers132().filter(function (p) { return set[p.id]; }).forEach(function (p) {
         lignes.push('0 @' + p.id + '@ INDI');
         lignes.push('1 NAME ' + pl(p.name).replace(/\//g, ''));
@@ -4646,7 +4651,7 @@
         return { nom: l.nom, ids: l.ids, roles: roles, compte: compte, anMin: anMin };
       });
     }
-    /* ===== v134 : carte SVG interactive des lieux (gazetteer intégré), lieux proches, tranche de générations, interactions (double-clic, flèches fiche) ===== */
+    /* ===== v135 : carte SVG interactive des lieux (gazetteer intégré), lieux proches, tranche de générations, interactions (double-clic, flèches fiche) ===== */
     var GAZETTEER134 = {
       'siewiller': [48.99, 7.18], 'dieffenbach-au-val': [48.35, 7.33], 'talange': [49.24, 6.17],
       'berg': [48.90, 7.16], 'eywiller': [48.89, 7.20], 'thal-drulingen': [48.87, 7.17],
@@ -4754,10 +4759,12 @@
           var dom = (l.compte.n >= l.compte.d && l.compte.n >= l.compte.m) ? 'n' : ((l.compte.d >= l.compte.m) ? 'd' : (l.compte.m > 0 ? 'm' : 'x'));
           var coul = { n: '#1c6dd9', d: '#8a5a2b', m: '#b5651d', x: '#8a8a8a' }[dom];
           var actif = etat.selection === l.nom;
+          var mig135 = (typeof mig135PoidsPour === 'function') ? mig135PoidsPour(l.nom) : null;
+          var rEff = r * (mig135 ? mig135.facteur : 1);
           s += '<g class="ahl134-marqueur' + (actif ? ' actif' : '') + '" data-lieu="' + encodeURIComponent(l.nom) + '" transform="translate(' + c[1] + ',' + (-c[0]) + ')">';
-          if (actif) s += '<circle r="' + (r * 2) + '" fill="none" stroke="#b5651d" stroke-width="' + (lonSpan * 0.0035) + '"/>';
-          s += '<circle class="ahl134-pt" r="' + r + '" fill="' + coul + '"><title>' + esc130(l.nom) + ' — ' + l.ids.length + ' personne(s)</title></circle>';
-          if (l.ids.length >= 15 || actif) s += '<text x="' + (r * 1.5) + '" y="' + (r * 0.42) + '" font-size="' + (lonSpan * 0.027) + '" fill="#4a3f2a" font-family="Georgia,serif">' + esc130(l.nom) + '</text>';
+          if (actif) s += '<circle r="' + (rEff * 2) + '" fill="none" stroke="#b5651d" stroke-width="' + (lonSpan * 0.0035) + '"/>';
+          s += '<circle class="ahl134-pt" r="' + rEff + '" fill="' + coul + '" opacity="' + (mig135 ? mig135.opacite : 1) + '"><title>' + esc130(l.nom) + ' — ' + l.ids.length + ' personne(s)</title></circle>';
+          if ((l.ids.length >= 15 || actif || (mig135 && mig135.n >= 3)) && (!mig135 || mig135.n > 0)) s += '<text x="' + (rEff * 1.5) + '" y="' + (rEff * 0.42) + '" font-size="' + (lonSpan * 0.027) + '" fill="#4a3f2a" font-family="Georgia,serif">' + esc130(l.nom) + '</text>';
           s += '</g>';
         });
         svg.innerHTML = s;
@@ -4873,6 +4880,471 @@
         }
       });
     }
+    /* ===== v135 : survol révélateur, ligne de vie familiale, chemin de parenté dessiné, carte migratoire animée, navigation spatiale au clavier, fiche épinglée (comparateur) ===== */
+
+    /* ---------- données : ancêtres/descendants par niveau, ligne de vie ---------- */
+    var cur135 = 'n630';
+    function niveauxProches135(id) {
+      var anc = {}, desc = {}, ancTotal = 0, descTotal = 0, nivMax = 0;
+      ancetresMap133(id).forEach(function (d, x) {
+        if (d > 0) { (anc[d] = anc[d] || []).push(x); ancTotal++; if (d > nivMax) nivMax = d; }
+      });
+      var dd = descendance133(id);
+      Object.keys(dd.niveaux).forEach(function (g) { desc[g] = dd.niveaux[g]; descTotal += dd.niveaux[g].length; });
+      return { anc: anc, desc: desc, ancTotal: ancTotal, descTotal: descTotal, nivMax: nivMax, niveauxDesc: Object.keys(dd.niveaux).length };
+    }
+    function anneeMariage135(p) { return (p && p.marriage) ? anneeDans130(p.marriage) : ''; }
+    function ligneVieData135(id) {
+      var byId = byId132(), rows = [];
+      function ligne(rid, role) {
+        if (!rid) return;
+        var p = byId[rid]; if (!p) return;
+        var b = p.birthYear ? +p.birthYear : null;
+        var d = p.deathYear ? +p.deathYear : null;
+        var mar = anneeMariage135(p); mar = mar ? +mar : null;
+        var fin = d || mar || (b ? b + 60 : null);
+        rows.push({ id: rid, role: role, label: nameOf130(rid), debut: b, fin: fin, estimee: !d && !!b, fantome: (!d && b) ? b + 85 : null });
+      }
+      var pr = PAR130[id];
+      if (pr) { ligne(pr[1], 'Père'); ligne(pr[2], 'Mère'); }
+      ligne(spouse130[id], 'Conjoint(e)');
+      ligne(id, 'Moi');
+      var enf = (children130[id] || []).slice().sort(function (x, y) {
+        var bx = byId[x] && byId[x].birthYear ? +byId[x].birthYear : 1e9;
+        var by = byId[y] && byId[y].birthYear ? +byId[y].birthYear : 1e9;
+        return bx - by;
+      });
+      enf.forEach(function (cid) { ligne(cid, 'Enfant'); });
+      return rows.filter(function (r) { return r.debut !== null && r.fin !== null; });
+    }
+    function blocLigneVie135(box, id) {
+      var rows = ligneVieData135(id);
+      if (rows.length < 2) return;
+      var minY = 1e9, maxY = -1e9;
+      rows.forEach(function (r) { minY = Math.min(minY, r.debut, r.fin); maxY = Math.max(maxY, r.fin, r.fantome || r.fin); });
+      minY -= 2; maxY += 2;
+      var h = document.createElement('h4'); h.textContent = 'Ligne de vie familiale'; box.appendChild(h);
+      var coul = { 'Moi': '#2456a6', 'Père': '#8a5a2b', 'Mère': '#b5651d', 'Conjoint(e)': '#5f7a4d', 'Enfant': '#7d9bb3' };
+      var X0 = 96, X1 = 376, plotW = X1 - X0, rowH = 19, y0 = 24;
+      var H = y0 + rows.length * rowH + 16;
+      function X(an) { return X0 + (an - minY) * plotW / Math.max(1, maxY - minY); }
+      var s = '<svg class="ahl135-lv" viewBox="0 0 384 ' + H + '" role="img" aria-label="Ligne de vie familiale">';
+      var span = maxY - minY, pas = span > 300 ? 100 : (span > 140 ? 50 : 25);
+      for (var t = Math.ceil(minY / pas) * pas; t <= maxY; t += pas) {
+        s += '<line x1="' + X(t).toFixed(1) + '" y1="12" x2="' + X(t).toFixed(1) + '" y2="' + (H - 12) + '" stroke="#e7dfcd" stroke-width="1"/>';
+        s += '<text x="' + X(t).toFixed(1) + '" y="10" text-anchor="middle" class="ahl135-lv-ax">' + t + '</text>';
+      }
+      rows.forEach(function (r, i) {
+        var yy = y0 + i * rowH, moi = r.role === 'Moi';
+        s += '<g class="ahl135-lv-row" data-id="' + r.id + '"><title>' + esc130(r.label) + ' (' + r.role + ') : ' + r.debut + ' – ' + r.fin + (r.estimee ? ' (fin inconnue, prolongement estimé)' : '') + ' — cliquez pour ouvrir sa fiche</title>';
+        s += '<text x="90" y="' + (yy + 8) + '" text-anchor="end" class="ahl135-lv-lab' + (moi ? ' moi' : '') + '">' + esc130(r.role) + '</text>';
+        if (r.fantome && r.fantome > r.fin) s += '<rect x="' + X(r.fin).toFixed(1) + '" y="' + (yy + 1) + '" width="' + Math.max(1, X(r.fantome) - X(r.fin)).toFixed(1) + '" height="8" fill="none" stroke="' + coul[r.role] + '" stroke-dasharray="3 2" opacity="0.55"/>';
+        s += '<rect x="' + X(r.debut).toFixed(1) + '" y="' + yy + '" width="' + Math.max(2, X(r.fin) - X(r.debut)).toFixed(1) + '" height="' + (moi ? 10 : 8) + '" rx="3" fill="' + coul[r.role] + '"' + (moi ? ' stroke="#16355f" stroke-width="1.2"' : '') + '/>';
+        s += '</g>';
+      });
+      s += '</svg>';
+      var wrap = document.createElement('div'); wrap.innerHTML = s;
+      var svg = wrap.querySelector('svg');
+      svg.addEventListener('click', function (e) {
+        var g = e.target.closest ? e.target.closest('[data-id]') : null;
+        if (g) openPanel130(g.getAttribute('data-id'));
+      });
+      box.appendChild(wrap);
+      var p = document.createElement('p'); p.className = 'ahl130-ligne-meta';
+      p.textContent = 'Barre pleine : de la naissance à la dernière année connue (décès, mariage…). Pointillés : prolongement incertain quand la fin de vie n’est pas dans la fiche. Cliquez une rangée pour ouvrir la fiche de la personne.';
+      box.appendChild(p);
+    }
+
+    /* ---------- survol révélateur ---------- */
+    var hover135Id = null, hover135Timer = null, hoverInfo135 = null;
+    function survolInfoEl135() {
+      if (hoverInfo135) return hoverInfo135;
+      var d = document.createElement('div'); d.id = 'ahl135HoverInfo'; d.className = 'ahl135-hoverinfo'; d.hidden = true;
+      document.body.appendChild(d); hoverInfo135 = d; return d;
+    }
+    function effacerSurvol135() {
+      if (hover135Timer) { clearTimeout(hover135Timer); hover135Timer = null; }
+      document.querySelectorAll('#stage .node.ahl135-soi, #stage .node[class*="ahl135-anc"], #stage .node[class*="ahl135-desc"]').forEach(function (n) {
+        n.classList.remove('ahl135-soi', 'ahl135-anc1', 'ahl135-anc2', 'ahl135-anc3', 'ahl135-anc4', 'ahl135-desc1', 'ahl135-desc2', 'ahl135-desc3');
+      });
+      hover135Id = null;
+      if (hoverInfo135) hoverInfo135.hidden = true;
+    }
+    function survoler135(id) {
+      if (hover135Id === id) { if (hover135Timer) { clearTimeout(hover135Timer); hover135Timer = null; } return; }
+      effacerSurvol135();
+      hover135Id = id; cur135 = id;
+      var niv = niveauxProches135(id);
+      var moi = el130(id); if (moi) moi.classList.add('ahl135-soi');
+      Object.keys(niv.anc).forEach(function (g) {
+        var cls = 'ahl135-anc' + Math.min(+g, 4);
+        niv.anc[g].forEach(function (x) { var e = el130(x); if (e) e.classList.add(cls); });
+      });
+      Object.keys(niv.desc).forEach(function (g) {
+        var cls = 'ahl135-desc' + Math.min(+g, 3);
+        niv.desc[g].forEach(function (x) { var e = el130(x); if (e) e.classList.add(cls); });
+      });
+      var info = survolInfoEl135();
+      var txt = nameOf130(id);
+      if (niv.ancTotal) txt += ' · ' + niv.ancTotal + ' ancêtre(s) sur ' + niv.nivMax + ' génération(s)';
+      if (niv.descTotal) txt += ' · ' + niv.descTotal + ' descendant(s)';
+      if (!niv.ancTotal && !niv.descTotal) txt += ' · ni ancêtre ni descendant connu dans l’arbre';
+      info.textContent = txt; info.hidden = false;
+    }
+
+    /* ---------- chemin de parenté dessiné sur l’arbre ---------- */
+    var chemin135Etat = null, cheminChip135 = null, cheminObs135 = null;
+    function chaineVers135(de, vers) {
+      if (de === vers) return [vers];
+      var par = {}, file = [de], vus = {}; vus[de] = true;
+      while (file.length) {
+        var c = file.shift(), pr = PAR130[c]; if (!pr) continue;
+        for (var i = 1; i <= 2; i++) {
+          var x = pr[i]; if (!x || vus[x]) continue;
+          vus[x] = true; par[x] = c;
+          if (x === vers) {
+            var chaine = [vers], cur = vers;
+            while (par[cur]) { cur = par[cur]; chaine.push(cur); }
+            return chaine;
+          }
+          file.push(x);
+        }
+      }
+      return null;
+    }
+    function cheminChipEl135() {
+      if (cheminChip135) return cheminChip135;
+      var d = document.createElement('div'); d.id = 'ahl135CheminChip'; d.className = 'ahl135-cheminchip'; d.hidden = true;
+      var t = document.createElement('span'); t.className = 'ahl135-cheminchip-txt'; d.appendChild(t);
+      var bR = document.createElement('button'); bR.type = 'button'; bR.textContent = '↻ Rejouer'; bR.title = 'Redessiner le chemin animé';
+      bR.addEventListener('click', function () { if (chemin135Etat) renduChemin135(true); });
+      d.appendChild(bR);
+      var bX = document.createElement('button'); bX.type = 'button'; bX.textContent = '✕'; bX.title = 'Effacer le chemin'; bX.setAttribute('aria-label', 'Effacer le chemin');
+      bX.addEventListener('click', fermerChemin135);
+      d.appendChild(bX);
+      document.body.appendChild(d); cheminChip135 = d; return d;
+    }
+    function fermerChemin135() {
+      chemin135Etat = null;
+      var g = document.getElementById('ahl135CheminG'); if (g) g.remove();
+      document.querySelectorAll('#stage .node.ahl135-commun').forEach(function (n) { n.classList.remove('ahl135-commun'); });
+      if (cheminChip135) cheminChip135.hidden = true;
+    }
+    function renduChemin135(rejouer) {
+      var et = chemin135Etat; if (!et) return 0;
+      var links = document.getElementById('links'); if (!links) return 0;
+      var old = document.getElementById('ahl135CheminG'); if (old) old.remove();
+      document.querySelectorAll('#stage .node.ahl135-commun').forEach(function (n) { n.classList.remove('ahl135-commun'); });
+      var cg = cheminsGarder130(et.blood, et.set);
+      var g = document.createElementNS('http://www.w3.org/2000/svg', 'g');
+      g.setAttribute('id', 'ahl135CheminG');
+      var nb = 0;
+      Object.keys(cg.keep).forEach(function (pi) {
+        var pts = parseD130(cg.paths[+pi].getAttribute('d') || '');
+        if (pts.length < 2) return;
+        var p = document.createElementNS('http://www.w3.org/2000/svg', 'path');
+        p.setAttribute('d', 'M' + pts.map(function (q) { return q[0] + ',' + q[1]; }).join('L'));
+        p.setAttribute('class', 'ahl135-chemin-seg');
+        g.appendChild(p); nb++;
+      });
+      links.appendChild(g);
+      var ancEl = el130(et.commun);
+      if (ancEl) ancEl.classList.add('ahl135-commun');
+      var chip = cheminChipEl135();
+      chip.querySelector('.ahl135-cheminchip-txt').textContent = 'Chemin : ' + nameOf130(et.a) + ' ↔ ' + nameOf130(et.b) + ' · via ' + nameOf130(et.commun);
+      chip.hidden = false;
+      return nb;
+    }
+    function cheminParente135(a, b) {
+      var pr = parente133(a, b);
+      if (!pr.commun) { toast130('Aucun ancêtre commun dans l’arbre : pas de chemin à dessiner.'); return null; }
+      fermerChemin135();
+      var ca = chaineVers135(a, pr.commun) || [a], cb = chaineVers135(b, pr.commun) || [b];
+      var blood = {}; ca.concat(cb).forEach(function (x) { blood[x] = true; });
+      var set = {};
+      Object.keys(blood).forEach(function (x) { set[x] = true; var ep = spouse130[x]; if (ep) set[ep] = true; });
+      chemin135Etat = { a: a, b: b, commun: pr.commun, blood: blood, set: set };
+      var nb = renduChemin135(false);
+      try {
+        var minX = 1e18, minY = 1e18, maxX = -1e18, maxY = -1e18;
+        Object.keys(blood).forEach(function (x) {
+          var e = el130(x); if (!e) return; var r = rel(e);
+          minX = Math.min(minX, r.x); maxX = Math.max(maxX, r.x + r.w);
+          minY = Math.min(minY, r.y); maxY = Math.max(maxY, r.y + r.h);
+        });
+        if (minX < maxX && minY < maxY) {
+          var vp = document.getElementById('viewport'), vw = vp.clientWidth || 900, vh = vp.clientHeight || 600;
+          var z = Math.min(vw / ((maxX - minX) + 340), vh / ((maxY - minY) + 340), 1.05);
+          animateCenter130((minX + maxX) / 2, (minY + maxY) / 2, Math.max(z, 0.02));
+        }
+      } catch (e) {}
+      if (a === b) toast130(nameOf130(a) + ' : une seule personne — le couple est cerclé.');
+      return { commun: pr.commun, da: pr.da, db: pr.db, segments: nb };
+    }
+    function afficherBoutonChemin135(a, b, pr) {
+      var res = document.querySelector('.ahl133-parente-res'); if (!res || !res.parentNode) return;
+      var btn = document.getElementById('ahl135BtnChemin');
+      if (!btn) {
+        btn = document.createElement('button'); btn.type = 'button'; btn.id = 'ahl135BtnChemin'; btn.className = 'ahl130-btn';
+        btn.textContent = '✦ Voir le chemin dans l’arbre';
+        btn.addEventListener('click', function () {
+          var x = btn.getAttribute('data-a'), y = btn.getAttribute('data-b'); if (!x || !y) return;
+          fermerModal130(); cheminParente135(x, y);
+        });
+        res.parentNode.appendChild(btn);
+      }
+      btn.setAttribute('data-a', a); btn.setAttribute('data-b', b);
+      btn.hidden = !(pr && pr.commun && a !== b);
+    }
+    function initObsChemin135() {
+      var links = document.getElementById('links'); if (!links || cheminObs135) return;
+      cheminObs135 = new MutationObserver(function () {
+        if (!chemin135Etat) return;
+        if (document.getElementById('ahl135CheminG')) return;
+        renduChemin135(false);
+      });
+      cheminObs135.observe(links, { childList: true });
+    }
+
+    /* ---------- carte migratoire (fenêtre de 25 ans sur la carte des lieux) ---------- */
+    var mig135Etat = null, mig135Cache = null, mig135Timer = null;
+    function evenementsLieux135() {
+      if (mig135Cache) return mig135Cache;
+      var byId = byId132(), parLieu = {}, min = null, max = null;
+      lieuxDetail133().forEach(function (l) {
+        var ans = [];
+        l.ids.forEach(function (id) {
+          var p = byId[id]; if (!p) return;
+          (l.roles[id] || []).forEach(function (r) {
+            var y = '';
+            if (r === 'n') y = p.birthYear;
+            else if (r === 'd') y = p.deathYear;
+            else if (r === 'm') y = anneeDans130(p.marriage || '');
+            if (y) {
+              var yy = +y; ans.push(yy);
+              if (min === null || yy < min) min = yy;
+              if (max === null || yy > max) max = yy;
+            }
+          });
+        });
+        ans.sort(function (x, y) { return x - y; });
+        parLieu[l.nom] = ans;
+      });
+      mig135Cache = { parLieu: parLieu, min: min === null ? 1200 : min, max: max === null ? 2026 : max };
+      return mig135Cache;
+    }
+    function setAnnee135(annee, carte) {
+      if (annee === null || annee === undefined) {
+        mig135Etat = null;
+        if (carte && carte.redessiner) carte.redessiner();
+        return { annee: null };
+      }
+      var ev = evenementsLieux135(), parLieu = {}, total = 0, actifs = 0, maxN = 0;
+      Object.keys(ev.parLieu).forEach(function (nom) {
+        var n = 0;
+        ev.parLieu[nom].forEach(function (y) { if (y >= annee - 24 && y <= annee) n++; });
+        parLieu[nom] = n; total += n; if (n > 0) actifs++;
+        if (n > maxN) maxN = n;
+      });
+      mig135Etat = { annee: annee, parLieu: parLieu, maxN: maxN };
+      if (carte && carte.redessiner) carte.redessiner();
+      return { annee: annee, total: total, actifs: actifs };
+    }
+    function mig135PoidsPour(nom) {
+      if (!mig135Etat) return null;
+      var n = mig135Etat.parLieu[nom] || 0;
+      return { n: n, facteur: n ? (0.5 + 0.5 * Math.sqrt(n / Math.max(1, mig135Etat.maxN))) : 0.7, opacite: n ? 1 : 0.12 };
+    }
+    function arreterLectureMig135(btn) {
+      if (mig135Timer) { clearInterval(mig135Timer); mig135Timer = null; }
+      if (btn) btn.textContent = '▶ Lecture';
+    }
+    function ajouterControlesMig135(droite, detail, carte) {
+      arreterLectureMig135(null);
+      mig135Etat = null;
+      var ev = evenementsLieux135();
+      var ctrl = document.createElement('div'); ctrl.className = 'ahl135-mig';
+      var lab = document.createElement('span'); lab.className = 'ahl135-mig-lab'; lab.textContent = '🕰 Carte migratoire :';
+      var bPlay = document.createElement('button'); bPlay.type = 'button'; bPlay.className = 'ahl130-btn'; bPlay.textContent = '▶ Lecture'; bPlay.title = 'Animer les lieux au fil des années (fenêtre de 25 ans)';
+      var rng = document.createElement('input'); rng.type = 'range'; rng.min = ev.min; rng.max = ev.max; rng.step = 1; rng.value = ev.max;
+      rng.setAttribute('aria-label', 'Année de la carte migratoire');
+      var out = document.createElement('span'); out.className = 'ahl135-mig-out';
+      out.textContent = 'Toutes les périodes — touchez le curseur ou ▶ pour voyager dans le temps.';
+      var bReset = document.createElement('button'); bReset.type = 'button'; bReset.className = 'ahl130-btn'; bReset.textContent = 'Toutes les périodes';
+      function majOut(st) {
+        if (!st || st.annee === null || st.annee === undefined) { out.textContent = 'Toutes les périodes — touchez le curseur ou ▶ pour voyager dans le temps.'; return; }
+        out.textContent = 'Année ' + st.annee + ' (évènements ' + (st.annee - 24) + '–' + st.annee + ') : ' + st.total + ' évènement(s) sur ' + st.actifs + ' lieu(x).';
+      }
+      bPlay.addEventListener('click', function () {
+        if (mig135Timer) { arreterLectureMig135(bPlay); return; }
+        var y = +rng.value;
+        if (y >= ev.max) { y = ev.min; rng.value = y; }
+        bPlay.textContent = '⏸ Pause';
+        majOut(setAnnee135(y, carte));
+        var pas = Math.max(1, Math.round((ev.max - ev.min) / 280));
+        mig135Timer = setInterval(function () {
+          y += pas; if (y > ev.max) y = ev.max;
+          rng.value = y;
+          majOut(setAnnee135(y, carte));
+          if (y >= ev.max) arreterLectureMig135(bPlay);
+        }, 45);
+      });
+      rng.addEventListener('input', function () {
+        arreterLectureMig135(bPlay);
+        majOut(setAnnee135(+rng.value, carte));
+      });
+      bReset.addEventListener('click', function () {
+        arreterLectureMig135(bPlay);
+        rng.value = ev.max;
+        majOut(setAnnee135(null, carte));
+      });
+      ctrl.appendChild(lab); ctrl.appendChild(bPlay); ctrl.appendChild(rng); ctrl.appendChild(bReset); ctrl.appendChild(out);
+      droite.insertBefore(ctrl, detail);
+      if (carte && carte.redessiner) carte.redessiner();
+    }
+
+    /* ---------- navigation spatiale au clavier ---------- */
+    function naviguerSpatial135(dir) {
+      var cur = el130(cur135);
+      if (!cur) { cur135 = 'n630'; cur = el130(cur135); if (!cur) return null; }
+      var R = rel(cur), best = null, bestScore = null;
+      document.querySelectorAll('#stage .node').forEach(function (n) {
+        if (n.id === cur135) return;
+        var r = rel(n), dx = r.cx - R.cx, dy = r.cy - R.cy, ok = false, score = 0;
+        if (dir === 'E' && dx > 12) { ok = true; score = dx + 2.2 * Math.abs(dy); }
+        else if (dir === 'W' && dx < -12) { ok = true; score = -dx + 2.2 * Math.abs(dy); }
+        else if (dir === 'S' && dy > 12) { ok = true; score = dy + 2.2 * Math.abs(dx); }
+        else if (dir === 'N' && dy < -12) { ok = true; score = -dy + 2.2 * Math.abs(dx); }
+        if (ok && (bestScore === null || score < bestScore)) { bestScore = score; best = n.id; }
+      });
+      if (!best) return null;
+      cur135 = best;
+      centerOnNode130(best, null, true);
+      return best;
+    }
+
+    /* ---------- fiche épinglée (comparateur) ---------- */
+    var pin135Id = null, pinPanel135 = null, pinObs135 = null;
+    function pinPanelEl135() {
+      if (pinPanel135) return pinPanel135;
+      var d = document.createElement('div'); d.id = 'ahl135PinPanel'; d.className = 'ahl135-pinpanel';
+      var head = document.createElement('div'); head.className = 'ahl135-pinhead';
+      var t = document.createElement('span'); t.className = 'ahl135-pintitle'; head.appendChild(t);
+      var x = document.createElement('button'); x.type = 'button'; x.className = 'ahl135-pin-x'; x.textContent = '✕'; x.title = 'Décoller la fiche'; x.setAttribute('aria-label', 'Décoller la fiche épinglée');
+      x.addEventListener('click', function () { basculerPin135(true); });
+      head.appendChild(x);
+      var body = document.createElement('div'); body.className = 'ahl135-pinbody pp-body';
+      d.appendChild(head); d.appendChild(body);
+      d.addEventListener('click', function (e) {
+        var t2 = e.target;
+        var lien = t2.closest ? t2.closest('a[href^="#"]') : null;
+        if (lien) {
+          e.preventDefault();
+          var hid = (lien.getAttribute('href') || '').slice(1);
+          if (hid && el130(hid)) openPanel130(hid);
+          return;
+        }
+        var g = t2.closest ? t2.closest('[data-id]') : null;
+        if (g) { var nid = g.getAttribute('data-id'); if (nid) openPanel130(nid); }
+      });
+      document.body.appendChild(d); pinPanel135 = d; return d;
+    }
+    function basculerPin135(forceDecoller) {
+      insererPinBtn135();
+      var panneau = document.getElementById('personPanel');
+      var cur = histo130[histo130.length - 1] || null;
+      if (!cur && panneau) { var nd = panneau.querySelector('.pp-body .node'); if (nd) cur = nd.id; }
+      var panel = pinPanelEl135();
+      if (forceDecoller || !cur || pin135Id === cur) {
+        pin135Id = null; panel.classList.remove('open');
+        var bp = document.getElementById('ahl135PinBtn'); if (bp) bp.classList.remove('actif');
+        return;
+      }
+      var ppBody = panneau ? panneau.querySelector('.pp-body') : null;
+      if (!ppBody) return;
+      pin135Id = cur;
+      var clone = ppBody.cloneNode(true);
+      clone.querySelectorAll('[id]').forEach(function (e) { e.removeAttribute('id'); });
+      var parLib = {};
+      pers132().forEach(function (q) { parLib[q.name + (q.birthYear ? ' (' + q.birthYear + ')' : '')] = q.id; });
+      clone.querySelectorAll('.ahl130-persbtn').forEach(function (b) {
+        var oid = parLib[(b.textContent || '').trim()];
+        if (oid) b.setAttribute('data-id', oid);
+      });
+      var body = panel.querySelector('.ahl135-pinbody');
+      body.innerHTML = '';
+      while (clone.firstChild) body.appendChild(clone.firstChild);
+      panel.querySelector('.ahl135-pintitle').textContent = '📌 ' + nameOf130(cur);
+      panel.classList.add('open');
+      var bp2 = document.getElementById('ahl135PinBtn'); if (bp2) bp2.classList.add('actif');
+      toast130('Fiche épinglée à gauche : ouvrez-en une autre pour comparer côte à côte.');
+    }
+
+    function insererPinBtn135() {
+      var head = document.querySelector('#personPanel .pp-head');
+      if (!head) {
+        if (!pinObs135) {
+          pinObs135 = new MutationObserver(function () {
+            if (!document.querySelector('#personPanel .pp-head')) return;
+            pinObs135.disconnect(); pinObs135 = null;
+            insererPinBtn135();
+          });
+          pinObs135.observe(document.body, { childList: true });
+        }
+        return;
+      }
+      if (head.querySelector('#ahl135PinBtn')) return;
+      var bp = document.createElement('button'); bp.type = 'button'; bp.id = 'ahl135PinBtn'; bp.className = 'ahl135-pinbtn';
+      bp.textContent = '📌'; bp.title = 'Épingler cette fiche à gauche (comparateur)'; bp.setAttribute('aria-label', 'Épingler la fiche affichée');
+      bp.addEventListener('click', function () { basculerPin135(false); });
+      var cl = head.querySelector('.pp-close');
+      if (cl) head.insertBefore(bp, cl); else head.appendChild(bp);
+    }
+    /* ---------- initialisation v135 ---------- */
+    function init135() {
+      document.addEventListener('mouseover', function (e) {
+        if (e.buttons > 0) return;
+        var n = e.target && e.target.closest ? e.target.closest('#stage .node') : null;
+        if (!n || !n.id) return;
+        survoler135(n.id);
+      });
+      document.addEventListener('mouseout', function (e) {
+        var n = e.target && e.target.closest ? e.target.closest('#stage .node') : null;
+        if (!n) return;
+        var rt = e.relatedTarget;
+        if (rt && rt.closest && n.contains(rt)) return;
+        if (hover135Timer) clearTimeout(hover135Timer);
+        hover135Timer = setTimeout(effacerSurvol135, 140);
+      });
+      document.addEventListener('mousedown', function (e) {
+        if (e.target && e.target.closest && e.target.closest('#stage')) effacerSurvol135();
+      });
+      document.addEventListener('click', function (e) {
+        var n = e.target && e.target.closest ? e.target.closest('#stage .node') : null;
+        if (n && n.id) cur135 = n.id;
+      });
+      document.addEventListener('keydown', function (e) {
+        if (e.ctrlKey || e.metaKey || e.altKey) return;
+        var t = e.target;
+        if (t && (t.tagName === 'INPUT' || t.tagName === 'SELECT' || t.tagName === 'TEXTAREA' || t.isContentEditable)) return;
+        var panneau = document.getElementById('personPanel');
+        if (panneau && panneau.classList.contains('open')) return;
+        var mod = document.getElementById('ahl130Modal');
+        if (mod && !mod.hidden) return;
+        var dir = null;
+        if (e.key === 'ArrowRight') dir = 'E';
+        else if (e.key === 'ArrowLeft') dir = 'W';
+        else if (e.key === 'ArrowDown') dir = 'S';
+        else if (e.key === 'ArrowUp') dir = 'N';
+        if (dir) { e.preventDefault(); naviguerSpatial135(dir); return; }
+        if (e.key === 'Enter') {
+          if (t && t.closest && t.closest('button, a')) return;
+          if (cur135 && el130(cur135)) { e.preventDefault(); openPanel130(cur135); }
+        }
+      });
+      initObsChemin135();
+      insererPinBtn135();
+    }
     function mkBtn130(id, label, title, fn) {
       var b = document.createElement('button'); b.type = 'button'; b.id = id; b.className = 'ahl130-btn'; b.textContent = label; if (title) b.title = title;
       b.addEventListener('click', fn); return b;
@@ -4893,8 +5365,8 @@
         b.addEventListener('click', function () { menu.hidden = true; fn.call(b); });
         menu.appendChild(b); return b;
       }
-      item('↓ Export GEDCOM (Heredis, Gramps…)', function () { download130('arbre-AHL-v134.ged', gedcom130(), 'text/plain;charset=utf-8'); });
-      item('↓ Export CSV (tableur)', function () { download130('arbre-AHL-v134.csv', csv132(), 'text/csv;charset=utf-8'); });
+      item('↓ Export GEDCOM (Heredis, Gramps…)', function () { download130('arbre-AHL-v135.ged', gedcom130(), 'text/plain;charset=utf-8'); });
+      item('↓ Export CSV (tableur)', function () { download130('arbre-AHL-v135.csv', csv132(), 'text/csv;charset=utf-8'); });
       item('PDF de la branche affichée', function () { pdfBranche130(); });
       item('Éventail ancestral de Côme', function () { eventail130('n630'); });
       item('Statistiques de l’arbre', function () { ouvrirStats130(); });
@@ -4907,20 +5379,20 @@
       item('Trancher par générations…', function () { ouvrirGen134(); });
       item('↓ Télécharger l’arbre (ce fichier)', function () {
         function repliAncre() {
-          var a = document.createElement('a'); a.href = 'arbre-genealogique-AHL.html'; a.download = 'arbre-genealogique-AHL-v134.html';
+          var a = document.createElement('a'); a.href = 'arbre-genealogique-AHL.html'; a.download = 'arbre-genealogique-AHL-v135.html';
           document.body.appendChild(a); a.click(); setTimeout(function () { a.remove(); }, 500);
         }
         if (location.protocol.indexOf('http') === 0) {
           fetch('arbre-genealogique-AHL.html').then(function (r) { return r.blob(); }).then(function (b) {
             var u = URL.createObjectURL(b);
-            var a = document.createElement('a'); a.href = u; a.download = 'arbre-genealogique-AHL-v134.html';
+            var a = document.createElement('a'); a.href = u; a.download = 'arbre-genealogique-AHL-v135.html';
             document.body.appendChild(a); a.click();
             setTimeout(function () { URL.revokeObjectURL(u); a.remove(); }, 500);
           }).catch(repliAncre);
         } else repliAncre();
       });
       item('QR code de la page', function () { ouvrirQR130(); });
-      item('Copier le lien de la page (v134)', function () { copyText130(versionedUrl130(), this); });
+      item('Copier le lien de la page (v135)', function () { copyText130(versionedUrl130(), this); });
       item('Masquer la carte de repérage', function () { toggleMinimap130(this); });
       wrap.appendChild(menu); inserer(wrap);
       document.addEventListener('click', function (e) { if (!wrap.contains(e.target)) menu.hidden = true; });
@@ -4946,7 +5418,8 @@
     safe130('zoom branche légende', initLegendZoom130);
     safe130('raccourcis clavier', initRaccourcis130);
     safe130('anniversaires du jour', initAnniversaires130);
-    safe130('interactions v134', init134);
+    safe130('interactions v135', init134);
+    safe130('interactions v135', init135);
     safe130('divers', initDivers130);
     safe130('lignée après redessin', function () {
       var svg = el130('links'); if (!svg) return;
@@ -4984,7 +5457,16 @@
       ouvrirParente133: ouvrirParente133, ouvrirIndex133: ouvrirIndex133, ouvrirTemps133: ouvrirTemps133,
       fermerTemps133: fermerTemps133, ouvrirSuivi133: ouvrirSuivi133,
       ouvrirGen134: ouvrirGen134, fermerGen134: fermerGen134, lieuxProches134: lieuxProches134,
-      gazCoord134: gazCoord134, haversine134: haversine134
+      gazCoord134: gazCoord134, haversine134: haversine134,
+      niveaux135: function (id) { return niveauxProches135(id); },
+      ligneVie135: function (id) { return ligneVieData135(id); },
+      chemin135: function (a, b) { return cheminParente135(a, b); },
+      fermerChemin135: fermerChemin135,
+      mig135: function (an) { return setAnnee135(an, null); },
+      evenements135: function () { return evenementsLieux135(); },
+      carteCourante135: function () { return cur135; },
+      naviguer135: function (d) { return naviguerSpatial135(d); },
+      pin135: function () { return pin135Id; }
     };
   })();
 
@@ -5998,6 +6480,41 @@
 #ahl134Gen{position:fixed;left:50%;transform:translateX(-50%);bottom:12px;z-index:9600;background:#fffdf7;border:1px solid #b8ab93;border-radius:12px;box-shadow:0 8px 24px rgba(60,45,20,.3);padding:.55rem .9rem;display:flex;gap:.6rem;align-items:center;flex-wrap:wrap;max-width:94vw;font-size:.9rem}
 #ahl134Gen select{font:inherit;padding:.3rem .4rem;border:1px solid #cbbd9d;border-radius:8px;background:#fff}
 @media print{#ahl134Gen{display:none}}
+#stage .node.ahl135-soi{box-shadow:0 0 0 3px #2456a6,0 2px 10px rgba(20,30,50,.35)!important}
+#stage .node.ahl135-anc1{box-shadow:0 0 0 3px #d9a400,0 2px 10px rgba(60,45,20,.3)!important}
+#stage .node.ahl135-anc2{box-shadow:0 0 0 3px #93a1b0,0 2px 10px rgba(60,45,20,.25)!important}
+#stage .node.ahl135-anc3{box-shadow:0 0 0 3px #b08d57,0 2px 10px rgba(60,45,20,.25)!important}
+#stage .node.ahl135-anc4{box-shadow:0 0 0 3px #8a6bb8,0 2px 10px rgba(60,45,20,.25)!important}
+#stage .node.ahl135-desc1{box-shadow:0 0 0 3px #3d8b5f,0 2px 10px rgba(20,50,30,.3)!important}
+#stage .node.ahl135-desc2{box-shadow:0 0 0 3px #63b183,0 2px 10px rgba(20,50,30,.25)!important}
+#stage .node.ahl135-desc3{box-shadow:0 0 0 3px #9cc7ab,0 2px 10px rgba(20,50,30,.25)!important}
+.ahl135-hoverinfo{position:fixed;left:12px;bottom:158px;z-index:9600;background:#fffdf7;border:1px solid #b8ab93;border-radius:999px;box-shadow:0 6px 18px rgba(60,45,20,.28);padding:.4rem .8rem;font-size:.82rem;pointer-events:none;max-width:70vw}
+.ahl135-chemin-seg{fill:none!important;stroke:#e67e22!important;stroke-width:calc(var(--lw,2)*2.4);stroke-linecap:round;stroke-dasharray:calc(var(--lw,2)*3.2) calc(var(--lw,2)*1.7);animation:ahl135Dash 1.1s linear infinite}
+@keyframes ahl135Dash{to{stroke-dashoffset:calc(var(--lw,2)*-4.9)}}
+#stage .node.ahl135-commun{animation:ahl135Pulse .9s ease-in-out infinite alternate}
+@keyframes ahl135Pulse{from{box-shadow:0 0 0 3px #e67e22,0 2px 10px rgba(60,45,20,.3)}to{box-shadow:0 0 0 8px rgba(230,126,34,.35),0 2px 12px rgba(60,45,20,.3)}}
+.ahl135-cheminchip{position:fixed;left:50%;transform:translateX(-50%);bottom:64px;z-index:9600;background:#fffdf7;border:1px solid #e0a05a;border-radius:12px;box-shadow:0 8px 24px rgba(60,45,20,.3);padding:.5rem .9rem;display:flex;gap:.6rem;align-items:center;flex-wrap:wrap;max-width:94vw;font-size:.9rem}
+.ahl135-cheminchip[hidden]{display:none}
+.ahl135-cheminchip button{font:inherit;background:#fff8ec;border:1px solid #b8ab93;border-radius:999px;padding:.15rem .6rem;cursor:pointer;color:#3d3423}
+.ahl135-mig{display:flex;gap:.5rem;align-items:center;flex-wrap:wrap;margin:.35rem 0 .55rem;background:#fbf7ec;border:1px solid #e0d3ae;border-radius:10px;padding:.45rem .6rem}
+.ahl135-mig-lab{font-weight:700}
+.ahl135-mig input[type=range]{flex:1 1 160px}
+.ahl135-mig-out{font-size:.82rem;color:#5b4c2e}
+.ahl135-lv{width:100%;height:auto;display:block}
+.ahl135-lv-ax{font-size:9px;fill:#8a7a5c}
+.ahl135-lv-lab{font-size:10.5px;fill:#4a3f2a}
+.ahl135-lv-lab.moi{font-weight:700}
+.ahl135-lv-row{cursor:pointer}
+.ahl135-lv-row:hover rect{opacity:.75}
+.ahl135-pinbtn{width:34px;height:34px;border-radius:999px;border:1px solid #d8cfc0;background:#ffffff;font-size:1rem;line-height:1;cursor:pointer;margin-left:.4rem;flex:none}
+.ahl135-pinbtn.actif{background:#f7e8bd;border-color:#d9a400}
+#ahl135PinPanel{position:fixed;top:0;left:0;height:100dvh;width:min(430px,94vw);background:#ffffff;border-right:2px solid #d8cfc0;box-shadow:8px 0 28px rgba(0,0,0,.22);z-index:9998;transform:translateX(-105%);transition:transform .25s ease;overflow-y:auto;-webkit-overflow-scrolling:touch}
+#ahl135PinPanel.open{transform:translateX(0)}
+.ahl135-pinhead{position:sticky;top:0;background:#faf3e3;border-bottom:1px solid #e2d9cb;padding:10px 14px;display:flex;justify-content:space-between;align-items:center;z-index:2;font-weight:700}
+.ahl135-pin-x{width:30px;height:30px;border-radius:999px;border:1px solid #d8cfc0;background:#ffffff;font-size:1rem;line-height:1;cursor:pointer}
+@media (max-width:760px){#ahl135PinPanel{top:auto;bottom:0;height:46dvh;border-right:none;border-top:2px solid #d8cfc0;box-shadow:0 -8px 28px rgba(0,0,0,.22)}}
+@media print{#ahl135PinPanel,.ahl135-hoverinfo,.ahl135-cheminchip{display:none!important}}
+
 </style>
 
 </body>
