@@ -4460,3 +4460,16 @@ Correctif v138 (3 changements ciblés, aucune fonction retirée) :
 - **Étiquettes des lieux filtrés dès 1 évènement** dans la fenêtre (seuil ≥3 → ≥1 dans `dessiner()`) : quand on voyage dans le temps, les lieux de la fenêtre sont nommés.
 
 **Vérifications** : audit138 — **19/19 PASS, 0 erreur JS/console** (badge présent/visible à 1750 avec le bon texte, clic « tout afficher » → filtre levé et 0 estompé résiduel, reprise plein écran + Lecture + Échap + ✕ + réouverture + cas 800×600/390×844 inchangés). Captures visionnées : badge sur la carte en mode normal et en plein écran (1767 pendant la Lecture), étiquettes des lieux de la fenêtre présentes. Non-régression v130–v135 intégralement verte (harnais adaptés : version v138, opacité 0,3). Géométrie inchangée (739 nœuds, 415 groupes, 1470 paths). Backup : `/tmp/AHL-v137-backup.html`.
+
+## §186 — AHL v139 : fond géographique schématique sur la carte des lieux (relief, rivières, villes repères, noms des principaux lieux)
+
+Retour utilisateur persistant sur la v138 (capture à l'appui, filtre migratoire désactivé cette fois) : « la carte est toujours grisée, on ne voit juste que les points ». Le fond schématique hérité de la v134 — rectangle beige uni, grille très pâle, **aucune géographie** et seulement 3–4 noms de lieux affichés — se lit comme une carte non chargée dès qu'on regarde au-delà des marqueurs. Le fond est donc enrichi (toujours 100 % local, aucune tuile externe, dessiné dans `dessiner()` sous les marqueurs) :
+
+- **Relief discret** : trois ellipses douces translucides (massif des Vosges, Côtes de Moselle, collines de Siewiller).
+- **Cours d'eau** en polylignes fines et pâles : Rhin, Moselle (nommés, en italique bleu), Meurthe, Sarre, Zorn, Bruche.
+- **Villes repères** : Metz et Strasbourg (losange foncé + nom en gras), pour se repérer.
+- **Noms des principaux lieux** : seuil d'étiquette abaissé de 15 à **7 évènements** en vue non filtrée (Siewiller, Dieffenbach-au-Val, Talange, Berg, Eywiller, Thal-Drulingen, Veckersviller, Amnéville, Gungwiller, Maisonsgoutte, Schalbach) — avant il n'y avait que Talange/Siewiller/Berg/Dieffenbach. Les étiquettes du cluster de Siewiller se chevauchent encore à la vue par défaut (zoom pour les séparer, comme avant pour Berg/Siewiller).
+
+Première passe trop appuyée (rivières épaisses, labels de régions qui télescopaient tout) adoucie avant publication après captures visionnées : traits à 0,0065°/55 %, reliefs à ~0,28 d'opacité, seuls Rhin/Moselle nommés, seules Metz/Strasbourg en repères ville.
+
+**Vérifications** : audit139 — **20/20 PASS, 0 erreur JS/console** (dont le contrôle du fond : 6 rivières, 2 villes repères, ≥15 textes dont Rhin/Metz/Strasbourg ; badge, plein écran, Échap, 800×600 et 390×844 inchangés). Captures visionnées en modes normal et plein écran non filtrés : la carte a désormais un fond géographique lisible, les marqueurs dominent toujours. Non-régression v130–v135 intégralement verte ; géométrie inchangée (739 nœuds, 415 groupes, 1470 paths). Backup : `/tmp/AHL-v138-backup.html`.
